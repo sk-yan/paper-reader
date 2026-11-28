@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-28",
+  "windowStart": "2026-11-25T15:56:41Z",
+  "windowEnd": "2026-11-28T16:00:15Z",
+  "summary": "五个官方 RSS 均成功返回空公告，补充 API 未见新 ID／版本。本轮新增候选、版本更新与推荐均为 0，历史内容保留。",
+  "priorities": [],
+  "reportMarkdown": "# 2026-11-28 每日论文发现\n\n本轮限定检索 **新候选 0、版本更新 0、新推荐 0**。五个官方 RSS 均成功返回空公告，补充 API 的 100 个 ID／版本也全部曾出现；不是把抓取失败当作零新增。\n\n检查时间：洛杉矶 11 月 28 日 07:59–08:00（UTC 15:59–16:00）。目标核查窗口为 **11 月 25 日 15:56:41 至 11 月 28 日 16:00:15 UTC**，包含上次成功查询前 48 小时交叠。公告与版本集合同时比对，不仅依赖时间截断。\n\n## 来源核验\n\n- [cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV)：成功读取和解析，各 0 条。\n- [arXiv 官方 API](https://export.arxiv.org/api/query)：按最近修订倒序取 100 条，最新修订仍是 11 月 25 日 18:59:23 UTC；与历史快照相比没有未见版本。\n- 已核对公开精读登记和累计推荐记录；不重复推荐旧版本，不修改既有 18 篇精读状态。\n\n## 五个方向\n\n| 方向 | 新候选 | 短名单 | 推荐 |\n| --- | ---: | ---: | ---: |\n| 世界模型 | 0 | 0 | 0 |\n| 机器人 | 0 | 0 | 0 |\n| Agent Memory | 0 | 0 | 0 |\n| RSI | 0 | 0 | 0 |\n| 世界动作模型 | 0 | 0 | 0 |\n\n本期没有需要新评分的论文，不用旧文凑数。上次新增推荐可在[11 月 26 日简报](/discovery/2026-11-26/)继续阅读；[昨日核查记录](/discovery/2026-11-27/)保留。\n\n## 限制\n\nRSS 是当前快照，API 有 100 条上限，未逐页穷尽整个时间窗口或其他出版平台。这里的零新增只描述本轮实际检索，不代表全网没有论文，也不意味着历史未精读论文不值得阅读。[筛选记录](#screening)。\n\nEnglish: All five official RSS feeds returned empty announcement lists, and the bounded API response contained no previously unseen versions. Earlier reading candidates remain available; this check does not establish exhaustive coverage.\n",
+  "appendixMarkdown": "# 本轮筛选记录\n\n1. 读取五个研究主题、公开精读登记、前期日报与累计 ID／版本记录。\n2. 五类官方 RSS HTTP/XML 解析成功，均为空；补充 API 返回 100 条，与既有快照逐版本比较均已见。\n3. API 查询限定 cs.RO、cs.AI、cs.CL、cs.LG、cs.CV，匹配 world model、world-action、agent memory、self-improvement、robot，按 lastUpdatedDate 倒序。最早返回记录修订于 11 月 25 日 07:57:29 UTC；日期过滤并非唯一去重方式。\n4. 五方向筛选链均为 **0 → 0 → 0**。创新30%、方法25%、实验25%、写作10%、相关性10%的评分本期不适用，不填造分数。\n5. 结果不证明全部交叠区间或全网已完整覆盖；没有新增不代表历史候选全部完成精读。\n6. 无论文全文、译文、图片、PDF或私人库上传，仅发布原创核查说明。\n\n[最近的新增候选](/discovery/2026-11-26/#candidates)\n",
+  "candidates": [],
+  "updates": []
+}
