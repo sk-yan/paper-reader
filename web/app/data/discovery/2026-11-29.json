@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-29",
+  "windowStart": "2026-11-26T15:59:50Z",
+  "windowEnd": "2026-11-29T16:00:30Z",
+  "summary": "官方五类 RSS 均为空且读取成功；补充 API 未见新论文版本。本轮候选、版本更新和推荐均为 0，历史记录保留。",
+  "priorities": [],
+  "reportMarkdown": "# 2026-11-29 每日论文发现\n\n本轮限定检索 **新候选 0、版本更新 0、新推荐 0**。五个官方 RSS 均成功返回空公告；API 返回的 100 个论文版本全部已见。没有来源失败，也不把既有论文重新算作新增。\n\n核查时间为洛杉矶 **11 月 29 日 08:00**（UTC 16:00）。目标窗口从上次成功查询前 48 小时，即 **11 月 26 日 15:59:50 UTC** 起，至本次 UTC 16:00:30。提交时间、版本时间和发现时间分开处理；不只按时间戳去重。\n\n## 来源与结果\n\n- 官方 [cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV) RSS：均成功读取并解析，各为 0 条。\n- [arXiv API](https://export.arxiv.org/api/query)：有界查询最新修订的 100 条，最新仍为 **11 月 25 日 18:59:23 UTC**；与历史快照比较没有未见 ID／版本。\n- 公开精读登记仍为 18 篇。累计候选、推荐和旧稿更新记录全部保留；本轮没有新增精读或修改完成状态。\n\n| 方向 | 新候选 | 短名单 | 推荐 |\n| --- | ---: | ---: | ---: |\n| 世界模型 | 0 | 0 | 0 |\n| 机器人 | 0 | 0 | 0 |\n| Agent Memory | 0 | 0 | 0 |\n| RSI | 0 | 0 | 0 |\n| 世界动作模型 | 0 | 0 | 0 |\n\n没有新条目，不补齐候选数量、不虚构质量分数。可继续查看[11 月 26 日的新增推荐](/discovery/2026-11-26/)与[昨日核查](/discovery/2026-11-28/)。\n\n## 覆盖边界\n\nRSS 是当次快照，API 每次最多 100 条；本轮未穷尽其他出版平台，也不把“未见新增”解释为“全网无新论文”。历史候选未必全部深筛，仍可另行精读。[筛选依据](#screening)。\n\nEnglish: All five official RSS feeds were successfully parsed and contained no announcements. The bounded API response added no previously unseen versions. Historical recommendations remain unchanged; exhaustive coverage is not claimed.\n",
+  "appendixMarkdown": "# 2026-11-29 筛选记录\n\n1. 读取当前五个主题、公开精读登记、历史日报与累计去重记录。\n2. 官方五类 RSS HTTP/XML 抓取全部成功，公告数各 0；API 成功返回 100 条，未见新版本。\n3. API 限定 cs.RO / cs.AI / cs.CL / cs.LG / cs.CV，结合 world model、world-action、agent memory、self-improvement、robot，按 lastUpdatedDate 倒序。最早返回修订记录为 11 月 25 日 07:57:29 UTC，最新为同日 18:59:23 UTC。逐 ID／版本比较与时间判断相结合。\n4. 五方向均执行 **0 → 0 → 0**。创新30%、方法25%、实验25%、写作10%、相关性10%的评分没有适用条目，不将“未评”填为零分。\n5. 目标窗口含上次成功检索前48小时交叠，但未据此宣称所有页面、学科、会议或出版平台已遍历。旧快照未深筛内容不包装成今日首发。\n6. 不下载批量 PDF、原图或模型；不上传抓取摘要、全文译文、私人数据；不更改已有精读状态。\n\n[最近新增候选](/discovery/2026-11-26/#candidates)\n",
+  "candidates": [],
+  "updates": []
+}
