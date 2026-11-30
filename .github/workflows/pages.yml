@@ -33,6 +33,8 @@ jobs:
       - uses: actions/configure-pages@v5
       - run: npm ci
       - run: node ../scripts/check-public-release.mjs
+      - run: node --experimental-strip-types ../scripts/validate-sentence-alignment.mjs . --all
+      - run: node --test ../scripts/validate-sentence-alignment.test.mjs
       - run: npm test
       - run: npm run typecheck
       - name: Export static reader

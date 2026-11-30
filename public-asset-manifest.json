@@ -929,5 +929,493 @@
     "license": "CC-BY-4.0",
     "bytes": 6912855,
     "sha256": "d274dd328788280f19f4be658af2f1ab6a74cc5037f9876242fdea82c99dc94a"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig1.png",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 603625,
+    "sha256": "c7a9b31de57d4fae90d71ea5a386b12c411142256ba89d2d393be53482409706",
+    "source_url": "https://arxiv.org/pdf/2611.25529v1"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig2.png",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 98688,
+    "sha256": "3fc10c9cf7d22f24e91907db8bc48f14674152aa9a14da3279b50ebab9955ff7",
+    "source_url": "https://arxiv.org/html/2611.25529v1/fig_overview.png"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig3.svg",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 127458,
+    "sha256": "3d2c6c848eea06b02c371179a2d9e5ec62afa9a8f295023142991c188bd84863",
+    "source_url": "https://arxiv.org/html/2611.25529v1/fig_stall.svg"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig4.svg",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 72205,
+    "sha256": "a1f55062f939a02bbdc68dee44f22145daa8daef7fd89d2ed0b14b7a75eb77c2",
+    "source_url": "https://arxiv.org/html/2611.25529v1/fig_controls.svg"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig5.svg",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 185363,
+    "sha256": "92743fe8f5b4cc2ec3e95dbb6e87cd2b7204bfc0ee77fc96d79261cb12084e06",
+    "source_url": "https://arxiv.org/html/2611.25529v1/fig_after.svg"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig6.svg",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 120031,
+    "sha256": "3e97dda1d8fcba33e18e1fa8ed3a698bcf52347728fb4e77cd32ded78869c2db",
+    "source_url": "https://arxiv.org/html/2611.25529v1/fig_pertask.svg"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig7.svg",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 59608,
+    "sha256": "026432d17c829f25ed31649d37a7dbe96046dc5172182c9171af5b13416b7e0f",
+    "source_url": "https://arxiv.org/html/2611.25529v1/fig_scatter.svg"
+  },
+  {
+    "path": "web/public/papers/coachsi/assets/fig8.png",
+    "slug": "coachsi",
+    "license": "CC-BY-4.0",
+    "bytes": 648276,
+    "sha256": "ff86ba9da9af56ce6581fd6e00548f767223d5933391b839beecdbcdca739800",
+    "source_url": "https://arxiv.org/html/2611.25529v1/fig_qual.png"
+  },
+  {
+    "path": "web/public/papers/loco-wam/assets/fig1.svg",
+    "slug": "loco-wam",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 74075,
+    "sha256": "9d0d14b8bf43f7801f611384c328fee1a845f939ec9cb85f77177d04f1079c72",
+    "source_url": "https://arxiv.org/html/2611.26853v1"
+  },
+  {
+    "path": "web/public/papers/loco-wam/assets/fig2.svg",
+    "slug": "loco-wam",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 114832,
+    "sha256": "67dcfd61b6e51a89501ac7d9465d2e4e37fbb0478e77762b6418d04a899ba7f8",
+    "source_url": "https://arxiv.org/html/2611.26853v1"
+  },
+  {
+    "path": "web/public/papers/loco-wam/assets/fig3.png",
+    "slug": "loco-wam",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 397065,
+    "sha256": "583704947fff32c5596621f72fffaa75ccd37883d1141e4c97079423c03be864",
+    "source_url": "https://arxiv.org/html/2611.26853v1"
+  },
+  {
+    "path": "web/public/papers/loco-wam/assets/fig4.png",
+    "slug": "loco-wam",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 514022,
+    "sha256": "f0ce11b924d3891924c02160ea9100459adf5a4c18788fab75d8f7bc6050838a",
+    "source_url": "https://arxiv.org/html/2611.26853v1"
+  },
+  {
+    "path": "web/public/papers/loco-wam/assets/fig5.png",
+    "slug": "loco-wam",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 566967,
+    "sha256": "5d0e2f21bddf283a332124f4f651aac872541be5f84ecb248ed37f444c1d5b6a",
+    "source_url": "https://arxiv.org/html/2611.26853v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-1.png",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 294763,
+    "sha256": "8301ee2ff4dfdbaf86f91735783d474ab305ceca3147961d07dd12c0445e0236",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-10.svg",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 118202,
+    "sha256": "d8b9e55b29b113ac8c81ec470bca84a7b12a6c559f1c0e45fc5c38b5f5f9045a",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-2.png",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 243887,
+    "sha256": "5bd8f9391ff698b4b0767f13a206caa3a7fe0f05d5204e3cf2bcc6892f9f71ad",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-3.svg",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 111144,
+    "sha256": "8518c57050b4392a122c0e97668e48357e0d6515e8fc018d75859a2183d82a33",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-4.svg",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 129178,
+    "sha256": "e8de1caac377969822d7da32bccc28f79386eeb53ccd00cbbd34ac84ec4c8fc4",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-5.svg",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 121408,
+    "sha256": "220946981cb52238f20a0b379321a63b583c14d3604af2c0d2cd98923e6b1664",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-6.svg",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 78657,
+    "sha256": "af5d281896fe4bc82dbe97cc12ff729b0f7a7d6c41a293139c5c910666b253cc",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-7.svg",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 140162,
+    "sha256": "2598532b67a97408d8267c7757712691a2155d58b5b24d2f1d3c1853eb6d81b6",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-8.svg",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 107673,
+    "sha256": "3fcfd036fd08918a3c32b666fc8f9c6eed47807b0be883bab3b993ac51d573aa",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/robolivemem/figure-9.png",
+    "slug": "robolivemem",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 25440,
+    "sha256": "158bc6a6243eca863ceb6ddc6ff4ea49d23791a7885d3b893e0a3f68dfc2b12c",
+    "source_url": "https://arxiv.org/html/2611.30047v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-1.png",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 212603,
+    "sha256": "40e238accfca438ac0a085167c1e126c6771ff3ab5e8094828f7d34eec73ea7e",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-2.png",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 199152,
+    "sha256": "05185c9c12f3b249bf04c66d09dad9908668f9434b15ff3a8c8db0db9837f067",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-3.png",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 510472,
+    "sha256": "cb08b135748b422d2669f03d411d10a2ab22bbf63f3ef0a7affac452374207fb",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-4.svg",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 142236,
+    "sha256": "92ae3230f200c4c17b27884ee6bab7fa93dc8e8021b634f0d3bdb51f47034e2b",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-5.svg",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 93215,
+    "sha256": "5e9e67e01b6f36a63e3b5aa1cbd0af91b5beb484c3ab07f4722ebcc1ddfd1330",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-6.svg",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 31684,
+    "sha256": "05d30b864abee3770f27a8264c78588d65c292ce65fd3aa4d9910e8eae56ceeb",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-7.svg",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 28540,
+    "sha256": "5137304a1740511ba3933e88693718446fbf0356fca0a28ef137068f0f881ca1",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/agent-on-guard/figure-8.png",
+    "slug": "agent-on-guard",
+    "license": "CC-BY-NC-SA-4.0",
+    "bytes": 272829,
+    "sha256": "3d8b4140d29bf95b2ac9353a75cba4229a1625503680976a5f1a518625354174",
+    "source_url": "https://arxiv.org/html/2611.30101v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig-s1.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 1945118,
+    "sha256": "58880b8413f943741b57e3d6c4dc7cb999389b98b868f97e3ef691d405e9fc3d",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig-s2-s3.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 971405,
+    "sha256": "845f38d3792f3393b4072cee290bcbdf1b98db6c0631857d0e1209c43a7f6a98",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig-s4.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 164481,
+    "sha256": "bd4b0d68d4458d6c1afe00472ce1773e03401a699ef59296b889240a001bd6f0",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig-s5.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 2005271,
+    "sha256": "0c654ff9230166a9bec4dfc89b0823cfe2b23e42dd5bf26ea97fa3b46043c6ff",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig-s6a-s6b.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 2819446,
+    "sha256": "995baff6cc533346829a91f736fe954c4c955e7881f694f56a9e9d08b04ca745",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig-s6c-s6d.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 1686073,
+    "sha256": "63484553df9ae364d1b383cb354dc28a8df8fcb16a0ac04ca6165ec51a97d58d",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig-s7.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 1095585,
+    "sha256": "5426fc32f63c176a8f6f5160055628676d87d2076587847298f25ef34a07a09f",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig1.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 622177,
+    "sha256": "40653b77f3b3066b0b62cde14c97c8f37e04526b708bbd194b051b8d2b25daac",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig2.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 437688,
+    "sha256": "809656f51eb9c11f5e0ae83501127de78f1a0ec80c8c42130a0ac4aa2aa1c6f6",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig3.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 987080,
+    "sha256": "80404aea3fdd775b789aa2660ee7dc7c3a06c1ee77097781a5b3d42cb4d9f6cc",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/reset/fig4.png",
+    "slug": "reset",
+    "license": "CC-BY-4.0",
+    "bytes": 77880,
+    "sha256": "bbe6cbabacbb1404284b69192bac7f7a1e6b9a75b897df80096f5401f7d0fbc4",
+    "source_url": "https://arxiv.org/html/2611.31894v1"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig1.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 483362,
+    "sha256": "52db9d0c3c269a8a52e2a8f300ee0b2230a1d53ca8b4326a0d55f81c3a021e6c",
+    "source_url": "https://arxiv.org/pdf/2611.33710v1"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig10.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 94096,
+    "sha256": "97565bef3796f0446f0ba000a8ac7af4637d0f268697695668f883083d1043e6",
+    "source_url": "https://arxiv.org/html/2611.33710v1/omega7_teleoperation.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig11.svg",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 91505,
+    "sha256": "4790c89238747fd3043b5811bb1cab350a966c2b25ee54ed71697a1d1e55fd5d",
+    "source_url": "https://arxiv.org/html/2611.33710v1/memory_storage.svg"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig12.svg",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 86727,
+    "sha256": "0ffa3aabb3bdae8ed9fac1ab4560dee0f403a86f631f67ee1b36e9dfbdd54d51",
+    "source_url": "https://arxiv.org/html/2611.33710v1/erase_granularity_stability.svg"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig13.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 476243,
+    "sha256": "18809cb660bbb11166cbfe813716c64b5724803d34d21fc6f7dd8bd8458d73a1",
+    "source_url": "https://arxiv.org/html/2611.33710v1/memory_read_interventions.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig14.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 280272,
+    "sha256": "c2409683e115afca528e815601d55aad8e71d1cbfc74976570f72f17da6d0573",
+    "source_url": "https://arxiv.org/html/2611.33710v1/history_replacement.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig15.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 521889,
+    "sha256": "f79070156cd28d689c07dea0a3d9e14a65a9c4d3cceea32520098045332a1936",
+    "source_url": "https://arxiv.org/html/2611.33710v1/real_world_failure_types.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig16.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 134825,
+    "sha256": "f3bd8d1d9ca1e576c95a68ffcb1521dafc77296a7e35c70125576823796236f0",
+    "source_url": "https://arxiv.org/html/2611.33710v1/press_button_failure.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig17.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 158621,
+    "sha256": "eec9363d1dbfb136a8402f8485c47a0f9d109c1b0548731ee08ccfb1eb9b1e21",
+    "source_url": "https://arxiv.org/html/2611.33710v1/observe_and_pickup_failure.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig18.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 123609,
+    "sha256": "5a4151c1a6c505a054ec57e5ae9c09c289f27e85bdec330f815ac8d6fbf880cb",
+    "source_url": "https://arxiv.org/html/2611.33710v1/battery_try_failure.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig19.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 1010269,
+    "sha256": "347cfcf60bbe7dd5202e27872cd7a302d55ad34d99863a2c627f271c5f1727eb",
+    "source_url": "https://arxiv.org/html/2611.33710v1/real_world_comparisons.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig2.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 322026,
+    "sha256": "a5c7b3d2588f0eb46746371b7161eec60e625340af711f6f4b6295ddc5a05edc",
+    "source_url": "https://arxiv.org/html/2611.33710v1/figure2_method_architecture.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig3.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 949563,
+    "sha256": "f265b6700c42f3c5aade9549236089c614ebc7612e7f744fd3340d3f2c756fc8",
+    "source_url": "https://arxiv.org/html/2611.33710v1/real_world_robot.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig4.svg",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 74788,
+    "sha256": "5c157967be4cb79506ca222cc005660dca840274f58f2c53ba0f4622b40457b4",
+    "source_url": "https://arxiv.org/html/2611.33710v1/figure3_real_world_brutal.svg"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig5.svg",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 106211,
+    "sha256": "0533ff7e9125321380e2f0e1e4aa0b7297fc4a53957ffacc617e26ae4c261f87",
+    "source_url": "https://arxiv.org/html/2611.33710v1/figure5_efficiency_combined.svg"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig6.svg",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 105583,
+    "sha256": "d06bb93ce1a77d17ae3e2160dfadaa36efe6125c728ce915e8776d08313710f7",
+    "source_url": "https://arxiv.org/html/2611.33710v1/connected_task_scores_circles.svg"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig7.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 1158824,
+    "sha256": "2d073ea906309f9c3bec2d1b61f41a3ac2c24fd4184016a6233feb4e44f4c898",
+    "source_url": "https://arxiv.org/html/2611.33710v1/real_worl_case.png"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig8.svg",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 135213,
+    "sha256": "45b692238e3b7425108b790cf51b8a55ae3c7f22a702eca69d04adade03faa76",
+    "source_url": "https://arxiv.org/html/2611.33710v1/memory_complexity.svg"
+  },
+  {
+    "path": "web/public/papers/m2-wam/assets/fig9.png",
+    "slug": "m2-wam",
+    "license": "CC-BY-4.0",
+    "bytes": 683426,
+    "sha256": "173d5ffbc6d8bc27ecc38206a913ef9b94edbc0e23d23bb6f8ed786864dfff88",
+    "source_url": "https://arxiv.org/html/2611.33710v1/real_world_task_sequences.png"
   }
 ]

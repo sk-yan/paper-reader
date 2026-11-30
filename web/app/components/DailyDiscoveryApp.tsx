@@ -9,20 +9,23 @@ import { paperMathOptions, rehypePaperMathCompatibility } from "../lib/math-opti
 import { researchFocus } from "../data/research-focus";
 import { filterDiscoveryPapers, type DiscoveryDigest, type DiscoveryPaper } from "../lib/discovery";
 import { withBasePath } from "../lib/site-url";
+import { libraryPapers } from "../data/library";
 
 type View = "brief" | "candidates" | "screening";
 const topicName = (slug: string) => researchFocus.find((topic) => topic.slug === slug)?.label ?? slug;
+// Match the exact reviewed version, not merely a title or a newer arXiv revision.
+const readingFor = (paper: DiscoveryPaper) => libraryPapers.find((entry) => entry.publication.url === paper.url && entry.href);
 
 function DiscoveryList({ papers, updates = false }: { papers: DiscoveryPaper[]; updates?: boolean }) {
-  return <ol className="index-list discovery-list">{papers.map((paper, i) => <li key={paper.id}>
+  return <ol className="index-list discovery-list">{papers.map((paper, i) => { const reading = readingFor(paper); return <li key={paper.id}>
     <span className="index-number" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
     <article>
-      <div className="index-paper-meta"><span>{updates ? "旧稿更新" : "新论文候选 · 未完成精读"}</span><span>{paper.topics.map(topicName).join(" / ")}</span></div>
+      <div className="index-paper-meta"><span>{reading?.status === "completed" ? "精读已入库" : reading ? "精读制作中" : updates ? "旧稿更新" : "新论文候选 · 未完成精读"}</span><span>{paper.topics.map(topicName).join(" / ")}</span></div>
       <h2><a href={paper.url} target="_blank" rel="noreferrer">{paper.title}</a></h2>
       <p className="index-title-zh">{paper.authors.slice(0, 3).join(" · ")}{paper.authors.length > 3 ? " 等" : ""}</p>
-      <footer><span>首次提交 {paper.published.slice(0, 10)} UTC</span>{updates || paper.published !== paper.updated ? <span>修订 {paper.updated.slice(0, 10)} UTC</span> : null}<span>{paper.version}</span><a href={paper.url} target="_blank" rel="noreferrer">官方原文 ↗</a></footer>
+      <footer><span>首次提交 {paper.published.slice(0, 10)} UTC</span>{updates || paper.published !== paper.updated ? <span>修订 {paper.updated.slice(0, 10)} UTC</span> : null}<span>{paper.version}</span>{reading?.href ? <a href={withBasePath(reading.href)}>打开导师精读 →</a> : null}<a href={paper.url} target="_blank" rel="noreferrer">官方原文 ↗</a></footer>
     </article>
-  </li>)}</ol>;
+  </li>; })}</ol>;
 }
 
 export function DailyDiscoveryApp({ digest, dates }: { digest: DiscoveryDigest; dates: string[] }) {
@@ -57,7 +60,7 @@ export function DailyDiscoveryApp({ digest, dates }: { digest: DiscoveryDigest; 
         <h1>每日发现<span>今天，有哪些论文值得读？</span></h1>
         <p>{digest.summary}</p>
         <div className="discovery-stats"><span><b>{digest.candidates.length}</b> 新稿候选</span><span><b>{digest.updates.length}</b> 旧稿更新</span><span><b>{digest.priorities.length}</b> 优先精读</span></div>
-        <p className="discovery-boundary">已抓取并初筛，不等于完整精读。初筛候选不会计入「精读已完成」。</p>
+        <p className="discovery-boundary">初筛不等于完整精读；已完成的推荐会显示「打开导师精读」，其余候选不会计入「精读已完成」。</p>
       </header>
       <nav className="discovery-dates" aria-label="历史日报"><strong>日报日期</strong>{dates.map((date) => <a key={date} aria-current={date === digest.date ? "date" : undefined} href={withBasePath(`/discovery/${date}/`)}>{date}</a>)}</nav>
       <div className="discovery-tabs" role="group" aria-label="每日发现内容">
@@ -66,7 +69,8 @@ export function DailyDiscoveryApp({ digest, dates }: { digest: DiscoveryDigest; 
       <section id="discovery-content" tabIndex={-1}>
         {view === "brief" ? <section className="discovery-priorities" aria-label="优先精读推荐">{digest.priorities.map((pick, i) => {
           const paper = digest.candidates.find((item) => item.id === pick.id);
-          return <article key={pick.id}><span>优先精读 / {String(i + 1).padStart(2, "0")}</span><h2>{pick.label}</h2><p>{pick.reason || paper?.title}</p>{paper ? <a href={paper.url} target="_blank" rel="noreferrer">查看官方论文 ↗</a> : null}</article>;
+          const reading = paper ? readingFor(paper) : undefined;
+          return <article key={pick.id}><span>{reading?.status === "completed" ? "精读已入库" : "优先精读"} / {String(i + 1).padStart(2, "0")}</span><h2>{pick.label}</h2><p>{pick.reason || paper?.title}</p>{reading?.href ? <p><a href={withBasePath(reading.href)}>打开导师精读 →</a></p> : null}{paper ? <a href={paper.url} target="_blank" rel="noreferrer">查看官方论文 ↗</a> : null}</article>;
         })}</section> : null}
         {view === "candidates" ? <>
           <div className="discovery-search"><label className="index-search"><span>搜索候选</span><input type="search" aria-label="搜索候选" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="论文名、作者或 arXiv ID…" /></label>

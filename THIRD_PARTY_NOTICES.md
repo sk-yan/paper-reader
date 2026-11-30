@@ -85,3 +85,127 @@ The following papers are freely readable at their official source, but a license
 ## Corrections or permission
 
 If a rights holder grants permission or a suitable official source version is located, open an issue with the evidence. Do not replace the recorded license with the software MIT license. Research data, model weights and repository code may use different licenses from the paper.
+
+## November 2026 priority reading additions
+
+Source versions are pinned to the original daily recommendations. Translation and original commentary are separate; no author endorsement is implied. Full-text entries include all available body and appendix sections; bibliographic entries retain their original text.
+
+### GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning
+
+Yangchen Zhao, Ali Payani, Caiwen Ding (2026). [Exact source](https://arxiv.org/abs/2611.25134v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/gems/paper.ts`, `web/app/data/papers/gems/report.ts`, `readings/gems/` and registered public assets. Original report license: CC-BY-4.0.
+
+### CoachSI: Self-Improvement of Robot Policies with a Language Coach
+
+Jiachen Tao, Gengyu Zhang, Haoxuan Wang, Bing Liu, Yan Yan (2026). [Exact source](https://arxiv.org/abs/2611.25529v1) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+
+官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。
+
+Applies to `web/app/data/papers/coachsi/paper.ts`, `web/app/data/papers/coachsi/report.ts`, `readings/coachsi/` and registered public assets. Original report license: CC-BY-4.0.
+
+### Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills
+
+Boyin Tan, Jiadong Zhang, Xiaosong Ma, Chun Jason Xue, Xiaowei Huang, Youcheng Sun (2026). [Exact source](https://arxiv.org/abs/2611.25429v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/skillplumber/paper.ts`, `web/app/data/papers/skillplumber/report.ts`, `readings/skillplumber/` and registered public assets. Original report license: CC-BY-4.0.
+
+### Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation
+
+Zhenxuan Fan, Zhuoya Wang, Yuqian Yuan, Wenqiao Zhang, Juncheng Li, Jun Xiao, Siliang Tang, Yueting Zhuang (2026). [Exact source](https://arxiv.org/abs/2611.27689v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/embodied-harness/paper.ts`, `web/app/data/papers/embodied-harness/report.ts`, `readings/embodied-harness/` and registered public assets. Original report license: CC-BY-4.0.
+
+### LoCo-WAM: Test-Time Training as Long Context for World-Action Models
+
+Sheng Cheng, Deqian Kong (2026). [Exact source](https://arxiv.org/abs/2611.26853v1) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。
+
+Applies to `web/app/data/papers/loco-wam/paper.ts`, `web/app/data/papers/loco-wam/report.ts`, `readings/loco-wam/` and registered public assets. Original report license: CC-BY-NC-SA-4.0.
+
+### Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation
+
+Zhikang Shi, Yuk Tung Samuel Fang, Hongyu Ding, Zixuan Chen, Yujin Wang, Junhui Guo, You Wu, Jieqi Shi, Jing Huo, Yang Gao (2026). [Exact source](https://arxiv.org/abs/2611.27166v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/mem-x/paper.ts`, `web/app/data/papers/mem-x/report.ts`, `readings/mem-x/` and registered public assets. Original report license: CC-BY-4.0.
+
+### RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?
+
+Yunbei Zhang, Yuyou Zhang, Janet Wang, Ming Liu, Yijiang Li, Yikai Wang, Weirui Ye, Ding Zhao, Jihun Hamm (2026). [Exact source](https://arxiv.org/abs/2611.30047v1) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。
+
+Applies to `web/app/data/papers/robolivemem/paper.ts`, `web/app/data/papers/robolivemem/report.ts`, `readings/robolivemem/` and registered public assets. Original report license: CC-BY-NC-SA-4.0.
+
+### Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation
+
+Gengming Cui, Mingfei Han, Jiawei Zhang, Mozheng Liao, Yunkai Guo, Minghao Jin, Tingwen Du, Salman Khan, Xiaojun Chang, Zhihui Li (2026). [Exact source](https://arxiv.org/abs/2611.30101v1) · [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。
+
+Applies to `web/app/data/papers/agent-on-guard/paper.ts`, `web/app/data/papers/agent-on-guard/report.ts`, `readings/agent-on-guard/` and registered public assets. Original report license: CC-BY-NC-SA-4.0.
+
+### SANA-Robot: Efficient World Action Model with Hybrid Memory
+
+Yuyang Zhao, Zekai Li, Yicheng Pan, Jiaming Tang, Zhuoyang Zhang, Jiaxu Xing, Moritz Reuss, Quanquan Peng, Junsong Chen, Enze Xie, Zhijian Liu, Song Han (2026). [Exact source](https://arxiv.org/abs/2611.28943v1) · [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。此版本为 CC BY-NC-ND 4.0，ND 不允许按该许可公开分发改编译本。
+
+Applies to `web/app/data/papers/sana-robot/paper.ts`, `web/app/data/papers/sana-robot/report.ts`, `readings/sana-robot/` and registered public assets. Original report license: CC-BY-4.0.
+
+### RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments
+
+Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim, Ge Wang, Ziyue Zhu, Mingkai Jia, Fei Chen (2026). [Exact source](https://arxiv.org/abs/2611.31894v1) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+
+官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。
+
+Applies to `web/app/data/papers/reset/paper.ts`, `web/app/data/papers/reset/report.ts`, `readings/reset/` and registered public assets. Original report license: CC-BY-4.0.
+
+### LeanWAM: Learning Latent World Action Models from Frozen Video Models
+
+Shaolong Li, Hongze Fu, Joyce Chai, Yinpei Dai (2026). [Exact source](https://arxiv.org/abs/2611.31740v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/leanwam/paper.ts`, `web/app/data/papers/leanwam/report.ts`, `readings/leanwam/` and registered public assets. Original report license: CC-BY-4.0.
+
+### Dreamcatcher: Remembering What Surprises a World Model in Video Streams
+
+Jinxi He, Ce Zhang, Wenhe Liu, Jianshu Zhang, Katia P. Sycara, Yaqi Xie (2026). [Exact source](https://arxiv.org/abs/2611.31765v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/dreamcatcher/paper.ts`, `web/app/data/papers/dreamcatcher/report.ts`, `readings/dreamcatcher/` and registered public assets. Original report license: CC-BY-4.0.
+
+### SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation
+
+Zeyang Guan, Qihao Zhao, Rui Gong, Zhang Haitian, Yalun Dai, Yangyu Huang, Lingao Xiao, Haozhe Du, Xuehui Yu, Ye Lu, Jianjun Gao, Ruoyu Wang, Haowen Bai, Hao Li, Scarlett Li, Kim-Hui Yap (2026). [Exact source](https://arxiv.org/abs/2611.33915v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/seek/paper.ts`, `web/app/data/papers/seek/report.ts`, `readings/seek/` and registered public assets. Original report license: CC-BY-4.0.
+
+### M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models
+
+Xiaopeng Zhang, Weiqi Yuan, Xin Zhu, Jiaxi Huang, Yueqi Hu, Yin Zhang, Jian Yao, Yanjie Li (2026). [Exact source](https://arxiv.org/abs/2611.33710v1) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+
+官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。
+
+Applies to `web/app/data/papers/m2-wam/paper.ts`, `web/app/data/papers/m2-wam/report.ts`, `readings/m2-wam/` and registered public assets. Original report license: CC-BY-4.0.
+
+### Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies
+
+Zilin Huang, Zhengyang Wan, Kangan Qian, Zihao Sheng, Sikai Chen (2026). [Exact source](https://arxiv.org/abs/2611.33794v1) · [LicenseRef-arXiv-nonexclusive-distrib-1.0](https://arxiv.org/licenses/nonexclusive-distrib/1.0/).
+
+未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
+
+Applies to `web/app/data/papers/sealedloop/paper.ts`, `web/app/data/papers/sealedloop/report.ts`, `readings/sealedloop/` and registered public assets. Original report license: CC-BY-4.0.

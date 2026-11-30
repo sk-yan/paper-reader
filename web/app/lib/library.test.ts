@@ -8,11 +8,16 @@ import {
 
 describe("paper library", () => {
   it("counts every workflow state", () => {
-    expect(countPapersByStatus(libraryPapers)).toEqual({
-      all: 18,
-      completed: 18,
-      reading: 0,
-      queued: 0,
+    const fixture = [
+      { ...libraryPapers[0], status: "completed" as const },
+      { ...libraryPapers[0], status: "reading" as const },
+      { ...libraryPapers[0], status: "queued" as const },
+    ];
+    expect(countPapersByStatus(fixture)).toEqual({
+      all: 3,
+      completed: 1,
+      reading: 1,
+      queued: 1,
     });
   });
 

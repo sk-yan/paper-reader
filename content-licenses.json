@@ -322,5 +322,275 @@
       "readings/wam-ttt/"
     ],
     "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "gems",
+    "title": "GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning",
+    "authors": "Yangchen Zhao, Ali Payani, Caiwen Ding",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.25134v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/gems/paper.ts",
+      "web/app/data/papers/gems/report.ts",
+      "readings/gems/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "coachsi",
+    "title": "CoachSI: Self-Improvement of Robot Policies with a Language Coach",
+    "authors": "Jiachen Tao, Gengyu Zhang, Haoxuan Wang, Bing Liu, Yan Yan",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.25529v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。",
+    "content_paths": [
+      "web/app/data/papers/coachsi/paper.ts",
+      "web/app/data/papers/coachsi/report.ts",
+      "readings/coachsi/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "skillplumber",
+    "title": "Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills",
+    "authors": "Boyin Tan, Jiadong Zhang, Xiaosong Ma, Chun Jason Xue, Xiaowei Huang, Youcheng Sun",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.25429v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/skillplumber/paper.ts",
+      "web/app/data/papers/skillplumber/report.ts",
+      "readings/skillplumber/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "embodied-harness",
+    "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+    "authors": "Zhenxuan Fan, Zhuoya Wang, Yuqian Yuan, Wenqiao Zhang, Juncheng Li, Jun Xiao, Siliang Tang, Yueting Zhuang",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.27689v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/embodied-harness/paper.ts",
+      "web/app/data/papers/embodied-harness/report.ts",
+      "readings/embodied-harness/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "loco-wam",
+    "title": "LoCo-WAM: Test-Time Training as Long Context for World-Action Models",
+    "authors": "Sheng Cheng, Deqian Kong",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.26853v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_id": "CC-BY-NC-SA-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。",
+    "content_paths": [
+      "web/app/data/papers/loco-wam/paper.ts",
+      "web/app/data/papers/loco-wam/report.ts",
+      "readings/loco-wam/"
+    ],
+    "report_license": "CC-BY-NC-SA-4.0"
+  },
+  {
+    "slug": "mem-x",
+    "title": "Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation",
+    "authors": "Zhikang Shi, Yuk Tung Samuel Fang, Hongyu Ding, Zixuan Chen, Yujin Wang, Junhui Guo, You Wu, Jieqi Shi, Jing Huo, Yang Gao",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.27166v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/mem-x/paper.ts",
+      "web/app/data/papers/mem-x/report.ts",
+      "readings/mem-x/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "robolivemem",
+    "title": "RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?",
+    "authors": "Yunbei Zhang, Yuyou Zhang, Janet Wang, Ming Liu, Yijiang Li, Yikai Wang, Weirui Ye, Ding Zhao, Jihun Hamm",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.30047v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_id": "CC-BY-NC-SA-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。",
+    "content_paths": [
+      "web/app/data/papers/robolivemem/paper.ts",
+      "web/app/data/papers/robolivemem/report.ts",
+      "readings/robolivemem/"
+    ],
+    "report_license": "CC-BY-NC-SA-4.0"
+  },
+  {
+    "slug": "agent-on-guard",
+    "title": "Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation",
+    "authors": "Gengming Cui, Mingfei Han, Jiawei Zhang, Mozheng Liao, Yunkai Guo, Minghao Jin, Tingwen Du, Salman Khan, Xiaojun Chang, Zhihui Li",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.30101v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_id": "CC-BY-NC-SA-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。",
+    "content_paths": [
+      "web/app/data/papers/agent-on-guard/paper.ts",
+      "web/app/data/papers/agent-on-guard/report.ts",
+      "readings/agent-on-guard/"
+    ],
+    "report_license": "CC-BY-NC-SA-4.0"
+  },
+  {
+    "slug": "sana-robot",
+    "title": "SANA-Robot: Efficient World Action Model with Hybrid Memory",
+    "authors": "Yuyang Zhao, Zekai Li, Yicheng Pan, Jiaming Tang, Zhuoyang Zhang, Jiaxu Xing, Moritz Reuss, Quanquan Peng, Junsong Chen, Enze Xie, Zhijian Liu, Song Han",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.28943v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_id": "CC-BY-NC-ND-4.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。此版本为 CC BY-NC-ND 4.0，ND 不允许按该许可公开分发改编译本。",
+    "content_paths": [
+      "web/app/data/papers/sana-robot/paper.ts",
+      "web/app/data/papers/sana-robot/report.ts",
+      "readings/sana-robot/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "reset",
+    "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+    "authors": "Zheng Sun, Zhuo Li, Zhihao Li, Hengyi Sim, Ge Wang, Ziyue Zhu, Mingkai Jia, Fei Chen",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.31894v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。",
+    "content_paths": [
+      "web/app/data/papers/reset/paper.ts",
+      "web/app/data/papers/reset/report.ts",
+      "readings/reset/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "leanwam",
+    "title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+    "authors": "Shaolong Li, Hongze Fu, Joyce Chai, Yinpei Dai",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.31740v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/leanwam/paper.ts",
+      "web/app/data/papers/leanwam/report.ts",
+      "readings/leanwam/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "dreamcatcher",
+    "title": "Dreamcatcher: Remembering What Surprises a World Model in Video Streams",
+    "authors": "Jinxi He, Ce Zhang, Wenhe Liu, Jianshu Zhang, Katia P. Sycara, Yaqi Xie",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.31765v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/dreamcatcher/paper.ts",
+      "web/app/data/papers/dreamcatcher/report.ts",
+      "readings/dreamcatcher/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "seek",
+    "title": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+    "authors": "Zeyang Guan, Qihao Zhao, Rui Gong, Zhang Haitian, Yalun Dai, Yangyu Huang, Lingao Xiao, Haozhe Du, Xuehui Yu, Ye Lu, Jianjun Gao, Ruoyu Wang, Haowen Bai, Hao Li, Scarlett Li, Kim-Hui Yap",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.33915v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/seek/paper.ts",
+      "web/app/data/papers/seek/report.ts",
+      "readings/seek/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "m2-wam",
+    "title": "M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models",
+    "authors": "Xiaopeng Zhang, Weiqi Yuan, Xin Zhu, Jiaxi Huang, Yueqi Hu, Yin Zhang, Jian Yao, Yanjie Li",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.33710v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。",
+    "content_paths": [
+      "web/app/data/papers/m2-wam/paper.ts",
+      "web/app/data/papers/m2-wam/report.ts",
+      "readings/m2-wam/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "sealedloop",
+    "title": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
+    "authors": "Zilin Huang, Zhengyang Wan, Kangan Qian, Zihao Sheng, Sikai Chen",
+    "year": 2026,
+    "reviewed_at": "2026-11-29",
+    "source_url": "https://arxiv.org/abs/2611.33794v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。",
+    "content_paths": [
+      "web/app/data/papers/sealedloop/paper.ts",
+      "web/app/data/papers/sealedloop/report.ts",
+      "readings/sealedloop/"
+    ],
+    "report_license": "CC-BY-4.0"
   }
 ]

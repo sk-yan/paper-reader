@@ -142,5 +142,125 @@ export const contentRights: Record<string, {slug:string;decision:string;license_
     "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
     "decision": "exclude",
     "note": "官方 arXiv 摘要页的 view license 指向 arXiv 永久、非独占分发许可；它授权 arXiv 分发，不等于向本仓库授予转载或公开改编权。默认排除该论文全文、完整中文译文、PDF、TeX 和原图/原表资产；可保留书目信息、官方来源链接和经单独核查的原创精读文字。需权利人另行授权，或核实另一个明确允许该用途的版本，才能改变此决定。"
+  },
+  "gems": {
+    "slug": "gems",
+    "source_url": "https://arxiv.org/abs/2611.25134v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "coachsi": {
+    "slug": "coachsi",
+    "source_url": "https://arxiv.org/abs/2611.25529v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。"
+  },
+  "skillplumber": {
+    "slug": "skillplumber",
+    "source_url": "https://arxiv.org/abs/2611.25429v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "embodied-harness": {
+    "slug": "embodied-harness",
+    "source_url": "https://arxiv.org/abs/2611.27689v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "loco-wam": {
+    "slug": "loco-wam",
+    "source_url": "https://arxiv.org/abs/2611.26853v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_id": "CC-BY-NC-SA-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。"
+  },
+  "mem-x": {
+    "slug": "mem-x",
+    "source_url": "https://arxiv.org/abs/2611.27166v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "robolivemem": {
+    "slug": "robolivemem",
+    "source_url": "https://arxiv.org/abs/2611.30047v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_id": "CC-BY-NC-SA-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。"
+  },
+  "agent-on-guard": {
+    "slug": "agent-on-guard",
+    "source_url": "https://arxiv.org/abs/2611.30101v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "license_id": "CC-BY-NC-SA-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。仅限非商业使用，本文来源及衍生翻译/图像继续采用 CC BY-NC-SA 4.0，不能按软件 MIT 重新授权。"
+  },
+  "sana-robot": {
+    "slug": "sana-robot",
+    "source_url": "https://arxiv.org/abs/2611.28943v1",
+    "license_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "license_id": "CC-BY-NC-ND-4.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。此版本为 CC BY-NC-ND 4.0，ND 不允许按该许可公开分发改编译本。"
+  },
+  "reset": {
+    "slug": "reset",
+    "source_url": "https://arxiv.org/abs/2611.31894v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。"
+  },
+  "leanwam": {
+    "slug": "leanwam",
+    "source_url": "https://arxiv.org/abs/2611.31740v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "dreamcatcher": {
+    "slug": "dreamcatcher",
+    "source_url": "https://arxiv.org/abs/2611.31765v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "seek": {
+    "slug": "seek",
+    "source_url": "https://arxiv.org/abs/2611.33915v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "m2-wam": {
+    "slug": "m2-wam",
+    "source_url": "https://arxiv.org/abs/2611.33710v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "官方固定版本许可允许相应复用；保留作者、来源与许可。中文翻译、公式/表格重排、PDF图像裁切是改编，不代表作者认可；另有标注的第三方材料保留自身权利。"
+  },
+  "sealedloop": {
+    "slug": "sealedloop",
+    "source_url": "https://arxiv.org/abs/2611.33794v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
   }
 };

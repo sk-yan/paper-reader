@@ -1,0 +1,1616 @@
+{
+  "version": "2611.33710v1",
+  "pageCount": 26,
+  "source": "https://arxiv.org/html/2611.33710v1",
+  "license": "CC-BY-4.0",
+  "blocks": [
+    {
+      "id": "m2-wam-b001",
+      "source_id": null,
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b002",
+      "source_id": "abstract1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b003",
+      "source_id": "abstract1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-fig1",
+      "source_id": "PDF p.1 Figure 1",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig1.png"
+    },
+    {
+      "id": "m2-wam-b004",
+      "source_id": "S1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b005",
+      "source_id": "S1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b006",
+      "source_id": "S1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b007",
+      "source_id": "S1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b008",
+      "source_id": "S1.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b009",
+      "source_id": "S1.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b010",
+      "source_id": "S1.F2",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig2.png"
+    },
+    {
+      "id": "m2-wam-b011",
+      "source_id": "S2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b012",
+      "source_id": "S2.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b013",
+      "source_id": "S2.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b014",
+      "source_id": "S2.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b015",
+      "source_id": "S2.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b016",
+      "source_id": "S3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b017",
+      "source_id": "S3.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b018",
+      "source_id": "S3.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b019",
+      "source_id": "S3.E1",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b020",
+      "source_id": "S3.SS1.p1.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b021",
+      "source_id": "S3.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b022",
+      "source_id": "S3.SS1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b023",
+      "source_id": "S3.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b024",
+      "source_id": "S3.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b025",
+      "source_id": "S3.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b026",
+      "source_id": "S3.SS2.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b027",
+      "source_id": "S3.E2",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b028",
+      "source_id": "S3.SS2.p3.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b029",
+      "source_id": "S3.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b030",
+      "source_id": "S3.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b031",
+      "source_id": "S3.SS3.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b032",
+      "source_id": "S3.SS3.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b033",
+      "source_id": "S3.SS3.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b034",
+      "source_id": "S3.E3",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b035",
+      "source_id": "S3.SS3.p4.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b036",
+      "source_id": "S3.SS3.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b037",
+      "source_id": "S3.E4",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b038",
+      "source_id": "S3.SS3.p5.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b039",
+      "source_id": "S3.SS3.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b040",
+      "source_id": "S3.SS4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b041",
+      "source_id": "S3.SS4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b042",
+      "source_id": "S3.SS4.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b043",
+      "source_id": "S3.SS4.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b044",
+      "source_id": "S3.E5",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b045",
+      "source_id": "S3.SS4.p3.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b046",
+      "source_id": "S3.SS4.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b047",
+      "source_id": "S3.SS4.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b048",
+      "source_id": "S3.E6",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b049",
+      "source_id": "S3.SS4.p5.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b050",
+      "source_id": "S3.E7",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b051",
+      "source_id": "S3.SS4.p5.3",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b052",
+      "source_id": "S3.E8",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b053",
+      "source_id": "S3.SS4.p5.4",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b054",
+      "source_id": "S3.SS4.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b055",
+      "source_id": "S3.SS4.p7.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b056",
+      "source_id": "S3.SS4.p8.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b057",
+      "source_id": "S4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b058",
+      "source_id": "S4.F3",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig3.png"
+    },
+    {
+      "id": "m2-wam-b059",
+      "source_id": "S4.T1",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b060",
+      "source_id": "S4.T2",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b061",
+      "source_id": "S4.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b062",
+      "source_id": "S4.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b063",
+      "source_id": "S4.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b064",
+      "source_id": "S4.SS1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b065",
+      "source_id": "S4.SS1.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b066",
+      "source_id": "S4.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b067",
+      "source_id": "S4.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b068",
+      "source_id": "S4.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b069",
+      "source_id": "S4.SS2.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b070",
+      "source_id": "S4.T3",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b071",
+      "source_id": "S4.SS2.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b072",
+      "source_id": "S4.SS2.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b073",
+      "source_id": "S4.F4",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig4.svg"
+    },
+    {
+      "id": "m2-wam-b074",
+      "source_id": "S4.F5",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig5.svg"
+    },
+    {
+      "id": "m2-wam-b075",
+      "source_id": "S4.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b076",
+      "source_id": "S4.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b077",
+      "source_id": "S4.SS3.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b078",
+      "source_id": "S4.SS3.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b079",
+      "source_id": "S4.SS3.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b080",
+      "source_id": "S4.SS4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b081",
+      "source_id": "S4.SS4.SSS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b082",
+      "source_id": "S4.SS4.SSS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b083",
+      "source_id": "S4.SS4.SSS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b084",
+      "source_id": "S4.SS4.SSS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b085",
+      "source_id": "S4.F6",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig6.svg"
+    },
+    {
+      "id": "m2-wam-b086",
+      "source_id": "S4.SS4.SSS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b087",
+      "source_id": "S4.SS4.SSS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b088",
+      "source_id": "S4.F7",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig7.png"
+    },
+    {
+      "id": "m2-wam-b089",
+      "source_id": "S5",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b090",
+      "source_id": "S5.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b091",
+      "source_id": "bib",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b092",
+      "source_id": "bib.bib33",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b093",
+      "source_id": "bib.bib8",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b094",
+      "source_id": "bib.bib27",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b095",
+      "source_id": "bib.bib26",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b096",
+      "source_id": "bib.bib38",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b097",
+      "source_id": "bib.bib7",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b098",
+      "source_id": "bib.bib5",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b099",
+      "source_id": "bib.bib32",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b100",
+      "source_id": "bib.bib31",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b101",
+      "source_id": "bib.bib30",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b102",
+      "source_id": "bib.bib4",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b103",
+      "source_id": "bib.bib15",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b104",
+      "source_id": "bib.bib21",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b105",
+      "source_id": "bib.bib25",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b106",
+      "source_id": "bib.bib48",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b107",
+      "source_id": "bib.bib45",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b108",
+      "source_id": "bib.bib54",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b109",
+      "source_id": "bib.bib9",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b110",
+      "source_id": "bib.bib2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b111",
+      "source_id": "bib.bib16",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b112",
+      "source_id": "bib.bib42",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b113",
+      "source_id": "bib.bib41",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b114",
+      "source_id": "bib.bib52",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b115",
+      "source_id": "bib.bib44",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b116",
+      "source_id": "bib.bib11",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b117",
+      "source_id": "bib.bib34",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b118",
+      "source_id": "bib.bib24",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b119",
+      "source_id": "bib.bib47",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b120",
+      "source_id": "bib.bib18",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b121",
+      "source_id": "bib.bib17",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b122",
+      "source_id": "bib.bib53",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b123",
+      "source_id": "bib.bib39",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b124",
+      "source_id": "bib.bib29",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b125",
+      "source_id": "bib.bib50",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b126",
+      "source_id": "bib.bib12",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b127",
+      "source_id": "bib.bib23",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b128",
+      "source_id": "bib.bib20",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b129",
+      "source_id": "bib.bib40",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b130",
+      "source_id": "bib.bib22",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b131",
+      "source_id": "bib.bib13",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b132",
+      "source_id": "bib.bib35",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b133",
+      "source_id": "bib.bib1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b134",
+      "source_id": "bib.bib19",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b135",
+      "source_id": "bib.bib3",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b136",
+      "source_id": "bib.bib51",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b137",
+      "source_id": "bib.bib43",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b138",
+      "source_id": "bib.bib46",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b139",
+      "source_id": "bib.bib10",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b140",
+      "source_id": "bib.bib14",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b141",
+      "source_id": "bib.bib36",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b142",
+      "source_id": "bib.bib28",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b143",
+      "source_id": "bib.bib49",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b144",
+      "source_id": "bib.bib37",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b145",
+      "source_id": "bib.bib6",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b146",
+      "source_id": "p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b147",
+      "source_id": "Ax1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b148",
+      "source_id": "A1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b149",
+      "source_id": "A1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b150",
+      "source_id": "A1.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b151",
+      "source_id": "A1.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b152",
+      "source_id": "A1.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b153",
+      "source_id": "A1.T4",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b154",
+      "source_id": "alg1",
+      "kind": "algorithm",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b155",
+      "source_id": "A1.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b156",
+      "source_id": "A1.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b157",
+      "source_id": "A1.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b158",
+      "source_id": "A1.SS2.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b159",
+      "source_id": "A1.T5",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b160",
+      "source_id": "A1.SS2.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b161",
+      "source_id": "A1.SS2.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b162",
+      "source_id": "A1.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b163",
+      "source_id": "A1.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b164",
+      "source_id": "A1.SS3.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b165",
+      "source_id": "A1.E9",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b166",
+      "source_id": "A1.SS3.p2.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b167",
+      "source_id": "A1.E10",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b168",
+      "source_id": "A1.SS3.p2.3",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b169",
+      "source_id": "A1.SS3.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b170",
+      "source_id": "A1.E11",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b171",
+      "source_id": "A1.SS3.p3.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b172",
+      "source_id": "A1.SS3.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b173",
+      "source_id": "A1.E12",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b174",
+      "source_id": "A1.SS3.p4.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b175",
+      "source_id": "A1.SS3.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b176",
+      "source_id": "A1.SS4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b177",
+      "source_id": "A1.F8",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig8.svg"
+    },
+    {
+      "id": "m2-wam-b178",
+      "source_id": "A1.SS4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b179",
+      "source_id": "A1.SS4.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b180",
+      "source_id": "A1.Ex1",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b181",
+      "source_id": "A1.SS4.p2.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b182",
+      "source_id": "A1.T6",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b183",
+      "source_id": "A1.SS4.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b184",
+      "source_id": "A1.SS4.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b185",
+      "source_id": "A1.SS4.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b186",
+      "source_id": "A1.SS4.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b187",
+      "source_id": "A2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b188",
+      "source_id": "A2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b189",
+      "source_id": "A2.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b190",
+      "source_id": "A2.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b191",
+      "source_id": "A2.T7",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b192",
+      "source_id": "A2.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b193",
+      "source_id": "A2.SS1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b194",
+      "source_id": "A2.SS1.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b195",
+      "source_id": "A2.SS1.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b196",
+      "source_id": "A2.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b197",
+      "source_id": "A2.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b198",
+      "source_id": "A2.F9",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig9.png"
+    },
+    {
+      "id": "m2-wam-b199",
+      "source_id": "A2.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b200",
+      "source_id": "A2.SS2.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b201",
+      "source_id": "A2.F10",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig10.png"
+    },
+    {
+      "id": "m2-wam-b202",
+      "source_id": "A2.SS2.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b203",
+      "source_id": "A2.SS2.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b204",
+      "source_id": "A2.SS2.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b205",
+      "source_id": "A2.SS2.p7.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b206",
+      "source_id": "A2.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b207",
+      "source_id": "A2.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b208",
+      "source_id": "A2.SS3.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b209",
+      "source_id": "A2.SS3.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b210",
+      "source_id": "A2.SS3.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b211",
+      "source_id": "A2.SS3.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b212",
+      "source_id": "A2.SS3.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b213",
+      "source_id": "A2.SS4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b214",
+      "source_id": "A2.SS4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b215",
+      "source_id": "A2.SS4.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b216",
+      "source_id": "A2.SS4.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b217",
+      "source_id": "A2.SS4.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b218",
+      "source_id": "A3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b219",
+      "source_id": "A3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b220",
+      "source_id": "A3.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b221",
+      "source_id": "A3.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b222",
+      "source_id": "A3.T8",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b223",
+      "source_id": "A3.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b224",
+      "source_id": "A3.F11",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig11.svg"
+    },
+    {
+      "id": "m2-wam-b225",
+      "source_id": "A3.SS1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b226",
+      "source_id": "A3.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b227",
+      "source_id": "A3.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b228",
+      "source_id": "A3.T9",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b229",
+      "source_id": "A3.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b230",
+      "source_id": "A3.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b231",
+      "source_id": "A3.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b232",
+      "source_id": "A3.F12",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig12.svg"
+    },
+    {
+      "id": "m2-wam-b233",
+      "source_id": "A3.SS3.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b234",
+      "source_id": "A3.E13",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b235",
+      "source_id": "A3.SS3.p2.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b236",
+      "source_id": "A3.SS3.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b237",
+      "source_id": "A3.SS4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b238",
+      "source_id": "A3.SS4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b239",
+      "source_id": "A3.T10",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b240",
+      "source_id": "A3.SS4.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b241",
+      "source_id": "A3.F13",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig13.png"
+    },
+    {
+      "id": "m2-wam-b242",
+      "source_id": "A4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b243",
+      "source_id": "A4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b244",
+      "source_id": "A4.F14",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig14.png"
+    },
+    {
+      "id": "m2-wam-b245",
+      "source_id": "A4.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b246",
+      "source_id": "A4.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b247",
+      "source_id": "A4.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b248",
+      "source_id": "A4.SS1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b249",
+      "source_id": "A4.F15",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig15.png"
+    },
+    {
+      "id": "m2-wam-b250",
+      "source_id": "A4.F16",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig16.png"
+    },
+    {
+      "id": "m2-wam-b251",
+      "source_id": "A4.F17",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig17.png"
+    },
+    {
+      "id": "m2-wam-b252",
+      "source_id": "A4.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b253",
+      "source_id": "A4.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b254",
+      "source_id": "A4.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b255",
+      "source_id": "A4.F18",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig18.png"
+    },
+    {
+      "id": "m2-wam-b256",
+      "source_id": "A4.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b257",
+      "source_id": "A4.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b258",
+      "source_id": "A4.SS3.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b259",
+      "source_id": "A4.SS3.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b260",
+      "source_id": "A4.SS3.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b261",
+      "source_id": "A4.SS3.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b262",
+      "source_id": "A4.SS3.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b263",
+      "source_id": "A4.F19",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/m2-wam/assets/fig19.png"
+    },
+    {
+      "id": "m2-wam-b264",
+      "source_id": "A5",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b265",
+      "source_id": "A5.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b266",
+      "source_id": "A5.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "m2-wam-b267",
+      "source_id": "A5.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    }
+  ]
+}

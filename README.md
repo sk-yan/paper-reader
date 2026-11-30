@@ -21,7 +21,7 @@ configuration, user accounts, API keys, or build/dependency caches.
 
 中文：这是可开源维护的论文精读库，不再只是 Skill。先读
 [在线精读库](https://sk-yan.github.io/paper-reader/)，也可以查看
-[18 篇报告的 Markdown](readings/README.md) 或 [web 源码说明](web/README.md)。
+[33 篇报告的 Markdown](readings/README.md) 或 [web 源码说明](web/README.md)。
 
 ## Run the reader
 
@@ -52,18 +52,25 @@ still requires an agent/model and source-extraction tools.
 
 ## Paper content is not all MIT
 
-The current collection has **18 original reading reports**. Six source versions
+The current collection has **33 original reading reports**. Twelve source versions
 permit redistribution under their recorded licenses, so their bilingual full text
-and figures are included. For the other twelve, the public reader contains the
+and figures are included. For the other twenty-one, the public reader contains the
 report and official source link, but no copied full text, full translation, PDF,
 or original figures. This means reuse permission has not been confirmed—not that
 the original paper is unavailable to read.
 
-Four full-text entries use CC BY 4.0. World-Ego and RoboMemory use
+Seven full-text entries use CC BY 4.0. World-Ego, RoboMemory, LoCo-WAM,
+RoboLiveMem and Agent-on-Guard use
 **CC BY-NC-SA 4.0**: attribution, noncommercial use and share-alike apply to their
 source materials and adaptations. The software MIT license does not override them.
 See [content-licenses.json](content-licenses.json) and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for per-paper sources and terms.
+
+The 15 November daily-priority papers now have dedicated 13-chapter mentor
+reports. Six additionally include licensed full English–Chinese readers, figures,
+and reviewed sentence-group mappings across their available body and appendices.
+Daily recommendation cards link to the reviewed exact paper version; ordinary
+screened candidates are not counted as completed readings.
 
 ## What You Get
 

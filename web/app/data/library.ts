@@ -480,5 +480,388 @@ export const libraryPapers: LibraryPaper[] = [
     "summary": "先用成对人机数据训练可写入的快速权重接口，部署时只凭无标注人类视频更新视频侧记忆，在冻结主 WAM 的条件下引导机器人动作。",
     "updatedAt": "2026-09-08",
     "href": "/papers/wam-ttt"
+  },
+  {
+    "slug": "gems",
+    "collection": "world-models",
+    "titleEn": "GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning",
+    "titleZh": "GEMS：用生成子目标与真实经验支持长程世界模型规划",
+    "authors": "Yangchen Zhao et al.",
+    "year": 2026,
+    "domains": [
+      "world-models",
+      "robotics"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.25134v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "GEMS：用生成子目标与真实经验支持长程世界模型规划",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/gems"
+  },
+  {
+    "slug": "coachsi",
+    "collection": "world-models",
+    "titleEn": "CoachSI: Self-Improvement of Robot Policies with a Language Coach",
+    "titleZh": "CoachSI：语言教练辅助实践与独立机器人策略改进",
+    "authors": "Jiachen Tao et al.",
+    "year": 2026,
+    "domains": [
+      "robotics",
+      "rsi"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.25529v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "全文与附录逐句对照 · 原图 · 13章导师解读",
+    "summary": "冻结语言教练在练习时提示下一步，成功轨迹重标注后只训练WAM视频侧，测试撤掉教练；区分状态版59.3%与纯图像56.8%。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/coachsi"
+  },
+  {
+    "slug": "skillplumber",
+    "collection": "world-models",
+    "titleEn": "Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills",
+    "titleZh": "SkillPlumber：按指令覆盖证据修订智能体技能",
+    "authors": "Boyin Tan et al.",
+    "year": 2026,
+    "domains": [
+      "rsi"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.25429v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "SkillPlumber：按指令覆盖证据修订智能体技能",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/skillplumber"
+  },
+  {
+    "slug": "embodied-harness",
+    "collection": "world-models",
+    "titleEn": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+    "titleZh": "Embodied-Harness：基于执行证据与分层记忆的机器人框架改进",
+    "authors": "Zhenxuan Fan et al.",
+    "year": 2026,
+    "domains": [
+      "robotics",
+      "agent-memory",
+      "rsi"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.27689v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "Embodied-Harness：基于执行证据与分层记忆的机器人框架改进",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/embodied-harness"
+  },
+  {
+    "slug": "loco-wam",
+    "collection": "world-models",
+    "titleEn": "LoCo-WAM: Test-Time Training as Long Context for World-Action Models",
+    "titleZh": "LoCo-WAM：用回合内测试时训练替代更长视觉上下文",
+    "authors": "Sheng Cheng et al.",
+    "year": 2026,
+    "domains": [
+      "world-action-models"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.26853v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "全文与附录逐句对照 · 原图 · 13章导师解读",
+    "summary": "LoCo-WAM：用回合内测试时训练替代更长视觉上下文",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/loco-wam"
+  },
+  {
+    "slug": "mem-x",
+    "collection": "world-models",
+    "titleEn": "Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation",
+    "titleZh": "Mem-X：必须依赖跨回合记忆的视觉语言导航基准",
+    "authors": "Zhikang Shi et al.",
+    "year": 2026,
+    "domains": [
+      "Agent Memory",
+      "Robot Navigation",
+      "Benchmark"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.27166v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "把历史对象、局部坐标对齐与历史路线遵循分开评测，避免用终点成功率冒充记忆能力。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/mem-x",
+    "codeUrl": "https://github.com/NJU-R-L-Group-Embodied-Lab/Mem-X"
+  },
+  {
+    "slug": "robolivemem",
+    "collection": "world-models",
+    "titleEn": "RoboLiveMem: Is Robot Memory Solved When the World Does Not Wait?",
+    "titleZh": "RoboLiveMem：当世界不再等待，机器人记忆真的解决了吗？",
+    "authors": "Yunbei Zhang et al.",
+    "year": 2026,
+    "domains": [
+      "Agent Memory",
+      "Robotics",
+      "Real-Time Benchmark"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.30047v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "全文与附录逐句对照 · 原图 · 13章导师解读",
+    "summary": "通过暂停与实时世界、可见孪生任务和行动前检查，区分慢、没及时看与真正记错。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/robolivemem"
+  },
+  {
+    "slug": "agent-on-guard",
+    "collection": "world-models",
+    "titleEn": "Agent on Guard: Self-Improving Runtime Intervention for Robust Robotic Manipulation",
+    "titleZh": "Agent on Guard：在执行中自我改进介入、恢复与交还控制",
+    "authors": "Gengming Cui et al.",
+    "year": 2026,
+    "domains": [
+      "Robotics",
+      "RSI",
+      "Runtime Intervention"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.30101v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "全文与附录逐句对照 · 原图 · 13章导师解读",
+    "summary": "冻结策略与编程模型，跨轮改进运行时监测和恢复，并检查修复是否真正帮助后续策略继续执行。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/agent-on-guard"
+  },
+  {
+    "slug": "sana-robot",
+    "collection": "world-models",
+    "titleEn": "SANA-Robot: Efficient World Action Model with Hybrid Memory",
+    "titleZh": "SANA-Robot：带混合记忆的高效世界—动作模型",
+    "authors": "Yuyang Zhao et al.",
+    "year": 2026,
+    "domains": [
+      "World Action Models",
+      "Robotics"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.28943v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "以GDN全局状态、滑窗注意力和相位对齐异步执行，同时处理分钟级记忆与实时机器人控制。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/sana-robot"
+  },
+  {
+    "slug": "reset",
+    "collection": "world-models",
+    "titleEn": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+    "titleZh": "RESET：从单次示范重建验证世界并演化跨形态机器人技能",
+    "authors": "Zheng Sun et al.",
+    "year": 2026,
+    "domains": [
+      "robotics",
+      "rsi"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.31894v1",
+      "note": "依据固定 arXiv 版本核读，尚未确认正式录用。"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "全文与附录逐句对照 · 原图 · 13章导师解读",
+    "summary": "单次示范提供练习世界、成功条件和核验依据，在仿真中演化白盒代码后冻结部署。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/reset"
+  },
+  {
+    "slug": "leanwam",
+    "collection": "world-models",
+    "titleEn": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+    "titleZh": "LeanWAM：从冻结视频模型学习轻量潜在世界动作模型",
+    "authors": "Shaolong Li et al.",
+    "year": 2026,
+    "domains": [
+      "world-action-models"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.31740v1",
+      "note": "依据固定 arXiv 版本核读，尚未确认正式录用。"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "冻结视频教师但训练紧凑未来表示与轻量策略，区分教师冻结、策略训练与部署成本。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/leanwam"
+  },
+  {
+    "slug": "dreamcatcher",
+    "collection": "world-models",
+    "titleEn": "Dreamcatcher: Remembering What Surprises a World Model in Video Streams",
+    "titleZh": "Dreamcatcher：记住让世界模型感到意外的视频细节",
+    "authors": "Jinxi He et al.",
+    "year": 2026,
+    "domains": [
+      "World Models",
+      "Agent Memory",
+      "Streaming Video"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.31765v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "冻结V-JEPA2指导原生视觉token写入，提问时筛选相对当前视野新增的历史证据，严格区分存储与问答成本。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/dreamcatcher"
+  },
+  {
+    "slug": "seek",
+    "collection": "world-models",
+    "titleEn": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+    "titleZh": "SEEK：通过执行知识实现机器人智能体自演化",
+    "authors": "Zeyang Guan et al.",
+    "year": 2026,
+    "domains": [
+      "robotics",
+      "rsi"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.33915v1",
+      "note": "依据固定 arXiv 版本核读，尚未确认正式录用。"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "固定基础模型，跨尝试保留动作效果证据和可执行程序；正式评测从冻结快照副本开始。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/seek",
+    "codeUrl": "https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation"
+  },
+  {
+    "slug": "m2-wam",
+    "collection": "world-models",
+    "titleEn": "M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models",
+    "titleZh": "M²-WAM：跨模态、跨时间尺度的高效分层记忆",
+    "authors": "Xiaopeng Zhang et al.",
+    "year": 2026,
+    "domains": [
+      "World Action Models",
+      "Robot Memory",
+      "Hierarchical Memory"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.33710v1"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "全文与附录逐句对照 · 原图 · 13章导师解读",
+    "summary": "将近期视觉和执行动作分别保存，较早信息汇入固定关联状态；辨析单回合记忆、数值稳定性与真实训练成本。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/m2-wam"
+  },
+  {
+    "slug": "sealedloop",
+    "collection": "world-models",
+    "titleEn": "Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies",
+    "titleZh": "SealedLoop：用循环外封存评审验收具身策略自改进",
+    "authors": "Zilin Huang et al.",
+    "year": 2026,
+    "domains": [
+      "rsi"
+    ],
+    "publication": {
+      "kind": "preprint",
+      "status": "preprint",
+      "venue": "arXiv",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2611.33794v1",
+      "note": "依据固定 arXiv 版本核读，尚未确认正式录用。"
+    },
+    "status": "completed",
+    "progress": 100,
+    "stage": "原创13章导师报告已完成 · 原文请访问官方来源",
+    "summary": "将改进过程看不到的封存评审与配对序贯检验结合，区分评审误差和迁移差距。",
+    "updatedAt": "2026-11-29",
+    "href": "/papers/sealedloop"
   }
 ];

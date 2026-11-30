@@ -1,0 +1,1556 @@
+{
+  "paper": "RESET",
+  "version": "2611.31894v1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "pdf_pages": 16,
+  "blocks": [
+    {
+      "block_id": "reset-b001",
+      "section_id": "frontmatter",
+      "source_anchor": null,
+      "source_url": "https://arxiv.org/html/2611.31894v1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b002",
+      "section_id": "abstract1",
+      "source_anchor": "abstract1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#abstract1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b003",
+      "section_id": "abstract1",
+      "source_anchor": "abstract1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#abstract1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b004",
+      "section_id": "abstract1",
+      "source_anchor": "S0.F1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S0.F1",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b005",
+      "section_id": "S1",
+      "source_anchor": "S1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b006",
+      "section_id": "S1",
+      "source_anchor": "S1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b007",
+      "section_id": "S1",
+      "source_anchor": "S1.p2.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.p2.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b008",
+      "section_id": "S1",
+      "source_anchor": "S1.p3.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.p3.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 5
+    },
+    {
+      "block_id": "reset-b009",
+      "section_id": "S1",
+      "source_anchor": "S1.p4.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.p4.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 7
+    },
+    {
+      "block_id": "reset-b010",
+      "section_id": "S1",
+      "source_anchor": "S1.p5.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.p5.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b011",
+      "section_id": "S1",
+      "source_anchor": "S1.p6.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.p6.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b012",
+      "section_id": "S1",
+      "source_anchor": "S1.I1.i1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.I1.i1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b013",
+      "section_id": "S1",
+      "source_anchor": "S1.I1.i2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.I1.i2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b014",
+      "section_id": "S1",
+      "source_anchor": "S1.I1.i3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.I1.i3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b015",
+      "section_id": "S1",
+      "source_anchor": "S1.F2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S1.F2",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b016",
+      "section_id": "S2",
+      "source_anchor": "S2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b017",
+      "section_id": "S2.SS0.SSS0.Px1",
+      "source_anchor": "S2.SS0.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b018",
+      "section_id": "S2.SS0.SSS0.Px1",
+      "source_anchor": "S2.SS0.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b019",
+      "section_id": "S2.SS0.SSS0.Px2",
+      "source_anchor": "S2.SS0.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b020",
+      "section_id": "S2.SS0.SSS0.Px2",
+      "source_anchor": "S2.SS0.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b021",
+      "section_id": "S2.SS0.SSS0.Px3",
+      "source_anchor": "S2.SS0.SSS0.Px3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b022",
+      "section_id": "S2.SS0.SSS0.Px3",
+      "source_anchor": "S2.SS0.SSS0.Px3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b023",
+      "section_id": "S2.SS0.SSS0.Px4",
+      "source_anchor": "S2.SS0.SSS0.Px4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px4",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b024",
+      "section_id": "S2.SS0.SSS0.Px4",
+      "source_anchor": "S2.SS0.SSS0.Px4.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S2.SS0.SSS0.Px4.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b025",
+      "section_id": "S3",
+      "source_anchor": "S3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b026",
+      "section_id": "S3.SS1",
+      "source_anchor": "S3.SS1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b027",
+      "section_id": "S3.SS1",
+      "source_anchor": "S3.SS1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b028",
+      "section_id": "S3.SS1.SSS0.Px1",
+      "source_anchor": "S3.SS1.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b029",
+      "section_id": "S3.SS1.SSS0.Px1",
+      "source_anchor": "S3.SS1.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 5
+    },
+    {
+      "block_id": "reset-b030",
+      "section_id": "S3.SS1.SSS0.Px2",
+      "source_anchor": "S3.SS1.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b031",
+      "section_id": "S3.SS1.SSS0.Px2",
+      "source_anchor": "S3.SS1.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b032",
+      "section_id": "S3.SS1.SSS0.Px3",
+      "source_anchor": "S3.SS1.SSS0.Px3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1.SSS0.Px3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b033",
+      "section_id": "S3.SS1.SSS0.Px3",
+      "source_anchor": "S3.SS1.SSS0.Px3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS1.SSS0.Px3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b034",
+      "section_id": "S3.SS2",
+      "source_anchor": "S3.SS2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b035",
+      "section_id": "S3.SS2",
+      "source_anchor": "S3.SS2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b036",
+      "section_id": "S3.SS2",
+      "source_anchor": "S3.T1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.T1",
+      "kind": "table",
+      "status": "translated-reviewed",
+      "alignment_groups": 8
+    },
+    {
+      "block_id": "reset-b037",
+      "section_id": "S3.SS3",
+      "source_anchor": "S3.SS3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b038",
+      "section_id": "S3.SS3.SSS0.Px1",
+      "source_anchor": "S3.SS3.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS3.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b039",
+      "section_id": "S3.SS3.SSS0.Px1",
+      "source_anchor": "S3.SS3.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS3.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b040",
+      "section_id": "S3.SS3.SSS0.Px2",
+      "source_anchor": "S3.SS3.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS3.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b041",
+      "section_id": "S3.SS3.SSS0.Px2",
+      "source_anchor": "S3.SS3.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS3.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b042",
+      "section_id": "S3.SS4",
+      "source_anchor": "S3.SS4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS4",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b043",
+      "section_id": "S3.SS4",
+      "source_anchor": "S3.SS4.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS4.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 7
+    },
+    {
+      "block_id": "reset-b044",
+      "section_id": "S3.SS5",
+      "source_anchor": "S3.SS5",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS5",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b045",
+      "section_id": "S3.SS5",
+      "source_anchor": "S3.SS5.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS5.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b046",
+      "section_id": "S3.SS5",
+      "source_anchor": "S3.SS5.p2.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS5.p2.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b047",
+      "section_id": "S3.SS6",
+      "source_anchor": "S3.SS6",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS6",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b048",
+      "section_id": "S3.SS6",
+      "source_anchor": "S3.SS6.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS6.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b049",
+      "section_id": "S3.SS6",
+      "source_anchor": "S3.SS6.p2.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S3.SS6.p2.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b050",
+      "section_id": "S4",
+      "source_anchor": "S4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b051",
+      "section_id": "S4",
+      "source_anchor": "S4.F3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.F3",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 5
+    },
+    {
+      "block_id": "reset-b052",
+      "section_id": "S4",
+      "source_anchor": "S4.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b053",
+      "section_id": "S4.SS1",
+      "source_anchor": "S4.SS1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b054",
+      "section_id": "S4.SS1.SSS0.Px1",
+      "source_anchor": "S4.SS1.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS1.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b055",
+      "section_id": "S4.SS1.SSS0.Px1",
+      "source_anchor": "S4.SS1.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS1.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b056",
+      "section_id": "S4.SS1.SSS0.Px2",
+      "source_anchor": "S4.SS1.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS1.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b057",
+      "section_id": "S4.SS1.SSS0.Px2",
+      "source_anchor": "S4.SS1.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS1.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b058",
+      "section_id": "S4.SS1.SSS0.Px3",
+      "source_anchor": "S4.SS1.SSS0.Px3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS1.SSS0.Px3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b059",
+      "section_id": "S4.SS1.SSS0.Px3",
+      "source_anchor": "S4.SS1.SSS0.Px3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS1.SSS0.Px3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b060",
+      "section_id": "S4.SS2",
+      "source_anchor": "S4.SS2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b061",
+      "section_id": "S4.SS2.SSS0.Px1",
+      "source_anchor": "S4.SS2.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS2.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b062",
+      "section_id": "S4.SS2.SSS0.Px1",
+      "source_anchor": "S4.SS2.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS2.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b063",
+      "section_id": "S4.SS2.SSS0.Px2",
+      "source_anchor": "S4.SS2.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS2.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b064",
+      "section_id": "S4.SS2.SSS0.Px2",
+      "source_anchor": "S4.SS2.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS2.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b065",
+      "section_id": "S4.SS2.SSS0.Px2",
+      "source_anchor": "S4.F4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.F4",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 5
+    },
+    {
+      "block_id": "reset-b066",
+      "section_id": "S4.SS3",
+      "source_anchor": "S4.SS3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b067",
+      "section_id": "S4.SS3",
+      "source_anchor": "S4.SS3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b068",
+      "section_id": "S4.SS3",
+      "source_anchor": "S4.T2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.T2",
+      "kind": "table",
+      "status": "translated-reviewed",
+      "alignment_groups": 9
+    },
+    {
+      "block_id": "reset-b069",
+      "section_id": "S4.SS3.SSS0.Px1",
+      "source_anchor": "S4.SS3.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b070",
+      "section_id": "S4.SS3.SSS0.Px1",
+      "source_anchor": "S4.SS3.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 7
+    },
+    {
+      "block_id": "reset-b071",
+      "section_id": "S4.SS3.SSS0.Px1",
+      "source_anchor": "S4.T3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.T3",
+      "kind": "table",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b072",
+      "section_id": "S4.SS3.SSS0.Px2",
+      "source_anchor": "S4.SS3.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b073",
+      "section_id": "S4.SS3.SSS0.Px2",
+      "source_anchor": "S4.SS3.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b074",
+      "section_id": "S4.SS3.SSS0.Px3",
+      "source_anchor": "S4.SS3.SSS0.Px3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3.SSS0.Px3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b075",
+      "section_id": "S4.SS3.SSS0.Px3",
+      "source_anchor": "S4.SS3.SSS0.Px3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS3.SSS0.Px3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b076",
+      "section_id": "S4.SS3.SSS0.Px3",
+      "source_anchor": "S4.T4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.T4",
+      "kind": "table",
+      "status": "translated-reviewed",
+      "alignment_groups": 6
+    },
+    {
+      "block_id": "reset-b077",
+      "section_id": "S4.SS3.SSS0.Px3",
+      "source_anchor": "S4.T5",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.T5",
+      "kind": "table",
+      "status": "translated-reviewed",
+      "alignment_groups": 10
+    },
+    {
+      "block_id": "reset-b078",
+      "section_id": "S4.SS4",
+      "source_anchor": "S4.SS4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS4",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b079",
+      "section_id": "S4.SS4",
+      "source_anchor": "S4.SS4.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS4.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b080",
+      "section_id": "S4.SS4",
+      "source_anchor": "S4.T6",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.T6",
+      "kind": "table",
+      "status": "translated-reviewed",
+      "alignment_groups": 5
+    },
+    {
+      "block_id": "reset-b081",
+      "section_id": "S4.SS5",
+      "source_anchor": "S4.SS5",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS5",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b082",
+      "section_id": "S4.SS5.SSS0.Px1",
+      "source_anchor": "S4.SS5.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS5.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b083",
+      "section_id": "S4.SS5.SSS0.Px1",
+      "source_anchor": "S4.SS5.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS5.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b084",
+      "section_id": "S4.SS5.SSS0.Px2",
+      "source_anchor": "S4.SS5.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS5.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b085",
+      "section_id": "S4.SS5.SSS0.Px2",
+      "source_anchor": "S4.SS5.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS5.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b086",
+      "section_id": "S4.SS5.SSS0.Px3",
+      "source_anchor": "S4.SS5.SSS0.Px3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS5.SSS0.Px3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b087",
+      "section_id": "S4.SS5.SSS0.Px3",
+      "source_anchor": "S4.SS5.SSS0.Px3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS5.SSS0.Px3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b088",
+      "section_id": "S4.SS6",
+      "source_anchor": "S4.SS6",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS6",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b089",
+      "section_id": "S4.SS6",
+      "source_anchor": "S4.SS6.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS6.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 7
+    },
+    {
+      "block_id": "reset-b090",
+      "section_id": "S4.SS6.SSS0.Px1",
+      "source_anchor": "S4.SS6.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS6.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b091",
+      "section_id": "S4.SS6.SSS0.Px1",
+      "source_anchor": "S4.SS6.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS6.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b092",
+      "section_id": "S4.SS6.SSS0.Px2",
+      "source_anchor": "S4.SS6.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS6.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b093",
+      "section_id": "S4.SS6.SSS0.Px2",
+      "source_anchor": "S4.SS6.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S4.SS6.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b094",
+      "section_id": "S5",
+      "source_anchor": "S5",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S5",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b095",
+      "section_id": "S5.SS0.SSS0.Px1",
+      "source_anchor": "S5.SS0.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S5.SS0.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b096",
+      "section_id": "S5.SS0.SSS0.Px1",
+      "source_anchor": "S5.SS0.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S5.SS0.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b097",
+      "section_id": "S5.SS0.SSS0.Px2",
+      "source_anchor": "S5.SS0.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S5.SS0.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b098",
+      "section_id": "S5.SS0.SSS0.Px2",
+      "source_anchor": "S5.SS0.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#S5.SS0.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b099",
+      "section_id": "bib",
+      "source_anchor": "bib",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b100",
+      "section_id": "references",
+      "source_anchor": "bib.bib23",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib23",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b101",
+      "section_id": "references",
+      "source_anchor": "bib.bib7",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib7",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b102",
+      "section_id": "references",
+      "source_anchor": "bib.bib24",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib24",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b103",
+      "section_id": "references",
+      "source_anchor": "bib.bib11",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib11",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b104",
+      "section_id": "references",
+      "source_anchor": "bib.bib10",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib10",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b105",
+      "section_id": "references",
+      "source_anchor": "bib.bib6",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib6",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b106",
+      "section_id": "references",
+      "source_anchor": "bib.bib21",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib21",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b107",
+      "section_id": "references",
+      "source_anchor": "bib.bib16",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib16",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b108",
+      "section_id": "references",
+      "source_anchor": "bib.bib4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib4",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b109",
+      "section_id": "references",
+      "source_anchor": "bib.bib1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib1",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b110",
+      "section_id": "references",
+      "source_anchor": "bib.bib19",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib19",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b111",
+      "section_id": "references",
+      "source_anchor": "bib.bib12",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib12",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b112",
+      "section_id": "references",
+      "source_anchor": "bib.bib14",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib14",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b113",
+      "section_id": "references",
+      "source_anchor": "bib.bib22",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib22",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b114",
+      "section_id": "references",
+      "source_anchor": "bib.bib5",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib5",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b115",
+      "section_id": "references",
+      "source_anchor": "bib.bib20",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib20",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b116",
+      "section_id": "references",
+      "source_anchor": "bib.bib9",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib9",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b117",
+      "section_id": "references",
+      "source_anchor": "bib.bib13",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib13",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b118",
+      "section_id": "references",
+      "source_anchor": "bib.bib3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib3",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b119",
+      "section_id": "references",
+      "source_anchor": "bib.bib18",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib18",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b120",
+      "section_id": "references",
+      "source_anchor": "bib.bib17",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib17",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b121",
+      "section_id": "references",
+      "source_anchor": "bib.bib8",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib8",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b122",
+      "section_id": "references",
+      "source_anchor": "bib.bib15",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib15",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b123",
+      "section_id": "references",
+      "source_anchor": "bib.bib2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#bib.bib2",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b124",
+      "section_id": "references",
+      "source_anchor": "p3.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#p3.1",
+      "kind": "paragraph",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b125",
+      "section_id": "references",
+      "source_anchor": "A0.F1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A0.F1",
+      "kind": "figure-caption",
+      "status": "bibliography-original",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b126",
+      "section_id": "A1",
+      "source_anchor": "A1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b127",
+      "section_id": "A1",
+      "source_anchor": "A1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-fig-s1",
+      "section_id": "A1",
+      "source_url": "https://arxiv.org/pdf/2611.31894v1#page=11",
+      "pdf_page": 11,
+      "kind": "figure-caption",
+      "status": "pdf-restored-translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b128",
+      "section_id": "A2",
+      "source_anchor": "A2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b129",
+      "section_id": "A2",
+      "source_anchor": "A2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b130",
+      "section_id": "A2",
+      "source_anchor": "A2.F3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A2.F3",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 11
+    },
+    {
+      "block_id": "reset-b131",
+      "section_id": "A3",
+      "source_anchor": "A3",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A3",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b132",
+      "section_id": "A3",
+      "source_anchor": "A3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b133",
+      "section_id": "A3",
+      "source_anchor": "A3.F4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A3.F4",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 5
+    },
+    {
+      "block_id": "reset-b134",
+      "section_id": "A4",
+      "source_anchor": "A4",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A4",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b135",
+      "section_id": "A4",
+      "source_anchor": "A4.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A4.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b136",
+      "section_id": "A4",
+      "source_anchor": "A4.F5",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A4.F5",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    },
+    {
+      "block_id": "reset-b137",
+      "section_id": "A5",
+      "source_anchor": "A5",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A5",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b138",
+      "section_id": "A5",
+      "source_anchor": "A5.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A5.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b139",
+      "section_id": "A5",
+      "source_anchor": "A5.F6",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A5.F6",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b140",
+      "section_id": "A5",
+      "source_anchor": "A5.F6a",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A5.F6a",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 4
+    },
+    {
+      "block_id": "reset-b141",
+      "section_id": "A5",
+      "source_anchor": "A5.F7",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A5.F7",
+      "kind": "figure-caption",
+      "status": "translated-reviewed",
+      "alignment_groups": 2
+    },
+    {
+      "block_id": "reset-b142",
+      "section_id": "A6",
+      "source_anchor": "A6",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b143",
+      "section_id": "A6.SS0.SSS0.Px1",
+      "source_anchor": "A6.SS0.SSS0.Px1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.SS0.SSS0.Px1",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b144",
+      "section_id": "A6.SS0.SSS0.Px1",
+      "source_anchor": "A6.SS0.SSS0.Px1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.SS0.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 5
+    },
+    {
+      "block_id": "reset-b145",
+      "section_id": "A6.SS0.SSS0.Px2",
+      "source_anchor": "A6.SS0.SSS0.Px2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.SS0.SSS0.Px2",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b146",
+      "section_id": "A6.SS0.SSS0.Px2",
+      "source_anchor": "A6.SS0.SSS0.Px2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.SS0.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b147",
+      "section_id": "A6.SS0.SSS0.Px2",
+      "source_anchor": "A6.I1.i1.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.I1.i1.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b148",
+      "section_id": "A6.SS0.SSS0.Px2",
+      "source_anchor": "A6.I1.i2.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.I1.i2.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b149",
+      "section_id": "A6.SS0.SSS0.Px2",
+      "source_anchor": "A6.I1.i3.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.I1.i3.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b150",
+      "section_id": "A6.SS0.SSS0.Px2",
+      "source_anchor": "A6.I1.i4.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.I1.i4.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b151",
+      "section_id": "A6.SS0.SSS0.Px2",
+      "source_anchor": "A6.SS0.SSS0.Px2.p1.2",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A6.SS0.SSS0.Px2.p1.2",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b152",
+      "section_id": "A7",
+      "source_anchor": "A7",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A7",
+      "kind": "heading",
+      "status": "translated-reviewed",
+      "alignment_groups": 1
+    },
+    {
+      "block_id": "reset-b153",
+      "section_id": "A7",
+      "source_anchor": "A7.p1.1",
+      "source_url": "https://arxiv.org/html/2611.31894v1#A7.p1.1",
+      "kind": "paragraph",
+      "status": "translated-reviewed",
+      "alignment_groups": 3
+    }
+  ],
+  "figures": [
+    {
+      "blockId": "reset-b004",
+      "file": "fig1.png",
+      "pdfPage": 1,
+      "crop": [
+        56,
+        239,
+        558,
+        475
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "40653b77f3b3066b0b62cde14c97c8f37e04526b708bbd194b051b8d2b25daac"
+    },
+    {
+      "blockId": "reset-b015",
+      "file": "fig2.png",
+      "pdfPage": 4,
+      "crop": [
+        56,
+        66,
+        558,
+        260
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "809656f51eb9c11f5e0ae83501127de78f1a0ec80c8c42130a0ac4aa2aa1c6f6"
+    },
+    {
+      "blockId": "reset-b051",
+      "file": "fig3.png",
+      "pdfPage": 6,
+      "crop": [
+        56,
+        65,
+        558,
+        296
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "80404aea3fdd775b789aa2660ee7dc7c3a06c1ee77097781a5b3d42cb4d9f6cc"
+    },
+    {
+      "blockId": "reset-b065",
+      "file": "fig4.png",
+      "pdfPage": 7,
+      "crop": [
+        56,
+        66,
+        558,
+        215
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "bbe6cbabacbb1404284b69192bac7f7a1e6b9a75b897df80096f5401f7d0fbc4"
+    },
+    {
+      "blockId": "reset-b130",
+      "file": "fig-s2-s3.png",
+      "pdfPage": 12,
+      "crop": [
+        56,
+        65,
+        558,
+        602
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "845f38d3792f3393b4072cee290bcbdf1b98db6c0631857d0e1209c43a7f6a98"
+    },
+    {
+      "blockId": "reset-b133",
+      "file": "fig-s4.png",
+      "pdfPage": 13,
+      "crop": [
+        56,
+        65,
+        558,
+        195
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "bd4b0d68d4458d6c1afe00472ce1773e03401a699ef59296b889240a001bd6f0"
+    },
+    {
+      "blockId": "reset-b136",
+      "file": "fig-s5.png",
+      "pdfPage": 14,
+      "crop": [
+        56,
+        85,
+        558,
+        675
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "0c654ff9230166a9bec4dfc89b0823cfe2b23e42dd5bf26ea97fa3b46043c6ff"
+    },
+    {
+      "blockId": "reset-b139",
+      "file": "fig-s6a-s6b.png",
+      "pdfPage": 15,
+      "crop": [
+        56,
+        171,
+        558,
+        613
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "995baff6cc533346829a91f736fe954c4c955e7881f694f56a9e9d08b04ca745"
+    },
+    {
+      "blockId": "reset-b140",
+      "file": "fig-s6c-s6d.png",
+      "pdfPage": 16,
+      "crop": [
+        56,
+        90,
+        558,
+        450
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "63484553df9ae364d1b383cb354dc28a8df8fcb16a0ac04ca6165ec51a97d58d"
+    },
+    {
+      "blockId": "reset-b141",
+      "file": "fig-s7.png",
+      "pdfPage": 16,
+      "crop": [
+        56,
+        490,
+        558,
+        671
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "5426fc32f63c176a8f6f5160055628676d87d2076587847298f25ef34a07a09f"
+    },
+    {
+      "blockId": "reset-fig-s1",
+      "file": "fig-s1.png",
+      "pdfPage": 11,
+      "crop": [
+        56,
+        95,
+        558,
+        494
+      ],
+      "source": "https://arxiv.org/pdf/2611.31894v1",
+      "license": "CC-BY-4.0",
+      "sha256": "58880b8413f943741b57e3d6c4dc7cb999389b98b868f97e3ef691d405e9fc3d"
+    }
+  ],
+  "notes": [
+    "All 153 extracted source blocks retained; bibliography retained in original.",
+    "Figure S1 missing in preliminary HTML extraction restored from PDF page 11.",
+    "Tables 3–6 multirow/multicolumn headers expanded from PDF meaning; no numeric result changed.",
+    "Appendix B HTML duplicated S3 reference corrected to S2/S3 from PDF p11."
+  ]
+}

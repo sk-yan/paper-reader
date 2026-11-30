@@ -20,6 +20,11 @@ import { wamTttReportMarkdown } from "../data/papers/wam-ttt/report";
 import { zettaReportMarkdown } from "../data/papers/zetta/report";
 import { openwamReportMarkdown } from "../data/papers/openwam/report";
 import { appendChapterMentorNotes } from "./mentor-notes";
+import { resolve } from "node:path";
+
+// Legacy reports use the separately curated chapter-note registry. New reports
+// author mentor explanations directly alongside each substantive subsection.
+const legacySlugs = ["worldevolver", "world-ego-modeling", "memrl", "rise", "v-jepa-2", "robomemory", "himem-wam", "robotwin-2", "teach-and-grow", "retrieve-then-steer", "memoir", "robo-cortex", "onevomemory", "shaper", "labevolver", "wam-ttt", "zetta", "openwam"];
 
 describe("mentor note enrichment", () => {
   it("adds one mentor explanation to every numbered report chapter", () => {
@@ -52,8 +57,7 @@ describe("mentor note enrichment", () => {
   });
 
   it("provides thirteen paper-specific notes for every legacy report", () => {
-    const expectedSlugs = libraryPapers
-      .map((paper) => paper.slug)
+    const expectedSlugs = legacySlugs
       .filter((slug) => slug !== "teach-and-grow")
       .sort();
 
@@ -66,7 +70,7 @@ describe("mentor note enrichment", () => {
     }
   });
 
-  it("enriches all eighteen live reports with mentor explanations", () => {
+  it("covers every live report with source-specific mentor explanations", async () => {
     const reports: Record<string, string> = {
       worldevolver: reportMarkdown,
       "world-ego-modeling": wemReportMarkdown,
@@ -87,6 +91,14 @@ describe("mentor note enrichment", () => {
       zetta: zettaReportMarkdown,
       openwam: openwamReportMarkdown,
     };
+
+    for (const paper of libraryPapers) {
+      if (reports[paper.slug]) continue;
+      const path = resolve("app/data/papers", paper.slug, "report.ts");
+      const loaded = await import(/* @vite-ignore */ path);
+      expect(typeof loaded.reportMarkdown, paper.slug).toBe("string");
+      reports[paper.slug] = loaded.reportMarkdown;
+    }
 
     expect(Object.keys(reports).sort()).toEqual(
       libraryPapers.map((paper) => paper.slug).sort(),

@@ -1,0 +1,854 @@
+{
+  "source": "https://arxiv.org/html/2611.25529v1",
+  "pdfPages": 11,
+  "bodySections": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "appendix": "此版本没有独立附录",
+  "blocks": [
+    {
+      "id": "coachsi-b001",
+      "source_id": null,
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b002",
+      "source_id": "abstract1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b003",
+      "source_id": "abstract1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b004",
+      "source_id": "S0.F1",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig1.png"
+    },
+    {
+      "id": "coachsi-b005",
+      "source_id": "S1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b006",
+      "source_id": "S1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b007",
+      "source_id": "S1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b008",
+      "source_id": "S1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b009",
+      "source_id": "S1.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b010",
+      "source_id": "S1.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b011",
+      "source_id": "S1.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b012",
+      "source_id": "S1.p7.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b013",
+      "source_id": "S1.I1.i1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b014",
+      "source_id": "S1.I1.i2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b015",
+      "source_id": "S1.I1.i3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b016",
+      "source_id": "S2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b017",
+      "source_id": "S2.SS0.SSS0.Px1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b018",
+      "source_id": "S2.SS0.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b019",
+      "source_id": "S2.SS0.SSS0.Px2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b020",
+      "source_id": "S2.SS0.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b021",
+      "source_id": "S2.SS0.SSS0.Px3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b022",
+      "source_id": "S2.SS0.SSS0.Px3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b023",
+      "source_id": "S2.SS0.SSS0.Px4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b024",
+      "source_id": "S2.SS0.SSS0.Px4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b025",
+      "source_id": "S3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b026",
+      "source_id": "S3.F2",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig2.png"
+    },
+    {
+      "id": "coachsi-b027",
+      "source_id": "S3.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b028",
+      "source_id": "S3.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b029",
+      "source_id": "S3.E1",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b030",
+      "source_id": "S3.SS1.p1.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b031",
+      "source_id": "S3.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b032",
+      "source_id": "S3.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b033",
+      "source_id": "S3.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b034",
+      "source_id": "S3.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b035",
+      "source_id": "S3.EGx1",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b036",
+      "source_id": "S3.SS2.p2.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b037",
+      "source_id": "S3.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b038",
+      "source_id": "S3.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b039",
+      "source_id": "S3.E4",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b040",
+      "source_id": "S3.SS3.p1.2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b041",
+      "source_id": "S3.SS3.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b042",
+      "source_id": "S3.E5",
+      "kind": "equation",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b043",
+      "source_id": "S3.SS3.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b044",
+      "source_id": "S4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b045",
+      "source_id": "S4.F3",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig3.svg"
+    },
+    {
+      "id": "coachsi-b046",
+      "source_id": "S4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b047",
+      "source_id": "S4.SS1",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b048",
+      "source_id": "S4.SS1.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b049",
+      "source_id": "S4.SS1.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b050",
+      "source_id": "S4.SS1.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b051",
+      "source_id": "S4.SS1.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b052",
+      "source_id": "S4.F4",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig4.svg"
+    },
+    {
+      "id": "coachsi-b053",
+      "source_id": "S4.SS2",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b054",
+      "source_id": "S4.SS2.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b055",
+      "source_id": "S4.SS2.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b056",
+      "source_id": "S4.SS2.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b057",
+      "source_id": "S4.F5",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig5.svg"
+    },
+    {
+      "id": "coachsi-b058",
+      "source_id": "S4.SS3",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b059",
+      "source_id": "S4.SS3.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b060",
+      "source_id": "S4.SS4",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b061",
+      "source_id": "S4.T1",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b062",
+      "source_id": "S4.T2",
+      "kind": "table",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b063",
+      "source_id": "S4.F6",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig6.svg"
+    },
+    {
+      "id": "coachsi-b064",
+      "source_id": "S4.F7",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig7.svg"
+    },
+    {
+      "id": "coachsi-b065",
+      "source_id": "S4.F8",
+      "kind": "figure-caption",
+      "imageSrc": "/papers/coachsi/assets/fig8.png"
+    },
+    {
+      "id": "coachsi-b066",
+      "source_id": "S4.SS4.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b067",
+      "source_id": "S4.SS4.p2.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b068",
+      "source_id": "S4.SS4.p3.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b069",
+      "source_id": "S4.SS4.p4.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b070",
+      "source_id": "S4.SS4.p5.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b071",
+      "source_id": "S4.SS4.p6.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b072",
+      "source_id": "S4.SS4.p7.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b073",
+      "source_id": "S5",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b074",
+      "source_id": "S5.p1.1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b075",
+      "source_id": "bib",
+      "kind": "heading",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b076",
+      "source_id": "bib.bib1",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b077",
+      "source_id": "bib.bib2",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b078",
+      "source_id": "bib.bib3",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b079",
+      "source_id": "bib.bib4",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b080",
+      "source_id": "bib.bib5",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b081",
+      "source_id": "bib.bib6",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b082",
+      "source_id": "bib.bib7",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b083",
+      "source_id": "bib.bib8",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b084",
+      "source_id": "bib.bib9",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b085",
+      "source_id": "bib.bib10",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b086",
+      "source_id": "bib.bib11",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b087",
+      "source_id": "bib.bib12",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b088",
+      "source_id": "bib.bib13",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b089",
+      "source_id": "bib.bib14",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b090",
+      "source_id": "bib.bib15",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b091",
+      "source_id": "bib.bib16",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b092",
+      "source_id": "bib.bib17",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b093",
+      "source_id": "bib.bib18",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b094",
+      "source_id": "bib.bib19",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b095",
+      "source_id": "bib.bib20",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b096",
+      "source_id": "bib.bib21",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b097",
+      "source_id": "bib.bib22",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b098",
+      "source_id": "bib.bib23",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b099",
+      "source_id": "bib.bib24",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b100",
+      "source_id": "bib.bib25",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b101",
+      "source_id": "bib.bib26",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b102",
+      "source_id": "bib.bib27",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b103",
+      "source_id": "bib.bib28",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b104",
+      "source_id": "bib.bib29",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b105",
+      "source_id": "bib.bib30",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b106",
+      "source_id": "bib.bib31",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b107",
+      "source_id": "bib.bib32",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b108",
+      "source_id": "bib.bib33",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b109",
+      "source_id": "bib.bib34",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b110",
+      "source_id": "bib.bib35",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b111",
+      "source_id": "bib.bib36",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b112",
+      "source_id": "bib.bib37",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b113",
+      "source_id": "bib.bib38",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b114",
+      "source_id": "bib.bib39",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b115",
+      "source_id": "bib.bib40",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b116",
+      "source_id": "bib.bib41",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b117",
+      "source_id": "bib.bib42",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b118",
+      "source_id": "bib.bib43",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b119",
+      "source_id": "bib.bib44",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b120",
+      "source_id": "bib.bib45",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b121",
+      "source_id": "bib.bib46",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b122",
+      "source_id": "bib.bib47",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b123",
+      "source_id": "bib.bib48",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b124",
+      "source_id": "bib.bib49",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b125",
+      "source_id": "bib.bib50",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b126",
+      "source_id": "bib.bib51",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b127",
+      "source_id": "bib.bib52",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b128",
+      "source_id": "bib.bib53",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b129",
+      "source_id": "bib.bib54",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b130",
+      "source_id": "bib.bib55",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b131",
+      "source_id": "bib.bib56",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b132",
+      "source_id": "bib.bib57",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b133",
+      "source_id": "bib.bib58",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b134",
+      "source_id": "bib.bib59",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b135",
+      "source_id": "bib.bib60",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b136",
+      "source_id": "bib.bib61",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b137",
+      "source_id": "bib.bib62",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b138",
+      "source_id": "bib.bib63",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b139",
+      "source_id": "bib.bib64",
+      "kind": "paragraph",
+      "imageSrc": null
+    },
+    {
+      "id": "coachsi-b140",
+      "source_id": "bib.bib65",
+      "kind": "paragraph",
+      "imageSrc": null
+    }
+  ]
+}

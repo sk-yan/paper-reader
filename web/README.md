@@ -43,6 +43,7 @@ Latent Reasoning 已停止关注并归档：首页不再推荐该主题，但旧
 
 ```bash
 node ../scripts/check-public-release.mjs
+node --experimental-strip-types ../scripts/validate-sentence-alignment.mjs . --all
 npm test
 npm run typecheck
 npm run build
@@ -52,4 +53,6 @@ npm run build
 
 ## 权利边界
 
-程序代码采用根目录MIT许可；论文原文、图表和译文采用逐篇记录的许可，不能统称MIT。World-Ego与RoboMemory内容是CC BY-NC-SA4.0，含非商业及相同方式共享条件。参见根目录 `THIRD_PARTY_NOTICES.md`。
+程序代码采用根目录MIT许可；论文原文、图表和译文采用逐篇记录的许可，不能统称MIT。World-Ego、RoboMemory、LoCo-WAM、RoboLiveMem与Agent-on-Guard内容是CC BY-NC-SA4.0，含非商业及相同方式共享条件。参见根目录 `THIRD_PARTY_NOTICES.md`。
+
+2026年11月的15篇重点推荐均提供独立13章导师报告，许可允许的6篇同时提供全文中英对照、原图及句组映射。每日推荐卡片按精确来源版本连接相应精读页；其他初筛候选保持未完成标识，不混入精读完成数。
