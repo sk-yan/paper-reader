@@ -1,6 +1,6 @@
 import type { Root, RootContent, Element, Text } from "hast";
 
-type Options = { source: string; ends: number[]; side: string; active: number };
+type Options = { source: string; ends: number[]; side: string; active: number; hovered?: number | null };
 
 // Run before KaTeX, so formula source positions are still available. Wrapping
 // phrasing nodes preserves lists, emphasis, tables and fenced code verbatim.
@@ -15,7 +15,7 @@ export function rehypeAlignment(options: Options) {
     function wrap(node: Element | Text, index: number, block = false): Element {
       const first = !seen.has(index); seen.add(index);
       return { type: "element", tagName: block ? "div" : "span", properties: {
-        className: ["alignment-unit", ...(block ? [] : ["alignment-unit--inline"]), ...(options.active === index ? ["is-aligned"] : [])],
+        className: ["alignment-unit", ...(block ? [] : ["alignment-unit--inline"]), ...(options.active === index ? ["is-aligned"] : []), ...(options.hovered === index ? ["is-alignment-hovered"] : [])],
         "data-align-side": options.side, "data-align-index": index,
         role: "button", tabIndex: first ? 0 : -1,
         "aria-pressed": options.active === index ? "true" : "false",

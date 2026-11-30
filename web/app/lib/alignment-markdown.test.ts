@@ -11,6 +11,24 @@ function render(source:string,ends:number[],active=1) {
   return renderToStaticMarkup(createElement(ReactMarkdown,{remarkPlugins:[remarkGfm,remarkMath],rehypePlugins:[[rehypeAlignment,{source,ends,side:"english",active}],rehypeKatex]},source));
 }
 describe("alignment without Markdown destruction",()=>{
+  it("previews matching fragments in either language without pinning them",()=>{
+    const source="First. Second.";
+    for(const side of ["english","chinese"]) {
+      const html=renderToStaticMarkup(createElement(ReactMarkdown,{rehypePlugins:[[rehypeAlignment,{source,ends:[7,source.length],side,active:-1,hovered:1}]]},source));
+      expect(html).toContain("is-alignment-hovered");
+      expect(html).not.toContain('aria-pressed="true"');
+      expect(html).toContain(`data-align-side="${side}"`);
+    }
+  });
+  it("keeps a pinned selection independent of the hover preview",()=>{
+    const source="First. Second.";
+    const html=renderToStaticMarkup(createElement(ReactMarkdown,{rehypePlugins:[[rehypeAlignment,{source,ends:[7,source.length],side:"english",active:0,hovered:1}]]},source));
+    expect(html).toContain("is-aligned");
+    expect(html).toContain("is-alignment-hovered");
+    const cleared=render(source,[7,source.length],0);
+    expect(cleared).toContain("is-aligned");
+    expect(cleared).not.toContain("is-alignment-hovered");
+  });
   it("marks multiple sentences inside a single emphasis node",()=>{
     const s="**First. Second.**";
     const html=render(s,[9,s.length]);

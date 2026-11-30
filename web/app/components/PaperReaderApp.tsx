@@ -138,7 +138,7 @@ const Markdown = memo(function Markdown({
   children: string;
   className?: string;
   inline?: boolean;
-  alignment?: { ends: number[]; side: string; active: number };
+  alignment?: { ends: number[]; side: string; active: number; hovered?: number | null };
 }) {
   const Wrapper = inline ? "span" : "div";
   return (
@@ -179,6 +179,8 @@ function PaperBlockView({
   onAlign: (selection: AlignmentSelection | null) => void;
 }) {
   const articleRef = useRef<HTMLElement>(null);
+  // Hover is a local preview, never a navigation/selection action.
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
   const alignment = useMemo(() => alignedUnits(block), [block]);
   const active = selection?.blockId === block.id ? selection : null;
   const imageSrc = block.imageSrc ? withBasePath(block.imageSrc) : undefined;
@@ -189,10 +191,10 @@ function PaperBlockView({
   const columnAlignments = useMemo(() => {
     const ends = (side: "english" | "chinese") => alignment.units.map((_,i) => alignment.units.slice(0,i+1).reduce((sum,u)=>sum+u[side].length,0));
     return {
-      english: {ends:ends("english"), side:"english",active:active?.index??-1},
-      chinese: {ends:ends("chinese"), side:"chinese",active:active?.index??-1},
+      english: {ends:ends("english"), side:"english",active:active?.index??-1,hovered:hoveredIndex},
+      chinese: {ends:ends("chinese"), side:"chinese",active:active?.index??-1,hovered:hoveredIndex},
     };
-  }, [alignment, active?.index]);
+  }, [alignment, active?.index, hoveredIndex]);
   useEffect(() => {
     if (!active || mode !== "parallel") return;
     const side = active.from === "chinese" ? "english" : "chinese";
@@ -205,6 +207,15 @@ function PaperBlockView({
         behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
     }
   }, [active, mode]);
+
+  function previewAlignment(event: ReactPointerEvent<HTMLElement>) {
+    if (event.pointerType !== "mouse" && event.pointerType !== "pen") return;
+    const element = event.target as HTMLElement;
+    const target = event.buttons === 0 && !element.closest("a,button")
+      ? element.closest<HTMLElement>("[data-align-index]") : null;
+    const index = target ? Number(target.dataset.alignIndex) : null;
+    setHoveredIndex(current => current === index ? current : index);
+  }
 
   function renderColumn(side: "english" | "chinese", text: string) {
     if (!canAlign) return <Markdown>{text}</Markdown>;
@@ -224,7 +235,7 @@ function PaperBlockView({
           if (event.key === "Enter" || event.key === " ") {
             event.preventDefault(); event.stopPropagation();
             onAlign(active?.index === index ? null : { blockId: block.id, index, from: side });
-          } else if (event.key === "Escape") { event.stopPropagation(); onAlign(null); }
+          } else if (event.key === "Escape") { event.stopPropagation(); setHoveredIndex(null); onAlign(null); }
         }}>
         <Markdown alignment={columnAlignments[side]}>{text}</Markdown>
       </div>;
@@ -237,6 +248,9 @@ function PaperBlockView({
       }${pinned ? " is-pinned" : ""}${flash ? " is-flashing" : ""}`}
       data-block-id={block.id}
       id={block.id}
+      onPointerOver={previewAlignment}
+      onPointerMove={previewAlignment}
+      onPointerLeave={() => setHoveredIndex(null)}
       onClick={() => onPin(block.id)}
     >
       <div className="paper-block__meta">
@@ -711,7 +725,7 @@ export function PaperReaderApp({
               <strong>英文原文 / 中文翻译</strong>
             </div>
             <span className="translation-note">
-              全文句组联动 · 表格/代码保留结构 · 再点或 Esc 取消
+              悬停双语高亮 · 点击固定并定位 · 再点或 Esc 取消
             </span>
           </div>
           <div className="paper-layout">
