@@ -1,4 +1,9 @@
 import type { PaperBlock } from "./content";
+import records from "../data/sentence-alignments.json";
+import { fingerprint } from "../../../scripts/alignment-segments.mjs";
+
+type AlignmentRecord = { hash: string; ends: number[][]; method: string };
+const registry = records as Record<string, AlignmentRecord>;
 
 // Reviewed semantic boundaries, not sentence-count matching. The last group
 // consumes the rest. In s004, two English sentences share one Chinese sentence.
@@ -71,6 +76,21 @@ export function alignedUnits(block: PaperBlock) {
     const zh = splitAtEnds(block.chinese, ends.map(([, z]) => z));
     if (en && zh) return { precision: "sentence" as const,
       units: en.map((english, i) => ({ english, chinese: zh[i] })) };
+  }
+  const record = registry[block.id];
+  if (record && record.hash === fingerprint(block.english, block.chinese)) {
+    let enStart = 0, zhStart = 0;
+    const valid = record.ends.length > 0 && record.ends.every(([e,z]) => {
+      const ok = Number.isInteger(e) && Number.isInteger(z) && e > enStart && z > zhStart && e <= block.english.length && z <= block.chinese.length;
+      enStart=e;zhStart=z;return ok;
+    }) && enStart === block.english.length && zhStart === block.chinese.length;
+    if (valid) {
+      enStart=0;zhStart=0;
+      return { precision: "sentence" as const, units: record.ends.map(([e,z]) => {
+        const unit={english:block.english.slice(enStart,e),chinese:block.chinese.slice(zhStart,z)};
+        enStart=e;zhStart=z;return unit;
+      }) };
+    }
   }
   // Never guess semantic correspondence from punctuation or equal counts.
   return { precision: "paragraph" as const,

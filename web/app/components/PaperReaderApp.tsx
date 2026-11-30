@@ -18,6 +18,7 @@ import remarkMath from "remark-math";
 import { paperMathOptions, rehypePaperMathCompatibility } from "../lib/math-options";
 import { blockColumns } from "../lib/equation-blocks";
 import { alignedUnits } from "../lib/text-alignment";
+import { rehypeAlignment } from "../lib/alignment-markdown";
 import {
   PaperImageLightbox,
   type LightboxImage,
@@ -132,10 +133,12 @@ const Markdown = memo(function Markdown({
   children,
   className = "",
   inline = false,
+  alignment,
 }: {
   children: string;
   className?: string;
   inline?: boolean;
+  alignment?: { ends: number[]; side: string; active: number };
 }) {
   const Wrapper = inline ? "span" : "div";
   return (
@@ -144,7 +147,9 @@ const Markdown = memo(function Markdown({
         components={inline ? { p: ({ children }) => <>{children}</> } : undefined}
         urlTransform={markdownUrlTransform}
         remarkPlugins={[remarkGfm, remarkMath]}
-        rehypePlugins={[rehypePaperMathCompatibility, [rehypeKatex, paperMathOptions]]}
+        rehypePlugins={alignment
+          ? [[rehypeAlignment, { ...alignment, source: children }], rehypePaperMathCompatibility, [rehypeKatex, paperMathOptions]]
+          : [rehypePaperMathCompatibility, [rehypeKatex, paperMathOptions]]}
       >
         {children}
       </ReactMarkdown>
@@ -179,7 +184,15 @@ function PaperBlockView({
   const imageSrc = block.imageSrc ? withBasePath(block.imageSrc) : undefined;
   const columns = blockColumns(block, mode);
   const singleColumn = !columns.english || !columns.chinese;
-  const canAlign = Boolean(block.english.trim() && block.chinese.trim()) && block.kind !== "equation";
+  const canAlign = Boolean(block.english.trim() && block.chinese.trim()) &&
+    (block.kind !== "equation" || (columns.english === block.english && columns.chinese === block.chinese));
+  const columnAlignments = useMemo(() => {
+    const ends = (side: "english" | "chinese") => alignment.units.map((_,i) => alignment.units.slice(0,i+1).reduce((sum,u)=>sum+u[side].length,0));
+    return {
+      english: {ends:ends("english"), side:"english",active:active?.index??-1},
+      chinese: {ends:ends("chinese"), side:"chinese",active:active?.index??-1},
+    };
+  }, [alignment, active?.index]);
   useEffect(() => {
     if (!active || mode !== "parallel") return;
     const side = active.from === "chinese" ? "english" : "chinese";
@@ -195,29 +208,26 @@ function PaperBlockView({
 
   function renderColumn(side: "english" | "chinese", text: string) {
     if (!canAlign) return <Markdown>{text}</Markdown>;
-    const inline = alignment.precision === "sentence";
-    const Unit = inline ? "span" : "div";
-    return <div className="aligned-text">{alignment.units.map((unit, index) => (
-      <Unit key={index} role="button" tabIndex={0}
-        data-align-side={side} data-align-index={index}
-        aria-label={`${side === "chinese" ? "中文" : "英文"} · ${inline ? `句组 ${index + 1}` : "段落对应"}：定位对应${side === "chinese" ? "英文" : "中文"}`}
-        aria-pressed={active?.index === index}
-        className={`alignment-unit${inline ? " alignment-unit--inline" : ""}${active?.index === index ? " is-aligned" : ""}`}
+    return <div className="aligned-text"
         onClick={(event) => {
           event.stopPropagation();
           if ((event.target as HTMLElement).closest("a, button") || window.getSelection()?.toString()) return;
+          const target=(event.target as HTMLElement).closest<HTMLElement>("[data-align-index]");
+          if (!target) return;
+          const index=Number(target.dataset.alignIndex);
           onAlign(active?.index === index ? null : { blockId: block.id, index, from: side });
         }}
         onKeyDown={(event) => {
-          if (event.target !== event.currentTarget) return;
+          const target=(event.target as HTMLElement).closest<HTMLElement>("[data-align-index]");
+          if (!target || (event.target as HTMLElement).closest("a,button")) return;
+          const index=Number(target.dataset.alignIndex);
           if (event.key === "Enter" || event.key === " ") {
             event.preventDefault(); event.stopPropagation();
             onAlign(active?.index === index ? null : { blockId: block.id, index, from: side });
           } else if (event.key === "Escape") { event.stopPropagation(); onAlign(null); }
         }}>
-        <Markdown inline={inline}>{unit[side]}</Markdown>{inline ? " " : null}
-      </Unit>
-    ))}</div>;
+        <Markdown alignment={columnAlignments[side]}>{text}</Markdown>
+      </div>;
   }
   return (
     <article
@@ -231,7 +241,7 @@ function PaperBlockView({
     >
       <div className="paper-block__meta">
         <span>{block.label}</span>
-        <span>{canAlign ? alignment.precision === "sentence" ? "句组对应 ↔" : "段落对应 ↔" : block.kind}</span>
+        <span>{canAlign ? alignment.precision === "sentence" ? ["table","algorithm","heading","equation"].includes(block.kind) ? "结构对应 ↔" : "句组对应 ↔" : "段落对应 ↔" : block.kind}</span>
       </div>
       {imageSrc && (
         <button
@@ -701,7 +711,7 @@ export function PaperReaderApp({
               <strong>英文原文 / 中文翻译</strong>
             </div>
             <span className="translation-note">
-              点击中英文联动高亮 · 句组 / 段落对应 · 再点或 Esc 取消
+              全文句组联动 · 表格/代码保留结构 · 再点或 Esc 取消
             </span>
           </div>
           <div className="paper-layout">
