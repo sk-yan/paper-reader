@@ -2,6 +2,7 @@
 
 import {
   Children,
+  memo,
   type KeyboardEvent,
   type PointerEvent as ReactPointerEvent,
   type ReactNode,
@@ -16,6 +17,7 @@ import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
 import { paperMathOptions, rehypePaperMathCompatibility } from "../lib/math-options";
 import { blockColumns } from "../lib/equation-blocks";
+import { alignedUnits } from "../lib/text-alignment";
 import {
   PaperImageLightbox,
   type LightboxImage,
@@ -126,25 +128,31 @@ function EvidenceText({
   });
 }
 
-function Markdown({
+const Markdown = memo(function Markdown({
   children,
   className = "",
+  inline = false,
 }: {
   children: string;
   className?: string;
+  inline?: boolean;
 }) {
+  const Wrapper = inline ? "span" : "div";
   return (
-    <div className={`markdown ${className}`}>
+    <Wrapper className={`markdown ${className}`}>
       <ReactMarkdown
+        components={inline ? { p: ({ children }) => <>{children}</> } : undefined}
         urlTransform={markdownUrlTransform}
         remarkPlugins={[remarkGfm, remarkMath]}
         rehypePlugins={[rehypePaperMathCompatibility, [rehypeKatex, paperMathOptions]]}
       >
         {children}
       </ReactMarkdown>
-    </div>
+    </Wrapper>
   );
-}
+});
+
+type AlignmentSelection = { blockId: string; index: number; from: "english" | "chinese" };
 
 function PaperBlockView({
   block,
@@ -153,6 +161,8 @@ function PaperBlockView({
   flash,
   onPin,
   onOpenImage,
+  selection,
+  onAlign,
 }: {
   block: PaperBlock;
   mode: LanguageMode;
@@ -160,12 +170,58 @@ function PaperBlockView({
   flash: boolean;
   onPin: (id: string) => void;
   onOpenImage: (image: LightboxImage) => void;
+  selection: AlignmentSelection | null;
+  onAlign: (selection: AlignmentSelection | null) => void;
 }) {
+  const articleRef = useRef<HTMLElement>(null);
+  const alignment = useMemo(() => alignedUnits(block), [block]);
+  const active = selection?.blockId === block.id ? selection : null;
   const imageSrc = block.imageSrc ? withBasePath(block.imageSrc) : undefined;
   const columns = blockColumns(block, mode);
   const singleColumn = !columns.english || !columns.chinese;
+  const canAlign = Boolean(block.english.trim() && block.chinese.trim()) && block.kind !== "equation";
+  useEffect(() => {
+    if (!active || mode !== "parallel") return;
+    const side = active.from === "chinese" ? "english" : "chinese";
+    const target = articleRef.current?.querySelector<HTMLElement>(`[data-align-side="${side}"][data-align-index="${active.index}"]`);
+    const pane = articleRef.current?.closest<HTMLElement>(".paper-scroll");
+    if (!target || !pane) return;
+    const rect = target.getBoundingClientRect(), viewport = pane.getBoundingClientRect();
+    if (rect.top < viewport.top + 24 || rect.bottom > viewport.bottom - 24) {
+      pane.scrollTo({ top: pane.scrollTop + rect.top - viewport.top - 48,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+    }
+  }, [active, mode]);
+
+  function renderColumn(side: "english" | "chinese", text: string) {
+    if (!canAlign) return <Markdown>{text}</Markdown>;
+    const inline = alignment.precision === "sentence";
+    const Unit = inline ? "span" : "div";
+    return <div className="aligned-text">{alignment.units.map((unit, index) => (
+      <Unit key={index} role="button" tabIndex={0}
+        data-align-side={side} data-align-index={index}
+        aria-label={`${side === "chinese" ? "中文" : "英文"} · ${inline ? `句组 ${index + 1}` : "段落对应"}：定位对应${side === "chinese" ? "英文" : "中文"}`}
+        aria-pressed={active?.index === index}
+        className={`alignment-unit${inline ? " alignment-unit--inline" : ""}${active?.index === index ? " is-aligned" : ""}`}
+        onClick={(event) => {
+          event.stopPropagation();
+          if ((event.target as HTMLElement).closest("a, button") || window.getSelection()?.toString()) return;
+          onAlign(active?.index === index ? null : { blockId: block.id, index, from: side });
+        }}
+        onKeyDown={(event) => {
+          if (event.target !== event.currentTarget) return;
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault(); event.stopPropagation();
+            onAlign(active?.index === index ? null : { blockId: block.id, index, from: side });
+          } else if (event.key === "Escape") { event.stopPropagation(); onAlign(null); }
+        }}>
+        <Markdown inline={inline}>{unit[side]}</Markdown>{inline ? " " : null}
+      </Unit>
+    ))}</div>;
+  }
   return (
     <article
+      ref={articleRef}
       className={`paper-block paper-block--${block.kind}${
         singleColumn ? " is-single-column" : ""
       }${pinned ? " is-pinned" : ""}${flash ? " is-flashing" : ""}`}
@@ -175,7 +231,7 @@ function PaperBlockView({
     >
       <div className="paper-block__meta">
         <span>{block.label}</span>
-        <span>{block.kind}</span>
+        <span>{canAlign ? alignment.precision === "sentence" ? "句组对应 ↔" : "段落对应 ↔" : block.kind}</span>
       </div>
       {imageSrc && (
         <button
@@ -195,12 +251,12 @@ function PaperBlockView({
       )}
       {columns.english !== null && (
         <div className="paper-block__en" lang="en">
-          <Markdown>{columns.english}</Markdown>
+          {renderColumn("english", columns.english)}
         </div>
       )}
       {columns.chinese !== null && (
         <div className="paper-block__zh" lang="zh-CN">
-          <Markdown>{columns.chinese}</Markdown>
+          {renderColumn("chinese", columns.chinese)}
         </div>
       )}
     </article>
@@ -294,6 +350,7 @@ export function PaperReaderApp({
   const [activePaperSection, setActivePaperSection] = useState("frontmatter");
   const [activeReportSection, setActiveReportSection] = useState("report-1");
   const [pinnedBlock, setPinnedBlock] = useState("");
+  const [alignmentSelection, setAlignmentSelection] = useState<AlignmentSelection | null>(null);
   const [flashBlock, setFlashBlock] = useState("");
   const [mobilePane, setMobilePane] = useState<MobilePane>("report");
   const [readerView, setReaderView] = useState<ReaderView>("report");
@@ -644,7 +701,7 @@ export function PaperReaderApp({
               <strong>英文原文 / 中文翻译</strong>
             </div>
             <span className="translation-note">
-              AI 辅助翻译 · 以英文原文为准
+              点击中英文联动高亮 · 句组 / 段落对应 · 再点或 Esc 取消
             </span>
           </div>
           <div className="paper-layout">
@@ -758,6 +815,11 @@ export function PaperReaderApp({
                             flash={flashBlock === block.id}
                             key={block.id}
                             mode={languageMode}
+                            selection={alignmentSelection}
+                            onAlign={(selection) => {
+                              setAlignmentSelection(selection);
+                              if (selection) setLanguageMode("parallel");
+                            }}
                             onPin={(id) =>
                               setPinnedBlock((current) =>
                                 current === id ? "" : id,

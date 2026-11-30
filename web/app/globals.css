@@ -527,6 +527,7 @@ kbd {
 }
 
 .paper-block::after {
+  pointer-events: none;
   background: var(--line);
   bottom: 24px;
   content: "";
@@ -595,6 +596,16 @@ kbd {
   font-size: clamp(16px, 0.9vw, 18px);
   line-height: 1.78;
 }
+
+/* Ink-marker feedback: no font-weight changes, so selection never reflows text. */
+.alignment-unit { cursor: pointer; border-radius: 3px; transition: background-color 140ms ease; }
+.alignment-unit--inline { box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.alignment-unit:hover { background-color: #f3edd7; }
+.alignment-unit:focus-visible { outline: 2px solid #8b641a; outline-offset: 3px; }
+.alignment-unit.is-aligned { background-color: #ffe49a; box-shadow: 0 2px 0 #ae751c; }
+.paper-block__zh .alignment-unit.is-aligned { background-color: #caeadd; box-shadow: 0 2px 0 #2e725d; }
+.aligned-text { min-width: 0; }
+@media (prefers-reduced-motion: reduce) { .alignment-unit { transition: none; } }
 
 .paper-block__zh .markdown {
   color: #254e44;
