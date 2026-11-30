@@ -5,7 +5,7 @@ import { teachAndGrowMentoredReportMarkdown } from "../data/papers/teach-and-gro
 describe("PaperReaderApp image lightbox integration", () => {
   it("opens the mentor report by default and preserves source bookmark handling", () => {
     const source = readFileSync("app/components/PaperReaderApp.tsx", "utf8");
-    expect(source).toContain('useState<ReaderView>("report")');
+    expect(source).toContain('useState<ReaderView>(officialPdfUrl ? "split" : "report")');
     expect(source).toContain('aria-label="阅读模式"');
     expect(source).toContain('window.addEventListener("hashchange", followHash)');
     expect(source).toContain('setReaderView(isReport ? "report" : "paper")');

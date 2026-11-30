@@ -49,6 +49,8 @@ import { mentorGuides } from "../data/mentor-guides";
 import { formatPublicationLabel } from "../lib/library";
 import { appendChapterMentorNotes } from "../lib/mentor-notes";
 import { withBasePath } from "../lib/site-url";
+import { getOfficialPdfUrl } from "../lib/official-pdf";
+import { OfficialPdfReader } from "./OfficialPdfReader";
 
 const markdownUrlTransform = (url: string) => withBasePath(defaultUrlTransform(url));
 
@@ -364,8 +366,9 @@ export function PaperReaderApp({
   reportMarkdown,
   evidenceTargets = defaultEvidenceTargets,
 }: Props) {
+  const officialPdfUrl = getOfficialPdfUrl(paperMeta.slug, paperMeta.pdfHref);
   const [splitPercent, setSplitPercent] = useState(
-    DEFAULT_READING_STATE.splitPercent,
+    officialPdfUrl ? 55 : DEFAULT_READING_STATE.splitPercent,
   );
   const [languageMode, setLanguageMode] = useState<LanguageMode>("parallel");
   const [collapsedSections, setCollapsedSections] = useState<string[]>(
@@ -377,7 +380,7 @@ export function PaperReaderApp({
   const [alignmentSelection, setAlignmentSelection] = useState<AlignmentSelection | null>(null);
   const [flashBlock, setFlashBlock] = useState("");
   const [mobilePane, setMobilePane] = useState<MobilePane>("report");
-  const [readerView, setReaderView] = useState<ReaderView>("report");
+  const [readerView, setReaderView] = useState<ReaderView>(officialPdfUrl ? "split" : "report");
   const [stateLoaded, setStateLoaded] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -412,8 +415,8 @@ export function PaperReaderApp({
   }, [enrichedReportMarkdown]);
 
   const searchIndex = useMemo(
-    () => buildSearchIndex(sections, enrichedReportMarkdown),
-    [enrichedReportMarkdown, sections],
+    () => buildSearchIndex(officialPdfUrl ? [] : sections, enrichedReportMarkdown),
+    [enrichedReportMarkdown, sections, officialPdfUrl],
   );
   const searchResults = useMemo(
     () => searchRecords(searchIndex, query),
@@ -430,9 +433,11 @@ export function PaperReaderApp({
   useEffect(() => {
     const timer = window.setTimeout(() => {
       let state = DEFAULT_READING_STATE;
-      try { state = parseReadingState(localStorage.getItem(`${STORAGE_KEY}:${paperMeta.slug}`)); }
+      let saved: string | null = null;
+      try { saved = localStorage.getItem(`${STORAGE_KEY}:${paperMeta.slug}`); state = parseReadingState(saved); }
       catch { /* Storage may be unavailable in privacy modes. */ }
-      setSplitPercent(state.splitPercent);
+      setSplitPercent(!saved && officialPdfUrl ? 55 : state.splitPercent);
+      if (officialPdfUrl && window.matchMedia("(max-width: 900px)").matches) setReaderView("report");
       setLanguageMode(state.languageMode);
       setCollapsedSections(state.collapsedSections);
       setPinnedBlock(state.paperBlockId);
@@ -440,7 +445,7 @@ export function PaperReaderApp({
       setStateLoaded(true);
     }, 0);
     return () => window.clearTimeout(timer);
-  }, [paperMeta.slug]);
+  }, [paperMeta.slug, officialPdfUrl]);
 
   useEffect(() => {
     if (!stateLoaded) return;
@@ -611,6 +616,10 @@ export function PaperReaderApp({
   };
 
   const startResize = (event: ReactPointerEvent<HTMLDivElement>) => {
+    const separator = event.currentTarget;
+    const pointerId = event.pointerId;
+    separator.setPointerCapture(pointerId);
+    event.preventDefault();
     const startX = event.clientX;
     const start = splitPercent;
     const width = window.innerWidth;
@@ -621,9 +630,12 @@ export function PaperReaderApp({
     const onUp = () => {
       window.removeEventListener("pointermove", onMove);
       window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onUp);
+      if (separator.hasPointerCapture(pointerId)) separator.releasePointerCapture(pointerId);
     };
     window.addEventListener("pointermove", onMove);
     window.addEventListener("pointerup", onUp);
+    window.addEventListener("pointercancel", onUp);
   };
 
   const onSeparatorKey = (event: KeyboardEvent<HTMLDivElement>) => {
@@ -668,7 +680,7 @@ export function PaperReaderApp({
         </nav>
 
         <div className="topbar__actions">
-          {readerView !== "report" && <div className="mode-control" aria-label="语言显示模式">
+          {readerView !== "report" && !officialPdfUrl && <div className="mode-control" aria-label="语言显示模式">
             {(
               [
                 ["parallel", "对照"],
@@ -688,16 +700,16 @@ export function PaperReaderApp({
             ))}
           </div>}
           <button
-            aria-label="搜索论文和报告"
+            aria-label={officialPdfUrl ? "搜索精读报告" : "搜索论文和报告"}
             className="search-trigger"
             onClick={() => setSearchOpen(true)}
             type="button"
           >
             搜索 <kbd>⌘K</kbd>
           </button>
-          <div className="progress-label" aria-label={`当前阅读进度 ${progress}%`}>
+          <div className="progress-label" aria-label={`${officialPdfUrl ? "报告" : "当前"}阅读进度 ${progress}%`}>
             <span style={{ "--progress": `${progress}%` } as React.CSSProperties} />
-            {progress}%
+            {officialPdfUrl ? "报告 " : ""}{progress}%
           </div>
         </div>
       </header>
@@ -707,7 +719,7 @@ export function PaperReaderApp({
           <button key={value} className={`reading-view-${value}`} type="button"
             aria-pressed={readerView === value}
             onClick={() => { setReaderView(value); if (value !== "split") setMobilePane(value); }}>
-            {label}
+            {officialPdfUrl && value === "paper" ? "官方 PDF" : officialPdfUrl && value === "split" ? "PDF + 精读" : label}
           </button>
         ))}
         <a href={withBasePath(paperMeta.pdfHref)} target="_blank" rel="noreferrer">官方原文 / PDF ↗</a>
@@ -718,17 +730,17 @@ export function PaperReaderApp({
         data-mobile-pane={mobilePane}
         style={{ "--paper-width": `${splitPercent}%` } as React.CSSProperties}
       >
-        <section className="pane paper-pane" aria-label="双语论文">
+        <section className="pane paper-pane" aria-label={officialPdfUrl ? "官方论文 PDF" : "双语论文"}>
           <div className="pane-header">
             <div>
-              <span className="eyebrow">PAPER · BILINGUAL SOURCE</span>
-              <strong>英文原文 / 中文翻译</strong>
+              <span className="eyebrow">{officialPdfUrl ? "PAPER · OFFICIAL PDF" : "PAPER · BILINGUAL SOURCE"}</span>
+              <strong>{officialPdfUrl ? "官方原文 · PDF" : "英文原文 / 中文翻译"}</strong>
             </div>
             <span className="translation-note">
-              悬停双语高亮 · 点击固定并定位 · 再点或 Esc 取消
+              {officialPdfUrl ? `${paperMeta.pageCount} 页 · 原版排版与图表` : "悬停双语高亮 · 点击固定并定位 · 再点或 Esc 取消"}
             </span>
           </div>
-          <div className="paper-layout">
+          {officialPdfUrl ? <OfficialPdfReader url={officialPdfUrl} title={paperMeta.title} /> : <div className="paper-layout">
             <aside className="paper-toc" aria-label="论文目录">
               <span className="toc-label">CONTENTS</span>
               {sections.map((section) => (
@@ -859,7 +871,7 @@ export function PaperReaderApp({
                 );
               })}
             </div>
-          </div>
+          </div>}
         </section>
 
         <div
@@ -929,7 +941,7 @@ export function PaperReaderApp({
 
       {searchOpen && (
         <div
-          aria-label="搜索论文与报告"
+          aria-label={officialPdfUrl ? "搜索精读报告" : "搜索论文与报告"}
           aria-modal="true"
           className="search-overlay"
           onMouseDown={(event) => {
@@ -943,7 +955,7 @@ export function PaperReaderApp({
               <input
                 autoFocus
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="搜索英文、中文翻译或精读报告…"
+                placeholder={officialPdfUrl ? "搜索导师精读报告（不含外部 PDF）…" : "搜索英文、中文翻译或精读报告…"}
                 value={query}
               />
               <kbd>ESC</kbd>
