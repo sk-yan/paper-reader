@@ -1,0 +1,619 @@
+{
+  "date": "2026-11-30",
+  "windowStart": "2026-11-26T00:00:00Z",
+  "windowEnd": "2026-11-30T16:18:05Z",
+  "summary": "22篇新候选、3篇更新。优先LEAF、Mem-TTT与Gated RSI：分清记忆收益、训练成本和自改进验收；API限流缺口已注明。",
+  "priorities": [
+    {
+      "id": "2611.36670",
+      "label": "LEAF",
+      "reason": "用配对无记忆重试区分失败学习与重复采样；重点看状态重置和尝试预算。"
+    },
+    {
+      "id": "2611.35793",
+      "label": "Mem-TTT",
+      "reason": "回忆监督分层快权重记忆，解耦策略训练；不要误称免训练或跨回合持续学习。"
+    },
+    {
+      "id": "2611.36868",
+      "label": "Gated RSI",
+      "reason": "新场景验收、递归采样与程序修改的分项对照；LoRA训练和额外搜索预算必须计入。"
+    }
+  ],
+  "reportMarkdown": "# 2026-11-30 每日论文发现\n\n今天保留 **22 篇新候选、3 篇版本更新**。优先读 **LEAF、Mem-TTT、Gated RSI**：分别回答“怎样证明记忆真的改善恢复”“怎样把记忆训练与策略训练拆开”“怎样用独立场景验收反复自训练”。这是候选初筛，不是新增精读入库。\n\n## 覆盖、去重与访问缺口\n\n按 America/Los_Angeles 的 11 月 30 日记期。五类官方 RSS 均成功，公告批次为 UTC 11 月 30 日 07:42–07:43；共 **2,442 条分类条目**（跨类重复），关键词粗匹配后为 **335 个不同 arXiv ID**。从该有界池按标题和摘要人工保留每方向5–6篇、合计22篇；未穷尽所有粗匹配，更不是全网新增总数。不推荐 Latent Reasoning，也排除仅命中 robots.txt 等字面的机器人误匹配。\n\n正常48小时交叠起点为 **11月27日16:00:07 UTC**。本轮另纳入今天才在 RSS 公告、但实际在11月26–27日提交的未见论文，故公开元数据窗口向前扩至 **11月26日00:00 UTC**；首次提交、版本修订和今天的发现日期分别保留，不称它们“今天首次提交”。已比对历史日报、去重状态和公开库33篇登记，已推荐/已精读的同一版本不重复收录。\n\n**覆盖缺口：**补充 arXiv API 查询返回 HTTP 429，本轮未继续重试，也不推进该源的成功时间。当前 RSS 与各候选的官方版本页可访问，但 RSS 中未出现的漏项未由 API 补查。MemRSI 的官方 HTML 返回404，只做摘要初筛；Gated RSI 项目站返回403，未绕过访问限制、未确认代码可获取。\n\n| 方向 | 保留新候选 | 短名单 | 本方向优先 |\n| --- | --- | --- | --- |\n| 世界模型 | 5 | 3 | GroundedDream |\n| 机器人 | 6 | 3 | LEAF |\n| Agent Memory | 5 | 3 | Mem-TTT |\n| RSI | 5 | 3 | Gated RSI |\n| 世界动作模型 | 6 | 3 | EM-WAM |\n\n跨方向共用一条记录，表中数量不能相加当作独立论文数。[完整候选](#candidates) · [五维评分与筛选依据](#screening)\n\n## 1. LEAF：把“失败后学会了”与“多试几次”分开\n\n**LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?**\n\n作者：Yuxiang Xie、Chenyu Zhang、Ho-Jui Fang、Enqiao Lu等（完整名单见[候选列表](#candidates)）。首次提交 2026-11-26；当前版本 2611.36670v1，版本日期 2026-11-26。标签：机器人。arXiv 预印本，本轮未确认正式录用。[官方记录](https://arxiv.org/abs/2611.36670v1)。\n\nLEAF 在40个单臂仿真任务中设置隐藏陷阱，将首次直接成功、首次尝试内修复、重试后成功分别计量。关键不是只画三次尝试的累计曲线，而是让保留完整交互历史与新会话无记忆重试共享首次尝试；34项可重置任务用于这组对照，另6项任务保留受扰动现场。作者报告 GPT-6 Astra 与 Opus 5.5 的历史收益分别为 **24.5、21.6个百分点**（§3.2–3.3、§4.3 Finding5/Figure6），不能误写成相对首次尝试的增幅。\n\n**与你方向的关系：**它是机器人失败经验评测的强邻近工作，优先看重试预算、状态重置和历史保留的隔离。主Agent评测不更新模型权重，使用上下文与工作区历史；另列的VLA/WAM基线则经过成功轨迹微调。实验是仿真，不是已证实真机安全恢复。每任务只有3个实例；大量模型推理可达百万级tokens/运行，不能当作低延迟控制方案。这里是同一任务实例内的跨尝试学习，不等于跨新任务终身改进。\n\n[方法与实验](https://arxiv.org/html/2611.36670v1#S3) · [作者项目页](https://peter-cuhk.github.io/LEAF/) · [作者列出的数据集](https://huggingface.co/datasets/COCOMatrix/LEAF-Bench)。项目页可访问；本轮未独立确认可用源码仓库，不猜GitHub地址。\n\nEnglish: LEAF separates within-attempt repair from cross-attempt recovery and compares retained history with memory-free retries. Its controlled simulation protocol is more relevant to attribution than a cumulative success curve alone.\n\n## 2. Mem-TTT：先学会回忆，再训练策略读取记忆\n\n**Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training**\n\n作者：Mingzhe Ye、Xiao Xia、Congsheng Xu、Zhongxi Chen等（完整名单见[候选列表](#candidates)）。首次提交 2026-11-26；当前版本 2611.35793v1，版本日期 2026-11-26。标签：Agent Memory。arXiv 预印本，本轮未确认正式录用。[官方记录](https://arxiv.org/abs/2611.35793v1)。\n\n它把视觉与已执行动作分别写入短窗口快权重，再递归合并为多时间尺度摘要。先用带时间戳的回忆目标训练记忆，冻结写入规则后离线缓存因果历史，最后训练动作专家与适配器。VLM保持冻结，但整个方法**需要离线训练**；测试时快权重在线更新，每次真实试验开始重置，不是跨回合不断强化的经验库（§4、§5.4）。\n\n在匹配的GR00T N1.7设置下，RMBench从 **23.4%升至79.9±1.3%**，后者为3次训练运行均值；真实双臂灵巧操作的四任务不加权平均从 **33.5%到77.8%**，每方法105次物理试验（Table1、§5.4）。但Observe & Pickup仍只有3%；RoboMME总分34.7%低于文中引用的FrameSamp 44.5%，后者训练配方也不同。不要把它写成全面胜出。\n\n**与你方向的关系：**与M²-WAM同属视觉/动作历史压缩，却用回忆监督将记忆学习和动作训练解耦。作者的 **7.1倍**加速特指H20上64次写入、batch8的第三阶段训练单步，不包含全部记忆预训练和离线缓存，也不是机器人执行加速（§5.4）。[方法与实验](https://arxiv.org/html/2611.35793v1#S4) · [作者项目页](https://mem-ttt.github.io/)。本轮未确认源码仓库，尚未复现。\n\nEnglish: Mem-TTT trains a recall-supervised multimodal memory bank before adapting the action expert. Its causal cache speeds a specific training stage; online fast-weight updates and trial resets should not be mistaken for training-free lifelong improvement.\n\n## 3. Gated RSI：把反复练习、验收和训练程序修改拆成对照\n\n**Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation**\n\n作者：Zeyu Wang、Xian Wang、Yuxuan Li、Pengbin Feng等（完整名单见[候选列表](#candidates)）。首次提交 2026-11-27；当前版本 2611.36868v1，版本日期 2026-11-27。标签：机器人 / RSI。arXiv 预印本，本轮未确认正式录用。[官方记录](https://arxiv.org/abs/2611.36868v1)。\n\n每轮从保留策略出发，采样环境经历、训练LoRA候选，再在相同的新验证摆放上与父策略配对验收；语言模型可以根据过去轮次记录修改训练程序。正式测试使用与训练、验收、审计隔离的1000个新摆放。它明确区分“最新策略继续采数据”和“始终由初始策略采数据”，而两组学习器都会更新权重（§4–5）。\n\n12轮固定GRPO配方后，递归采样相对非递归对照的Fresh优势为Goal **+7.30pp**、Spatial **+8.63pp**；相对初始策略的自身提升其实是 **+3.54pp、+7.38pp**，不能混用（Table4）。这是有参数训练的自改进，不是冻结机器人策略只改memory。\n\n**与你方向的关系：**很值得对照其隔离测试、配对种子和不接受退化更新的设计。要警惕：元层组每轮训练两个候选，固定程序只有一个，因此程序修改收益包含额外搜索；置信区间条件于已运行种子；延长实验事后排除了一个异常种子。所谓约一半GPU成本还将RL的213.4 GPU小时调参计入基线，且不含LLM推理费用。原实验多用单张A80080GB，部分2–3张；不能直接换算你的A100墙钟时间（§5.4、§6.4、Appendix A/C）。\n\n[方法、对照及附录](https://arxiv.org/html/2611.36868v1)。论文列出的项目站本轮403，代码可获取性不确定；不据论文的开源承诺声称已验证代码。\n\nEnglish: Gated RSI evaluates data recursion, update selection and program adaptation with separated validation and test placements. It trains policy adapters; candidate-search budgets, tuning-cost accounting and excluded continuation seeds limit broad efficiency claims.\n\n## 两个方向优先的补充\n\n- **GroundedDream（世界模型）**：训练条件critic，使视频世界模型在冻结V-JEPA空间中的动作后果更接近参考轨迹，再在该世界里训练策略。四项真机任务相对SFT平均+20pp，每任务50次（§4.3/Figure7）。世界模型后训练和策略RL都有参数更新；参考轨迹未覆盖状态的泛化仍未解决。[原文](https://arxiv.org/html/2611.36926v1#S4.SS3)\n- **EM-WAM（世界动作模型）**：内部刷新信号决定保留哪些历史，外部意外事件另存并直接调制动作。RMBench-Dynamic为58.8%，对照LingBot-VA44.6%，每任务100回合；RMBench81.7%中的外部基线引用自另一论文，不能视作全部同配方重跑（§3–5、Tables1–2）。需训练视频和动作专家；事件库每回合清空，而混合历史缓存仍随条目累积，不是M²-WAM式固定总存储。[原文](https://arxiv.org/html/2611.35690v1#S3)\n\n另一个直接邻近项 **SReWAM** 已列入WAM短名单：仿真冻结主干但训练TTT慢参数；真实实验则微调三种策略。LIBERO-Plus收益为+1.8/+0.7pp，同检查点Reset→Full只增加0.97pp；真机100%来自一个任务的30+10次试验，不能外推普遍鲁棒性。[§3.4、§4.5–4.6](https://arxiv.org/html/2611.36798v1)\n\n## 版本更新：不计入22篇新候选\n\n- [WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models](https://arxiv.org/abs/2611.34124v2)：2611.34124v2，首次 2026-11-25，修订 2026-11-26，本轮11月30日RSS发现。仅核实版本与日期，未逐版本审计改动，不宣称方法有重大更新。\n- [PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling](https://arxiv.org/abs/2611.31901v2)：2611.31901v2，首次 2026-11-24，修订 2026-11-26，本轮11月30日RSS发现。仅核实版本与日期，未逐版本审计改动，不宣称方法有重大更新。\n- [DriftWAM: Faster World-Action Models via Action-Aware Video Drifting](https://arxiv.org/abs/2611.33797v2)：2611.33797v2，首次 2026-11-25，修订 2026-11-26，本轮11月30日RSS发现。仅核实版本与日期，未逐版本审计改动，不宣称方法有重大更新。\n\n来源：[cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV)及各版本官方摘要/HTML。未下载PDF集合、未调用付费模型、未改正式精读库。\n",
+  "appendixMarkdown": "# 2026-11-30 筛选附录\n\n流程：335个RSS关键词粗匹配 → 按主题保留每方向最多10篇（本次5–6篇）→ 每方向3篇短名单 → 每方向1篇优先 → 跨方向去重后正文重点3篇。保留22篇不同新候选，另列3个旧稿更新。未穷尽全部粗匹配；未入选不代表论文质量低。\n\n## 评分口径\n\n五维各1–5分：创新30%、方法完整性25%、实验充分性25%、写作10%、相关性/潜在影响10%。加权总分不重新归一化。分数是基于已读方法、实验主体或注明摘段的**编辑初筛判断**，不是作者实验指标、同行评审结论或完整新颖性审计。不能因有论文标题/摘要就认定协议完整。仅摘要且方法实验无法核验的项为N/A，不计成0分；证据不足的MemRSI仍保留在短名单供后续获取全文，但不靠缺失分数竞争优先位。\n\n正文三篇核读方法和实验主体，并查关键附录边界；其他有分数的短名单核读方法/实验相关段落与关键表格，未做代码复现或全附录审计。其余候选仅官方摘要初筛。跨方向重复项只使用同一组评分。未给出评分的不代表质量差。\n\n## 世界模型\n\n| 候选池 | 证据、入选理由与边界 |\n| --- | --- |\n| [Which World-Model Errors Matter for Training Language Agents?](https://arxiv.org/abs/2611.36982v1) | 按预计改变组内优势的程度选取真实环境核验；已读§3–5，独立Final500差异区间含零，不能只报开发集收益。 |\n| [GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization](https://arxiv.org/abs/2611.36926v1) | 在冻结V-JEPA表示空间训练条件critic并后训练视频世界模型，再训练策略；§3–4有同初态评估与四项真机验证，仍依赖参考轨迹覆盖。 |\n| [SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence](https://arxiv.org/abs/2611.36784v1) | 500种可操作科学仪器及状态/流程仿真；§3–4与Table5有有限sim2real证据，不等于500种仪器均验证过真机操作。 |\n| [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://arxiv.org/abs/2611.36088v1) | 仅摘要初筛：300个60–180秒交互任务，分控制、重访记忆和物理/因果一致性；是视频世界评测，不是机器人闭环成功率。 |\n| [World-R0: A Unified Representation for World Modeling](https://arxiv.org/abs/2611.37003v1) | 仅摘要初筛：双向视频教师与图像教师蒸馏因果表示，支持视频/动作/3D；需要后训练，不是外部经验库。 |\n\n| 短名单 | 创新30% | 方法25% | 实验25% | 写作10% | 相关性10% | 加权总分 |\n| --- | --- | --- | --- | --- | --- | --- |\n| [GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization](https://arxiv.org/abs/2611.36926v1) | 3.5 | 4 | 3.5 | 4 | 5 | 3.825 |\n| [Which World-Model Errors Matter for Training Language Agents?](https://arxiv.org/abs/2611.36982v1) | 3.5 | 4 | 3.5 | 4 | 4.5 | 3.775 |\n| [SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence](https://arxiv.org/abs/2611.36784v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n方向优先：[GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization](https://arxiv.org/abs/2611.36926v1)。在冻结V-JEPA表示空间训练条件critic并后训练视频世界模型，再训练策略；§3–4有同初态评估与四项真机验证，仍依赖参考轨迹覆盖。\n\n## 机器人\n\n| 候选池 | 证据、入选理由与边界 |\n| --- | --- |\n| [LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?](https://arxiv.org/abs/2611.36670v1) | §3–4将干净成功、回合内恢复和跨尝试恢复分开；保留历史与无记忆重试配对，是评测记忆收益的直接邻近工作。 |\n| [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041v1) | §3–5的17套多轮任务要求使用先前任务信息，结构化经验与关键帧对照；低层VLA另经示范微调，特权位姿影响很大。 |\n| [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676v1) | §3–4中Alice提出对抗场景或关联任务，Bob修订代码；最终策略冻结测试。不能把开发阶段的演化当部署时持续学习。 |\n| [Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation](https://arxiv.org/abs/2611.36868v1) | §4–6分开递归数据生成、更新验收与程序修改；有新场景和配对对照，但训练LoRA，且元层多一倍候选搜索。 |\n| [Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation](https://arxiv.org/abs/2611.37173v1) | §3–5比较真实采集数据上的离线动作误差、历史密度和延迟；真机配对协议是计划，不是已经完成的闭环结果。 |\n| [Boundary Fragility in Chunked Robot Manipulation and Post-Training](https://arxiv.org/abs/2611.35684v1) | 仅摘要初筛：区分物理接触边界和决策分支边界，针对动作块切换/重试失效；具体硬件协议和各组归因尚未完整核读。 |\n\n| 短名单 | 创新30% | 方法25% | 实验25% | 写作10% | 相关性10% | 加权总分 |\n| --- | --- | --- | --- | --- | --- | --- |\n| [LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?](https://arxiv.org/abs/2611.36670v1) | 3.5 | 4.5 | 4 | 4 | 5 | 4.075 |\n| [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676v1) | 3.5 | 4 | 3.5 | 4 | 4.5 | 3.775 |\n| [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041v1) | 3.5 | 4 | 3 | 4 | 5 | 3.700 |\n\n方向优先：[LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?](https://arxiv.org/abs/2611.36670v1)。§3–4将干净成功、回合内恢复和跨尝试恢复分开；保留历史与无记忆重试配对，是评测记忆收益的直接邻近工作。\n\n## Agent Memory\n\n| 候选池 | 证据、入选理由与边界 |\n| --- | --- |\n| [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](https://arxiv.org/abs/2611.35793v1) | §4–5先用时间戳回忆训练分层视觉/动作记忆，再冻结写入器做因果缓存并训练动作专家；测试快权重更新但每试验重置。 |\n| [TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707v1) | §4–5将Internalizer按任务检索并在线梯度更新、跨episode保存；LLM主干冻结但记忆参数更新，主要是语言/工具任务而非机器人控制。 |\n| [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706v1) | 仅摘要初筛：SFT与SC-GRPO训练个人记忆管理器，再演化harness；官方HTML返回404，方法/实验质量分保留不确定。 |\n| [Endogenous and Exogenous Memory for World Action Models](https://arxiv.org/abs/2611.35690v1) | §3–5用视频专家内部刷新信号选历史，并存意外事件；训练双专家，事件库每回合清空，混合历史缓存并非固定总容量。 |\n| [RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies](https://arxiv.org/abs/2611.37041v1) | §3–5的17套多轮任务要求使用先前任务信息，结构化经验与关键帧对照；低层VLA另经示范微调，特权位姿影响很大。 |\n\n| 短名单 | 创新30% | 方法25% | 实验25% | 写作10% | 相关性10% | 加权总分 |\n| --- | --- | --- | --- | --- | --- | --- |\n| [Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](https://arxiv.org/abs/2611.35793v1) | 3.5 | 4.5 | 4 | 4 | 5 | 4.075 |\n| [TIMA: Test-Time Internalization for Agentic Memory](https://arxiv.org/abs/2611.35707v1) | 3 | 3.5 | 3 | 3.5 | 4 | 3.275 |\n| [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](https://arxiv.org/abs/2611.36706v1) | N/A | N/A | N/A | N/A | 4 | N/A |\n\n方向优先：[Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training](https://arxiv.org/abs/2611.35793v1)。§4–5先用时间戳回忆训练分层视觉/动作记忆，再冻结写入器做因果缓存并训练动作专家；测试快权重更新但每试验重置。\n\n## RSI\n\n| 候选池 | 证据、入选理由与边界 |\n| --- | --- |\n| [Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation](https://arxiv.org/abs/2611.36868v1) | §4–6分开递归数据生成、更新验收与程序修改；有新场景和配对对照，但训练LoRA，且元层多一倍候选搜索。 |\n| [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](https://arxiv.org/abs/2611.36802v1) | §3–5为技能版本保留可执行回归测试，决定接受、修复或回滚；覆盖条件下的局部契约，不是对任意未来任务的正确性证明。 |\n| [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676v1) | §3–4中Alice提出对抗场景或关联任务，Bob修订代码；最终策略冻结测试。不能把开发阶段的演化当部署时持续学习。 |\n| [Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents](https://arxiv.org/abs/2611.36808v1) | 仅摘要初筛：代码策略显式描述世界状态与子目标后果，经开发期故障注入校准后才能触发回滚；源码与运行协议待深核。 |\n| [What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement](https://arxiv.org/abs/2611.37168v1) | 仅摘要初筛：按改进对象与驱动力梳理RSI；是综述，不将概念分类当作新的机器人实验结果。 |\n\n| 短名单 | 创新30% | 方法25% | 实验25% | 写作10% | 相关性10% | 加权总分 |\n| --- | --- | --- | --- | --- | --- | --- |\n| [Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation](https://arxiv.org/abs/2611.36868v1) | 3.5 | 4.5 | 3.5 | 4 | 5 | 3.950 |\n| [Structuring Robotic Harnesses Through Adversarial and Collaborative Play](https://arxiv.org/abs/2611.37676v1) | 3.5 | 4 | 3.5 | 4 | 4.5 | 3.775 |\n| [Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents](https://arxiv.org/abs/2611.36802v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n方向优先：[Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation](https://arxiv.org/abs/2611.36868v1)。§4–6分开递归数据生成、更新验收与程序修改；有新场景和配对对照，但训练LoRA，且元层多一倍候选搜索。\n\n## 世界动作模型\n\n| 候选池 | 证据、入选理由与边界 |\n| --- | --- |\n| [SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models](https://arxiv.org/abs/2611.36798v1) | §3–4的JEPA写入、稀疏TTT与单步动作生成；同检查点Reset/Full分离当前适应与历史保留，收益较小且在线更新有延迟。 |\n| [Endogenous and Exogenous Memory for World Action Models](https://arxiv.org/abs/2611.35690v1) | §3–5用视频专家内部刷新信号选历史，并存意外事件；训练双专家，事件库每回合清空，混合历史缓存并非固定总容量。 |\n| [Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation](https://arxiv.org/abs/2611.37173v1) | §3–5比较真实采集数据上的离线动作误差、历史密度和延迟；真机配对协议是计划，不是已经完成的闭环结果。 |\n| [SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models](https://arxiv.org/abs/2611.36361v1) | 仅摘要初筛：用执行后的新观测核验异步动作草稿，必要时重规划；作者称training-free，不是跨回合记忆学习。 |\n| [Parvulus: A 10M-Scale World Action Model for Robot Manipulation](https://arxiv.org/abs/2611.37870v1) | 仅摘要初筛：9.9M策略以训练期几何/动力学辅助解码器获得表征，推理移除；LIBERO数字不能外推未见机器人/场景。 |\n| [Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling](https://arxiv.org/abs/2611.36219v1) | 仅摘要初筛：循环共享Transformer参数并按需调节深度；需训练的架构效率路线，不是记忆自演化。 |\n\n| 短名单 | 创新30% | 方法25% | 实验25% | 写作10% | 相关性10% | 加权总分 |\n| --- | --- | --- | --- | --- | --- | --- |\n| [Endogenous and Exogenous Memory for World Action Models](https://arxiv.org/abs/2611.35690v1) | 3.5 | 4 | 3.5 | 4 | 5 | 3.825 |\n| [SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models](https://arxiv.org/abs/2611.36798v1) | 3 | 4 | 3 | 4 | 5 | 3.550 |\n| [Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation](https://arxiv.org/abs/2611.37173v1) | 3 | 3.5 | 2.5 | 4 | 4.5 | 3.250 |\n\n方向优先：[Endogenous and Exogenous Memory for World Action Models](https://arxiv.org/abs/2611.35690v1)。§3–5用视频专家内部刷新信号选历史，并存意外事件；训练双专家，事件库每回合清空，混合历史缓存并非固定总容量。\n\n## 全局重点选择与没有选成重点的原因\n\nLEAF与Mem-TTT均为4.075，Gated RSI为3.950；三者分别覆盖评测归因、记忆工程和更新验收，故作为正文重点。GroundedDream与EM-WAM均为3.825，仍是各自方向优先，在正文给短补充。TIMA更偏语言任务与参数化记忆；SRT关注软件技能回归而非真实接触控制；RALLY需区分开发期课程演化与部署冻结；SReWAM的匹配持久化收益较小且有在线计算代价。这样的排序服务当前机器人/记忆方向，不是全领域论文排名。\n\n## 方法类型核查\n\n| 工作 | 参数与状态更新 | 验证范围 |\n| --- | --- | --- |\n| LEAF | Agent主评测用冻结模型与跨尝试上下文；VLA/WAM基线另外SFT | 单臂仿真，40任务/120实例；不是跨新任务终身学习 |\n| Mem-TTT | 回忆预训练+动作专家/适配器训练；在线快权重更新，试验重置 | RMBench、RoboMME及四项双臂灵巧真机任务 |\n| Gated RSI | LoRA策略训练，训练程序可修改，验证门选版本 | LIBERO两个套件；无本次已核实真机结果 |\n| GroundedDream | critic和世界模型后训练；后续策略RL | 仿真和四项真机；部署遇见分布外状态仍是局限 |\n| EM-WAM | 双专家训练与事件条件学习；历史缓存/事件库在线变化 | RMBench及动态扩展；非冻结主干、非固定总缓存 |\n| SReWAM | 仿真冻结主干、训练新增慢参数；测试更新快权重；真机另作微调 | LIBERO-Plus、RoboTwin四个Clean任务、一个真机任务 |\n| TIMA | 主LLM冻结，Internalizer梯度更新并跨episode存入Bank | 推理/代码/QA、文本ALFWorld/WebShop；非机器人实物操作 |\n| MemRSI | 摘要称SFT+SC-GRPO和harness演化；完整协议不确定 | 仅摘要，官方HTML404 |\n\n## 覆盖缺口及时间精度\n\n五个RSS成功；API429后停止该源，不以抓取失败声称无其他新增。全部25条公开记录的标题、作者、v1/v2提交时间已从官方版本页与Submission history核实，保留到UTC秒；公告日期单独为11月30日。3篇更新因今天公告而补入，修订时间仍是11月26日，不伪装为今天改稿。项目页不等于源码已开放，403不绕过。没有验证正式录用的论文只标预印本，未添加主会或Workshop标签。\n",
+  "candidates": [
+    {
+      "id": "2611.36982",
+      "version": "2611.36982v1",
+      "title": "Which World-Model Errors Matter for Training Language Agents?",
+      "authors": [
+        "Yuchen Mao",
+        "Zhihao Wen",
+        "Yiwen Zhao",
+        "Sijie Dong",
+        "Yimin Wang",
+        "Pan Wang",
+        "Hang Wang",
+        "Yitong Lin",
+        "Yihao Hu",
+        "Jiang-Ming Yang",
+        "Wei Wu"
+      ],
+      "published": "2026-11-27T06:45:40Z",
+      "updated": "2026-11-27T06:45:40Z",
+      "url": "https://arxiv.org/abs/2611.36982v1",
+      "topics": [
+        "world-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36926",
+      "version": "2611.36926v1",
+      "title": "GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization",
+      "authors": [
+        "Hui Liu",
+        "Fangqi Zhu",
+        "Junhao Li",
+        "Xiaoyi Pang",
+        "Huang Jiarui",
+        "Zhuo Han",
+        "Yue Lin",
+        "Ying Chen",
+        "Hongrui Yin",
+        "Xuanzhi Feng",
+        "Jie Zhang",
+        "Song Guo"
+      ],
+      "published": "2026-11-27T05:39:05Z",
+      "updated": "2026-11-27T05:39:05Z",
+      "url": "https://arxiv.org/abs/2611.36926v1",
+      "topics": [
+        "world-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36784",
+      "version": "2611.36784v1",
+      "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+      "authors": [
+        "Rui Li",
+        "Zixuan Hu",
+        "Fucheng Cai",
+        "Chenxi Li",
+        "Zhangrui Zhao",
+        "Minting Pan",
+        "Lei Bai",
+        "Weinan Zhang",
+        "Lingyu Duan",
+        "Wangmeng Zuo",
+        "Dongzhan Zhou"
+      ],
+      "published": "2026-11-27T01:49:47Z",
+      "updated": "2026-11-27T01:49:47Z",
+      "url": "https://arxiv.org/abs/2611.36784v1",
+      "topics": [
+        "world-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36088",
+      "version": "2611.36088v1",
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "authors": [
+        "Jiaming Wang",
+        "Yufei Chen",
+        "Jiangtao Wu",
+        "Zhiqi Bai",
+        "Ziming Pan",
+        "Yanghai Wang",
+        "Fangqi Zhu",
+        "Chengting Yu",
+        "Liangyu Yuan",
+        "Qinghe Wang",
+        "Jiaxin Xie",
+        "Wenbo Su",
+        "Zhaoxiang Zhang",
+        "Jiaheng Liu"
+      ],
+      "published": "2026-11-26T13:36:38Z",
+      "updated": "2026-11-26T13:36:38Z",
+      "url": "https://arxiv.org/abs/2611.36088v1",
+      "topics": [
+        "world-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.37003",
+      "version": "2611.37003v1",
+      "title": "World-R0: A Unified Representation for World Modeling",
+      "authors": [
+        "Yifeng Shi",
+        "Mingwei Xing",
+        "Xinliang Wang",
+        "Jinrang Jia",
+        "Zhenjia Li"
+      ],
+      "published": "2026-11-27T07:07:20Z",
+      "updated": "2026-11-27T07:07:20Z",
+      "url": "https://arxiv.org/abs/2611.37003v1",
+      "topics": [
+        "world-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36670",
+      "version": "2611.36670v1",
+      "title": "LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?",
+      "authors": [
+        "Yuxiang Xie",
+        "Chenyu Zhang",
+        "Ho-Jui Fang",
+        "Enqiao Lu",
+        "Yu-Chiao Huang",
+        "Xuanting Ding",
+        "Jiaxin Fang",
+        "Junqi Jing",
+        "Pingyue Sheng",
+        "Weikang Wan",
+        "Yuxiang Gao",
+        "Mengdi Xu"
+      ],
+      "published": "2026-11-26T21:48:33Z",
+      "updated": "2026-11-26T21:48:33Z",
+      "url": "https://arxiv.org/abs/2611.36670v1",
+      "topics": [
+        "robotics"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.37041",
+      "version": "2611.37041v1",
+      "title": "RoboMite: Benchmarking Agentic Robots in Multi-Turn Manipulation with Cross-Task Dependencies",
+      "authors": [
+        "Shilin Ma",
+        "Mu Lin",
+        "Chubin Zhang",
+        "Deyi Zhu",
+        "Geyi Fan",
+        "Jingqi Tian",
+        "Changyuan Wang",
+        "Xulong Bai",
+        "Xuantang Xiong",
+        "Yansong Tang"
+      ],
+      "published": "2026-11-27T08:05:25Z",
+      "updated": "2026-11-27T08:05:25Z",
+      "url": "https://arxiv.org/abs/2611.37041v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.37676",
+      "version": "2611.37676v1",
+      "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+      "authors": [
+        "Hanjun Yoo",
+        "Kelvin Li",
+        "Kian Hosseinkhani",
+        "Kaito Suzuki",
+        "Youngwoon Lee",
+        "Ke Li",
+        "Trevor Darrell",
+        "Roei Herzig"
+      ],
+      "published": "2026-11-27T16:10:02Z",
+      "updated": "2026-11-27T16:10:02Z",
+      "url": "https://arxiv.org/abs/2611.37676v1",
+      "topics": [
+        "robotics",
+        "rsi"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36868",
+      "version": "2611.36868v1",
+      "title": "Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation",
+      "authors": [
+        "Zeyu Wang",
+        "Xian Wang",
+        "Yuxuan Li",
+        "Pengbin Feng",
+        "Yuhang Yao",
+        "Shangding Gu",
+        "Hongshan Lin",
+        "Dangen She",
+        "Junjie Wu",
+        "Donghan Li",
+        "Yuyi Zhi",
+        "He Dong",
+        "Hao Li",
+        "Hongjian Zhang",
+        "Zongyi Li",
+        "Hanxin Chen",
+        "Sitan Liu",
+        "Guogeng Li",
+        "Yujia Zhang",
+        "Tianyu Shi"
+      ],
+      "published": "2026-11-27T04:09:18Z",
+      "updated": "2026-11-27T04:09:18Z",
+      "url": "https://arxiv.org/abs/2611.36868v1",
+      "topics": [
+        "robotics",
+        "rsi"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.37173",
+      "version": "2611.37173v1",
+      "title": "Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation",
+      "authors": [
+        "Ji Pei"
+      ],
+      "published": "2026-11-27T10:07:05Z",
+      "updated": "2026-11-27T10:07:05Z",
+      "url": "https://arxiv.org/abs/2611.37173v1",
+      "topics": [
+        "robotics",
+        "world-action-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.35684",
+      "version": "2611.35684v1",
+      "title": "Boundary Fragility in Chunked Robot Manipulation and Post-Training",
+      "authors": [
+        "Qiancheng Zhou"
+      ],
+      "published": "2026-11-26T07:33:56Z",
+      "updated": "2026-11-26T07:33:56Z",
+      "url": "https://arxiv.org/abs/2611.35684v1",
+      "topics": [
+        "robotics"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.35793",
+      "version": "2611.35793v1",
+      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+      "authors": [
+        "Mingzhe Ye",
+        "Xiao Xia",
+        "Congsheng Xu",
+        "Zhongxi Chen",
+        "Jianbo Zhou",
+        "Wenchao Yue",
+        "Xinjun Sheng",
+        "Zhijie Deng"
+      ],
+      "published": "2026-11-26T09:14:50Z",
+      "updated": "2026-11-26T09:14:50Z",
+      "url": "https://arxiv.org/abs/2611.35793v1",
+      "topics": [
+        "agent-memory"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.35707",
+      "version": "2611.35707v1",
+      "title": "TIMA: Test-Time Internalization for Agentic Memory",
+      "authors": [
+        "Xiaohang Sui",
+        "Yongjian Fu",
+        "Yizhe Zhao",
+        "Sheng Yue",
+        "Ju Ren"
+      ],
+      "published": "2026-11-26T07:51:21Z",
+      "updated": "2026-11-26T07:51:21Z",
+      "url": "https://arxiv.org/abs/2611.35707v1",
+      "topics": [
+        "agent-memory"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36706",
+      "version": "2611.36706v1",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "authors": [
+        "Litong Liu",
+        "Tianxin Wei",
+        "Yuanchen Bei",
+        "Sikai Cheng",
+        "Xuying Ning",
+        "Zihao Li",
+        "Zhining Liu",
+        "Jiaru Zou",
+        "Haonan Wang",
+        "Zhenrui Yue",
+        "Dongqi Fu",
+        "Jianhui Sun",
+        "Haixu Ma",
+        "Yao Zhang",
+        "Qifei Wang",
+        "Ruiyi Li",
+        "Serena Li",
+        "Xiangjun Fan",
+        "Bo Peng",
+        "Weiwei Li",
+        "Lizhu Zhang"
+      ],
+      "published": "2026-11-26T22:43:57Z",
+      "updated": "2026-11-26T22:43:57Z",
+      "url": "https://arxiv.org/abs/2611.36706v1",
+      "topics": [
+        "agent-memory"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.35690",
+      "version": "2611.35690v1",
+      "title": "Endogenous and Exogenous Memory for World Action Models",
+      "authors": [
+        "Zerui Gong",
+        "Marina Barannikov",
+        "Zhonghua Wu",
+        "Shanshan Lu",
+        "Junjie Gao",
+        "Zhe Yang",
+        "Jinglin He",
+        "Quanzhou Li",
+        "Weijie Qiao",
+        "Qinyue Li",
+        "Qingyi Tao",
+        "Chen Change Loy"
+      ],
+      "published": "2026-11-26T07:38:13Z",
+      "updated": "2026-11-26T07:38:13Z",
+      "url": "https://arxiv.org/abs/2611.35690v1",
+      "topics": [
+        "agent-memory",
+        "world-action-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36802",
+      "version": "2611.36802v1",
+      "title": "Self-Regression-Test: Persistent Behavioral Contracts for Skill-Evolving Agents",
+      "authors": [
+        "Xinjian Yi",
+        "Rui Qian",
+        "Xutao Mao",
+        "Yingbo Zhou",
+        "Boxue Yang",
+        "Junming Liu",
+        "Jiulin Cai",
+        "Zhisheng Chen",
+        "Jingyu Sun",
+        "Yu Li",
+        "Yuhe Wu"
+      ],
+      "published": "2026-11-27T02:18:40Z",
+      "updated": "2026-11-27T02:18:40Z",
+      "url": "https://arxiv.org/abs/2611.36802v1",
+      "topics": [
+        "rsi"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36808",
+      "version": "2611.36808v1",
+      "title": "Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents",
+      "authors": [
+        "Ge Wang",
+        "Zhixin Mai",
+        "Zheng Sun",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Zhen Li"
+      ],
+      "published": "2026-11-27T02:29:54Z",
+      "updated": "2026-11-27T02:29:54Z",
+      "url": "https://arxiv.org/abs/2611.36808v1",
+      "topics": [
+        "rsi"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.37168",
+      "version": "2611.37168v1",
+      "title": "What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement",
+      "authors": [
+        "Zhaoxu Liu",
+        "Yuyuan Feng",
+        "Sihan Huang",
+        "Haocong Niu",
+        "Chaobin Yang",
+        "Yujing Zhang",
+        "Chang Yang",
+        "Wei Chen",
+        "Jiwei Zheng",
+        "Jiao Li",
+        "Zhihong Zhang",
+        "Xiao Huang",
+        "Xin Wang",
+        "Qinggang Zhang",
+        "Yi Chang"
+      ],
+      "published": "2026-11-27T10:04:57Z",
+      "updated": "2026-11-27T10:04:57Z",
+      "url": "https://arxiv.org/abs/2611.37168v1",
+      "topics": [
+        "rsi"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36798",
+      "version": "2611.36798v1",
+      "title": "SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models",
+      "authors": [
+        "Hang Yu",
+        "Wenrui Bao",
+        "Kunyang Li",
+        "Anh Dao",
+        "Yuzhang Shang",
+        "Mubarak Shah"
+      ],
+      "published": "2026-11-27T02:06:51Z",
+      "updated": "2026-11-27T02:06:51Z",
+      "url": "https://arxiv.org/abs/2611.36798v1",
+      "topics": [
+        "world-action-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36361",
+      "version": "2611.36361v1",
+      "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models",
+      "authors": [
+        "Ruiqi Xie",
+        "Tianchen Zhao",
+        "Yiran Shi",
+        "Feng Gao",
+        "Chao Yu",
+        "Qingmin Liao",
+        "Yu Wang"
+      ],
+      "published": "2026-11-26T16:38:29Z",
+      "updated": "2026-11-26T16:38:29Z",
+      "url": "https://arxiv.org/abs/2611.36361v1",
+      "topics": [
+        "world-action-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.37870",
+      "version": "2611.37870v1",
+      "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
+      "authors": [
+        "Abdullah Ali Sivas",
+        "Peter Cho-Ho Lam",
+        "Zirui Zhou",
+        "Yong Zhang"
+      ],
+      "published": "2026-11-27T18:24:59Z",
+      "updated": "2026-11-27T18:24:59Z",
+      "url": "https://arxiv.org/abs/2611.37870v1",
+      "topics": [
+        "world-action-models"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.36219",
+      "version": "2611.36219v1",
+      "title": "Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling",
+      "authors": [
+        "Jingpeng Yang",
+        "Yikun Wang",
+        "Panjun Liu",
+        "Xinyao Zhuang",
+        "Weiye Xu",
+        "Jiajun Deng",
+        "Wengang Zhou",
+        "Houqiang Li"
+      ],
+      "published": "2026-11-26T15:12:12Z",
+      "updated": "2026-11-26T15:12:12Z",
+      "url": "https://arxiv.org/abs/2611.36219v1",
+      "topics": [
+        "world-action-models"
+      ],
+      "announcementDate": "2026-11-30"
+    }
+  ],
+  "updates": [
+    {
+      "id": "2611.34124",
+      "version": "2611.34124v2",
+      "title": "WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models",
+      "authors": [
+        "Ziyu Shan",
+        "Xiao Ma",
+        "Kangrui Yu",
+        "Changjie Wang",
+        "Gaoyuan Wu",
+        "Zaijia Yang",
+        "Chuanrui Zhang",
+        "Qirui Li",
+        "Yanbo Zhang",
+        "Duomin Wang",
+        "Ziwei Wang"
+      ],
+      "published": "2026-11-25T10:25:08Z",
+      "updated": "2026-11-26T16:08:40Z",
+      "url": "https://arxiv.org/abs/2611.34124v2",
+      "topics": [
+        "world-action-models",
+        "robotics"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.31901",
+      "version": "2611.31901v2",
+      "title": "PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling",
+      "authors": [
+        "Wan Chi",
+        "Sen Li",
+        "Zihang Cui",
+        "Chuqin Huang",
+        "Yunlong Wang",
+        "Nanshan Deng",
+        "Yanjun Huang"
+      ],
+      "published": "2026-11-24T03:59:44Z",
+      "updated": "2026-11-26T07:34:44Z",
+      "url": "https://arxiv.org/abs/2611.31901v2",
+      "topics": [
+        "world-action-models",
+        "robotics"
+      ],
+      "announcementDate": "2026-11-30"
+    },
+    {
+      "id": "2611.33797",
+      "version": "2611.33797v2",
+      "title": "DriftWAM: Faster World-Action Models via Action-Aware Video Drifting",
+      "authors": [
+        "Minyang Li",
+        "Siyu Xu",
+        "Yunke Wang",
+        "Ying-Cong Chen",
+        "Chang Xu",
+        "Daochang Liu"
+      ],
+      "published": "2026-11-25T05:23:59Z",
+      "updated": "2026-11-26T10:34:13Z",
+      "url": "https://arxiv.org/abs/2611.33797v2",
+      "topics": [
+        "world-action-models",
+        "robotics"
+      ],
+      "announcementDate": "2026-11-30"
+    }
+  ]
+}

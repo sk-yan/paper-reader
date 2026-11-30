@@ -9,7 +9,10 @@ const full = new Set(["coachsi", "loco-wam", "robolivemem", "agent-on-guard", "r
 
 describe("November priority papers are real readings, not discovery placeholders", () => {
   it("registers all fifteen selected papers exactly once with a reviewed source version", () => {
-    const selected = new Set(discoveryDigests.flatMap(d => d.priorities.map(p => p.id)));
+    // This assertion covers the completed Nov20–26 batch, not future discovery picks.
+    const selected = new Set(discoveryDigests
+      .filter(d => d.date >= "2026-11-20" && d.date <= "2026-11-26")
+      .flatMap(d => d.priorities.map(p => p.id)));
     expect(selected.size).toBe(15);
     expect(libraryPapers).toHaveLength(33);
     for (const slug of slugs) {
