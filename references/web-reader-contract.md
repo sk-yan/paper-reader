@@ -188,7 +188,11 @@ Required invariants:
 - figure and table assets use paper-specific paths and meaningful alt text;
 - figure captions remain distinguishable from the agent's analysis;
 - evidence keys are stable targets for report jumps;
-- all main sections are present.
+- all supplied main and appendix sections are present.
+
+## Sentence correspondence and hover (default requirement)
+
+Follow `sentence-alignment-contract.md` for complete sentence/group mapping, source fingerprints, structured-content handling and shared hover/click behavior. This is required for every new or revised bilingual paper without a separate user request. Run `scripts/validate-sentence-alignment.mjs` against the actual route's imported sections and `--all` before release; review semantics and source completeness separately. Missing, stale or abstract-only mappings must keep the paper in progress.
 
 ## Formula contract
 
@@ -253,7 +257,9 @@ Update it after each durable phase. Do not commit source PDFs without permission
 
 ## Publication contract
 
-When the target project already has hosting configuration:
+For an authorized GitHub Pages target, use the repository's CI, static export and Pages workflow, then read the deployed URL. Do not require a Sites configuration file for this provider. Preserve content-rights decisions.
+
+When the target project uses an existing Sites configuration:
 
 1. Run tests and a production build.
 2. Visually verify the reading route.
@@ -264,4 +270,4 @@ When the target project already has hosting configuration:
 7. Deploy with the intended access level.
 8. Poll deployment status until a terminal state.
 
-When no hosting configuration exists, complete the local route and validation, then ask before creating a new production site because production deployment changes external state and access.
+When neither Pages nor Sites deployment configuration exists, complete the local route and validation, then ask before creating a new production site because production deployment changes external state and access.

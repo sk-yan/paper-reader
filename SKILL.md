@@ -17,6 +17,7 @@ Read completely before acting:
 
 - `references/web-reader-contract.md`
 - `references/report-contract.md`
+- `references/sentence-alignment-contract.md` (required for every new or revised bilingual paper)
 
 Load equivalent capabilities available in the current environment:
 
@@ -43,6 +44,8 @@ Recover bibliographic metadata, abstract, sections, equations, algorithms, figur
 
 Create `PaperSection[]` with stable IDs, block kinds, verbatim English, meaning-preserving Chinese, and evidence keys. Preserve formulas and code, translate terms consistently, and place each figure or table near the source passage that introduces or analyzes it. Keep the main paper expanded; appendices, prompts, and references may start collapsed but remain accessible.
 
+By default, also produce meaning-based sentence/group mappings for the entire supplied body and appendices, including captions. Support split/merged translations, retain exact text and stable source offsets, and invalidate mappings when either language changes. Follow the sentence-alignment contract; abstract/introduction-only mappings and paragraph-only fallbacks are not a completed ingestion. Do not wait for the user to request this separately.
+
 ### 4. Write the report
 
 Follow the report contract exactly: 13 numbered chapters, evidence-bound conclusions, fact/evaluation separation, plain-language `导师解读` after every substantive subsection, five research directions, and 10 answered reading-check questions. Each mentor paragraph must explain what the subsection is doing, the causal sequence, why the design is necessary, and the practical consequence instead of paraphrasing the preceding prose. Label unsupported analysis `这是推断`; use `不确定` when evidence is insufficient.
@@ -51,19 +54,24 @@ Follow the report contract exactly: 13 numbered chapters, evidence-bound conclus
 
 Store the paper-specific PDF, extracted figures, and typed data; create `/papers/<slug>`; update the registry; retain the existing reader design and accessible typography; and link back to the paper's collection page. When introducing an intentional new research theme, add its collection definition and `/collections/<collection>` route; uncertain classifications stay in `uncategorized`. Generalize shared reader metadata if another paper's identity, PDF path, figure base path, or local-storage key remains hard-coded.
 
+Reuse shared bidirectional hover highlighting and click-pinned positioning. Hover previews both languages without scrolling; leaving clears only the preview. Keep keyboard/touch behavior and Markdown structure intact. Apply this in the shared reader, not per-paper interaction forks.
+
 ### 6. Validate and publish
 
-Run:
+Resolve the application root (this repository uses `web/`). Run the mandatory alignment gate from the skill root, against the new route and the full registered reader set:
 
 ```bash
-bash scripts/validate-paper-entry.sh "<site-root>" "<slug>"
+node --experimental-strip-types scripts/validate-sentence-alignment.mjs "<app-root>" "<slug>"
+node --experimental-strip-types scripts/validate-sentence-alignment.mjs "<app-root>" --all
 ```
 
 Run the site's full tests and production build, then visually inspect the library card, bilingual blocks, formulas, figure placement, report navigation, and PDF link.
 
+Check hover in both directions, leave clearing, no hover scroll after navigation settles, click retention, keyboard cancellation and mobile tap. Sample the middle/final body and last appendix, not just the first screen; verify full source coverage separately. Do not mark `completed` until mapping coverage and interactions pass. The legacy `validate-paper-entry.sh` remains available for compatible templates; current repository release checks take precedence over its legacy layout assumptions.
+
 Formula rendering is part of validation, not an optional extra: run the library-wide math render audit (`app/lib/math-lint.test.ts`) that ships with the site. KaTeX accepts a formula whose escaping was doubled and then prints its control sequences as prose, so a passing build and a clean `katex-error` check do not prove the page is readable. Follow the formula contract in `references/web-reader-contract.md`.
 
-When hosting is configured, commit and push the exact validated source, package that commit, save one version, deploy with the intended access level, and poll to a terminal success state. Never create a second hosting project when a valid project ID already exists.
+When publication is authorized, follow the actual provider: GitHub Pages uses its CI/static-export/deployment workflow; Sites uses the existing project, saved version and access level. Verify the live reader URL after deployment succeeds. Never create a second hosting project or change permissions to satisfy obsolete configuration.
 
 ### 7. Handoff
 

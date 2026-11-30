@@ -3,13 +3,15 @@
   "source_pdf": "/absolute/path/to/paper.pdf",
   "site_root": "/absolute/path/to/paper-atlas-site",
   "progress": 55,
-  "stage": "英文原文与中文逐段对齐",
+  "stage": "全文及附录句组映射与语义核验",
   "completed": [
     "metadata",
     "source-map",
     "paper-sections"
   ],
   "pending": [
+    "sentence-alignment",
+    "hover-interaction-validation",
     "report",
     "route",
     "validation",
