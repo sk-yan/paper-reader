@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-02",
+  "windowStart": "2026-11-28T00:00:00Z",
+  "windowEnd": "2026-12-02T16:13:56Z",
+  "summary": "28 篇新候选（含昨日未发布补漏）与 3 篇版本更新；重点读 MIKU、ContextWorld、WASD。核对冻结权重、记忆作用、非单调收益与真机适配边界。",
+  "priorities": [
+    {
+      "id": "2612.00519",
+      "label": "MIKU",
+      "reason": "冻结 VLA 复用人的纠正，已有记忆规模与随机方向对照；重点看非单调收益。"
+    },
+    {
+      "id": "2612.01530",
+      "label": "ContextWorld",
+      "reason": "固定当前观测和未来动作，只换历史，检验记忆是否真正改变动力学预测。"
+    },
+    {
+      "id": "2612.02446",
+      "label": "WASD",
+      "reason": "Agent 直接改写 WAM 的未来想象；区分零训练引导、后训练和真机底座适配。"
+    }
+  ],
+  "reportMarkdown": "# 2026-12-02 每日发现：记忆怎么起作用，怎样验证它\n\n本期推荐先读 **MIKU、ContextWorld、WASD**，分别对应“把纠正存下来”“确认历史真的起作用”“让 Agent 改写动作模型的未来”。这是候选简报，不是新增已完成精读。RSI 方向首选的失效审计另在[筛选附录](#screening)说明。\n\n## 覆盖范围与数量\n\n按 America/Los_Angeles 的 12 月 2 日归档，实际检索从 08:02 PST 开始。上次成功发布为 11 月 30 日；12 月 1 日已抓取但未发布的候选在本期补入，保留首次提交、版本和发现日期，不冒充今天新投稿。\n\n五个官方 RSS 均成功：cs.RO 223、cs.AI 581、cs.CL 239、cs.LG 509、cs.CV 487 条，共 2,039 条分类记录，含重复；关键词合并后 278 个 ID。另补查 12 月 1 日保存的官方 RSS（499 个关键词 ID）。[arXiv API](https://info.arxiv.org/help/api/index.html) 本次恢复成功，返回最近更新的 100 条，时间仅覆盖 12 月 1 日 09:45:30–18:59:41 UTC；**恢复访问不等于补齐此前故障期间的所有记录**。未做全网穷举，也未借助付费模型 API。\n\n常规 RSS 交叠窗从 11 月 28 日约 16:02 UTC 起，API 仍从 11 月 27 日约 16:00 的交叠起点检查。为纳入公告延迟，候选首次提交范围明确扩展到 **11 月 28 日 00:00 UTC**；版本更新可以来自更早的论文。本期全部候选的官方版本页重新核验，并与公开精读库及已发布简报按 ID/版本和规范化标题去重。\n\n| 方向 | 本期保留的新候选 | 短名单 | 方向首选 |\n|---|---:|---:|---|\n| 世界模型 | 7 | 3 | ContextWorld |\n| 机器人 | 8 | 3 | WASD |\n| Agent Memory | 8 | 3 | MIKU |\n| RSI | 7 | 3 | 自进化记忆失效审计 |\n| 世界动作模型 | 6 | 3 | WASD |\n\n上表是本次有界筛选所得，不是各方向全网新增总数。跨方向去重后 **28 篇新候选**（其中 12 篇为昨天未发布候选）、**3 篇版本更新**、**3 篇重点推荐**。11 篇短名单论文已查看全文方法和实验；其余标为仅摘要初筛。[完整元数据](#candidates) · [候选池与评分](#screening)。\n\n## 1. MIKU：把人的一次纠正变成以后可调用的记忆\n\n**MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering**\n\n作者：Kaneyoshi Hiratsuka、Satoshi Yamamori、Jun Morimoto。首次提交：2026-11-30T23:10:47Z；版本：2612.00519v1，版本日期 2026-11-30T23:10:47Z（UTC）。主题：机器人 / Agent Memory。发表状态：预印本，未确认正式录用。[官方页面](https://arxiv.org/abs/2612.00519v1)。\n\n人在机器人将要失败时给一个夹爪移动方向，MIKU 把它与当时的策略内部特征配对保存。下一回合遇到相似状态，就把这个方向写回动作采样噪声；不相似则交还原策略。它记的是“此处往哪里纠正”，不是整段动作照搬。底座是已训练的 π0.5 适配模型，MIKU 阶段不更新参数，也不另训检索模型。[方法 §III](https://arxiv.org/html/2612.00519v1#S3)\n\n六个挑选出的困难 LIBERO-plus 仿真任务中，每任务一条纠正轨迹使新起点平均成功率 **24%→68%**；在相同召回规则下随机写方向只有 29%。评测包含 121 个留出起点、每起点 5 次执行，并对少量记忆使用三个轨迹排列。它已有记忆数量曲线：5 条时约 81%，10 条时 77%，不是“记得越多就一直变强”。[§IV、图 1–2、表 I](https://arxiv.org/html/2612.00519v1#S4)\n\n对当前研究最重要的是：**冻结策略＋跨回合纠正记忆及对照曲线，已经是需要正面对比的近邻**。但只有一名操作者、一个底座、一个仿真平台，真机测试仍写在未来计划里。最大邻居距离决定召回范围，孤立样本可能使触发范围过宽；微调后继续使用旧纠正还可能重复纠正、造成退步。不能把它说成完全自主、长期可靠的自进化。[§V](https://arxiv.org/html/2612.00519v1#S5)\n\n代码：未确认 MIKU 方法实现公开；作者提供的[底座 checkpoint](https://huggingface.co/Azuma413/pi05-libero-selfrollout-lora)是模型资源，不等于 MIKU 代码。复现还需人工干预数据和仿真，不能只下载权重。\n\n*English:* MIKU stores human correction directions and recalls them to steer a frozen flow-based VLA. Matched-state and random-direction controls support the value of correction content. Memory-size gains are non-monotonic, and the reported evidence is simulation-only.\n\n## 2. ContextWorld：模型读了历史，不等于它真的利用了历史\n\n**ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models**\n\n作者：Guo An、Yuhao Yan、Zijing Wu、Honghua Dong、Yurong Ling。首次提交：2026-12-01T11:01:17Z；版本：2612.01530v1，版本日期 2026-12-01T11:01:17Z（UTC）。主题：世界模型。发表状态：预印本，未确认正式录用。[官方页面](https://arxiv.org/abs/2612.01530v1)。\n\n只看到预测误差下降，无法判断世界模型是否辨认了摩擦、质量或动作延迟。ContextWorld 在配对任务中固定当前画面与未来动作，只改变先前交互历史和对应的真实未来，分别问：预测更接近哪个未来？正确历史是否比错配历史更有帮助？再用响应误差检查模型是否只做了很小的、方向正确却幅度错误的改变。[§3](https://arxiv.org/html/2612.01530v1#S3)\n\n评测覆盖四个仿真环境、九类任务，严格配对构造用于其中六类，另三类有各自协议。LeWM、PLDM、DINO-WM 在测试时冻结，但比较中的多动力学训练和继续训练会更新参数。固定动力学训练的模型在多数二分类任务上接近 50%；PLDM 在接触摩擦实验中训练预测损失下降 **18.05%**，历史条件响应仍接近“没有区分”的参考值。这不是机器人成功率，而是预测机制诊断。[表 3、§4.4/图 4](https://arxiv.org/html/2612.01530v1#S4)\n\n可迁移的价值是把“记忆有用”变成可反驳的对照：正确历史、错配历史和历史无关预测必须拉开差距。不过，潜在空间误差不共用物理单位；各配置训练重复数不一致，部分只有一次。原环境规划保留测试也不能证明动力学变化后的真实机器人控制。**这是推断：**可把此类匹配对照与跨回合成功曲线结合，但论文并未替你完成这一机器人研究。[§3.4、附录 H](https://arxiv.org/html/2612.01530v1#A8)\n\n代码：在本次核验的官方页面与正文中未找到可确认的实现入口，不把“论文给出协议”写成“代码已开源”。\n\n*English:* ContextWorld separates accurate prediction from genuine history-conditioned dynamics adaptation. Paired queries hold current observations and future actions fixed. Its evidence concerns latent prediction in simulation, not demonstrated real-robot adaptation or a training-free learning pipeline.\n\n## 3. WASD：不只告诉机器人怎么做，而是修改它想象中的未来\n\n**WASD: Writing Agents Steer Dreams**\n\n作者：Xi Lin、Zhixu Li、Wenqian Zhang、Zhenghao Ni、Dayong Fang、Jiachen Li。首次提交：2026-12-01T18:59:27Z；版本：2612.02446v1，版本日期 2026-12-01T18:59:27Z（UTC）。主题：机器人 / 世界动作模型。发表状态：预印本，未确认正式录用。[官方页面](https://arxiv.org/abs/2612.02446v1)。\n\nWASD 让 Agent 看当前画面和 WAM 预测帧，修改夹爪路线或闭合时机，再把渲染后的帧编码并固定在去噪过程的未来位置上，由 WAM 继续输出动作。WASD-Zero 冻结策略；WASD-Tune 则把引导成功轨迹、生成的技能轨迹与原示范混合后训练，并校准何时继续启用引导。它不是单纯的记忆检索方法。[§4](https://arxiv.org/html/2612.02446v1#S4)\n\nLIBERO-Recover 上 OpenWAM **52.2%→67.0%**、Cosmos **42.7%→61.4%**；Tune 全集 71.8% 包含门控校准部分，更适合看其留出结果 **71.6% 对无引导后训练模型 68.6%**。真机同权重比较为 **9/60→48/60**，但底座先用目标台面的示范适配，不能叫直接零样本落地。[表 1、§5.3、表 6、附录 A](https://arxiv.org/html/2612.02446v1#S5)\n\n原文用 GPT-6 做 Agent，真机用 Gemini 3.1 Flash 编辑图像；稀疏干预不等于一次 API 调用，单回合调用中位数为七次，读图判断单次延迟中位数 24.9 秒。Tune 也没有完全避免遗忘：标准 Goal 从 99% 降到 88%。**这是推断：**它提供了将过去成功纠正接到 WAM 上的接口，但跨回合存储与持续增长的收益仍需另做实验。[表 3/5、§5.5](https://arxiv.org/html/2612.02446v1#S5)\n\n[项目页](https://wasd-tasl.github.io/)已可访问；其 Code 按钮目前指向[项目网站源码](https://github.com/WASD-TASL/WASD-TASL.github.io)，本次所见目录为网站素材，尚未确认算法实现发布。不要把网站仓库当作可运行训练代码。\n\n*English:* WASD steers WAM actions by editing predicted future frames. The frozen-policy variant and post-trained variant must be distinguished. Real-robot gains use a previously adapted backbone, while model-service latency and retained-task regressions remain practical constraints.\n\n## 版本更新与阅读顺序\n\n- [Mem-TTT v2](https://arxiv.org/abs/2611.35793v2)：11 月 30 日修订；v1 已推荐，本次仅登记更新，不冒充新论文。\n- [SpikeWorld v2](https://arxiv.org/abs/2608.07712v2)：12 月 1 日修订，原稿首次提交在 8 月。\n- [AgentMem v3](https://arxiv.org/abs/2609.11308v3)：11 月 30 日修订，原稿首次提交在 9 月。\n\n三篇都只核验版本历史，**尚未做逐版差异审计，修改是否重要不确定**。建议先读 MIKU 的同预算/同起点控制与负结果，再用 ContextWorld 的历史干预思路补评测，最后看 WASD 的可编辑控制接口。没有把任何候选标成已完成精读。\n",
+  "appendixMarkdown": "# 筛选附录\n\n## 筛选规则\n\n从 12 月 1 日未发布候选与 12 月 2 日官方 RSS/API 记录构造有界候选池，按标题和摘要核对含义；跨方向仅一条元数据。排除仅因 self-evolving、memory、world 等词命中的语音、推理调度、视频特效等低相关记录，不推荐 Latent Reasoning。\n\n五个候选池均少于 10 篇；这是按研究相关性主动限缩的池，并非宣称其余来源没有相关论文。各池先保留候选，再从全文方法/实验可读的论文形成最多三篇短名单，最后选方向首选；正文再按当前研究价值从首选去重为三篇。未入短名单不等于论文质量差。\n\n五维顺序：创新性、方法完整性、实验充分性、写作、相关性；权重 0.30/0.25/0.25/0.10/0.10，单项 1–5。分数只是基于本次已读章节的主观初筛，不是质量认证，也不是统计显著性。其余候选仅摘要初筛，方法/实验完整性和综合评分均为 N/A（证据不足），不计零分、不重分配权重。全文已访问不代表复现成功；未确认录用均按预印本。\n\n## 世界模型：7 → 3 → 1\n\n- [ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models](https://arxiv.org/abs/2612.01530v1)（2612.01530）：用相同当前画面和未来动作、不同历史的反事实对照，区分预测准确与真正利用历史；优先读评测设计。\n- [LeMémoire: Memory-Conditioned JEPA World Models for Planning in Changing Worlds](https://arxiv.org/abs/2611.38780v1)（2611.38780）：跨回合转移记忆为 JEPA 推断动力学；运行时冻结，但读出器与条件预测器需离线训练。\n- [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237v1)（2612.01237）：回合内隐藏动力学切换；分开评估候选搜索和切换后恢复，部分任务退步、延迟增加。\n- [ReKAP: Residual Koopman Adaptation of Pretrained World Models](https://arxiv.org/abs/2612.00711v1)（2612.00711）：仅摘要初筛：预训练世界模型外加岭回归/RLS 残差修正；预测改善不总能变成控制收益。\n- [What do elite plans tell us? Matched controls for visual world-model planning](https://arxiv.org/abs/2612.00814v1)（2612.00814）：仅摘要初筛：精英计划边界排序在匹配对照中输给回归，适合作为负结果和预算控制案例。\n- [SE-JEPA: Self-Evolving Latent World Models](https://arxiv.org/abs/2611.39434v1)（2611.39434）：仅摘要初筛：回合内快速适应加跨回合慢速整合；更新预测器参数，不属于仅更新外部记忆。\n- [Reading Uncertainty from Frozen World Models for Visual Planning](https://arxiv.org/abs/2611.41027v1)（2611.41027）：仅摘要初筛：冻结世界模型上训练空间不确定性读出；不能把冻结主干等同全流程免训练。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [ContextWorld](https://arxiv.org/abs/2612.01530v1) | 4 | 4 | 3.5 | 4 | 5 | 3.975 |\n| [LeMémoire](https://arxiv.org/abs/2611.38780v1) | 3.5 | 4 | 4 | 4 | 4 | 3.850 |\n| [ShiftWM-Bench](https://arxiv.org/abs/2612.01237v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n- 评分依据：[ContextWorld · §3、§4；表 3、附录 H](https://arxiv.org/html/2612.01530v1#S3)。控制历史而固定查询条件，比只报预测误差更贴近机制；部分配置仅一个训练运行，且没有动力学变化下的真机闭环验证。\n- 评分依据：[LeMémoire · §3、§4.1/4.5/4.6；表 3](https://arxiv.org/html/2611.38780v1#S4)。同数据训练的无记忆对照及清空/错配/回合重置消融较完整；同一世界固定顺序 150 回合，DROID 是离线预测而非真机控制。\n- 评分依据：[ShiftWM-Bench · §4、§5；表 2–3、§7](https://arxiv.org/html/2612.01237v1#S5)。300 场景×3 planner seeds/任务，控制搜索预算；收益不跨任务一致，回合总成功不能直接归因于切换后恢复。\n\n选 ContextWorld：它直接约束“历史究竟有没有被用上”这一因果问题。LeMémoire 更接近实现方案，ShiftWM 更接近运行中故障；本期先补齐测量能力。\n\n## 机器人：8 → 3 → 1\n\n- [MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering](https://arxiv.org/abs/2612.00519v1)（2612.00519）：冻结 VLA，保存人的纠正方向并在相似状态重放；已有记忆规模曲线，但并非单调上升。\n- [WASD: Writing Agents Steer Dreams](https://arxiv.org/abs/2612.02446v1)（2612.02446）：Agent 改写 WAM 想象帧来引导动作；Zero 与需要后训练的 Tune 必须分开看。\n- [RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts](https://arxiv.org/abs/2611.39179v1)（2611.39179）：任务被别人推进或倒退后，重定位回合内记忆指针；有真机，但定位模块需要训练。\n- [ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies](https://arxiv.org/abs/2611.38435v1)（2611.38435）：仅摘要初筛：感知程序检测事件、验证实际效果后更新任务状态；不同控制器的结果不能混用。\n- [RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672v1)（2611.41672）：仅摘要初筛：检索成功经验中的夹爪—物体几何关系来引导冻结 VLA；尚未深查在线写入协议。\n- [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109v1)（2612.01109）：仅摘要初筛：触觉信息压缩与技能检索支持代码式机器人控制；仿真和真机的具体对照待精读。\n- [LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions](https://arxiv.org/abs/2612.01416v1)（2612.01416）：仅摘要初筛：历史事件绑定当前物体身份与动作条件；包含目标条件训练，不是纯外置记忆。\n- [PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models](https://arxiv.org/abs/2612.01467v1)（2612.01467）：仅摘要初筛：没有显式任务标签的持续 VLA 适应，依赖同批次任务同质性并扩展专家。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [WASD](https://arxiv.org/abs/2612.02446v1) | 4 | 4 | 4 | 4 | 5 | 4.100 |\n| [RoboRAM](https://arxiv.org/abs/2611.39179v1) | 4 | 4 | 3.5 | 4 | 4 | 3.875 |\n| [MIKU](https://arxiv.org/abs/2612.00519v1) | 3.5 | 4 | 3.5 | 4 | 5 | 3.825 |\n\n- 评分依据：[MIKU · §III–V；表 I、图 1–2](https://arxiv.org/html/2612.00519v1#S4)。同起点/噪声和随机方向控制支持纠正内容有效；一位操作者、一个 VLA、六个选定仿真任务，记忆增加会退步。\n- 评分依据：[WASD · §4–5；表 1/3/5/6、附录 A](https://arxiv.org/html/2612.02446v1#S5)。跨 WAM 和真机支持接口有效，按起始状态聚类 bootstrap；依赖慢速外部模型、真机底座先适配，后训练有遗忘。\n- 评分依据：[RoboRAM · §3–4；表 1–4](https://arxiv.org/html/2611.39179v1#S3)。仿真/真机与记忆修正消融；BSR/FSR 排除无效重复动作，不能当作普通任务成功率或跨回合学习曲线。\n\n选 WASD：同权重对照、仿真和真机都有证据，而且给出了 Agent 决策如何进入低层策略的明确接口。MIKU 更轻量，RoboRAM 更擅长进度错位，但各有任务范围限制。\n\n## Agent Memory：8 → 3 → 1\n\n- [MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering](https://arxiv.org/abs/2612.00519v1)（2612.00519）：冻结 VLA，保存人的纠正方向并在相似状态重放；已有记忆规模曲线，但并非单调上升。\n- [DC-Bench: Does Agent Memory Keep What Decisions Depend On?](https://arxiv.org/abs/2612.01503v1)（2612.01503）：800 对离线合成历史，分别测信息恢复与动作使用；控制设计可借鉴，非真实机器人持续学习。\n- [LeMémoire: Memory-Conditioned JEPA World Models for Planning in Changing Worlds](https://arxiv.org/abs/2611.38780v1)（2611.38780）：跨回合转移记忆为 JEPA 推断动力学；运行时冻结，但读出器与条件预测器需离线训练。\n- [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](https://arxiv.org/abs/2611.39847v1)（2611.39847）：追踪自进化记忆系统的噪声、错误定位和回归；降低开发集噪声不等于显著提升留出集收益。\n- [ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies](https://arxiv.org/abs/2611.38435v1)（2611.38435）：仅摘要初筛：感知程序检测事件、验证实际效果后更新任务状态；不同控制器的结果不能混用。\n- [TouchMem: Improving Embodied Coding Agents with Tactile Memory](https://arxiv.org/abs/2612.01109v1)（2612.01109）：仅摘要初筛：触觉信息压缩与技能检索支持代码式机器人控制；仿真和真机的具体对照待精读。\n- [MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation](https://arxiv.org/abs/2612.01258v1)（2612.01258）：程序记忆分层形成、角色编排和离线估值；主对照与模块归因有边界，不能只看最高成功率。\n- [No Reset: Evaluating and Training Persistent Agents on Task Sequences](https://arxiv.org/abs/2611.41417v1)（2611.41417）：仅摘要初筛：连续任务不重置 Agent，另用序列 RL 训练；不是免训练记忆库方法。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [LeMémoire](https://arxiv.org/abs/2611.38780v1) | 3.5 | 4 | 4 | 4 | 4 | 3.850 |\n| [MIKU](https://arxiv.org/abs/2612.00519v1) | 3.5 | 4 | 3.5 | 4 | 5 | 3.825 |\n| [DC-Bench](https://arxiv.org/abs/2612.01503v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n- 评分依据：[MIKU · §III–V；表 I、图 1–2](https://arxiv.org/html/2612.00519v1#S4)。同起点/噪声和随机方向控制支持纠正内容有效；一位操作者、一个 VLA、六个选定仿真任务，记忆增加会退步。\n- 评分依据：[DC-Bench · §3–5；表 2–3、Limitations](https://arxiv.org/html/2612.01503v1#S3)。固定当前输入并成对改变历史，分信息保留与行动使用；离线合成场景、单一写入/行动模型，全文历史仍总体领先。\n- 评分依据：[LeMémoire · §3、§4.1/4.5/4.6；表 3](https://arxiv.org/html/2611.38780v1#S4)。同数据训练的无记忆对照及清空/错配/回合重置消融较完整；同一世界固定顺序 150 回合，DROID 是离线预测而非真机控制。\n\n选 MIKU：与 LeMémoire 的初筛分数接近，最终按当前“冻结策略＋外部记忆”的研究相关性优先；它无需另训记忆读出器，并已测记忆规模及随机方向控制。不是因为 0.025 分具有统计意义。\n\n## RSI：7 → 3 → 1\n\n- [MESH: Co-Evolving Beliefs and Solutions for Recursively Self-Improving Discovery](https://arxiv.org/abs/2612.00733v1)（2612.00733）：显式假设指导代码搜索，执行结果更新假设；冻结工作模型，但仅验证单次发现运行内的自改进。\n- [Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop](https://arxiv.org/abs/2611.39847v1)（2611.39847）：追踪自进化记忆系统的噪声、错误定位和回归；降低开发集噪声不等于显著提升留出集收益。\n- [MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation](https://arxiv.org/abs/2612.01258v1)（2612.01258）：程序记忆分层形成、角色编排和离线估值；主对照与模块归因有边界，不能只看最高成功率。\n- [How Far Can a Robot Agent Recursively Improve Its Own Harness?](https://arxiv.org/abs/2611.39595v1)（2611.39595）：仅摘要初筛：冻结 LLM 修改机器人文字 harness；明确区分跨任务改进与更高层递归未证实。\n- [Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs](https://arxiv.org/abs/2611.41181v1)（2611.41181）：仅摘要初筛：共享父程序评估并提供 anytime-valid 决策；保证有固定评分表等条件，非机器人实验。\n- [ReBranch: Self-Evolving Agents through Retrospective Branching](https://arxiv.org/abs/2612.01870v1)（2612.01870）：仅摘要初筛：失败轨迹中选择回退位置及替代动作，用分支奖励训练策略；需 RL 更新参数。\n- [Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent](https://arxiv.org/abs/2612.02376v1)（2612.02376）：仅摘要初筛：用不确定性和意图约束检测演化退化；跨模态可信度研究，不直接证明机器人安全。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [Where Self-Evolving Memory Systems Lose Their Gains](https://arxiv.org/abs/2611.39847v1) | 4 | 4 | 4 | 3.5 | 4 | 3.950 |\n| [MESH](https://arxiv.org/abs/2612.00733v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n| [MOV-Evol](https://arxiv.org/abs/2612.01258v1) | 3 | 3.5 | 2.5 | 4 | 4 | 3.200 |\n\n- 评分依据：[MESH · §4–5；表 1–4](https://arxiv.org/html/2612.00733v1#S4)。同工作模型和执行预算、三 seeds，19 任务中 17 项最高；归一化 IQM 仅 0.445→0.463，执行次数匹配不等于全部 token/时间匹配。\n- 评分依据：[Where Self-Evolving Memory Systems Lose Their Gains · §2–6；表 4](https://arxiv.org/html/2611.39847v1#S2)。重复不变版本、证据注入和逐题回归追踪支持失效诊断；修复门控在留出集上的优势未显著成立，不能称为新 SOTA。\n- 评分依据：[MOV-Evol · §3/5；表 1–2、Limitations](https://arxiv.org/html/2612.01258v1#S5)。版本来源可追溯，但主实验仅一次记忆形成；Qwen 对照中仅无记忆比较通过多重校正，估值模块仍是离线诊断。\n\n选 Where Self-Evolving Memory Systems Lose Their Gains：它最直接回答“上升是否只是评测噪声，以及修好旧例是否破坏别的例”。MESH 更像单次任务搜索控制，MOV-Evol 的组件因果证据较弱。\n\n## 世界动作模型：6 → 3 → 1\n\n- [WASD: Writing Agents Steer Dreams](https://arxiv.org/abs/2612.02446v1)（2612.02446）：Agent 改写 WAM 想象帧来引导动作；Zero 与需要后训练的 Tune 必须分开看。\n- [RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts](https://arxiv.org/abs/2611.39179v1)（2611.39179）：任务被别人推进或倒退后，重定位回合内记忆指针；有真机，但定位模块需要训练。\n- [LeanWAM: Lean Imagination for Efficient World Action Model Training](https://arxiv.org/abs/2612.02077v1)（2612.02077）：未来 token 只走部分网络层，降低 WAM 训练开销；真机成功数仅从 56/75 到 57/75。注意与库中 2611.31740 的同名 LeanWAM 是不同标题和 ID，不合并。\n- [Streaming Visual Memory for Generative World-Action Models](https://arxiv.org/abs/2611.40433v1)（2611.40433）：仅摘要初筛：固定大小流式视觉状态供 WAM 读取；需要训练，不能当作直接插入的免训练记忆。\n- [DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space](https://arxiv.org/abs/2611.41489v1)（2611.41489）：仅摘要初筛：紧凑特征空间 WAM，未来特征作为训练目标；架构和训练成本值得后续核对。\n- [World Action Models Are Strong Semi-Supervised Imitation Learners](https://arxiv.org/abs/2612.02020v1)（2612.02020）：仅摘要初筛：少量视频—动作加大量视频无动作示范做 WAM 后训练；不是测试时外部记忆。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [WASD](https://arxiv.org/abs/2612.02446v1) | 4 | 4 | 4 | 4 | 5 | 4.100 |\n| [RoboRAM](https://arxiv.org/abs/2611.39179v1) | 4 | 4 | 3.5 | 4 | 4 | 3.875 |\n| [LeanWAM](https://arxiv.org/abs/2612.02077v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n- 评分依据：[WASD · §4–5；表 1/3/5/6、附录 A](https://arxiv.org/html/2612.02446v1#S5)。跨 WAM 和真机支持接口有效，按起始状态聚类 bootstrap；依赖慢速外部模型、真机底座先适配，后训练有遗忘。\n- 评分依据：[RoboRAM · §3–4；表 1–4](https://arxiv.org/html/2611.39179v1#S3)。仿真/真机与记忆修正消融；BSR/FSR 排除无效重复动作，不能当作普通任务成功率或跨回合学习曲线。\n- 评分依据：[LeanWAM · §3–4；表 1–3、附录 B](https://arxiv.org/html/2612.02077v1#S4)。三种动作—未来耦合架构、两个仿真平台；仅一个视频主干，真机总成功仅多一例，应主要按训练成本而非精度跃升评估。\n\n选 WASD：它把未来表征变成可编辑的控制入口，与运行时引导最相关；RoboRAM 需要训练定位器，LeanWAM 则主要优化训练计算。跨方向只收录一次。\n\n## 方向首选与全局优先级的区别\n\nRSI 首选的[失效审计](https://arxiv.org/abs/2611.39847v1)不占正文三个名额，是因为本期优先补机器人接口和世界模型历史测量，不是认为它不重要。其表 4 中修复与配对验收降低了部分循环内回归与运行波动，但各方法留出收益大致 3–4 个百分点，优于原 MemPro 的差异未显著；不能据此声称门控已解决泛化问题。MESH 的冻结工作模型在一次代码搜索内演化假设，不等同跨任务永久增强；MOV-Evol 的离线估值不能被当作已证实驱动成功率的在线模块。\n\n## 来源、去重与覆盖边界\n\n- 官方 RSS：[cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV)。本期实时构建时间为 12 月 2 日 06:23 UTC 左右；12 月 1 日批次来自当日成功抓取的补漏记录。\n- API 查询限五分类，主题为 world model、world-action、agent memory、self-improvement、robot，按 lastUpdatedDate 取最新 100 条。该截断无法保证覆盖上次成功检查之后所有更新，尤其不能宣称之前 429/403 期间已全部补齐。\n- 与[公开精读登记](https://github.com/sk-yan/paper-reader/blob/main/web/app/data/library.ts)、既有每日发现及任务推荐记录按去版本号 ID/具体版本和规范化标题交叉核对；相同版本跳过。所有 31 条保留记录均重新读取官方版本页，首次提交时间没有用 RSS 公告时间代替。\n- 本期新候选的实际首次提交最早为 11 月 28 日 02:10:42 UTC；所以明确补入公告延迟记录。版本更新另列，早期首次提交不计作本期新投稿。\n- 没有新增公开抓取缓存、PDF、第三方图表或全文。没有调用论文里描述的付费模型，也没有运行其代码。\n\n## 初次发现与版本记录\n\n| 论文 ID | 首次提交 UTC | 此版本时间 UTC | 本任务发现批次 | 类型 |\n|---|---|---|---|---|\n| [2612.01530v1](https://arxiv.org/abs/2612.01530v1) | 2026-12-01T11:01:17Z | 2026-12-01T11:01:17Z | 2026-12-02 | 新候选 |\n| [2611.38780v1](https://arxiv.org/abs/2611.38780v1) | 2026-11-28T12:28:40Z | 2026-11-28T12:28:40Z | 2026-12-01 | 新候选 |\n| [2612.01237v1](https://arxiv.org/abs/2612.01237v1) | 2026-12-01T08:08:58Z | 2026-12-01T08:08:58Z | 2026-12-02 | 新候选 |\n| [2612.00711v1](https://arxiv.org/abs/2612.00711v1) | 2026-12-01T01:52:01Z | 2026-12-01T01:52:01Z | 2026-12-02 | 新候选 |\n| [2612.00814v1](https://arxiv.org/abs/2612.00814v1) | 2026-12-01T03:04:49Z | 2026-12-01T03:04:49Z | 2026-12-02 | 新候选 |\n| [2611.39434v1](https://arxiv.org/abs/2611.39434v1) | 2026-11-29T07:56:00Z | 2026-11-29T07:56:00Z | 2026-12-01 | 新候选 |\n| [2611.41027v1](https://arxiv.org/abs/2611.41027v1) | 2026-11-30T12:23:34Z | 2026-11-30T12:23:34Z | 2026-12-01 | 新候选 |\n| [2612.00519v1](https://arxiv.org/abs/2612.00519v1) | 2026-11-30T23:10:47Z | 2026-11-30T23:10:47Z | 2026-12-02 | 新候选 |\n| [2612.02446v1](https://arxiv.org/abs/2612.02446v1) | 2026-12-01T18:59:27Z | 2026-12-01T18:59:27Z | 2026-12-02 | 新候选 |\n| [2611.39179v1](https://arxiv.org/abs/2611.39179v1) | 2026-11-29T00:26:42Z | 2026-11-29T00:26:42Z | 2026-12-01 | 新候选 |\n| [2611.38435v1](https://arxiv.org/abs/2611.38435v1) | 2026-11-28T02:10:42Z | 2026-11-28T02:10:42Z | 2026-12-01 | 新候选 |\n| [2611.41672v1](https://arxiv.org/abs/2611.41672v1) | 2026-11-30T17:19:54Z | 2026-11-30T17:19:54Z | 2026-12-01 | 新候选 |\n| [2612.01109v1](https://arxiv.org/abs/2612.01109v1) | 2026-12-01T06:49:59Z | 2026-12-01T06:49:59Z | 2026-12-02 | 新候选 |\n| [2612.01416v1](https://arxiv.org/abs/2612.01416v1) | 2026-12-01T09:45:30Z | 2026-12-01T09:45:30Z | 2026-12-02 | 新候选 |\n| [2612.01467v1](https://arxiv.org/abs/2612.01467v1) | 2026-12-01T10:18:06Z | 2026-12-01T10:18:06Z | 2026-12-02 | 新候选 |\n| [2612.01503v1](https://arxiv.org/abs/2612.01503v1) | 2026-12-01T10:42:36Z | 2026-12-01T10:42:36Z | 2026-12-02 | 新候选 |\n| [2611.39847v1](https://arxiv.org/abs/2611.39847v1) | 2026-11-29T16:38:04Z | 2026-11-29T16:38:04Z | 2026-12-01 | 新候选 |\n| [2612.01258v1](https://arxiv.org/abs/2612.01258v1) | 2026-12-01T08:31:34Z | 2026-12-01T08:31:34Z | 2026-12-02 | 新候选 |\n| [2611.41417v1](https://arxiv.org/abs/2611.41417v1) | 2026-11-30T15:35:24Z | 2026-11-30T15:35:24Z | 2026-12-01 | 新候选 |\n| [2612.00733v1](https://arxiv.org/abs/2612.00733v1) | 2026-12-01T02:13:12Z | 2026-12-01T02:13:12Z | 2026-12-02 | 新候选 |\n| [2611.39595v1](https://arxiv.org/abs/2611.39595v1) | 2026-11-29T12:03:53Z | 2026-11-29T12:03:53Z | 2026-12-01 | 新候选 |\n| [2611.41181v1](https://arxiv.org/abs/2611.41181v1) | 2026-11-30T13:37:08Z | 2026-11-30T13:37:08Z | 2026-12-01 | 新候选 |\n| [2612.01870v1](https://arxiv.org/abs/2612.01870v1) | 2026-12-01T14:13:27Z | 2026-12-01T14:13:27Z | 2026-12-02 | 新候选 |\n| [2612.02376v1](https://arxiv.org/abs/2612.02376v1) | 2026-12-01T18:28:10Z | 2026-12-01T18:28:10Z | 2026-12-02 | 新候选 |\n| [2612.02077v1](https://arxiv.org/abs/2612.02077v1) | 2026-12-01T15:45:13Z | 2026-12-01T15:45:13Z | 2026-12-02 | 新候选 |\n| [2611.40433v1](https://arxiv.org/abs/2611.40433v1) | 2026-11-30T04:51:20Z | 2026-11-30T04:51:20Z | 2026-12-01 | 新候选 |\n| [2611.41489v1](https://arxiv.org/abs/2611.41489v1) | 2026-11-30T16:04:03Z | 2026-11-30T16:04:03Z | 2026-12-01 | 新候选 |\n| [2612.02020v1](https://arxiv.org/abs/2612.02020v1) | 2026-12-01T15:22:02Z | 2026-12-01T15:22:02Z | 2026-12-02 | 新候选 |\n| [2611.35793v2](https://arxiv.org/abs/2611.35793v2) | 2026-11-26T09:14:50Z | 2026-11-30T09:06:02Z | 2026-12-01 | 版本更新，未审计差异 |\n| [2608.07712v2](https://arxiv.org/abs/2608.07712v2) | 2026-08-07T18:57:06Z | 2026-12-01T13:27:14Z | 2026-12-02 | 版本更新，未审计差异 |\n| [2609.11308v3](https://arxiv.org/abs/2609.11308v3) | 2026-09-10T09:35:56Z | 2026-11-30T02:23:54Z | 2026-12-02 | 版本更新，未审计差异 |\n",
+  "candidates": [
+    {
+      "id": "2612.01530",
+      "title": "ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models",
+      "authors": [
+        "Guo An",
+        "Yuhao Yan",
+        "Zijing Wu",
+        "Honghua Dong",
+        "Yurong Ling"
+      ],
+      "published": "2026-12-01T11:01:17Z",
+      "updated": "2026-12-01T11:01:17Z",
+      "version": "2612.01530v1",
+      "url": "https://arxiv.org/abs/2612.01530v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2611.38780",
+      "title": "LeMémoire: Memory-Conditioned JEPA World Models for Planning in Changing Worlds",
+      "authors": [
+        "Sadman Rakib Pinon",
+        "Adamo Orsini",
+        "Linlian Jiang",
+        "Zhixiang Chi",
+        "Jacob Kingi",
+        "Yang Wang",
+        "Xinxin Zuo"
+      ],
+      "published": "2026-11-28T12:28:40Z",
+      "updated": "2026-11-28T12:28:40Z",
+      "version": "2611.38780v1",
+      "url": "https://arxiv.org/abs/2611.38780v1",
+      "topics": [
+        "world-models",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.01237",
+      "title": "ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts",
+      "authors": [
+        "Xu-Jing Ye",
+        "Yuan-Gen Wang"
+      ],
+      "published": "2026-12-01T08:08:58Z",
+      "updated": "2026-12-01T08:08:58Z",
+      "version": "2612.01237v1",
+      "url": "https://arxiv.org/abs/2612.01237v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.00711",
+      "title": "ReKAP: Residual Koopman Adaptation of Pretrained World Models",
+      "authors": [
+        "Yinhong Qin",
+        "Sriram S. K. S. Narayanan",
+        "Umesh Vaidya",
+        "Luyang Zhao"
+      ],
+      "published": "2026-12-01T01:52:01Z",
+      "updated": "2026-12-01T01:52:01Z",
+      "version": "2612.00711v1",
+      "url": "https://arxiv.org/abs/2612.00711v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.00814",
+      "title": "What do elite plans tell us? Matched controls for visual world-model planning",
+      "authors": [
+        "Alexandre Cassimiro Andreani"
+      ],
+      "published": "2026-12-01T03:04:49Z",
+      "updated": "2026-12-01T03:04:49Z",
+      "version": "2612.00814v1",
+      "url": "https://arxiv.org/abs/2612.00814v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2611.39434",
+      "title": "SE-JEPA: Self-Evolving Latent World Models",
+      "authors": [
+        "Chen Lin",
+        "Tu Yiyang",
+        "Jiacheng Zhou",
+        "Haotian Pu",
+        "Bin Li",
+        "Longtai Zhang",
+        "Shuangkang Fang",
+        "Hongwei Wang"
+      ],
+      "published": "2026-11-29T07:56:00Z",
+      "updated": "2026-11-29T07:56:00Z",
+      "version": "2611.39434v1",
+      "url": "https://arxiv.org/abs/2611.39434v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2611.41027",
+      "title": "Reading Uncertainty from Frozen World Models for Visual Planning",
+      "authors": [
+        "Shicheng Yin",
+        "Hao Li",
+        "Kaixuan Yin",
+        "Yang Liu"
+      ],
+      "published": "2026-11-30T12:23:34Z",
+      "updated": "2026-11-30T12:23:34Z",
+      "version": "2611.41027v1",
+      "url": "https://arxiv.org/abs/2611.41027v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.00519",
+      "title": "MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering",
+      "authors": [
+        "Kaneyoshi Hiratsuka",
+        "Satoshi Yamamori",
+        "Jun Morimoto"
+      ],
+      "published": "2026-11-30T23:10:47Z",
+      "updated": "2026-11-30T23:10:47Z",
+      "version": "2612.00519v1",
+      "url": "https://arxiv.org/abs/2612.00519v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.02446",
+      "title": "WASD: Writing Agents Steer Dreams",
+      "authors": [
+        "Xi Lin",
+        "Zhixu Li",
+        "Wenqian Zhang",
+        "Zhenghao Ni",
+        "Dayong Fang",
+        "Jiachen Li"
+      ],
+      "published": "2026-12-01T18:59:27Z",
+      "updated": "2026-12-01T18:59:27Z",
+      "version": "2612.02446v1",
+      "url": "https://arxiv.org/abs/2612.02446v1",
+      "topics": [
+        "robotics",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2611.39179",
+      "title": "RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts",
+      "authors": [
+        "Kuancheng Wang",
+        "Seungho Yeom",
+        "Yuheng Zhi",
+        "Nikhil Shinde",
+        "Sainan Liu",
+        "Michael Yip"
+      ],
+      "published": "2026-11-29T00:26:42Z",
+      "updated": "2026-11-29T00:26:42Z",
+      "version": "2611.39179v1",
+      "url": "https://arxiv.org/abs/2611.39179v1",
+      "topics": [
+        "robotics",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2611.38435",
+      "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies",
+      "authors": [
+        "Jike Zhong",
+        "Yuxiang Lai",
+        "Ke Wang",
+        "Ming Li",
+        "Qianzhong Chen",
+        "Xi Xiao",
+        "Ethan Y. Don",
+        "Arpita Chowdhury",
+        "Shao-Yuan Lo",
+        "Konstantinos Psounis",
+        "Zheda Mai"
+      ],
+      "published": "2026-11-28T02:10:42Z",
+      "updated": "2026-11-28T02:10:42Z",
+      "version": "2611.38435v1",
+      "url": "https://arxiv.org/abs/2611.38435v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2611.41672",
+      "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+      "authors": [
+        "Jiaqi Li",
+        "Guangming Wang",
+        "Shuntian Zheng",
+        "Zitong Zhang",
+        "Hoang Hai Pham",
+        "Yu Fang",
+        "Sai Gu",
+        "Hesheng Wang",
+        "Yu Guan"
+      ],
+      "published": "2026-11-30T17:19:54Z",
+      "updated": "2026-11-30T17:19:54Z",
+      "version": "2611.41672v1",
+      "url": "https://arxiv.org/abs/2611.41672v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.01109",
+      "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
+      "authors": [
+        "Jizhong Li",
+        "Mufan Shi",
+        "Nan Min",
+        "DaLi Zhou",
+        "Shunlin Lu",
+        "Ziyi Ye",
+        "Zuxuan Wu",
+        "Yu-Gang Jiang"
+      ],
+      "published": "2026-12-01T06:49:59Z",
+      "updated": "2026-12-01T06:49:59Z",
+      "version": "2612.01109v1",
+      "url": "https://arxiv.org/abs/2612.01109v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.01416",
+      "title": "LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions",
+      "authors": [
+        "Yi An",
+        "Ziling Zhang",
+        "Pengfei Weng",
+        "Yujia Sun",
+        "Qing Gao",
+        "Zhaojie Ju"
+      ],
+      "published": "2026-12-01T09:45:30Z",
+      "updated": "2026-12-01T09:45:30Z",
+      "version": "2612.01416v1",
+      "url": "https://arxiv.org/abs/2612.01416v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.01467",
+      "title": "PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models",
+      "authors": [
+        "Minseok Kim",
+        "Sangdon Park"
+      ],
+      "published": "2026-12-01T10:18:06Z",
+      "updated": "2026-12-01T10:18:06Z",
+      "version": "2612.01467v1",
+      "url": "https://arxiv.org/abs/2612.01467v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.01503",
+      "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+      "authors": [
+        "Leon Oks",
+        "Kelvin Li",
+        "Wei Lin",
+        "Dhruv Pendharkar",
+        "Leonid Karlinsky",
+        "Trevor Darrell",
+        "Roei Herzig"
+      ],
+      "published": "2026-12-01T10:42:36Z",
+      "updated": "2026-12-01T10:42:36Z",
+      "version": "2612.01503v1",
+      "url": "https://arxiv.org/abs/2612.01503v1",
+      "topics": [
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2611.39847",
+      "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+      "authors": [
+        "Bowen Fang",
+        "Xiaobin Wang",
+        "Tianshu Xiao",
+        "Kangning Zhang",
+        "Xiaoqing Zhang",
+        "Liang Wang",
+        "Xiaonan Shi",
+        "Junming Chen",
+        "Pengjun Xie"
+      ],
+      "published": "2026-11-29T16:38:04Z",
+      "updated": "2026-11-29T16:38:04Z",
+      "version": "2611.39847v1",
+      "url": "https://arxiv.org/abs/2611.39847v1",
+      "topics": [
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.01258",
+      "title": "MOV-Evol: Evolving Procedural Memory for Agents Through Maturation, Orchestration, and Valuation",
+      "authors": [
+        "Jiayi Tan"
+      ],
+      "published": "2026-12-01T08:31:34Z",
+      "updated": "2026-12-01T08:31:34Z",
+      "version": "2612.01258v1",
+      "url": "https://arxiv.org/abs/2612.01258v1",
+      "topics": [
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2611.41417",
+      "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+      "authors": [
+        "Romain Froger",
+        "Matteo Bettini",
+        "ThÃ©ophile Laurent",
+        "Kavya Kopparapu",
+        "GrÃ©goire Mialon",
+        "Amine Benhalloum",
+        "DjamÃ© Seddah",
+        "Thomas Scialom"
+      ],
+      "published": "2026-11-30T15:35:24Z",
+      "updated": "2026-11-30T15:35:24Z",
+      "version": "2611.41417v1",
+      "url": "https://arxiv.org/abs/2611.41417v1",
+      "topics": [
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.00733",
+      "title": "MESH: Co-Evolving Beliefs and Solutions for Recursively Self-Improving Discovery",
+      "authors": [
+        "Sizhe Tang",
+        "Tian Lan"
+      ],
+      "published": "2026-12-01T02:13:12Z",
+      "updated": "2026-12-01T02:13:12Z",
+      "version": "2612.00733v1",
+      "url": "https://arxiv.org/abs/2612.00733v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2611.39595",
+      "title": "How Far Can a Robot Agent Recursively Improve Its Own Harness?",
+      "authors": [
+        "Zhanjiang Yang",
+        "Xinan Xu"
+      ],
+      "published": "2026-11-29T12:03:53Z",
+      "updated": "2026-11-29T12:03:53Z",
+      "version": "2611.39595v1",
+      "url": "https://arxiv.org/abs/2611.39595v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2611.41181",
+      "title": "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs",
+      "authors": [
+        "Ziming Wang",
+        "Jingmin Zhu",
+        "Yuheng He",
+        "Qingyu Yin",
+        "Xiuyu Li"
+      ],
+      "published": "2026-11-30T13:37:08Z",
+      "updated": "2026-11-30T13:37:08Z",
+      "version": "2611.41181v1",
+      "url": "https://arxiv.org/abs/2611.41181v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.01870",
+      "title": "ReBranch: Self-Evolving Agents through Retrospective Branching",
+      "authors": [
+        "Jie Deng",
+        "Dan Liu",
+        "Libo Zhang"
+      ],
+      "published": "2026-12-01T14:13:27Z",
+      "updated": "2026-12-01T14:13:27Z",
+      "version": "2612.01870v1",
+      "url": "https://arxiv.org/abs/2612.01870v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.02376",
+      "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+      "authors": [
+        "TarÄ±k Ege Bilsel",
+        "Ekin Åahin",
+        "Ender Enes Tan",
+        "Ece Elcin Oztekin",
+        "Paul Pu Liang",
+        "Sinan Kalkan",
+        "Jiaee Cheong"
+      ],
+      "published": "2026-12-01T18:28:10Z",
+      "updated": "2026-12-01T18:28:10Z",
+      "version": "2612.02376v1",
+      "url": "https://arxiv.org/abs/2612.02376v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.02077",
+      "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+      "authors": [
+        "Ruonan Yu",
+        "Junyi Hu",
+        "Zigeng Chen",
+        "Zhenxiong Tan",
+        "Heshuai Li",
+        "Weihao Yu",
+        "Songhua Liu",
+        "Xinchao Wang"
+      ],
+      "published": "2026-12-01T15:45:13Z",
+      "updated": "2026-12-01T15:45:13Z",
+      "version": "2612.02077v1",
+      "url": "https://arxiv.org/abs/2612.02077v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2611.40433",
+      "title": "Streaming Visual Memory for Generative World-Action Models",
+      "authors": [
+        "Shizhuo Zhang",
+        "Jiajun Wen",
+        "Yuanpeng He",
+        "Hao Tang",
+        "Fan He",
+        "Liang Chai",
+        "Hao Wang",
+        "Zhiliang Chen",
+        "Yifan Zhao",
+        "Yuchen Liu",
+        "Huixin Zhang",
+        "Jianhua Han",
+        "Hang Xu",
+        "Xiaodan Liang"
+      ],
+      "published": "2026-11-30T04:51:20Z",
+      "updated": "2026-11-30T04:51:20Z",
+      "version": "2611.40433v1",
+      "url": "https://arxiv.org/abs/2611.40433v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2611.41489",
+      "title": "DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space",
+      "authors": [
+        "Davood Soleymanzadeh",
+        "Zuoxu Wang",
+        "Zhiyuan Zhang",
+        "Zhiwen Fan",
+        "Yu She",
+        "Xiao Liang",
+        "Minghui Zheng"
+      ],
+      "published": "2026-11-30T16:04:03Z",
+      "updated": "2026-11-30T16:04:03Z",
+      "version": "2611.41489v1",
+      "url": "https://arxiv.org/abs/2611.41489v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.02020",
+      "title": "World Action Models Are Strong Semi-Supervised Imitation Learners",
+      "authors": [
+        "Jiachen Jiang",
+        "Zheda Mai",
+        "Huminhao Zhu",
+        "Yifei Yao",
+        "Zhihui Zhu"
+      ],
+      "published": "2026-12-01T15:22:02Z",
+      "updated": "2026-12-01T15:22:02Z",
+      "version": "2612.02020v1",
+      "url": "https://arxiv.org/abs/2612.02020v1",
+      "topics": [
+        "world-action-models"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2611.35793",
+      "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+      "authors": [
+        "Mingzhe Ye",
+        "Xiao Xia",
+        "Congsheng Xu",
+        "Zhongxi Chen",
+        "Jianbo Zhou",
+        "Wenchao Yue",
+        "Xinjun Sheng",
+        "Zhijie Deng"
+      ],
+      "published": "2026-11-26T09:14:50Z",
+      "updated": "2026-11-30T09:06:02Z",
+      "version": "2611.35793v2",
+      "url": "https://arxiv.org/abs/2611.35793v2",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2608.07712",
+      "title": "SpikeWorld: Adapting Frozen World Models with Compact State",
+      "authors": [
+        "Ziqiao Yu",
+        "Hongming Zhang",
+        "Kai Wang",
+        "Runze Wei",
+        "Runze Cui",
+        "Yizhou Tan",
+        "Bowen Zhou",
+        "Siming Lu",
+        "Meijun Guo",
+        "Qingfeng Tang"
+      ],
+      "published": "2026-08-07T18:57:06Z",
+      "updated": "2026-12-01T13:27:14Z",
+      "version": "2608.07712v2",
+      "url": "https://arxiv.org/abs/2608.07712v2",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2609.11308",
+      "title": "AgentMem: Agent-Side Memory with Steerable Action Models in Long-Horizon Manipulation",
+      "authors": [
+        "Yutong Hu",
+        "Xiangming Zhu",
+        "Fengjiao Chen",
+        "Xuezhi Cao",
+        "Renaud Detry"
+      ],
+      "published": "2026-09-10T09:35:56Z",
+      "updated": "2026-11-30T02:23:54Z",
+      "version": "2609.11308v3",
+      "url": "https://arxiv.org/abs/2609.11308v3",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    }
+  ]
+}
