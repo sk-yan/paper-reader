@@ -209,3 +209,11 @@ Zilin Huang, Zhengyang Wan, Kangan Qian, Zihao Sheng, Sikai Chen (2026). [Exact 
 未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。
 
 Applies to `web/app/data/papers/sealedloop/paper.ts`, `web/app/data/papers/sealedloop/report.ts`, `readings/sealedloop/` and registered public assets. Original report license: CC-BY-4.0.
+
+### Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation
+
+Fu Chen, Xin Ding, Bingjia Huang, Xiangyu Li, Mingju Wang, Jiawei He, Kun Li, Wei Sun, Yunxin Liu, Hao Wu, Ting Cao (2026). [Exact source: arXiv:2608.30880v2](https://arxiv.org/abs/2608.30880v2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Original text and figures belong to the authors. Chinese translation, figure/table crops and Markdown/math reformatting are adaptations under CC BY 4.0; no author endorsement is implied. The software MIT license does not replace this license. Separately credited third-party rights remain applicable.
+
+Applies to `web/app/data/papers/zeva/`, `readings/zeva/` and `web/public/papers/zeva/assets/`. Original mentor report: CC BY 4.0. See `readings/zeva/translation_notes.md` for source repairs, interpretation boundaries and alignment provenance.

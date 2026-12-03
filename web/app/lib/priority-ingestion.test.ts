@@ -14,7 +14,7 @@ describe("November priority papers are real readings, not discovery placeholders
       .filter(d => d.date >= "2026-11-20" && d.date <= "2026-11-26")
       .flatMap(d => d.priorities.map(p => p.id)));
     expect(selected.size).toBe(15);
-    expect(libraryPapers).toHaveLength(33);
+    expect(libraryPapers).toHaveLength(34);
     for (const slug of slugs) {
       const entries = libraryPapers.filter(p => p.slug === slug);
       expect(entries).toHaveLength(1);

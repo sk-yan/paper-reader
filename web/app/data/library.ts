@@ -2,6 +2,23 @@ import type { LibraryPaper } from "../lib/library";
 
 export const libraryPapers: LibraryPaper[] = [
   {
+    "slug": "zeva",
+    "collection": "world-models",
+    "titleEn": "Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation",
+    "titleZh": "Zeva：通过上下文因果学习实现可泛化具身操作",
+    "authors": "Fu Chen et al.",
+    "year": 2026,
+    "domains": ["World Action Models", "Agent Memory", "Cross-Attempt Adaptation"],
+    "publication": {"kind": "preprint", "status": "preprint", "venue": "arXiv", "year": 2026, "url": "https://arxiv.org/abs/2608.30880v2"},
+    "status": "completed",
+    "progress": 100,
+    "stage": "11页全文中英对照 · 10图3表 · 417组对应 · 13章导师精读",
+    "summary": "以动作—效果记忆引导部署期冻结的策略；重点辨析跨尝试与跨任务、累计成功率与因果归因，以及离线训练成本。",
+    "updatedAt": "2026-12-03",
+    "codeUrl": "https://github.com/air-embodied-brain/Zeva",
+    "href": "/papers/zeva"
+  },
+  {
     "slug": "openwam",
     "collection": "world-models",
     "titleEn": "OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining",

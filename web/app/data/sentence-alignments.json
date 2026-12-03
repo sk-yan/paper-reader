@@ -51346,5 +51346,2825 @@
       ]
     ],
     "method": "reviewed"
+  },
+  "zeva-b001": {
+    "hash": "a9044af5",
+    "ends": [
+      [
+        72,
+        23
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b002": {
+    "hash": "e22bce06",
+    "ends": [
+      [
+        8,
+        2
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b003": {
+    "hash": "60c51785",
+    "ends": [
+      [
+        145,
+        43
+      ],
+      [
+        310,
+        91
+      ],
+      [
+        470,
+        141
+      ],
+      [
+        657,
+        194
+      ],
+      [
+        797,
+        232
+      ],
+      [
+        1035,
+        299
+      ],
+      [
+        1122,
+        320
+      ],
+      [
+        1199,
+        338
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-fig1": {
+    "hash": "88460ace",
+    "ends": [
+      [
+        100,
+        36
+      ],
+      [
+        347,
+        106
+      ],
+      [
+        600,
+        175
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b004": {
+    "hash": "31abdf3e",
+    "ends": [
+      [
+        12,
+        3
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-keywords": {
+    "hash": "5c3e16a2",
+    "ends": [
+      [
+        88,
+        22
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b005": {
+    "hash": "f5a63e3c",
+    "ends": [
+      [
+        14,
+        4
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b006": {
+    "hash": "a5605a97",
+    "ends": [
+      [
+        91,
+        29
+      ],
+      [
+        270,
+        107
+      ],
+      [
+        481,
+        172
+      ],
+      [
+        634,
+        214
+      ],
+      [
+        730,
+        235
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b007": {
+    "hash": "ead4b1e5",
+    "ends": [
+      [
+        278,
+        75
+      ],
+      [
+        381,
+        105
+      ],
+      [
+        558,
+        170
+      ],
+      [
+        638,
+        197
+      ],
+      [
+        811,
+        267
+      ],
+      [
+        935,
+        300
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b008": {
+    "hash": "f0a01115",
+    "ends": [
+      [
+        186,
+        54
+      ],
+      [
+        395,
+        116
+      ],
+      [
+        604,
+        166
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b009": {
+    "hash": "cb56eeeb",
+    "ends": [
+      [
+        83,
+        34
+      ],
+      [
+        341,
+        112
+      ],
+      [
+        654,
+        203
+      ],
+      [
+        799,
+        240
+      ],
+      [
+        903,
+        268
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b010": {
+    "hash": "97c3b435",
+    "ends": [
+      [
+        129,
+        66
+      ],
+      [
+        278,
+        141
+      ],
+      [
+        384,
+        183
+      ],
+      [
+        652,
+        289
+      ],
+      [
+        827,
+        341
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b011": {
+    "hash": "5ab69680",
+    "ends": [
+      [
+        44,
+        10
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b012": {
+    "hash": "d1da4268",
+    "ends": [
+      [
+        214,
+        57
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b013": {
+    "hash": "f7ea092e",
+    "ends": [
+      [
+        183,
+        58
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b014": {
+    "hash": "7a590d89",
+    "ends": [
+      [
+        182,
+        59
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b015": {
+    "hash": "1d9628cf",
+    "ends": [
+      [
+        15,
+        7
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b017": {
+    "hash": "6ef127a6",
+    "ends": [
+      [
+        62,
+        20
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b018": {
+    "hash": "602867b5",
+    "ends": [
+      [
+        273,
+        120
+      ],
+      [
+        625,
+        242
+      ],
+      [
+        820,
+        291
+      ],
+      [
+        1046,
+        359
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b019": {
+    "hash": "c972f627",
+    "ends": [
+      [
+        57,
+        18
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b020": {
+    "hash": "57a26d51",
+    "ends": [
+      [
+        612,
+        226
+      ],
+      [
+        935,
+        296
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b021": {
+    "hash": "484e2ff0",
+    "ends": [
+      [
+        36,
+        15
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b022": {
+    "hash": "f33180bf",
+    "ends": [
+      [
+        93,
+        24
+      ],
+      [
+        534,
+        168
+      ],
+      [
+        632,
+        190
+      ],
+      [
+        932,
+        270
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b023": {
+    "hash": "7ebdb3b4",
+    "ends": [
+      [
+        70,
+        20
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b024": {
+    "hash": "388cfa24",
+    "ends": [
+      [
+        109,
+        28
+      ],
+      [
+        243,
+        92
+      ],
+      [
+        398,
+        133
+      ],
+      [
+        530,
+        186
+      ],
+      [
+        811,
+        255
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b025": {
+    "hash": "6ade0c9c",
+    "ends": [
+      [
+        10,
+        6
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b026": {
+    "hash": "6268d504",
+    "ends": [
+      [
+        53,
+        18
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b027": {
+    "hash": "2d5b69e2",
+    "ends": [
+      [
+        119,
+        70
+      ],
+      [
+        369,
+        156
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b028": {
+    "hash": "514000ce",
+    "ends": [
+      [
+        83,
+        27
+      ],
+      [
+        226,
+        81
+      ],
+      [
+        366,
+        116
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b029": {
+    "hash": "2d3499a9",
+    "ends": [
+      [
+        246,
+        117
+      ],
+      [
+        291,
+        138
+      ],
+      [
+        374,
+        160
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b030": {
+    "hash": "6016cd63",
+    "ends": [
+      [
+        59,
+        59
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b031": {
+    "hash": "406c632d",
+    "ends": [
+      [
+        70,
+        37
+      ],
+      [
+        251,
+        131
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b032": {
+    "hash": "8f2b6722",
+    "ends": [
+      [
+        22,
+        13
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b033": {
+    "hash": "96353ad0",
+    "ends": [
+      [
+        130,
+        37
+      ],
+      [
+        423,
+        120
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b034": {
+    "hash": "eb0a4bdc",
+    "ends": [
+      [
+        78,
+        25
+      ],
+      [
+        191,
+        53
+      ],
+      [
+        455,
+        125
+      ],
+      [
+        650,
+        179
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b016": {
+    "hash": "4c6c01b0",
+    "ends": [
+      [
+        53,
+        17
+      ],
+      [
+        634,
+        178
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b035": {
+    "hash": "6d7087e9",
+    "ends": [
+      [
+        43,
+        17
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b036": {
+    "hash": "484904f9",
+    "ends": [
+      [
+        146,
+        43
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b037": {
+    "hash": "a6fea7fd",
+    "ends": [
+      [
+        22,
+        4
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b038": {
+    "hash": "f5ac1905",
+    "ends": [
+      [
+        187,
+        122
+      ],
+      [
+        342,
+        174
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b039": {
+    "hash": "2d49b3a7",
+    "ends": [
+      [
+        77,
+        77
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b040": {
+    "hash": "39629941",
+    "ends": [
+      [
+        87,
+        53
+      ],
+      [
+        266,
+        129
+      ],
+      [
+        375,
+        186
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b041": {
+    "hash": "5daf413e",
+    "ends": [
+      [
+        19,
+        4
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b042": {
+    "hash": "7c170c3",
+    "ends": [
+      [
+        71,
+        19
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b043": {
+    "hash": "cd2a0dc0",
+    "ends": [
+      [
+        242,
+        137
+      ],
+      [
+        414,
+        219
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b044": {
+    "hash": "6acdc597",
+    "ends": [
+      [
+        100,
+        100
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b045": {
+    "hash": "dd38f7b6",
+    "ends": [
+      [
+        150,
+        58
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b046": {
+    "hash": "1068d713",
+    "ends": [
+      [
+        153,
+        82
+      ],
+      [
+        234,
+        122
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b047": {
+    "hash": "9dac59c7",
+    "ends": [
+      [
+        155,
+        155
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b048": {
+    "hash": "7fab9548",
+    "ends": [
+      [
+        99,
+        39
+      ],
+      [
+        165,
+        55
+      ],
+      [
+        266,
+        82
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b049": {
+    "hash": "ab5d9fae",
+    "ends": [
+      [
+        181,
+        107
+      ],
+      [
+        232,
+        123
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b050": {
+    "hash": "5bae4b47",
+    "ends": [
+      [
+        113,
+        113
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b051": {
+    "hash": "dd76876d",
+    "ends": [
+      [
+        37,
+        31
+      ],
+      [
+        126,
+        60
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b052": {
+    "hash": "5a042630",
+    "ends": [
+      [
+        40,
+        10
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b053": {
+    "hash": "bd9b27f",
+    "ends": [
+      [
+        153,
+        153
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b054": {
+    "hash": "7dcd70f7",
+    "ends": [
+      [
+        39,
+        16
+      ],
+      [
+        153,
+        49
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b055": {
+    "hash": "cc8a170e",
+    "ends": [
+      [
+        51,
+        20
+      ],
+      [
+        227,
+        109
+      ],
+      [
+        348,
+        167
+      ],
+      [
+        445,
+        223
+      ],
+      [
+        487,
+        248
+      ],
+      [
+        611,
+        323
+      ],
+      [
+        637,
+        353
+      ],
+      [
+        715,
+        414
+      ],
+      [
+        820,
+        482
+      ],
+      [
+        920,
+        538
+      ],
+      [
+        1010,
+        624
+      ],
+      [
+        1038,
+        657
+      ],
+      [
+        1185,
+        752
+      ],
+      [
+        1336,
+        857
+      ],
+      [
+        1456,
+        920
+      ],
+      [
+        1539,
+        999
+      ],
+      [
+        1640,
+        1069
+      ],
+      [
+        1714,
+        1140
+      ],
+      [
+        1813,
+        1243
+      ],
+      [
+        1962,
+        1357
+      ],
+      [
+        2070,
+        1464
+      ],
+      [
+        2092,
+        1480
+      ],
+      [
+        2103,
+        1494
+      ],
+      [
+        2115,
+        1507
+      ],
+      [
+        2128,
+        1521
+      ],
+      [
+        2232,
+        1586
+      ],
+      [
+        2280,
+        1626
+      ],
+      [
+        2331,
+        1671
+      ],
+      [
+        2343,
+        1684
+      ],
+      [
+        2356,
+        1697
+      ],
+      [
+        2407,
+        1742
+      ]
+    ],
+    "method": "reviewed-algorithm-step"
+  },
+  "zeva-b056": {
+    "hash": "4b8d25b9",
+    "ends": [
+      [
+        42,
+        20
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b057": {
+    "hash": "9d6f357a",
+    "ends": [
+      [
+        141,
+        56
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b058": {
+    "hash": "257e7bf0",
+    "ends": [
+      [
+        23,
+        6
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b059": {
+    "hash": "e339100",
+    "ends": [
+      [
+        142,
+        72
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b060": {
+    "hash": "8a7db5b9",
+    "ends": [
+      [
+        80,
+        80
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b061": {
+    "hash": "a627e7fc",
+    "ends": [
+      [
+        116,
+        45
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b062": {
+    "hash": "f9f3a9b",
+    "ends": [
+      [
+        30,
+        6
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b063": {
+    "hash": "d02cf297",
+    "ends": [
+      [
+        151,
+        80
+      ],
+      [
+        210,
+        101
+      ],
+      [
+        367,
+        208
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b064": {
+    "hash": "d75afd6b",
+    "ends": [
+      [
+        121,
+        121
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b065": {
+    "hash": "dd388233",
+    "ends": [
+      [
+        114,
+        68
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b066": {
+    "hash": "7dfaf67",
+    "ends": [
+      [
+        317,
+        317
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b067": {
+    "hash": "b4e6a226",
+    "ends": [
+      [
+        166,
+        86
+      ],
+      [
+        212,
+        101
+      ],
+      [
+        347,
+        135
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b068": {
+    "hash": "be2432f2",
+    "ends": [
+      [
+        41,
+        18
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b069": {
+    "hash": "1f71f892",
+    "ends": [
+      [
+        103,
+        31
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b070": {
+    "hash": "9622ad82",
+    "ends": [
+      [
+        27,
+        9
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b071": {
+    "hash": "82570ff9",
+    "ends": [
+      [
+        68,
+        26
+      ],
+      [
+        272,
+        96
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b072": {
+    "hash": "816108d3",
+    "ends": [
+      [
+        141,
+        141
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b073": {
+    "hash": "b97be05b",
+    "ends": [
+      [
+        60,
+        18
+      ],
+      [
+        148,
+        45
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b074": {
+    "hash": "4da81497",
+    "ends": [
+      [
+        26,
+        6
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b075": {
+    "hash": "be716b0d",
+    "ends": [
+      [
+        120,
+        69
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b076": {
+    "hash": "6ae5174e",
+    "ends": [
+      [
+        205,
+        171
+      ],
+      [
+        245,
+        185
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b077": {
+    "hash": "ad7c24db",
+    "ends": [
+      [
+        128,
+        128
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b078": {
+    "hash": "5272162a",
+    "ends": [
+      [
+        154,
+        62
+      ],
+      [
+        253,
+        114
+      ],
+      [
+        429,
+        202
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b079": {
+    "hash": "43e5a04b",
+    "ends": [
+      [
+        27,
+        9
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b080": {
+    "hash": "c20283f2",
+    "ends": [
+      [
+        44,
+        22
+      ],
+      [
+        176,
+        58
+      ],
+      [
+        304,
+        147
+      ],
+      [
+        377,
+        210
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b081": {
+    "hash": "a0996921",
+    "ends": [
+      [
+        256,
+        256
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b082": {
+    "hash": "c0c24989",
+    "ends": [
+      [
+        116,
+        43
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b083": {
+    "hash": "963a96ba",
+    "ends": [
+      [
+        15,
+        8
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b084": {
+    "hash": "63674f45",
+    "ends": [
+      [
+        104,
+        32
+      ],
+      [
+        216,
+        67
+      ],
+      [
+        273,
+        95
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b085": {
+    "hash": "4a576511",
+    "ends": [
+      [
+        14,
+        5
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b086": {
+    "hash": "5af64247",
+    "ends": [
+      [
+        107,
+        55
+      ],
+      [
+        339,
+        122
+      ],
+      [
+        529,
+        177
+      ],
+      [
+        748,
+        242
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b087": {
+    "hash": "d86dacdc",
+    "ends": [
+      [
+        47,
+        26
+      ],
+      [
+        167,
+        68
+      ],
+      [
+        278,
+        100
+      ],
+      [
+        312,
+        114
+      ],
+      [
+        642,
+        321
+      ],
+      [
+        738,
+        417
+      ],
+      [
+        833,
+        512
+      ],
+      [
+        931,
+        610
+      ],
+      [
+        1030,
+        709
+      ],
+      [
+        1118,
+        797
+      ]
+    ],
+    "method": "reviewed-caption-and-table-rows"
+  },
+  "zeva-b088": {
+    "hash": "bed82ba7",
+    "ends": [
+      [
+        71,
+        45
+      ],
+      [
+        155,
+        77
+      ],
+      [
+        182,
+        89
+      ],
+      [
+        351,
+        191
+      ],
+      [
+        402,
+        242
+      ],
+      [
+        460,
+        300
+      ],
+      [
+        515,
+        355
+      ],
+      [
+        565,
+        405
+      ],
+      [
+        618,
+        458
+      ],
+      [
+        659,
+        499
+      ]
+    ],
+    "method": "reviewed-caption-and-table-rows"
+  },
+  "zeva-b089": {
+    "hash": "d0f8a986",
+    "ends": [
+      [
+        23,
+        9
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b090": {
+    "hash": "bf770012",
+    "ends": [
+      [
+        34,
+        15
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b091": {
+    "hash": "cfb9f622",
+    "ends": [
+      [
+        50,
+        38
+      ],
+      [
+        212,
+        74
+      ],
+      [
+        308,
+        96
+      ],
+      [
+        405,
+        126
+      ],
+      [
+        510,
+        155
+      ],
+      [
+        608,
+        184
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b092": {
+    "hash": "dd411572",
+    "ends": [
+      [
+        181,
+        37
+      ],
+      [
+        232,
+        58
+      ],
+      [
+        367,
+        91
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b093": {
+    "hash": "55bbfa3",
+    "ends": [
+      [
+        26,
+        10
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b094": {
+    "hash": "49e32cff",
+    "ends": [
+      [
+        174,
+        75
+      ],
+      [
+        275,
+        118
+      ],
+      [
+        317,
+        149
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b095": {
+    "hash": "558e4682",
+    "ends": [
+      [
+        43,
+        26
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b096": {
+    "hash": "a5f6a3d1",
+    "ends": [
+      [
+        202,
+        113
+      ],
+      [
+        276,
+        134
+      ],
+      [
+        352,
+        159
+      ],
+      [
+        438,
+        184
+      ],
+      [
+        531,
+        210
+      ],
+      [
+        653,
+        248
+      ],
+      [
+        765,
+        286
+      ],
+      [
+        862,
+        342
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b097": {
+    "hash": "2371b55c",
+    "ends": [
+      [
+        27,
+        10
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b098": {
+    "hash": "b2617b1a",
+    "ends": [
+      [
+        131,
+        117
+      ],
+      [
+        190,
+        156
+      ],
+      [
+        342,
+        203
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b099": {
+    "hash": "892b9c3",
+    "ends": [
+      [
+        23,
+        9
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b100": {
+    "hash": "e0f284f1",
+    "ends": [
+      [
+        19,
+        5
+      ],
+      [
+        152,
+        56
+      ],
+      [
+        268,
+        91
+      ],
+      [
+        394,
+        130
+      ],
+      [
+        542,
+        185
+      ],
+      [
+        565,
+        199
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b101": {
+    "hash": "c652e40d",
+    "ends": [
+      [
+        72,
+        72
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b102": {
+    "hash": "280a5bd0",
+    "ends": [
+      [
+        30,
+        21
+      ],
+      [
+        173,
+        66
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b103": {
+    "hash": "ac74b19b",
+    "ends": [
+      [
+        33,
+        8
+      ],
+      [
+        188,
+        73
+      ],
+      [
+        307,
+        115
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b104": {
+    "hash": "f176348d",
+    "ends": [
+      [
+        92,
+        92
+      ]
+    ],
+    "method": "reviewed-neutral-equation"
+  },
+  "zeva-b105": {
+    "hash": "13eef3df",
+    "ends": [
+      [
+        23,
+        9
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b106": {
+    "hash": "e852e0d",
+    "ends": [
+      [
+        42,
+        22
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b107": {
+    "hash": "3f06750a",
+    "ends": [
+      [
+        91,
+        41
+      ],
+      [
+        220,
+        79
+      ],
+      [
+        291,
+        104
+      ],
+      [
+        456,
+        158
+      ],
+      [
+        628,
+        207
+      ],
+      [
+        788,
+        268
+      ],
+      [
+        871,
+        305
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b108": {
+    "hash": "b543ddca",
+    "ends": [
+      [
+        34,
+        12
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b109": {
+    "hash": "31ce5324",
+    "ends": [
+      [
+        123,
+        53
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b110": {
+    "hash": "c21f72f5",
+    "ends": [
+      [
+        21,
+        9
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b111": {
+    "hash": "45825696",
+    "ends": [
+      [
+        140,
+        58
+      ],
+      [
+        273,
+        96
+      ],
+      [
+        410,
+        142
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b112": {
+    "hash": "9d6615f7",
+    "ends": [
+      [
+        48,
+        18
+      ],
+      [
+        228,
+        84
+      ],
+      [
+        337,
+        110
+      ],
+      [
+        403,
+        132
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b113": {
+    "hash": "8d14fc57",
+    "ends": [
+      [
+        73,
+        48
+      ],
+      [
+        113,
+        59
+      ],
+      [
+        202,
+        100
+      ],
+      [
+        336,
+        188
+      ],
+      [
+        394,
+        246
+      ],
+      [
+        440,
+        292
+      ],
+      [
+        486,
+        338
+      ],
+      [
+        521,
+        373
+      ]
+    ],
+    "method": "reviewed-caption-and-table-rows"
+  },
+  "zeva-b114": {
+    "hash": "47666947",
+    "ends": [
+      [
+        39,
+        13
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b115": {
+    "hash": "38e8b82a",
+    "ends": [
+      [
+        40,
+        13
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b116": {
+    "hash": "1eeabc1c",
+    "ends": [
+      [
+        137,
+        38
+      ],
+      [
+        266,
+        69
+      ],
+      [
+        533,
+        153
+      ],
+      [
+        618,
+        185
+      ],
+      [
+        707,
+        209
+      ],
+      [
+        846,
+        296
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b117": {
+    "hash": "ebbb7523",
+    "ends": [
+      [
+        59,
+        26
+      ],
+      [
+        165,
+        61
+      ],
+      [
+        213,
+        83
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b118": {
+    "hash": "4819a4e8",
+    "ends": [
+      [
+        140,
+        51
+      ],
+      [
+        399,
+        136
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b119": {
+    "hash": "623d106a",
+    "ends": [
+      [
+        112,
+        44
+      ],
+      [
+        160,
+        66
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b120": {
+    "hash": "8c5a197c",
+    "ends": [
+      [
+        49,
+        14
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b121": {
+    "hash": "2c11d241",
+    "ends": [
+      [
+        86,
+        26
+      ],
+      [
+        303,
+        88
+      ],
+      [
+        416,
+        127
+      ],
+      [
+        520,
+        161
+      ],
+      [
+        706,
+        201
+      ],
+      [
+        873,
+        253
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b122": {
+    "hash": "3884f5f4",
+    "ends": [
+      [
+        53,
+        21
+      ],
+      [
+        207,
+        78
+      ],
+      [
+        270,
+        91
+      ],
+      [
+        404,
+        125
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b123": {
+    "hash": "256d7114",
+    "ends": [
+      [
+        80,
+        33
+      ],
+      [
+        195,
+        68
+      ],
+      [
+        310,
+        98
+      ],
+      [
+        383,
+        123
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b124": {
+    "hash": "bb79a76b",
+    "ends": [
+      [
+        79,
+        33
+      ],
+      [
+        289,
+        90
+      ],
+      [
+        378,
+        123
+      ],
+      [
+        561,
+        181
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b125": {
+    "hash": "c13b0e27",
+    "ends": [
+      [
+        60,
+        17
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b126": {
+    "hash": "8316c0da",
+    "ends": [
+      [
+        25,
+        11
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b127": {
+    "hash": "e3461232",
+    "ends": [
+      [
+        160,
+        44
+      ],
+      [
+        344,
+        88
+      ],
+      [
+        446,
+        129
+      ],
+      [
+        587,
+        169
+      ],
+      [
+        768,
+        228
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b128": {
+    "hash": "6af5d37b",
+    "ends": [
+      [
+        92,
+        34
+      ],
+      [
+        299,
+        102
+      ],
+      [
+        355,
+        119
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b129": {
+    "hash": "6a14e1d7",
+    "ends": [
+      [
+        84,
+        30
+      ],
+      [
+        135,
+        47
+      ],
+      [
+        228,
+        74
+      ],
+      [
+        327,
+        98
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b130": {
+    "hash": "e34e2fad",
+    "ends": [
+      [
+        26,
+        11
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b131": {
+    "hash": "d9102909",
+    "ends": [
+      [
+        138,
+        53
+      ],
+      [
+        404,
+        120
+      ],
+      [
+        460,
+        137
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b132": {
+    "hash": "3e22e679",
+    "ends": [
+      [
+        120,
+        34
+      ],
+      [
+        304,
+        87
+      ],
+      [
+        494,
+        138
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b133": {
+    "hash": "77aaf129",
+    "ends": [
+      [
+        44,
+        12
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b134": {
+    "hash": "69d28de8",
+    "ends": [
+      [
+        41,
+        15
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b135": {
+    "hash": "d2c098e",
+    "ends": [
+      [
+        161,
+        44
+      ],
+      [
+        268,
+        68
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b136": {
+    "hash": "8a4f577c",
+    "ends": [
+      [
+        76,
+        35
+      ],
+      [
+        144,
+        52
+      ],
+      [
+        287,
+        94
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b137": {
+    "hash": "278f6657",
+    "ends": [
+      [
+        19,
+        5
+      ],
+      [
+        114,
+        29
+      ],
+      [
+        291,
+        78
+      ],
+      [
+        395,
+        107
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b138": {
+    "hash": "1b3ed795",
+    "ends": [
+      [
+        14,
+        5
+      ],
+      [
+        110,
+        30
+      ],
+      [
+        251,
+        70
+      ],
+      [
+        372,
+        100
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b139": {
+    "hash": "652cb2d1",
+    "ends": [
+      [
+        12,
+        3
+      ],
+      [
+        107,
+        25
+      ],
+      [
+        218,
+        52
+      ],
+      [
+        338,
+        87
+      ],
+      [
+        444,
+        112
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b140": {
+    "hash": "b9b60cbe",
+    "ends": [
+      [
+        33,
+        14
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b141": {
+    "hash": "a239a736",
+    "ends": [
+      [
+        112,
+        50
+      ],
+      [
+        215,
+        74
+      ],
+      [
+        379,
+        118
+      ],
+      [
+        499,
+        157
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b142": {
+    "hash": "8c8ced03",
+    "ends": [
+      [
+        91,
+        44
+      ],
+      [
+        203,
+        79
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b143": {
+    "hash": "14bc8277",
+    "ends": [
+      [
+        12,
+        4
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b144": {
+    "hash": "a1bb45e7",
+    "ends": [
+      [
+        202,
+        57
+      ],
+      [
+        347,
+        100
+      ],
+      [
+        457,
+        128
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b145": {
+    "hash": "1935afd3",
+    "ends": [
+      [
+        159,
+        48
+      ],
+      [
+        379,
+        108
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b146": {
+    "hash": "6af0b0d2",
+    "ends": [
+      [
+        14,
+        2
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b147": {
+    "hash": "baf645b",
+    "ends": [
+      [
+        135,
+        84
+      ]
+    ],
+    "method": "agent-translated-semantic-groups-reviewed"
+  },
+  "zeva-b148": {
+    "hash": "7f0dc34f",
+    "ends": [
+      [
+        10,
+        4
+      ]
+    ],
+    "method": "reviewed-heading"
+  },
+  "zeva-b149": {
+    "hash": "9fe6e0ff",
+    "ends": [
+      [
+        309,
+        309
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b150": {
+    "hash": "162d18d7",
+    "ends": [
+      [
+        411,
+        411
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b151": {
+    "hash": "de42c3b1",
+    "ends": [
+      [
+        176,
+        176
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b152": {
+    "hash": "3de55d53",
+    "ends": [
+      [
+        701,
+        701
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b153": {
+    "hash": "ece610ff",
+    "ends": [
+      [
+        241,
+        241
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b154": {
+    "hash": "3cf94fcb",
+    "ends": [
+      [
+        233,
+        233
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b155": {
+    "hash": "5a8b36b3",
+    "ends": [
+      [
+        248,
+        248
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b156": {
+    "hash": "1695aa0f",
+    "ends": [
+      [
+        217,
+        217
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b157": {
+    "hash": "3725e645",
+    "ends": [
+      [
+        160,
+        160
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b158": {
+    "hash": "89f83587",
+    "ends": [
+      [
+        223,
+        223
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b159": {
+    "hash": "3332a9e7",
+    "ends": [
+      [
+        290,
+        290
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b160": {
+    "hash": "8f8d5c8d",
+    "ends": [
+      [
+        132,
+        132
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b161": {
+    "hash": "a8d538d7",
+    "ends": [
+      [
+        111,
+        111
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b162": {
+    "hash": "f71494a7",
+    "ends": [
+      [
+        575,
+        575
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b163": {
+    "hash": "4b803bc7",
+    "ends": [
+      [
+        157,
+        157
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b164": {
+    "hash": "aa36620b",
+    "ends": [
+      [
+        225,
+        225
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b165": {
+    "hash": "cb45e825",
+    "ends": [
+      [
+        276,
+        276
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b166": {
+    "hash": "8358af67",
+    "ends": [
+      [
+        147,
+        147
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b167": {
+    "hash": "5d962b2f",
+    "ends": [
+      [
+        197,
+        197
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b168": {
+    "hash": "df91307",
+    "ends": [
+      [
+        198,
+        198
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b169": {
+    "hash": "ea33fe47",
+    "ends": [
+      [
+        247,
+        247
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b170": {
+    "hash": "5d859aa9",
+    "ends": [
+      [
+        230,
+        230
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b171": {
+    "hash": "c66bf051",
+    "ends": [
+      [
+        228,
+        228
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b172": {
+    "hash": "9a18223b",
+    "ends": [
+      [
+        204,
+        204
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b173": {
+    "hash": "eb38660d",
+    "ends": [
+      [
+        212,
+        212
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b174": {
+    "hash": "581a7651",
+    "ends": [
+      [
+        216,
+        216
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b175": {
+    "hash": "9a5cf13",
+    "ends": [
+      [
+        181,
+        181
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b176": {
+    "hash": "d6210c87",
+    "ends": [
+      [
+        207,
+        207
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b177": {
+    "hash": "242dd051",
+    "ends": [
+      [
+        278,
+        278
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b178": {
+    "hash": "8fe5d53f",
+    "ends": [
+      [
+        284,
+        284
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b179": {
+    "hash": "b8504513",
+    "ends": [
+      [
+        251,
+        251
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b180": {
+    "hash": "21493f07",
+    "ends": [
+      [
+        209,
+        209
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b181": {
+    "hash": "896c16d1",
+    "ends": [
+      [
+        278,
+        278
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b182": {
+    "hash": "34d39267",
+    "ends": [
+      [
+        337,
+        337
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b183": {
+    "hash": "933b48a7",
+    "ends": [
+      [
+        229,
+        229
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b184": {
+    "hash": "969683ed",
+    "ends": [
+      [
+        232,
+        232
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b185": {
+    "hash": "21a78cfb",
+    "ends": [
+      [
+        246,
+        246
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b186": {
+    "hash": "cf012e59",
+    "ends": [
+      [
+        236,
+        236
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b187": {
+    "hash": "79835b83",
+    "ends": [
+      [
+        183,
+        183
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b188": {
+    "hash": "ab85c5c3",
+    "ends": [
+      [
+        241,
+        241
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b189": {
+    "hash": "b391313b",
+    "ends": [
+      [
+        471,
+        471
+      ]
+    ],
+    "method": "reviewed-bibliography"
+  },
+  "zeva-b190": {
+    "hash": "b08ee567",
+    "ends": [
+      [
+        319,
+        319
+      ]
+    ],
+    "method": "reviewed-bibliography"
   }
 }

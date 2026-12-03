@@ -512,6 +512,7 @@ export function PaperReaderApp({
           setQuery("");
         } else {
           setPinnedBlock("");
+          setAlignmentSelection(null);
         }
       }
     };

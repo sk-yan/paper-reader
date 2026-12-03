@@ -1417,5 +1417,96 @@
     "bytes": 683426,
     "sha256": "173d5ffbc6d8bc27ecc38206a913ef9b94edbc0e23d23bb6f8ed786864dfff88",
     "source_url": "https://arxiv.org/html/2611.33710v1/real_world_task_sequences.png"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig1.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 237810,
+    "sha256": "8fdbd903ac1acd3f2c9149aa45f25dfeaa1fd9df4d5edaa2e4b78ecb241d74ee"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig10.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 60756,
+    "sha256": "e699f0c59fba35a4daaccc7af63638633acb8c58d60c49b51c129eacad6cadf2"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig2.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 171390,
+    "sha256": "366695fc9eb50e31fb02bbe80249de9f9e85a4ded6fed456be7028f8780d2afe"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig3.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 21798,
+    "sha256": "41721e1659d06aadb44438f5cf67ab982e307dadf14f62b8744eb90aa48460e4"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig4.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 35672,
+    "sha256": "b13a6a8739deb681482cfc1656fce114b06479c169b180650c6e09d497c3587c"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig5.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 575072,
+    "sha256": "fdaf1f866037ba4b9ab02d4d4f060d2d5606f388371112c89cf8a2dd779a1362"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig6.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 72497,
+    "sha256": "91fb94f36804b97397a1d9bd96ddd5370217a295519cbf6748a99484377a89a4"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig7.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 23638,
+    "sha256": "6c0a634df7e3cf3a59385307a99455320f12462b32e2099dbd25537c688c0a8d"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig8.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 623002,
+    "sha256": "8f15913941781d96fa486f650cbcb508c64badcd3cf59c4dda283a39375cdb23"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/fig9.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 290408,
+    "sha256": "b039137139416f0e5768aeaa44789b8c9433b7dbe11317c279de585fe5e7b15f"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/table1.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 77132,
+    "sha256": "1f5481cf189117b9b8c6e413c33225fa6d21936bffcab6938bce827012ae0f8a"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/table2.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 34611,
+    "sha256": "3275ef22593d85d8740219d174437f6e23e37bb9572dd554702897960bb90a94"
+  },
+  {
+    "path": "web/public/papers/zeva/assets/table3.png",
+    "slug": "zeva",
+    "license": "CC-BY-4.0",
+    "bytes": 19435,
+    "sha256": "8ba19871a9e8c96080a511df98177f19d0eec653e96153df594751e9dab1acde"
   }
 ]

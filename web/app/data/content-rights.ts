@@ -262,5 +262,13 @@ export const contentRights: Record<string, {slug:string;decision:string;license_
     "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
     "decision": "exclude",
     "note": "未确认本公开库可再发布完整中文译本及原图的适用许可；仅提供原创精读分析、书目信息和官方原文链接，不发布全文、完整译文、PDF或原图。arXiv非独占分发许可不等于向本仓库授予完整转载及改编权。"
+  },
+  "zeva": {
+    "slug": "zeva",
+    "source_url": "https://arxiv.org/abs/2608.30880v2",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "官方 arXiv v2 页面明确为 CC BY 4.0；保留原作者、版本来源及许可。中文翻译、数学/表格重排及 PDF 图表裁切为改编，不代表作者认可；另有权利标注的第三方内容不由软件 MIT 许可覆盖。"
   }
 };

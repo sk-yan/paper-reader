@@ -10,7 +10,7 @@ describe("paper collections", () => {
   it("places all current papers in World Models", () => {
     const papers = papersForCollection(libraryPapers, "world-models");
 
-    expect(papers).toHaveLength(33);
+    expect(papers).toHaveLength(34);
     expect(
       papers.every((paper) => paper.collection === "world-models"),
     ).toBe(true);
@@ -45,8 +45,8 @@ describe("paper collections", () => {
     });
     expect(papersForCollection(libraryPapers, "latent-reasoning")).toEqual([]);
     expect(summaries[0]).toMatchObject({
-      paperCount: 33,
-      latestUpdate: "2026-11-29",
+      paperCount: 34,
+      latestUpdate: "2026-12-03",
       href: "/collections/world-models",
     });
   });

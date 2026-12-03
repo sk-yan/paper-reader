@@ -3,6 +3,10 @@ import { describe, expect, it } from "vitest";
 import { teachAndGrowMentoredReportMarkdown } from "../data/papers/teach-and-grow/report";
 
 describe("PaperReaderApp image lightbox integration", () => {
+  it("clears a pinned bilingual selection with Escape even after focus leaves the sentence", () => {
+    const source = readFileSync("app/components/PaperReaderApp.tsx", "utf8");
+    expect(source).toMatch(/else\s*\{\s*setPinnedBlock\(""\);\s*setAlignmentSelection\(null\);/);
+  });
   it("opens the mentor report by default and preserves source bookmark handling", () => {
     const source = readFileSync("app/components/PaperReaderApp.tsx", "utf8");
     expect(source).toContain('useState<ReaderView>(officialPdfUrl ? "split" : "report")');

@@ -630,6 +630,10 @@ kbd {
   background: #efeee8;
 }
 
+.paper-block--algorithm .markdown ol {
+  list-style: decimal;
+}
+
 /* A display equation is language-neutral, and an `equation` block usually
    repeats the same formula in both columns. In parallel mode such a block
    renders a single column, so the formula is drawn once across the full width

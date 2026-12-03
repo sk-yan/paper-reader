@@ -1,6 +1,6 @@
 # 论文精读目录
 
-33 篇导师报告可在 GitHub 阅读；制作状态以网站卡片为准。完整版包含许可范围内的原文、译文与图表；报告版只有原创分析与官方来源。
+34 篇导师报告可在 GitHub 阅读；制作状态以网站卡片为准。完整版包含许可范围内的原文、译文与图表；报告版只有原创分析与官方来源。
 
 | 论文 | 精读报告 | 双语全文 | 内容许可 |
 | --- | --- | --- | --- |
@@ -37,5 +37,6 @@
 | SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation | [阅读报告](seek/report.md) | [官方原文](https://arxiv.org/abs/2611.33915v1) | 仅公开原创报告 |
 | M²-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models | [阅读报告](m2-wam/report.md) | [中英对照](m2-wam/paper.md) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies | [阅读报告](sealedloop/report.md) | [官方原文](https://arxiv.org/abs/2611.33794v1) | 仅公开原创报告 |
+| Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation | [阅读报告](zeva/report.md) | [中英对照](zeva/paper.md) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 维护与逐篇许可说明见根目录 README、CONTRIBUTING.md 和 THIRD_PARTY_NOTICES.md。

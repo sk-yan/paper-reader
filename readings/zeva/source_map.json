@@ -1,0 +1,2071 @@
+{
+  "paper": "Zeva",
+  "version": "2608.30880v2",
+  "pages": 11,
+  "source_url": "https://arxiv.org/abs/2608.30880v2",
+  "license": "CC-BY-4.0",
+  "body_sections": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+  ],
+  "appendices": [],
+  "appendix_note": "The checked 11-page v2 ends with references; no appendix is present.",
+  "figures": {
+    "1": [
+      1,
+      [
+        49,
+        188,
+        563,
+        372
+      ]
+    ],
+    "2": [
+      3,
+      [
+        74,
+        49,
+        539,
+        297
+      ]
+    ],
+    "3": [
+      7,
+      [
+        312,
+        48,
+        563,
+        182
+      ]
+    ],
+    "4": [
+      7,
+      [
+        312,
+        225,
+        563,
+        349
+      ]
+    ],
+    "5": [
+      8,
+      [
+        49,
+        10,
+        563,
+        205
+      ]
+    ],
+    "6": [
+      8,
+      [
+        49,
+        247,
+        563,
+        386
+      ]
+    ],
+    "7": [
+      8,
+      [
+        312,
+        438,
+        563,
+        576
+      ]
+    ],
+    "8": [
+      9,
+      [
+        49,
+        10,
+        563,
+        205
+      ]
+    ],
+    "9": [
+      9,
+      [
+        49,
+        488,
+        300,
+        641
+      ]
+    ],
+    "10": [
+      9,
+      [
+        312,
+        591,
+        563,
+        684
+      ]
+    ]
+  },
+  "tables": {
+    "1": [
+      6,
+      [
+        49,
+        96,
+        563,
+        225
+      ]
+    ],
+    "2": [
+      6,
+      [
+        49,
+        300,
+        300,
+        375
+      ]
+    ],
+    "3": [
+      7,
+      [
+        93,
+        340,
+        256,
+        414
+      ]
+    ]
+  },
+  "blocks": [
+    {
+      "id": "zeva-b001",
+      "page": 1,
+      "sourceId": "frontmatter",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#frontmatter",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b002",
+      "page": 1,
+      "sourceId": "abstract1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#abstract1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b003",
+      "page": 1,
+      "sourceId": "abstract1.1",
+      "kind": "paragraph",
+      "groups": 8,
+      "source_url": "https://arxiv.org/html/2608.30880v2#abstract1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-fig1",
+      "page": 1,
+      "sourceId": "pdf-p1-fig1",
+      "kind": "figure-caption",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2",
+      "figure_or_table": "/papers/zeva/assets/fig1.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b004",
+      "page": 1,
+      "sourceId": "frontmatter",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#frontmatter",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-keywords",
+      "page": 1,
+      "sourceId": "pdf-p1-keywords",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b005",
+      "page": 1,
+      "sourceId": "S1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b006",
+      "page": 1,
+      "sourceId": "S1.p1.1",
+      "kind": "paragraph",
+      "groups": 5,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b007",
+      "page": 1,
+      "sourceId": "S1.p2.1",
+      "kind": "paragraph",
+      "groups": 6,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b008",
+      "page": 2,
+      "sourceId": "S1.p3.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.p3.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b009",
+      "page": 2,
+      "sourceId": "S1.p4.1",
+      "kind": "paragraph",
+      "groups": 5,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.p4.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b010",
+      "page": 2,
+      "sourceId": "S1.p5.1",
+      "kind": "paragraph",
+      "groups": 5,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.p5.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b011",
+      "page": 2,
+      "sourceId": "S1.p6.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.p6.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b012",
+      "page": 2,
+      "sourceId": "S1.I1.i1.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.I1.i1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b013",
+      "page": 2,
+      "sourceId": "S1.I1.i2.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.I1.i2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b014",
+      "page": 2,
+      "sourceId": "S1.I1.i3.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S1.I1.i3.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b015",
+      "page": 2,
+      "sourceId": "S2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b017",
+      "page": 2,
+      "sourceId": "S2.SS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b018",
+      "page": 2,
+      "sourceId": "S2.SS1.p1.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b019",
+      "page": 2,
+      "sourceId": "S2.SS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b020",
+      "page": 2,
+      "sourceId": "S2.SS2.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b021",
+      "page": 2,
+      "sourceId": "S2.SS3",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS3",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b022",
+      "page": 2,
+      "sourceId": "S2.SS3.p1.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS3.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b023",
+      "page": 3,
+      "sourceId": "S2.SS4",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS4",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b024",
+      "page": 3,
+      "sourceId": "S2.SS4.p1.1",
+      "kind": "paragraph",
+      "groups": 5,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.SS4.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b025",
+      "page": 3,
+      "sourceId": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b026",
+      "page": 3,
+      "sourceId": "S3.SS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b027",
+      "page": 3,
+      "sourceId": "S3.SS1.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b028",
+      "page": 3,
+      "sourceId": "S3.SS1.p2.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS1.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b029",
+      "page": 3,
+      "sourceId": "S3.SS1.p3.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS1.p3.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b030",
+      "page": 3,
+      "sourceId": "S3.E1",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E1",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b031",
+      "page": 3,
+      "sourceId": "S3.SS1.p3.2",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS1.p3.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b032",
+      "page": 3,
+      "sourceId": "S3.SS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b033",
+      "page": 3,
+      "sourceId": "S3.SS2.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b034",
+      "page": 3,
+      "sourceId": "S3.SS2.p2.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS2.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b016",
+      "page": 3,
+      "sourceId": "S2.F2",
+      "kind": "figure-caption",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S2.F2",
+      "figure_or_table": "/papers/zeva/assets/fig2.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b035",
+      "page": 4,
+      "sourceId": "S3.SS3",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b036",
+      "page": 4,
+      "sourceId": "S3.SS3.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b037",
+      "page": 4,
+      "sourceId": "S3.SS3.SSS0.Px1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.SSS0.Px1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b038",
+      "page": 4,
+      "sourceId": "S3.SS3.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.SSS0.Px1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b039",
+      "page": 4,
+      "sourceId": "S3.E2",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E2",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b040",
+      "page": 4,
+      "sourceId": "S3.SS3.SSS0.Px1.p1.2",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.SSS0.Px1.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b041",
+      "page": 4,
+      "sourceId": "S3.SS3.SSS0.Px2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.SSS0.Px2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b042",
+      "page": 4,
+      "sourceId": "S3.SS3.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.SSS0.Px2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b043",
+      "page": 4,
+      "sourceId": "S3.I1.i1.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.I1.i1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b044",
+      "page": 4,
+      "sourceId": "S3.E3",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E3",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b045",
+      "page": 4,
+      "sourceId": "S3.I1.i1.p1.2",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.I1.i1.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b046",
+      "page": 4,
+      "sourceId": "S3.I1.i2.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.I1.i2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b047",
+      "page": 4,
+      "sourceId": "S3.E4",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E4",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b048",
+      "page": 4,
+      "sourceId": "S3.I1.i2.p1.2",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.I1.i2.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b049",
+      "page": 4,
+      "sourceId": "S3.I1.i3.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.I1.i3.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b050",
+      "page": 4,
+      "sourceId": "S3.E5",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E5",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b051",
+      "page": 4,
+      "sourceId": "S3.I1.i3.p1.2",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.I1.i3.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b052",
+      "page": 4,
+      "sourceId": "S3.SS3.SSS0.Px2.p1.2",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.SSS0.Px2.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b053",
+      "page": 4,
+      "sourceId": "S3.E6",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E6",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b054",
+      "page": 4,
+      "sourceId": "S3.SS3.SSS0.Px2.p1.3",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS3.SSS0.Px2.p1.3",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b055",
+      "page": 4,
+      "sourceId": "alg1",
+      "kind": "algorithm",
+      "groups": 31,
+      "source_url": "https://arxiv.org/html/2608.30880v2#alg1",
+      "figure_or_table": null,
+      "pairing": "reviewed-algorithm-step"
+    },
+    {
+      "id": "zeva-b056",
+      "page": 4,
+      "sourceId": "S3.SS4",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b057",
+      "page": 4,
+      "sourceId": "S3.SS4.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b058",
+      "page": 4,
+      "sourceId": "S3.SS4.SSS0.Px1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.SSS0.Px1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b059",
+      "page": 4,
+      "sourceId": "S3.SS4.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.SSS0.Px1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b060",
+      "page": 4,
+      "sourceId": "S3.E7",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E7",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b061",
+      "page": 4,
+      "sourceId": "S3.SS4.SSS0.Px1.p1.2",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.SSS0.Px1.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b062",
+      "page": 5,
+      "sourceId": "S3.SS4.SSS0.Px2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.SSS0.Px2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b063",
+      "page": 5,
+      "sourceId": "S3.SS4.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.SSS0.Px2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b064",
+      "page": 5,
+      "sourceId": "S3.E8",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E8",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b065",
+      "page": 5,
+      "sourceId": "S3.SS4.SSS0.Px2.p1.2",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.SSS0.Px2.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b066",
+      "page": 5,
+      "sourceId": "S3.E9",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E9",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b067",
+      "page": 5,
+      "sourceId": "S3.SS4.SSS0.Px2.p1.3",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS4.SSS0.Px2.p1.3",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b068",
+      "page": 5,
+      "sourceId": "S3.SS5",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b069",
+      "page": 5,
+      "sourceId": "S3.SS5.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b070",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b071",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px1.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b072",
+      "page": 5,
+      "sourceId": "S3.E10",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E10",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b073",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px1.p1.2",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px1.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b074",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b075",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px2.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b076",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px2.p2.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px2.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b077",
+      "page": 5,
+      "sourceId": "S3.E11",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E11",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b078",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px2.p2.2",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px2.p2.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b079",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px3",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px3",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b080",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px3.p1.2",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px3.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b081",
+      "page": 5,
+      "sourceId": "S3.E12",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.E12",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b082",
+      "page": 5,
+      "sourceId": "S3.SS5.SSS0.Px3.p1.3",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS5.SSS0.Px3.p1.3",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b083",
+      "page": 5,
+      "sourceId": "S3.SS6",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS6",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b084",
+      "page": 5,
+      "sourceId": "S3.SS6.p1.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S3.SS6.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b085",
+      "page": 5,
+      "sourceId": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b086",
+      "page": 5,
+      "sourceId": "S4.p1.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b087",
+      "page": 6,
+      "sourceId": "S4.T1",
+      "kind": "table",
+      "groups": 10,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.T1",
+      "figure_or_table": "/papers/zeva/assets/table1.png",
+      "pairing": "reviewed-caption-and-table-rows"
+    },
+    {
+      "id": "zeva-b088",
+      "page": 6,
+      "sourceId": "S4.T2",
+      "kind": "table",
+      "groups": 10,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.T2",
+      "figure_or_table": "/papers/zeva/assets/table2.png",
+      "pairing": "reviewed-caption-and-table-rows"
+    },
+    {
+      "id": "zeva-b089",
+      "page": 5,
+      "sourceId": "S4.SS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b090",
+      "page": 5,
+      "sourceId": "S4.SS1.SSS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b091",
+      "page": 5,
+      "sourceId": "S4.SS1.SSS1.p1.1",
+      "kind": "paragraph",
+      "groups": 6,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b092",
+      "page": 5,
+      "sourceId": "S4.SS1.SSS1.p2.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS1.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b093",
+      "page": 5,
+      "sourceId": "S4.SS1.SSS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b094",
+      "page": 5,
+      "sourceId": "S4.SS1.SSS2.p1.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b095",
+      "page": 6,
+      "sourceId": "S4.SS1.SSS3",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS3",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b096",
+      "page": 6,
+      "sourceId": "S4.SS1.SSS3.p1.1",
+      "kind": "paragraph",
+      "groups": 8,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS3.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b097",
+      "page": 6,
+      "sourceId": "S4.SS1.SSS4",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS4",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b098",
+      "page": 6,
+      "sourceId": "S4.SS1.SSS4.p1.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS1.SSS4.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b099",
+      "page": 6,
+      "sourceId": "S4.SS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b100",
+      "page": 6,
+      "sourceId": "S4.SS2.p1.1",
+      "kind": "paragraph",
+      "groups": 6,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b101",
+      "page": 6,
+      "sourceId": "S4.Ex1",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.Ex1",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b102",
+      "page": 6,
+      "sourceId": "S4.SS2.p1.2",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS2.p1.2",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b103",
+      "page": 6,
+      "sourceId": "S4.SS2.p2.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS2.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b104",
+      "page": 6,
+      "sourceId": "S4.Ex2",
+      "kind": "equation",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.Ex2",
+      "figure_or_table": null,
+      "pairing": "reviewed-neutral-equation"
+    },
+    {
+      "id": "zeva-b105",
+      "page": 6,
+      "sourceId": "S4.SS3",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS3",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b106",
+      "page": 6,
+      "sourceId": "S4.SS3.SSS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS3.SSS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b107",
+      "page": 6,
+      "sourceId": "S4.SS3.SSS1.p1.1",
+      "kind": "paragraph",
+      "groups": 7,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS3.SSS1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b108",
+      "page": 7,
+      "sourceId": "S4.SS3.SSS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS3.SSS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b109",
+      "page": 7,
+      "sourceId": "S4.SS3.SSS2.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS3.SSS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b110",
+      "page": 7,
+      "sourceId": "S4.SS4",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS4",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b111",
+      "page": 7,
+      "sourceId": "S4.SS4.p1.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS4.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b112",
+      "page": 7,
+      "sourceId": "S4.SS4.p2.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS4.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b113",
+      "page": 7,
+      "sourceId": "S4.T3",
+      "kind": "table",
+      "groups": 8,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.T3",
+      "figure_or_table": "/papers/zeva/assets/table3.png",
+      "pairing": "reviewed-caption-and-table-rows"
+    },
+    {
+      "id": "zeva-b114",
+      "page": 7,
+      "sourceId": "S4.SS5",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS5",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b115",
+      "page": 7,
+      "sourceId": "S4.SS5.SSS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS5.SSS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b116",
+      "page": 7,
+      "sourceId": "S4.SS5.SSS1.p1.1",
+      "kind": "paragraph",
+      "groups": 6,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS5.SSS1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b117",
+      "page": 7,
+      "sourceId": "S4.F3",
+      "kind": "figure-caption",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F3",
+      "figure_or_table": "/papers/zeva/assets/fig3.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b118",
+      "page": 7,
+      "sourceId": "S4.SS5.SSS1.p2.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS5.SSS1.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b119",
+      "page": 7,
+      "sourceId": "S4.F4",
+      "kind": "figure-caption",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F4",
+      "figure_or_table": "/papers/zeva/assets/fig4.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b120",
+      "page": 7,
+      "sourceId": "S4.SS5.SSS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS5.SSS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b121",
+      "page": 7,
+      "sourceId": "S4.SS5.SSS2.p1.1",
+      "kind": "paragraph",
+      "groups": 6,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS5.SSS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b122",
+      "page": 8,
+      "sourceId": "S4.F5",
+      "kind": "figure-caption",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F5",
+      "figure_or_table": "/papers/zeva/assets/fig5.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b123",
+      "page": 8,
+      "sourceId": "S4.F6",
+      "kind": "figure-caption",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F6",
+      "figure_or_table": "/papers/zeva/assets/fig6.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b124",
+      "page": 7,
+      "sourceId": "S4.SS5.SSS2.p2.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS5.SSS2.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b125",
+      "page": 8,
+      "sourceId": "S4.SS6",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS6",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b126",
+      "page": 8,
+      "sourceId": "S4.SS6.SSS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS6.SSS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b127",
+      "page": 8,
+      "sourceId": "S4.SS6.SSS1.p1.1",
+      "kind": "paragraph",
+      "groups": 5,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS6.SSS1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b128",
+      "page": 8,
+      "sourceId": "S4.F7",
+      "kind": "figure-caption",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F7",
+      "figure_or_table": "/papers/zeva/assets/fig7.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b129",
+      "page": 9,
+      "sourceId": "S4.F8",
+      "kind": "figure-caption",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F8",
+      "figure_or_table": "/papers/zeva/assets/fig8.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b130",
+      "page": 8,
+      "sourceId": "S4.SS6.SSS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS6.SSS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b131",
+      "page": 8,
+      "sourceId": "S4.SS6.SSS2.p1.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS6.SSS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b132",
+      "page": 9,
+      "sourceId": "S4.SS6.SSS2.p2.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS6.SSS2.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b133",
+      "page": 9,
+      "sourceId": "S4.SS7",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b134",
+      "page": 9,
+      "sourceId": "S4.SS7.SSS1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7.SSS1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b135",
+      "page": 9,
+      "sourceId": "S4.SS7.SSS1.p1.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7.SSS1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b136",
+      "page": 9,
+      "sourceId": "S4.F9",
+      "kind": "figure-caption",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F9",
+      "figure_or_table": "/papers/zeva/assets/fig9.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b137",
+      "page": 9,
+      "sourceId": "S4.SS7.SSS1.p2.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7.SSS1.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b138",
+      "page": 9,
+      "sourceId": "S4.SS7.SSS1.p3.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7.SSS1.p3.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b139",
+      "page": 9,
+      "sourceId": "S4.SS7.SSS1.p4.1",
+      "kind": "paragraph",
+      "groups": 5,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7.SSS1.p4.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b140",
+      "page": 9,
+      "sourceId": "S4.SS7.SSS2",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7.SSS2",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b141",
+      "page": 9,
+      "sourceId": "S4.SS7.SSS2.p1.1",
+      "kind": "paragraph",
+      "groups": 4,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.SS7.SSS2.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b142",
+      "page": 9,
+      "sourceId": "S4.F10",
+      "kind": "figure-caption",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S4.F10",
+      "figure_or_table": "/papers/zeva/assets/fig10.png",
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b143",
+      "page": 10,
+      "sourceId": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S5",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b144",
+      "page": 10,
+      "sourceId": "S5.p1.1",
+      "kind": "paragraph",
+      "groups": 3,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S5.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b145",
+      "page": 10,
+      "sourceId": "S5.p2.1",
+      "kind": "paragraph",
+      "groups": 2,
+      "source_url": "https://arxiv.org/html/2608.30880v2#S5.p2.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b146",
+      "page": 10,
+      "sourceId": "Sx1",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#Sx1",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b147",
+      "page": 10,
+      "sourceId": "Sx1.p1.1",
+      "kind": "paragraph",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#Sx1.p1.1",
+      "figure_or_table": null,
+      "pairing": "agent-translated-semantic-groups-reviewed"
+    },
+    {
+      "id": "zeva-b148",
+      "page": 10,
+      "sourceId": "bib",
+      "kind": "heading",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib",
+      "figure_or_table": null,
+      "pairing": "reviewed-heading"
+    },
+    {
+      "id": "zeva-b149",
+      "page": 10,
+      "sourceId": "bib.bib4",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib4",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b150",
+      "page": 10,
+      "sourceId": "bib.bib5",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib5",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b151",
+      "page": 10,
+      "sourceId": "bib.bib1",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib1",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b152",
+      "page": 10,
+      "sourceId": "bib.bib7",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib7",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b153",
+      "page": 10,
+      "sourceId": "bib.bib2",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib2",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b154",
+      "page": 10,
+      "sourceId": "bib.bib3",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib3",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b155",
+      "page": 10,
+      "sourceId": "bib.bib11",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib11",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b156",
+      "page": 10,
+      "sourceId": "bib.bib13",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib13",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b157",
+      "page": 10,
+      "sourceId": "bib.bib12",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib12",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b158",
+      "page": 10,
+      "sourceId": "bib.bib37",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib37",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b159",
+      "page": 10,
+      "sourceId": "bib.bib38",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib38",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b160",
+      "page": 10,
+      "sourceId": "bib.bib39",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib39",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b161",
+      "page": 10,
+      "sourceId": "bib.bib40",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib40",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b162",
+      "page": 10,
+      "sourceId": "bib.bib6",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib6",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b163",
+      "page": 10,
+      "sourceId": "bib.bib35",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib35",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b164",
+      "page": 10,
+      "sourceId": "bib.bib9",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib9",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b165",
+      "page": 10,
+      "sourceId": "bib.bib10",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib10",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b166",
+      "page": 10,
+      "sourceId": "bib.bib8",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib8",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b167",
+      "page": 10,
+      "sourceId": "bib.bib17",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib17",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b168",
+      "page": 10,
+      "sourceId": "bib.bib18",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib18",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b169",
+      "page": 10,
+      "sourceId": "bib.bib19",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib19",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b170",
+      "page": 10,
+      "sourceId": "bib.bib20",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib20",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b171",
+      "page": 10,
+      "sourceId": "bib.bib21",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib21",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b172",
+      "page": 10,
+      "sourceId": "bib.bib22",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib22",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b173",
+      "page": 10,
+      "sourceId": "bib.bib30",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib30",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b174",
+      "page": 10,
+      "sourceId": "bib.bib32",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib32",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b175",
+      "page": 10,
+      "sourceId": "bib.bib33",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib33",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b176",
+      "page": 10,
+      "sourceId": "bib.bib31",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib31",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b177",
+      "page": 10,
+      "sourceId": "bib.bib24",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib24",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b178",
+      "page": 10,
+      "sourceId": "bib.bib25",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib25",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b179",
+      "page": 10,
+      "sourceId": "bib.bib23",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib23",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b180",
+      "page": 11,
+      "sourceId": "bib.bib26",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib26",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b181",
+      "page": 11,
+      "sourceId": "bib.bib27",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib27",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b182",
+      "page": 11,
+      "sourceId": "bib.bib28",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib28",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b183",
+      "page": 11,
+      "sourceId": "bib.bib29",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib29",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b184",
+      "page": 11,
+      "sourceId": "bib.bib34",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib34",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b185",
+      "page": 11,
+      "sourceId": "bib.bib36",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib36",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b186",
+      "page": 11,
+      "sourceId": "bib.bib42",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib42",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b187",
+      "page": 11,
+      "sourceId": "bib.bib14",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib14",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b188",
+      "page": 11,
+      "sourceId": "bib.bib41",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib41",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b189",
+      "page": 11,
+      "sourceId": "bib.bib16",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib16",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    },
+    {
+      "id": "zeva-b190",
+      "page": 11,
+      "sourceId": "bib.bib15",
+      "kind": "reference",
+      "groups": 1,
+      "source_url": "https://arxiv.org/html/2608.30880v2#bib.bib15",
+      "figure_or_table": null,
+      "pairing": "reviewed-bibliography"
+    }
+  ],
+  "glossary": {
+    "ICCL": "上下文因果学习",
+    "CTE": "因果转移编码器",
+    "BIT": "短时交互轨迹",
+    "PIM": "持久交互记忆",
+    "episode": "任务实例",
+    "attempt": "尝试"
+  },
+  "authors": "Fu Chen, Xin Ding, Bingjia Huang, Xiangyu Li, Mingju Wang, Jiawei He, Kun Li, Wei Sun, Yunxin Liu, Hao Wu, Ting Cao",
+  "affiliations": "Institute for AI Industry Research (AIR), Tsinghua University; Z-Trans AI",
+  "code_inspected_commit": "5ab28f358b66ff06a96dd087e4fb7f3cb0577494",
+  "source_pdf_sha256": "bb86930fef73b26a910f0bb90a4e009c617c5df7a662c10e748dc2d3c26f1741"
+}
