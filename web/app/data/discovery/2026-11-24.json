@@ -7,17 +7,68 @@
     {
       "id": "2611.30047",
       "label": "RoboLiveMem",
-      "reason": "评测先排除暂停世界造成的虚高，区分记忆与观测过时。"
+      "reason": "先排除“思考时世界暂停”带来的虚高，再讨论记忆效果；这对需要外部 Agent 推理的机器人系统尤其重要。",
+      "readingGuide": {
+        "essential": true,
+        "role": "评测参考",
+        "focus": [
+          {
+            "section": "§3：暂停与持续运行协议",
+            "question": "追踪观察发生、推理结束和动作执行的时间，确认比较是否给了免费思考时间。",
+            "url": "https://arxiv.org/html/2611.30047v1#S3"
+          },
+          {
+            "section": "§5 / Table 3：变化事件子集",
+            "question": "区分总体和特定子集的降幅，检查可见状态对照如何帮助归因。",
+            "url": "https://arxiv.org/html/2611.30047v1#S5"
+          }
+        ],
+        "caution": "只要换记忆模块就能解决失败：观测过时、动作延迟和遗忘是不同原因，本文也不是跨回合学习算法。"
+      }
     },
     {
       "id": "2611.30101",
       "label": "Agent on Guard",
-      "reason": "冻结策略与可演化外部程序最贴近当前方向，测试边界明确。"
+      "reason": "不只改恢复技能，还改接管与交还规则；这能帮助设计冻结低层策略外面的可演化控制程序。",
+      "readingGuide": {
+        "essential": true,
+        "role": "方法近邻",
+        "focus": [
+          {
+            "section": "§3.3：介入、恢复与交还",
+            "question": "看程序改动怎样影响何时接管低层策略，以及如何避免一直不交还。",
+            "url": "https://arxiv.org/html/2611.30101v1#S3"
+          },
+          {
+            "section": "§4.1 / Tables 1、3：评测与成本",
+            "question": "确认开发期与测试期的状态边界，并把演化开发和部署两类成本分开。",
+            "url": "https://arxiv.org/html/2611.30101v1#S4"
+          }
+        ],
+        "caution": "测试中越做越强：共享指导与经验在测试时固定；部署效率也不包含前面的 RSI 开发成本。"
+      }
     },
     {
       "id": "2611.28943",
       "label": "SANA-Robot",
-      "reason": "训练型混合记忆 WAM 与异步控制的实用参照。"
+      "reason": "适合研究有记忆的 WAM 如何维持执行效率，作为低层底座参考；不是你外部跨任务经验库的直接替代。",
+      "readingGuide": {
+        "essential": false,
+        "role": "训练底座参考",
+        "focus": [
+          {
+            "section": "§2 / §4：混合记忆与控制",
+            "question": "区分循环状态、滑窗历史和异步动作执行各自的作用。",
+            "url": "https://arxiv.org/html/2611.28943v1"
+          },
+          {
+            "section": "§5 / §8：实验与实现边界",
+            "question": "核对动作块延迟、控制频率、精度格式和训练需求，避免只比较单一速度数字。",
+            "url": "https://arxiv.org/html/2611.28943v1"
+          }
+        ],
+        "caution": "30 Hz 就是每秒推理 30 次，或 RTX 5090 的量化延迟可直接套到 A100。"
+      }
     }
   ],
   "reportMarkdown": "# 2026-11-24 每日论文发现\n\n本期围绕世界模型、机器人、Agent Memory、RSI 和世界动作模型，整理 **17 篇新候选、3 篇旧稿更新**。每日发现是阅读导航，不是全文翻译或 13 章精读；未改动已有精读状态。\n\n## 今天先读这三篇\n\n### 1. RoboLiveMem：记住了，不代表行动时还正确\n\n机器人思考时，环境会不会继续变化？该基准把同一任务放在暂停与持续运行两种时钟下，并设置可见状态对照，拆分遗忘、观测过时与决策延迟。作者报告：在现实风格仿真中、记忆对象发生变化的子集上，八个 Claude/GPT 模型平均成功率从约 97% 降至 50%；这不是所有任务的总体平均。导师视角：先检查评测是否给了机器人“免费思考时间”，再讨论记忆模块优劣。研究迁移建议：把观测年龄与执行前复查加入后续消融；这是建议，不是本文已完成的机器人跨回合学习实验。[原文 §3、§5、Table 3](https://arxiv.org/html/2611.30047v1)\n\nEnglish: RoboLiveMem separates memory failures from stale observations and latency by comparing paused and live simulation. It is an evaluation protocol, not a cross-episode learning algorithm. The reported 97% to 50% drop concerns a specific realistic event subset.\n\n### 2. Agent on Guard：学的不只是修复技能，还有接管与交还时机\n\nAoG 让冻结策略继续执行，由编程 Agent 根据反馈改进介入规则、恢复程序和交还条件。RoboDojo-Sim 的宏平均成功率为 50.57%，比最强已评估基线高 11.22 个百分点。关键边界：模型权重在 RSI 中冻结，但共享指导与经验到测试时也冻结，不跨测试回合更新。因此，它不能直接当作“部署中越做越好”的证据。另一个成本陷阱是论文的在线效率比较排除了 RSI 开发成本。[原文 §3.3、§4.1、Tables 1/3](https://arxiv.org/html/2611.30101v1)\n\nEnglish: AoG evolves coordination around frozen models. Its shared harness and experience are fixed during evaluation; episode-local adaptation remains allowed. Reported deployment savings exclude the preceding RSI process, so they are not total development-cost savings.\n\n### 3. SANA-Robot：把有记忆的 WAM 做到能持续执行\n\n4.5B 模型用固定大小的循环状态保留历史，再配合滑窗注意力，避免历史越长推理越贵。它需要训练，不是给冻结策略外挂文本经验库。作者在 RTX 5090 上报告每个动作块 115 ms（NVFP4），并通过异步执行达到 30 Hz 控制；30 Hz 不代表每秒完成 30 次完整模型推理。导师视角：这里的记忆主要解决同一任务历史依赖，和跨任务技能积累是不同问题。你的 A100 不能直接套用该量化路径的延迟数字。[原文 §2、§4–5、§8](https://arxiv.org/html/2611.28943v1)\n\nEnglish: SANA-Robot combines recurrent and sliding-window memory in a trained WAM. Its asynchronous control rate differs from model inference frequency. Hardware-specific low-precision latency should not be transferred directly to an A100 setup.\n\n## 两篇补充阅读\n\n### RecallWorld：世界模型也要认得回去的路\n\n短片段多视图组成 Scenelet，片段之间的几何独立保存；重访时选取互补片段并先解决可见性，再生成画面。作者在四个数据集报告重访保真度提升。值得借鉴的是记忆分组与错误隔离，而不是把图像质量改善直接解释为操作能力提升。[原文 §3–5](https://arxiv.org/html/2611.28666v1)\n\nEnglish: RecallWorld preserves scene identity through episodic geometric memory. Its evidence concerns generated revisits; downstream manipulation improvements require separate evaluation.\n\n### MORSE：记忆程序不会写，就检索已有方法来改\n\n编辑器从重复失败出发，检索论文和工具，修改流视频的记忆写入与检索程序；回答模型冻结，并通过验证集筛选程序改动。OVO-Bench 上 Qwen3-VL-8B 配置报告 75.1% 准确率。它提供了“外部程序演化”的参照，但流视频问答不是机器人操作，工具接入与评估数据隔离也需要单独审计。[原文 §3–4、Appendix A/B](https://arxiv.org/html/2611.30011v1)\n\nEnglish: MORSE optimizes a streaming-memory harness through external research and validation around a frozen reader. Its video-QA gains do not establish robotic transfer or cost-free online adaptation.\n\n## 五个方向怎么选\n\n| 方向 | 本期优先 | 接下来重点核对 |\n| --- | --- | --- |\n| 世界模型 | RecallWorld | 几何记忆怎样隔离生成错误 |\n| 机器人 | Agent on Guard | 干预、恢复、交还的时间预算 |\n| Agent Memory | RoboLiveMem | 遗忘和观测过时是否被分开 |\n| RSI | Agent on Guard | 开发期演化与测试期冻结的边界 |\n| 世界动作模型 | SANA-Robot | 训练成本、状态维护与端到端延迟 |\n\n## 旧论文有更新，但未审计版本差异\n\n- [Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27166v2)：2611.27166v2；修订日期 2026-11-23。\n- [LoopedWAM: Looped World Action Models for Elastic Inference](https://arxiv.org/abs/2611.25595v2)：2611.25595v2；修订日期 2026-11-21。\n- [Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation](https://arxiv.org/abs/2611.27689v2)：2611.27689v2；修订日期 2026-11-23。\n\n以上仅确认新版本存在，未声称增加了实验或修复了特定问题。当天 RSS 版本已锁定，避免把稍后的更新误记到本期。\n\n## 范围、时间和证据限制\n\n- 简报按洛杉矶 **11 月 24 日**记；抓取发生在当地晚间（UTC 11 月 25 日 04:38 左右）。\n- 本期采用 arXiv **11 月 24 日公告批次**，论文首次提交可早于公告日。元数据回溯窗口为 11 月 20 日 19:00 UTC 起，不把旧提交伪装成当天提交。\n- 已检查 cs.RO、cs.AI、cs.CL、cs.LG、cs.CV 五个 RSS：共 2,795 条分类记录，关键词匹配去重后 388 条。这不是 388 篇最终相关论文，也不是全网覆盖。\n- API 补充查询只取最近更新的 100 条，不穷尽所有结果。本期只纳入已核对的当前 RSS 候选；API 中更晚的未公告记录不混入。\n- 每方向保留 5 篇有界候选，再选 3 篇短名单与 1 篇优先；跨方向合并后 17 篇。排名是研究兴趣匹配，不是统一实验比较。\n- 推荐论文核对了官方摘要及所引用的关键章节；其他候选以官方摘要初筛。没有完成所有全文、附录、代码、种子与显著性审计，也未确认会议录用。\n- 来源：[arXiv cs.RO RSS](https://rss.arxiv.org/rss/cs.RO)、[cs.AI RSS](https://rss.arxiv.org/rss/cs.AI)、[cs.CL RSS](https://rss.arxiv.org/rss/cs.CL)、[cs.LG RSS](https://rss.arxiv.org/rss/cs.LG)、[cs.CV RSS](https://rss.arxiv.org/rss/cs.CV)。\n\n[查看筛选依据与短名单](#screening) · [查看全部候选](#candidates)\n",

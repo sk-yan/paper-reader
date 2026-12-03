@@ -7,17 +7,68 @@
     {
       "id": "2611.25134",
       "label": "GEMS",
-      "reason": "冻结世界模型，借助经验记忆修正子目标。"
+      "reason": "适合拿来比较：冻结世界模型时，经验检索究竟怎样改变规划，而不只是给模型多放一段上下文。",
+      "readingGuide": {
+        "essential": true,
+        "role": "机制参考",
+        "focus": [
+          {
+            "section": "§3：子目标与经验检索",
+            "question": "追清生成子目标如何与真实经验匹配，什么时候采用记忆、什么时候不采用。",
+            "url": "https://arxiv.org/html/2611.25134v1#S3"
+          },
+          {
+            "section": "§4 / Table 1：规划结果",
+            "question": "比较简单与困难任务，并核对收益来自检索、生成器还是训练过的动作先验。",
+            "url": "https://arxiv.org/html/2611.25134v1#S4"
+          }
+        ],
+        "caution": "全系统免训练或部署中持续积累记忆：它的辅助模块要训练，经验库来自离线轨迹。"
+      }
     },
     {
       "id": "2611.25529",
       "label": "CoachSI",
-      "reason": "语言教练采集经验，再训练机器人独立完成任务。"
+      "reason": "直接连接已有 OpenWAM：可以借鉴高层教练如何收集有用经验，也能厘清“训练改进”和“纯记忆改进”的区别。",
+      "readingGuide": {
+        "essential": true,
+        "role": "方法近邻",
+        "focus": [
+          {
+            "section": "§3.3：策略更新",
+            "question": "把教练、视频骨干、动作骨干分别列出来，标出谁被冻结、谁被训练。",
+            "url": "https://arxiv.org/html/2611.25529v1#S3.SS3"
+          },
+          {
+            "section": "§4：独立执行评测",
+            "question": "重点看撤掉教练后的收益，以及纯图像与可读状态描述两组是否公平可比。",
+            "url": "https://arxiv.org/html/2611.25529v1#S4"
+          }
+        ],
+        "caution": "冻结全部参数的自进化：教练虽冻结，后续视频骨干仍会训练；特权状态成绩不能混成纯图像成绩。"
+      }
     },
     {
       "id": "2611.25429",
       "label": "SkillPlumber",
-      "reason": "用指令执行证据诊断问题，让技能持续修正。"
+      "reason": "可借鉴技能修改的反馈设计：先分清技能本身有问题，还是执行器没有遵守技能，再决定改哪里。",
+      "readingGuide": {
+        "essential": false,
+        "role": "邻域启发",
+        "focus": [
+          {
+            "section": "§4：执行证据与技能修改",
+            "question": "看指令的遵守、未遵守、未触发如何转成可执行的修改建议。",
+            "url": "https://arxiv.org/html/2611.25429v1#S4"
+          },
+          {
+            "section": "§5–6 / Table 1：修复协议",
+            "question": "核对每任务允许多少轮修改，改进是否在新任务和同预算下仍成立。",
+            "url": "https://arxiv.org/html/2611.25429v1"
+          }
+        ],
+        "caution": "已验证机器人迁移或未见任务泛化：主要证据是软件/工具任务中的同任务反馈修复。"
+      }
     }
   ],
   "reportMarkdown": "**每日发现 · 初筛简报。以下是候选论文，不是已完成的正式精读。**\n\n## 1. 本轮覆盖与结论\n\n- 首轮窗口：2026-11-17 13:37 至 2026-11-20 13:37 UTC，即洛杉矶时间 11 月 17 日 05:37 至 11 月 20 日 05:37。标题日期是简报日期，并不表示全部论文都在 11 月 20 日首次提交。\n- arXiv 五个官方 RSS（cs.RO、cs.AI、cs.CL、cs.LG、cs.CV）均获取成功，合计 1,397 条分类记录，包含重复分类和旧稿更新；规则粗筛后为 201 个不同 ID。这些数字不是新增论文总数。\n- 补充了 world model、memory、self-improvement 三个官方 API 查询，每个最多 100 条；检索字段可能命中非核心内容，已人工排除显然不相关项。又用官方 ID 查询核验 48 篇的标题、作者、版本和提交时间。\n- 最终五个方向各保留 10 篇候选，共 50 个主题席位，跨主题去重为 **44 篇窗口内新论文**。另列 **2 篇旧稿更新**；另外 2 篇因超出窗口排除。\n- 与公开库登记的 18 篇论文按 ID/标题比对，候选中没有重复已入库论文。没有读取私人论文库。\n- 这是有范围、有上限的发现任务，不是穷尽最近 72 小时的全网论文。候选和评分都属于阅读优先级判断，不是审稿结论。\n\n**今天最值得先做完整精读：GEMS → CoachSI → SkillPlumber。** 理由是它们能分别帮助界定“经验记忆辅助规划”“训练式机器人改进”“冻结模型的技能修改”，避免把三条路线混成一个 self-evolving 概念。若今天只关心 WAM 底座，优先顺序可改为 Phoenix。\n\n完整每方向 Top 10、Top 3 评分及元数据见[筛选附录](#screening)。本轮未核实到这五篇方向首选的正式录用信息，统一按 arXiv 预印本记录，不凭网站标签标会议。\n\n## 2. 优先精读 ① GEMS：冻结世界模型如何使用经验记忆\n\n**GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning**  \nYangchen Zhao、Ali Payani、Caiwen Ding；首次提交 2026-11-18 20:13 UTC，v1。标签：世界模型／机器人／经验记忆。[官方论文](https://arxiv.org/abs/2611.25134v1)\n\n直觉是先生成“接下来应该到达什么状态”，再去经验库寻找相近的真实状态；足够接近才用记忆约束规划，避免生成的子目标失真。编码器和世界模型冻结，但子目标生成器与动作先验需要训练。经验库来自训练轨迹，并非运行时不断自我积累。Table 1 报告 Cube、PushT、Meta-World 成功率分别为 92.8%、68.4%、54.1%；Cube-double 仍仅 17.7%。这些是仿真结果。[§3–4](https://arxiv.org/html/2611.25134v1#S3)\n\n**我的判断：** 它最值得拿来与你原来的跨回合记忆设想比较，但不能称作“全系统免训练”或“在线记忆自进化”。本轮未核验到作者代码仓库，复现准备度仍不确定。\n\nEnglish: GEMS grounds generated subgoals in stored experience while keeping the world model frozen. Its offline memory and trained auxiliary components distinguish it from runtime-only self-evolution.\n\n## 3. 优先精读 ② CoachSI：机器人需要下一步提示，而非新动作\n\n**CoachSI: Self-Improvement of Robot Policies with a Language Coach**  \nJiachen Tao、Gengyu Zhang、Haoxuan Wang、Bing Liu、Yan Yan；首次提交 2026-11-19 05:28 UTC，v1。标签：机器人／WAM／自我改进。[官方论文](https://arxiv.org/abs/2611.25529v1)\n\n冻结的视觉语言“教练”只选择下一步语言指令，不输出动作。用成功轨迹重新训练 OpenWAM 后，部署时撤掉教练。关键是它更新视频骨干的自注意力参数，动作骨干才保持冻结；不是只改提示或记忆。RoboCasa365 上，纯图像教练路线把独立执行成功率从 47.4% 提高到 56.8%；59.3% 对应能读取状态描述的教练，不能混报。主要证据来自仿真及未见场景。[§3.3–4](https://arxiv.org/html/2611.25529v1#S3.SS3)\n\n**我的判断：** 它直接沿用库中已有的 OpenWAM，很适合继续研究；但属于训练式自我改进，不能充当“冻结全部参数”的工作。[项目页](https://tlxhlll.github.io/CoachSI/)目前标记代码 coming soon，本轮未确认代码已发布。\n\nEnglish: A frozen language coach collects useful robot experience; subsequent video-backbone fine-tuning makes the policy independent of that coach. Image-only and privileged-state results must be separated.\n\n## 4. 优先精读 ③ SkillPlumber：区分“技能写错”与“没有照做”\n\n**Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills**  \nBoyin Tan 等；首次提交 2026-11-19 03:11 UTC，v1。标签：RSI 邻近工作／技能自演化。[官方论文](https://arxiv.org/abs/2611.25429v1)\n\n系统逐条检查技能指令在轨迹中是被遵守、未遵守还是未触发，再让持续保留历史的诊断 Agent 修改技能，并跨任务维护策略库。变化的是外部技能和工作状态，不是模型权重。三个执行器在 207 项任务上报告 64.7%–70.5% 的求解率。需要警惕：每项任务最多修改五轮，修改和评估针对同一个任务；这首先是带反馈的任务修复，不等于未见任务上的泛化提升。[§4–6、Table 1](https://arxiv.org/html/2611.25429v1#S4)\n\n**我的判断：** 对“怎样让 self-evolving 具备可检查的反馈”很有启发；迁移到机器人仍是推断。其现有证据来自软件／工具技能任务。本轮未确认作者代码仓库。\n\nEnglish: SkillPlumber revises external skills using instruction-level execution evidence. Its repair protocol is informative, but same-task feedback must not be confused with held-out generalization.\n\n## 5. 另外两个方向首选\n\n### Agent Memory：GrepMem\n\n**Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents**；Ziyan Yang、Taiwei Shi、Jieyu Zhao；首次提交 2026-11-18 20:02 UTC，v1。[论文](https://arxiv.org/abs/2611.25123v1) · [已核验代码仓库](https://github.com/limenlp/GrepMem)\n\n它压缩工作上下文，但完整历史仍保存为文本，允许 Agent 用正则搜索找回细节。结构简单不等于免训练：主实验用 GRPO 训练 Qwen3.5-9B。Table 3 的 BCP-Multi 为 46.9%，SUPO 为 38.1%；ContextBench KV/Log 为 97.4%/95.3%，但 MemGPT 的 KV 达 99.9%，因此不是所有指标都第一。适合作为复杂记忆系统必须对比的简单基线。[§3–5、Appendix D](https://arxiv.org/html/2611.25123v1#S5)\n\nEnglish: Preserve raw history and learn when to search it. The memory interface is simple, whereas the reported strongest agent is RL-trained.\n\n### 世界动作模型：Phoenix\n\n**Phoenix: Learning Scene Structure Representations for Generalizable World-Action Models**；Yupeng Zheng 等；首次提交 2026-11-18 18:59 UTC，v1。[论文](https://arxiv.org/abs/2611.24938v1) · [已核验作者链接的代码仓库](https://github.com/Anyverse-Dynamics/Phoenix-MWA)\n\n它把几何与时序知识引入场景表示，再联合预测视觉潜变量和机器人动作。结果包括 LIBERO-Plus 94.8%、RoboTwin 2.0 Clean2Random 72.4%，并有真实机器人评测；这些是在各基准适配后得到的。它需要训练，不是运行时记忆方法；Appendix E 的 WAM 预训练使用 224 张 GPU。**我的判断：** 适合研究底座与表征，但不宜直接当作低成本从零复现项目。[§3–4、Appendix E](https://arxiv.org/html/2611.24938v1#S4)\n\nEnglish: Phoenix learns manipulation-oriented scene representations for joint visual-action prediction. Its substantial pretraining and benchmark-specific adaptation distinguish it from training-free memory methods.\n\n## 6. 版本更新、旧稿排除与风险提示\n\n| 类别 | 论文 | 日期核验与处理 |\n|---|---|---|\n| 窗口内旧稿更新 | [Language Models Can Rewrite Their Own Weights](https://arxiv.org/abs/2611.21885v2) | 首次 11-16 20:55 UTC，v2 于 11-18 08:57 更新；不是今日首发。已抽查：无梯度不等于不改参数；连续会话图中各会话从基础权重启动，不能直接理解为逐次继承权重的无限递归。见 [Fig.1 / Appendix E.9](https://arxiv.org/html/2611.21885v2#A5.SS9)。本轮未做 v1/v2 差异审计，不把某项结果宣称为 v2 新增。 |\n| 窗口内旧稿更新 | [Think Once, Act Fast](https://arxiv.org/abs/2611.22432) | 首次 11-17 09:06 UTC，早于窗口起点；最新更新 11-19 03:16 UTC。仅登记版本更新，未做版本差异审计。 |\n| 窗口外，未算新论文 | [EvoDisco](https://arxiv.org/abs/2611.22102v1) | 11-17 02:37 UTC，早于窗口起点；方向相关，但不混入本轮新稿统计。 |\n| 聚合日期误导，已排除 | [Self-Improvement Memory Enables Continual Recursive Self-Improvement](https://arxiv.org/abs/2611.18856v1) | 官方记录首次 11-13，当前仍 v1；聚合站的 11-17/18 收录日期不能作为新稿或修订日期。 |\n\n特别说明：ActMem、GEMS、Z-sight 等使用潜表示，但其研究对象是机器人或世界模型，不因标题出现 latent 就一概排除；本次排除的是独立的 Latent Reasoning 关注方向。\n\n\n## 7. 阅读下一步\n\n从候选中选定论文后，再回到 Codex 聊天请求完整精读。每日发现不会自动把论文标成“精读已完成”。主推五篇已抽查方法与实验关键部分，尚未逐句核对全文；其余候选主要为标题与摘要初筛。所有评分都是主观阅读排序，不是作者报告的指标。\n",

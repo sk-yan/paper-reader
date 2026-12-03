@@ -7,17 +7,68 @@
     {
       "id": "2612.00519",
       "label": "MIKU",
-      "reason": "冻结 VLA 复用人的纠正，已有记忆规模与随机方向对照；重点看非单调收益。"
+      "reason": "冻结 VLA 跨回合复用人的纠正，已有记忆数量和随机方向对照，是当前外部记忆路线应正面比较的邻近方法。",
+      "readingGuide": {
+        "essential": true,
+        "role": "方法强近邻",
+        "focus": [
+          {
+            "section": "§III：记忆键、纠正方向与召回半径",
+            "question": "看保存的是整段动作还是局部纠正，以及何时应拒绝调用记忆。",
+            "url": "https://arxiv.org/html/2612.00519v1#S3"
+          },
+          {
+            "section": "§IV–V / Fig. 1–2、Table I：对照与退步",
+            "question": "重点看随机方向控制、记忆从 5 条到 10 条的变化，以及微调后旧记忆为何可能有害。",
+            "url": "https://arxiv.org/html/2612.00519v1#S4"
+          }
+        ],
+        "caution": "完全自主且越记越强：它依赖人工纠正、目前仅仿真，扩大记忆可能退步。"
+      }
     },
     {
       "id": "2612.01530",
       "label": "ContextWorld",
-      "reason": "固定当前观测和未来动作，只换历史，检验记忆是否真正改变动力学预测。"
+      "reason": "固定当前画面与未来动作、只换历史，直接检查模型是否真正利用过去；适合补强记忆有效性的证据链。",
+      "readingGuide": {
+        "essential": true,
+        "role": "评测参考",
+        "focus": [
+          {
+            "section": "§3：配对历史与三个指标",
+            "question": "分清未来选择、正确历史优势和响应幅度；明确每个指标能支持哪种结论。",
+            "url": "https://arxiv.org/html/2612.01530v1#S3"
+          },
+          {
+            "section": "§4.4 / Fig. 4、Appendix H：反例",
+            "question": "重点看损失下降却没有学会条件响应，以及短期指标与多步预测的差异。",
+            "url": "https://arxiv.org/html/2612.01530v1#S4"
+          }
+        ],
+        "caution": "预测误差下降就证明完成了动力学适应；测试冻结也不代表此前训练免费。"
+      }
     },
     {
       "id": "2612.02446",
       "label": "WASD",
-      "reason": "Agent 直接改写 WAM 的未来想象；区分零训练引导、后训练和真机底座适配。"
+      "reason": "提供 Agent 纠正进入 WAM 的具体接口：改写未来想象，而非只追加语言；可启发后续经验记忆如何真正影响动作。",
+      "readingGuide": {
+        "essential": true,
+        "role": "控制接口近邻",
+        "focus": [
+          {
+            "section": "§4：未来帧改写与 Zero / Tune",
+            "question": "追清渲染、编码、固定未来潜变量如何引导动作，分别标出两种方案的训练部分。",
+            "url": "https://arxiv.org/html/2612.02446v1#S4"
+          },
+          {
+            "section": "§5 / Tables 1、3、5、6：效果与代价",
+            "question": "重点看留出集、真机同权重对照、模型调用延迟和标准任务遗忘。",
+            "url": "https://arxiv.org/html/2612.02446v1#S5"
+          }
+        ],
+        "caution": "跨回合自进化已经验证：Zero 不训练，Tune 要后训练；真机底座也先做过适配。"
+      }
     }
   ],
   "reportMarkdown": "# 2026-12-02 每日发现：记忆怎么起作用，怎样验证它\n\n本期推荐先读 **MIKU、ContextWorld、WASD**，分别对应“把纠正存下来”“确认历史真的起作用”“让 Agent 改写动作模型的未来”。这是候选简报，不是新增已完成精读。RSI 方向首选的失效审计另在[筛选附录](#screening)说明。\n\n## 覆盖范围与数量\n\n按 America/Los_Angeles 的 12 月 2 日归档，实际检索从 08:02 PST 开始。上次成功发布为 11 月 30 日；12 月 1 日已抓取但未发布的候选在本期补入，保留首次提交、版本和发现日期，不冒充今天新投稿。\n\n五个官方 RSS 均成功：cs.RO 223、cs.AI 581、cs.CL 239、cs.LG 509、cs.CV 487 条，共 2,039 条分类记录，含重复；关键词合并后 278 个 ID。另补查 12 月 1 日保存的官方 RSS（499 个关键词 ID）。[arXiv API](https://info.arxiv.org/help/api/index.html) 本次恢复成功，返回最近更新的 100 条，时间仅覆盖 12 月 1 日 09:45:30–18:59:41 UTC；**恢复访问不等于补齐此前故障期间的所有记录**。未做全网穷举，也未借助付费模型 API。\n\n常规 RSS 交叠窗从 11 月 28 日约 16:02 UTC 起，API 仍从 11 月 27 日约 16:00 的交叠起点检查。为纳入公告延迟，候选首次提交范围明确扩展到 **11 月 28 日 00:00 UTC**；版本更新可以来自更早的论文。本期全部候选的官方版本页重新核验，并与公开精读库及已发布简报按 ID/版本和规范化标题去重。\n\n| 方向 | 本期保留的新候选 | 短名单 | 方向首选 |\n|---|---:|---:|---|\n| 世界模型 | 7 | 3 | ContextWorld |\n| 机器人 | 8 | 3 | WASD |\n| Agent Memory | 8 | 3 | MIKU |\n| RSI | 7 | 3 | 自进化记忆失效审计 |\n| 世界动作模型 | 6 | 3 | WASD |\n\n上表是本次有界筛选所得，不是各方向全网新增总数。跨方向去重后 **28 篇新候选**（其中 12 篇为昨天未发布候选）、**3 篇版本更新**、**3 篇重点推荐**。11 篇短名单论文已查看全文方法和实验；其余标为仅摘要初筛。[完整元数据](#candidates) · [候选池与评分](#screening)。\n\n## 1. MIKU：把人的一次纠正变成以后可调用的记忆\n\n**MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering**\n\n作者：Kaneyoshi Hiratsuka、Satoshi Yamamori、Jun Morimoto。首次提交：2026-11-30T23:10:47Z；版本：2612.00519v1，版本日期 2026-11-30T23:10:47Z（UTC）。主题：机器人 / Agent Memory。发表状态：预印本，未确认正式录用。[官方页面](https://arxiv.org/abs/2612.00519v1)。\n\n人在机器人将要失败时给一个夹爪移动方向，MIKU 把它与当时的策略内部特征配对保存。下一回合遇到相似状态，就把这个方向写回动作采样噪声；不相似则交还原策略。它记的是“此处往哪里纠正”，不是整段动作照搬。底座是已训练的 π0.5 适配模型，MIKU 阶段不更新参数，也不另训检索模型。[方法 §III](https://arxiv.org/html/2612.00519v1#S3)\n\n六个挑选出的困难 LIBERO-plus 仿真任务中，每任务一条纠正轨迹使新起点平均成功率 **24%→68%**；在相同召回规则下随机写方向只有 29%。评测包含 121 个留出起点、每起点 5 次执行，并对少量记忆使用三个轨迹排列。它已有记忆数量曲线：5 条时约 81%，10 条时 77%，不是“记得越多就一直变强”。[§IV、图 1–2、表 I](https://arxiv.org/html/2612.00519v1#S4)\n\n对当前研究最重要的是：**冻结策略＋跨回合纠正记忆及对照曲线，已经是需要正面对比的近邻**。但只有一名操作者、一个底座、一个仿真平台，真机测试仍写在未来计划里。最大邻居距离决定召回范围，孤立样本可能使触发范围过宽；微调后继续使用旧纠正还可能重复纠正、造成退步。不能把它说成完全自主、长期可靠的自进化。[§V](https://arxiv.org/html/2612.00519v1#S5)\n\n代码：未确认 MIKU 方法实现公开；作者提供的[底座 checkpoint](https://huggingface.co/Azuma413/pi05-libero-selfrollout-lora)是模型资源，不等于 MIKU 代码。复现还需人工干预数据和仿真，不能只下载权重。\n\n*English:* MIKU stores human correction directions and recalls them to steer a frozen flow-based VLA. Matched-state and random-direction controls support the value of correction content. Memory-size gains are non-monotonic, and the reported evidence is simulation-only.\n\n## 2. ContextWorld：模型读了历史，不等于它真的利用了历史\n\n**ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models**\n\n作者：Guo An、Yuhao Yan、Zijing Wu、Honghua Dong、Yurong Ling。首次提交：2026-12-01T11:01:17Z；版本：2612.01530v1，版本日期 2026-12-01T11:01:17Z（UTC）。主题：世界模型。发表状态：预印本，未确认正式录用。[官方页面](https://arxiv.org/abs/2612.01530v1)。\n\n只看到预测误差下降，无法判断世界模型是否辨认了摩擦、质量或动作延迟。ContextWorld 在配对任务中固定当前画面与未来动作，只改变先前交互历史和对应的真实未来，分别问：预测更接近哪个未来？正确历史是否比错配历史更有帮助？再用响应误差检查模型是否只做了很小的、方向正确却幅度错误的改变。[§3](https://arxiv.org/html/2612.01530v1#S3)\n\n评测覆盖四个仿真环境、九类任务，严格配对构造用于其中六类，另三类有各自协议。LeWM、PLDM、DINO-WM 在测试时冻结，但比较中的多动力学训练和继续训练会更新参数。固定动力学训练的模型在多数二分类任务上接近 50%；PLDM 在接触摩擦实验中训练预测损失下降 **18.05%**，历史条件响应仍接近“没有区分”的参考值。这不是机器人成功率，而是预测机制诊断。[表 3、§4.4/图 4](https://arxiv.org/html/2612.01530v1#S4)\n\n可迁移的价值是把“记忆有用”变成可反驳的对照：正确历史、错配历史和历史无关预测必须拉开差距。不过，潜在空间误差不共用物理单位；各配置训练重复数不一致，部分只有一次。原环境规划保留测试也不能证明动力学变化后的真实机器人控制。**这是推断：**可把此类匹配对照与跨回合成功曲线结合，但论文并未替你完成这一机器人研究。[§3.4、附录 H](https://arxiv.org/html/2612.01530v1#A8)\n\n代码：在本次核验的官方页面与正文中未找到可确认的实现入口，不把“论文给出协议”写成“代码已开源”。\n\n*English:* ContextWorld separates accurate prediction from genuine history-conditioned dynamics adaptation. Paired queries hold current observations and future actions fixed. Its evidence concerns latent prediction in simulation, not demonstrated real-robot adaptation or a training-free learning pipeline.\n\n## 3. WASD：不只告诉机器人怎么做，而是修改它想象中的未来\n\n**WASD: Writing Agents Steer Dreams**\n\n作者：Xi Lin、Zhixu Li、Wenqian Zhang、Zhenghao Ni、Dayong Fang、Jiachen Li。首次提交：2026-12-01T18:59:27Z；版本：2612.02446v1，版本日期 2026-12-01T18:59:27Z（UTC）。主题：机器人 / 世界动作模型。发表状态：预印本，未确认正式录用。[官方页面](https://arxiv.org/abs/2612.02446v1)。\n\nWASD 让 Agent 看当前画面和 WAM 预测帧，修改夹爪路线或闭合时机，再把渲染后的帧编码并固定在去噪过程的未来位置上，由 WAM 继续输出动作。WASD-Zero 冻结策略；WASD-Tune 则把引导成功轨迹、生成的技能轨迹与原示范混合后训练，并校准何时继续启用引导。它不是单纯的记忆检索方法。[§4](https://arxiv.org/html/2612.02446v1#S4)\n\nLIBERO-Recover 上 OpenWAM **52.2%→67.0%**、Cosmos **42.7%→61.4%**；Tune 全集 71.8% 包含门控校准部分，更适合看其留出结果 **71.6% 对无引导后训练模型 68.6%**。真机同权重比较为 **9/60→48/60**，但底座先用目标台面的示范适配，不能叫直接零样本落地。[表 1、§5.3、表 6、附录 A](https://arxiv.org/html/2612.02446v1#S5)\n\n原文用 GPT-6 做 Agent，真机用 Gemini 3.1 Flash 编辑图像；稀疏干预不等于一次 API 调用，单回合调用中位数为七次，读图判断单次延迟中位数 24.9 秒。Tune 也没有完全避免遗忘：标准 Goal 从 99% 降到 88%。**这是推断：**它提供了将过去成功纠正接到 WAM 上的接口，但跨回合存储与持续增长的收益仍需另做实验。[表 3/5、§5.5](https://arxiv.org/html/2612.02446v1#S5)\n\n[项目页](https://wasd-tasl.github.io/)已可访问；其 Code 按钮目前指向[项目网站源码](https://github.com/WASD-TASL/WASD-TASL.github.io)，本次所见目录为网站素材，尚未确认算法实现发布。不要把网站仓库当作可运行训练代码。\n\n*English:* WASD steers WAM actions by editing predicted future frames. The frozen-policy variant and post-trained variant must be distinguished. Real-robot gains use a previously adapted backbone, while model-service latency and retained-task regressions remain practical constraints.\n\n## 版本更新与阅读顺序\n\n- [Mem-TTT v2](https://arxiv.org/abs/2611.35793v2)：11 月 30 日修订；v1 已推荐，本次仅登记更新，不冒充新论文。\n- [SpikeWorld v2](https://arxiv.org/abs/2608.07712v2)：12 月 1 日修订，原稿首次提交在 8 月。\n- [AgentMem v3](https://arxiv.org/abs/2609.11308v3)：11 月 30 日修订，原稿首次提交在 9 月。\n\n三篇都只核验版本历史，**尚未做逐版差异审计，修改是否重要不确定**。建议先读 MIKU 的同预算/同起点控制与负结果，再用 ContextWorld 的历史干预思路补评测，最后看 WASD 的可编辑控制接口。没有把任何候选标成已完成精读。\n",

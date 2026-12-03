@@ -7,17 +7,68 @@
     {
       "id": "2611.27689",
       "label": "Embodied-Harness",
-      "reason": "冻结模型的机器人harness自改进，并报告多轮提升曲线。"
+      "reason": "与你的冻结模型机器人自改进直接相邻，而且已经报告多轮曲线；适合用来明确已有成果和仍缺的控制实验。",
+      "readingGuide": {
+        "essential": true,
+        "role": "方法近邻",
+        "focus": [
+          {
+            "section": "§3：Actor / Reflector 与经验继承",
+            "question": "画出哪些外部状态跨轮保留，哪些在新任务开始时重置。",
+            "url": "https://arxiv.org/html/2611.27689v1#S3"
+          },
+          {
+            "section": "§4.4 / Fig. 6：多轮改进",
+            "question": "逐轮核对数据和执行预算，问曲线能否排除“只是多试了几次”的解释。",
+            "url": "https://arxiv.org/html/2611.27689v1#S4"
+          }
+        ],
+        "caution": "有上升曲线就完成了因果验证：仍要核对任务顺序、尝试预算、独立进化种子与测试隔离。"
+      }
     },
     {
       "id": "2611.26853",
       "label": "LoCo-WAM",
-      "reason": "回合内训练视频LoRA，每回合重置；区别于跨回合记忆。"
+      "reason": "适合用来划清边界：它把历史写进测试时适配器，可与冻结策略外部记忆比较，不必把它当作同一种方法。",
+      "readingGuide": {
+        "essential": false,
+        "role": "机制对照",
+        "focus": [
+          {
+            "section": "§3：测试时适配与重置",
+            "question": "核对保存历史的载体、优化目标及 episode 边界的状态处理。",
+            "url": "https://arxiv.org/html/2611.26853v1#S3"
+          },
+          {
+            "section": "§4 / Table 1：历史窗口对照",
+            "question": "比较适配器收益与直接扩大历史窗口；同时检查 RoboTwin 的任务子集范围。",
+            "url": "https://arxiv.org/html/2611.26853v1#S4"
+          }
+        ],
+        "caution": "跨回合累积学习：视频 LoRA 有梯度更新，而且每个回合重置。"
+      }
     },
     {
       "id": "2611.27166",
       "label": "Mem-X",
-      "reason": "让后续导航必须利用历史，区分终点成功与记忆依赖。"
+      "reason": "推荐的是评测设计，而不是导航算法主线：帮助检查成功究竟依赖正确的过去，还是只靠当前观察就走到了终点。",
+      "readingGuide": {
+        "essential": false,
+        "role": "评测参考",
+        "focus": [
+          {
+            "section": "§III-A / III-E：任务与指标",
+            "question": "看历史对象、回合身份和路线如何进入任务；分清到达终点与满足有序历史锚点约束。",
+            "url": "https://arxiv.org/html/2611.27166v1#S3"
+          },
+          {
+            "section": "§V / Table III、V：结果与消融",
+            "question": "重点看 SR 与 C-SR 的差距，再看定位、精检索、探索分别解决什么失败。",
+            "url": "https://arxiv.org/html/2611.27166v1#S5"
+          }
+        ],
+        "caution": "机器人操作自进化的直接证据：它是仿真导航，使用无漂移局部位姿，也未证明经验越多能力持续增长。"
+      }
     }
   ],
   "reportMarkdown": "## 今天先读这三篇\n\n**Embodied-Harness → LoCo-WAM → Mem-X。** 分别对应“冻结模型的机器人自改进”“回合内参数适应”和“跨回合记忆评测”，不是同一种自进化。\n\n本轮从11月23日官方公告中精选 **34篇不同的新发现候选**，另登记 **3篇旧稿版本更新**。这些稿件实际于11月19–20日提交或修订，今天才被本任务从新公告捕获；**不是声称它们在11月23日首发**。以下只做初筛，不计入已完成精读。\n\n## 1. Embodied-Harness：最贴近冻结权重的机器人自演化\n\nZhenxuan Fan、Zhuoya Wang、Yuqian Yuan 等；首次提交 2026-11-20 UTC，v1。[官方论文](https://arxiv.org/abs/2611.27689v1)\n\nActor执行，Reflector依据轨迹修订操作指导，长期经验跨尝试保留；两者模型权重冻结。论文§4.4确实给出0到4轮的提升：RoboTwin C2R从59.2%到82.4%。因此不能再把“操作域没人画过改进曲线”当作前提。[§3–4与Fig.6](https://arxiv.org/html/2611.27689v1#S4)\n\n**需要核查：** 有曲线不等于已排除任务顺序、额外尝试预算等解释。真机96.7%来自3任务共30次评估；本轮尚未确认独立进化种子和严格同预算对照的充分性。代码入口未确认，不猜仓库地址。\n\nEnglish: Frozen agents refine their execution harness from experience. Iterative gains are reported, but matched-budget and ordering controls still require close inspection.\n\n## 2. LoCo-WAM：用测试时训练保存回合内历史\n\nSheng Cheng、Deqian Kong；首次提交 2026-11-19 UTC，v1。[官方论文](https://arxiv.org/abs/2611.26853v1)\n\n它用新观察帧更新视频专家的LoRA，让旧信息在离开短输入窗口后仍影响预测。预训练权重冻结，但适配器有梯度更新，而且每个episode重置：**不是免训练，也不是跨回合累积记忆**。RoboCasa GR-1的2.4秒历史设置从67.9%升到73.6%；同表9.6秒基础模型为73.5%。[§3–4、Table1](https://arxiv.org/html/2611.26853v1#S4)\n\nRoboTwin结果来自8个筛选任务且不做域随机化，不能扩大成完整50任务随机化结论。证据为仿真；本轮未确认官方代码入口。\n\nEnglish: LoCo-WAM stores episode history in a learned video adapter. Test-time gradients and per-episode resets separate it from frozen-weight cross-episode memory.\n\n## 3. Mem-X：任务成功是否真的依赖历史记忆？\n\nZhikang Shi、Yuk Tung Samuel Fang、Hongyu Ding 等；首次提交 2026-11-20 UTC，v1。[官方论文](https://arxiv.org/abs/2611.27166v1)\n\n这是导航评测，不是机器人操作算法。它把历史对象和历史路线写进后续指令，包含710个session、2071个episode，其中1204个依赖记忆。重点是区分“碰巧到达终点”和“按要求复用历史”：TableIII中JanusVLN在L3的SR为28.03%，受路线约束的C-SR仅5.73%。[§III–V](https://arxiv.org/html/2611.27166v1#S3)\n\n**边界：** 使用仿真提供的无漂移位姿，L2/L3只是隐藏跨episode坐标变换；不是完全无位姿导航。将这种记忆依赖设计迁移到操作任务，是值得验证的推断。[作者代码入口](https://github.com/NJU-R-L-Group-Embodied-Lab/Mem-X)已核验可访问，未执行复现。\n\nEnglish: Mem-X makes later navigation explicitly depend on earlier episodes. Its constrained metrics distinguish goal arrival from valid memory reuse, under simulator pose assumptions.\n\n## 4. 世界模型方向补充：Skill-JEPA\n\nTomás Couso Coddou、Christ Devia、Rex G. Liu 等；首次提交 2026-11-19 UTC，v1。[官方论文](https://arxiv.org/abs/2611.26825v1)\n\n把原始动作块编码为符合高斯先验的技能，使规划器的采样更接近世界模型见过的训练分布。动作VAE与世界模型联合训练，规划器本身不改；不是只更新memory/context。跨三种JEPA模型，80步目标的平均成功率由42%到62%，有三训练种子与同数据/同规划器比较。证据限于仿真。[§3–4](https://arxiv.org/html/2611.26825v1#S4)\n\nEnglish: Skill-JEPA learns an action representation aligned with a planner's sampling distribution. Its gains require joint training, unlike runtime-only memory changes.\n\n## 5. 候选覆盖与初筛层级\n\n| 方向 | 保留候选数（交叉标签可重叠） | 方向首选 |\n|---|---:|---|\n| 世界模型 | 10 | Skill-JEPA |\n| 机器人 | 10 | Embodied-Harness |\n| Agent Memory | 8 | Mem-X |\n| RSI | 10 | Embodied-Harness |\n| 世界动作模型 | 5 | LoCo-WAM |\n\n五个池共43个席位、去重34篇；数量是人为保留的候选规模，不是该方向全网新增数。完整列表和最多3篇短名单见[筛选依据](#screening)。只有已抽查到足够正文证据的条目给五维初筛分数，其余标“证据不足”，不编造评分。\n\n## 6. 旧稿更新，不当作新论文\n\n本轮另外捕获 [Phoenix v2](https://arxiv.org/abs/2611.24938v2)、[MAWAM v2](https://arxiv.org/abs/2611.25105v2)、[STARK v2](https://arxiv.org/abs/2611.25705v2)。均为11月20日修订、11月23日公告；未做版本差异审计，不把已有结果宣传成新版本贡献。原来的日报与收藏不覆盖。\n\n## 7. 来源与公告延迟\n\n五个官方RSS（[cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV)）合计返回1193条分类记录，含交叉分类与替换稿；粗关键词匹配得到165个ID。补充API最新修订查询最多100条，并用官方ID查询核验入选37篇的作者与日期。\n\n常规48小时交叠起点是11月20日23:46 UTC，但本次新公告包括更早提交的稿件。因此依据**当前官方公告与此前未见的版本**补漏，将元数据核验起点明确回溯至11月19日19:00 UTC，截止11月23日15:57 UTC；所有原始日期保留。这不是改写首发日，也不是把上次抓取时间当作论文公开时间。\n\n本轮未发现与已发布版本相同的重复项；正式精读库仍为18篇。来源和检索数量有限，不声称全网覆盖。尚未核实这些候选的正式录用信息，统一按预印本展示。没有发布原文、完整摘要、译文或图片。",

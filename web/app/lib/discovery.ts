@@ -9,12 +9,31 @@ export type DiscoveryPaper = {
   topics: string[];
 };
 
+export type DiscoveryReadingGuide = {
+  /** Reading priority for the current research direction, not paper quality. */
+  essential: boolean;
+  role: string;
+  focus: { section: string; question: string; url: string }[];
+  caution: string;
+};
+
+export type DiscoveryPriority = {
+  id: string;
+  label: string;
+  reason?: string;
+  readingGuide?: DiscoveryReadingGuide;
+};
+
+export function readingPriorityLabel(guide?: DiscoveryReadingGuide) {
+  return guide ? guide.essential ? "优先读" : "按需参考" : "导读待补";
+}
+
 export type DiscoveryDigest = {
   date: string;
   windowStart: string;
   windowEnd: string;
   summary: string;
-  priorities: { id: string; label: string; reason?: string }[];
+  priorities: DiscoveryPriority[];
   reportMarkdown: string;
   appendixMarkdown: string;
   candidates: DiscoveryPaper[];

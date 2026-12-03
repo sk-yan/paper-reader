@@ -7,17 +7,68 @@
     {
       "id": "2611.31894",
       "label": "RESET",
-      "reason": "从单次示范构建并验证练习世界，离线演化技能代码；真实部署代码冻结，不是部署时持续学习。"
+      "reason": "值得借鉴“先验证练习世界，再演化外部技能代码”的闭环；与你冻结模型、更新程序的路线接近。",
+      "readingGuide": {
+        "essential": true,
+        "role": "方法近邻",
+        "focus": [
+          {
+            "section": "§3：世界验证与代码演化",
+            "question": "看成功判据如何确认，失败怎样定位到任务图或技能代码，以及新版本如何被接受。",
+            "url": "https://arxiv.org/html/2611.31894v1#S3"
+          },
+          {
+            "section": "§4 / Table 1：跨形态评测",
+            "question": "分开看仿真和真机结果，核对部署冻结代码与开发期 LLM 调用的边界。",
+            "url": "https://arxiv.org/html/2611.31894v1#S4"
+          }
+        ],
+        "caution": "几何重建验证就保证真实物理准确，或仿真成功率等于真机成绩；开发仍有人工确认和模型成本。"
+      }
     },
     {
       "id": "2611.31740",
       "label": "LeanWAM",
-      "reason": "冻结视频教师，两阶段训练轻量策略；直接提供 8×A100 80GB 的训练记录。"
+      "reason": "与你的 8×A100 80GB 有可比较的资源记录，适合筛选可复现的紧凑 WAM 底座，而不是寻找新的记忆演化规则。",
+      "readingGuide": {
+        "essential": false,
+        "role": "训练底座参考",
+        "focus": [
+          {
+            "section": "§4–5：教师、表示与动作策略",
+            "question": "画清冻结教师和实际训练模块，确认部署时究竟保留哪些组件。",
+            "url": "https://arxiv.org/html/2611.31740v1"
+          },
+          {
+            "section": "Appendix C.2 / D、Tables 12–13：资源",
+            "question": "核对训练预算的计费范围，并分开比较 JAX 与 PyTorch 延迟。",
+            "url": "https://arxiv.org/html/2611.31740v1"
+          }
+        ],
+        "caution": "冻结视频教师就不训练参数；训练耗时还排除了缓存、预训练和评估。此篇与 2612.02077 的同名 LeanWAM 不同。"
+      }
     },
     {
       "id": "2611.31765",
       "label": "Dreamcatcher",
-      "reason": "冻结世界模型的预测误差指导在线视频记忆；存储仍随历史增长，不是恒定总内存。"
+      "reason": "预测之外的信息可能更值得写入记忆；可借鉴其写入筛选思路，作为机器人记忆策略的候选机制。",
+      "readingGuide": {
+        "essential": false,
+        "role": "记忆机制启发",
+        "focus": [
+          {
+            "section": "§3：惊讶驱动写入",
+            "question": "看预测误差如何决定分段与保留内容，判断它是否会优先保存噪声而非任务信息。",
+            "url": "https://arxiv.org/html/2611.31765v1#S3"
+          },
+          {
+            "section": "§4 / Appendix B.1：效果与存储",
+            "question": "对照问答收益和随时长增长的存储项；迁移到动作任务仍需单独实验。",
+            "url": "https://arxiv.org/html/2611.31765v1"
+          }
+        ],
+        "caution": "视频问答收益已经证明机器人操作更强；单次检索量有界也不代表总存储恒定。"
+      }
     }
   ],
   "reportMarkdown": "# 2026-11-25 每日论文发现\n\n本期去重后新增 **15 篇候选、1 篇版本更新**，不是新增完成精读。优先读 RESET、LeanWAM、Dreamcatcher：分别对应外部代码自改进、适合你现有 GPU 的训练型 WAM、冻结模型驱动的在线记忆。\n\n## 覆盖范围\n\n洛杉矶 11 月 25 日早间抓取。上一轮成功查询为 UTC 11 月 25 日 04:38，本轮 UTC 16:11–16:12；保留 48 小时交叠，元数据窗口从 **11 月 23 日 04:38 UTC** 起。采用 11 月 25 日 RSS 公告与精确版本核验：论文可以在 24 日提交、25 日才公告，不能仅按上次抓取时间过滤。\n\n五个 RSS 均成功，共 1,648 条分类记录；关键词去重匹配 224 条，人工限定候选池后留下 15 篇。API 只返回最近更新的 100 条，非全量覆盖；检索时间不等于提交时间。与此前候选记录及公开精读登记比对，无相同版本重复。本轮未穷尽全部关键词匹配项。\n\n| 主题 | 本期候选数（跨主题可重叠） | 短名单 | 方向优先 |\n| --- | --- | --- | --- |\n| 世界模型 | 4 | 3 | Dreamcatcher |\n| 机器人 | 4 | 3 | RESET |\n| Agent Memory | 4 | 3 | Dreamcatcher |\n| RSI | 3 | 3 | RESET |\n| 世界动作模型 | 3 | 3 | LeanWAM |\n\n## 1. RESET：先造一个可信的练习场，再让代码进化\n\n**RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments**\n\n作者：Zheng Sun、Zhuo Li、Zhihao Li、Hengyi Sim、Ge Wang、Ziyue Zhu、Mingkai Jia、Fei Chen。首次提交 2026-11-24；本期版本 2611.31894v1，修订 2026-11-24。主题：机器人 / RSI。发表状态：预印本，未核实正式录用。[官方记录](https://arxiv.org/abs/2611.31894v1)。代码仓库本轮未独立确认，不提供猜测链接。\n\n单次 RGB-D 示范被用来重建仿真世界、提取成功条件并检查重建是否可信。编程 Agent 随后依据失败位置修改任务图和技能代码，验证通过才保留。作者报告八项任务仿真平均成功率 97%；四种真实机器人共 280 次试验成功率 80%。这不是同一组实验，也不能把 97% 当实机成绩。部署时运行冻结代码，不调用 LLM；开发仍需要模型与仿真。成功判据有人确认一次，几何验证也不能识别全部质量、摩擦误差。导师视角：与你最相关的是“演化对象为程序”，但可复用练习环境本身也有成本。[§3、§4、Table 1](https://arxiv.org/html/2611.31894v1)\n\nEnglish: RESET evolves executable skills in reconstructed, checked simulation worlds and deploys frozen code. Its real-robot success is separate from simulated performance; criterion confirmation and reconstruction assumptions remain important.\n\n## 2. LeanWAM：你的 8 卡 A100 有直接可比的资源记录\n\n**LeanWAM: Learning Latent World Action Models from Frozen Video Models**\n\n作者：Shaolong Li、Hongze Fu、Joyce Chai、Yinpei Dai。首次提交 2026-11-24；本期版本 2611.31740v1，修订 2026-11-24。主题：世界动作模型。发表状态：预印本，未核实正式录用。[官方记录](https://arxiv.org/abs/2611.31740v1)。代码仓库本轮未独立确认，不提供猜测链接。\n\n先用冻结视频教师塑造紧凑预测表示，再蒸馏到轻量动作策略；因此仍要训练参数，不是仅更新记忆。论文的 LIBERO 两阶段训练使用 **8×A100 80GB，共约 30.4 小时**，排除缓存生成、骨干预训练和评估。单卡 A100 动作块延迟 **25.1 ms 是 JAX 实现**；PyTorch 为 63.1 ms，不能混报。已有结果主要在仿真基准，不能据此承诺真机效果。导师视角：这是值得核对复现的底座路线，不是新的自进化记忆方案。[§4–5、Appendix C.2/D、Tables 12–13](https://arxiv.org/html/2611.31740v1)\n\nEnglish: LeanWAM trains compact predictive modules and a policy while freezing the video teacher. Its reported eight-A100 training budget excludes preprocessing and evaluation. The fastest quoted latency is implementation-specific.\n\n## 3. Dreamcatcher：把预测外的细节优先记下来\n\n**Dreamcatcher: Remembering What Surprises a World Model in Video Streams**\n\n作者：Jinxi He、Ce Zhang、Wenhe Liu、Jianshu Zhang、Katia P. Sycara、Yaqi Xie。首次提交 2026-11-24；本期版本 2611.31765v1，修订 2026-11-24。主题：世界模型 / Agent Memory。发表状态：预印本，未核实正式录用。[官方记录](https://arxiv.org/abs/2611.31765v1)。代码仓库本轮未独立确认，不提供猜测链接。\n\n冻结世界模型预测下一段视觉特征，把预测误差转成惊讶程度，用来分段和保留视觉 token；提问时再判断哪些历史片段真正补充证据。世界模型、检索编码器和视频语言模型均冻结，更新的是记忆。OVO-Bench 上作者报告 Qwen3.8-27B 配置准确率 78.9%。注意：回答时读取量有界，不代表总存储恒定；附录预算含随时长线性增长项。导师视角：可以借鉴其“预测误差驱动写入”，但迁移到机器人需要另测任务收益，本文没有证明操作成功率改善。[§3–4、Appendix B.1](https://arxiv.org/html/2611.31765v1)\n\nEnglish: Dreamcatcher uses prediction surprise to allocate online visual memory with frozen models. Bounded evidence per query does not imply bounded lifetime storage, and video-QA gains do not establish robotic transfer.\n\n## 版本更新\n\n- [ThinkWAM: Rethinking Latent Futures for Action Refinement](https://arxiv.org/abs/2611.21258v5)：2611.21258v5，首次提交 2026-11-16，修订 2026-11-24。仅确认版本，不声称已核对差异。\n\n## 阅读边界\n\n三篇优先论文核对官方方法、实验或成本关键章节，其余仅摘要初筛。尚未完整审计所有附录、实现与统计显著性，质量评分缺失项保留 N/A。仅发布原创简述和元数据，不发布完整摘要、PDF、图片或全文译文，不更改已有精读状态。\n\n官方来源：[cs.RO RSS](https://rss.arxiv.org/rss/cs.RO)、[cs.AI RSS](https://rss.arxiv.org/rss/cs.AI)、[cs.CL RSS](https://rss.arxiv.org/rss/cs.CL)、[cs.LG RSS](https://rss.arxiv.org/rss/cs.LG)、[cs.CV RSS](https://rss.arxiv.org/rss/cs.CV)。[完整候选](#candidates) · [筛选附录](#screening)\n",

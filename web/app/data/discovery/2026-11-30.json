@@ -7,17 +7,68 @@
     {
       "id": "2611.36670",
       "label": "LEAF",
-      "reason": "用配对无记忆重试区分失败学习与重复采样；重点看状态重置和尝试预算。"
+      "reason": "把保留失败历史与无记忆重试做配对比较，最值得用来检验“学会了”是否只是“多试了”。",
+      "readingGuide": {
+        "essential": true,
+        "role": "评测强近邻",
+        "focus": [
+          {
+            "section": "§3.2–3.3：失败与重试设置",
+            "question": "区分首次成功、回合内修复和重试成功；核对哪些任务重置环境、哪些保留现场。",
+            "url": "https://arxiv.org/html/2611.36670v1#S3"
+          },
+          {
+            "section": "§4.3 / Finding 5 / Fig. 6：历史收益",
+            "question": "重点比较相同首次尝试之后的有历史和无记忆分支，而非只读累计成功曲线。",
+            "url": "https://arxiv.org/html/2611.36670v1#S4"
+          }
+        ],
+        "caution": "同一实例跨尝试恢复等于跨新任务终身学习；主结果是仿真，也不能略去多轮推理成本。"
+      }
     },
     {
       "id": "2611.35793",
       "label": "Mem-TTT",
-      "reason": "回忆监督分层快权重记忆，解耦策略训练；不要误称免训练或跨回合持续学习。"
+      "reason": "回忆监督把记忆学习与动作训练解耦，可作为历史压缩方法对照，并帮助厘清快权重与外部经验库的区别。",
+      "readingGuide": {
+        "essential": false,
+        "role": "训练式记忆对照",
+        "focus": [
+          {
+            "section": "§4：回忆监督与因果缓存",
+            "question": "分别标出记忆写入规则、快权重、动作专家和适配器在哪个阶段更新。",
+            "url": "https://arxiv.org/html/2611.35793v1#S4"
+          },
+          {
+            "section": "§5.4 / Table 1：结果与加速",
+            "question": "查看弱任务和真机试验数，尤其核对加速是否只覆盖某阶段训练单步。",
+            "url": "https://arxiv.org/html/2611.35793v1#S5"
+          }
+        ],
+        "caution": "只插入缓存就能使用的免训练终身记忆：离线阶段要训练，测试快权重更新且试验开始重置。"
+      }
     },
     {
       "id": "2611.36868",
       "label": "Gated RSI",
-      "reason": "新场景验收、递归采样与程序修改的分项对照；LoRA训练和额外搜索预算必须计入。"
+      "reason": "把递归采样、候选验收和训练程序修改拆开，是设计受控自改进实验的重要对照；方法本身不是纯记忆路线。",
+      "readingGuide": {
+        "essential": true,
+        "role": "实验控制参考",
+        "focus": [
+          {
+            "section": "§4–5 / Table 4：递归与非递归对照",
+            "question": "确认两组谁采数据、谁更新参数，分清相对基线差值与相对初始策略提升。",
+            "url": "https://arxiv.org/html/2611.36868v1"
+          },
+          {
+            "section": "§6.4 / Appendix A、C：公平性",
+            "question": "核对候选数、异常种子处理、数据隔离和总成本是否匹配。",
+            "url": "https://arxiv.org/html/2611.36868v1"
+          }
+        ],
+        "caution": "冻结策略只改 memory：它训练 LoRA；多候选搜索的额外预算也不能算作免费收益。"
+      }
     }
   ],
   "reportMarkdown": "# 2026-11-30 每日论文发现\n\n今天保留 **22 篇新候选、3 篇版本更新**。优先读 **LEAF、Mem-TTT、Gated RSI**：分别回答“怎样证明记忆真的改善恢复”“怎样把记忆训练与策略训练拆开”“怎样用独立场景验收反复自训练”。这是候选初筛，不是新增精读入库。\n\n## 覆盖、去重与访问缺口\n\n按 America/Los_Angeles 的 11 月 30 日记期。五类官方 RSS 均成功，公告批次为 UTC 11 月 30 日 07:42–07:43；共 **2,442 条分类条目**（跨类重复），关键词粗匹配后为 **335 个不同 arXiv ID**。从该有界池按标题和摘要人工保留每方向5–6篇、合计22篇；未穷尽所有粗匹配，更不是全网新增总数。不推荐 Latent Reasoning，也排除仅命中 robots.txt 等字面的机器人误匹配。\n\n正常48小时交叠起点为 **11月27日16:00:07 UTC**。本轮另纳入今天才在 RSS 公告、但实际在11月26–27日提交的未见论文，故公开元数据窗口向前扩至 **11月26日00:00 UTC**；首次提交、版本修订和今天的发现日期分别保留，不称它们“今天首次提交”。已比对历史日报、去重状态和公开库33篇登记，已推荐/已精读的同一版本不重复收录。\n\n**覆盖缺口：**补充 arXiv API 查询返回 HTTP 429，本轮未继续重试，也不推进该源的成功时间。当前 RSS 与各候选的官方版本页可访问，但 RSS 中未出现的漏项未由 API 补查。MemRSI 的官方 HTML 返回404，只做摘要初筛；Gated RSI 项目站返回403，未绕过访问限制、未确认代码可获取。\n\n| 方向 | 保留新候选 | 短名单 | 本方向优先 |\n| --- | --- | --- | --- |\n| 世界模型 | 5 | 3 | GroundedDream |\n| 机器人 | 6 | 3 | LEAF |\n| Agent Memory | 5 | 3 | Mem-TTT |\n| RSI | 5 | 3 | Gated RSI |\n| 世界动作模型 | 6 | 3 | EM-WAM |\n\n跨方向共用一条记录，表中数量不能相加当作独立论文数。[完整候选](#candidates) · [五维评分与筛选依据](#screening)\n\n## 1. LEAF：把“失败后学会了”与“多试几次”分开\n\n**LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?**\n\n作者：Yuxiang Xie、Chenyu Zhang、Ho-Jui Fang、Enqiao Lu等（完整名单见[候选列表](#candidates)）。首次提交 2026-11-26；当前版本 2611.36670v1，版本日期 2026-11-26。标签：机器人。arXiv 预印本，本轮未确认正式录用。[官方记录](https://arxiv.org/abs/2611.36670v1)。\n\nLEAF 在40个单臂仿真任务中设置隐藏陷阱，将首次直接成功、首次尝试内修复、重试后成功分别计量。关键不是只画三次尝试的累计曲线，而是让保留完整交互历史与新会话无记忆重试共享首次尝试；34项可重置任务用于这组对照，另6项任务保留受扰动现场。作者报告 GPT-6 Astra 与 Opus 5.5 的历史收益分别为 **24.5、21.6个百分点**（§3.2–3.3、§4.3 Finding5/Figure6），不能误写成相对首次尝试的增幅。\n\n**与你方向的关系：**它是机器人失败经验评测的强邻近工作，优先看重试预算、状态重置和历史保留的隔离。主Agent评测不更新模型权重，使用上下文与工作区历史；另列的VLA/WAM基线则经过成功轨迹微调。实验是仿真，不是已证实真机安全恢复。每任务只有3个实例；大量模型推理可达百万级tokens/运行，不能当作低延迟控制方案。这里是同一任务实例内的跨尝试学习，不等于跨新任务终身改进。\n\n[方法与实验](https://arxiv.org/html/2611.36670v1#S3) · [作者项目页](https://peter-cuhk.github.io/LEAF/) · [作者列出的数据集](https://huggingface.co/datasets/COCOMatrix/LEAF-Bench)。项目页可访问；本轮未独立确认可用源码仓库，不猜GitHub地址。\n\nEnglish: LEAF separates within-attempt repair from cross-attempt recovery and compares retained history with memory-free retries. Its controlled simulation protocol is more relevant to attribution than a cumulative success curve alone.\n\n## 2. Mem-TTT：先学会回忆，再训练策略读取记忆\n\n**Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training**\n\n作者：Mingzhe Ye、Xiao Xia、Congsheng Xu、Zhongxi Chen等（完整名单见[候选列表](#candidates)）。首次提交 2026-11-26；当前版本 2611.35793v1，版本日期 2026-11-26。标签：Agent Memory。arXiv 预印本，本轮未确认正式录用。[官方记录](https://arxiv.org/abs/2611.35793v1)。\n\n它把视觉与已执行动作分别写入短窗口快权重，再递归合并为多时间尺度摘要。先用带时间戳的回忆目标训练记忆，冻结写入规则后离线缓存因果历史，最后训练动作专家与适配器。VLM保持冻结，但整个方法**需要离线训练**；测试时快权重在线更新，每次真实试验开始重置，不是跨回合不断强化的经验库（§4、§5.4）。\n\n在匹配的GR00T N1.7设置下，RMBench从 **23.4%升至79.9±1.3%**，后者为3次训练运行均值；真实双臂灵巧操作的四任务不加权平均从 **33.5%到77.8%**，每方法105次物理试验（Table1、§5.4）。但Observe & Pickup仍只有3%；RoboMME总分34.7%低于文中引用的FrameSamp 44.5%，后者训练配方也不同。不要把它写成全面胜出。\n\n**与你方向的关系：**与M²-WAM同属视觉/动作历史压缩，却用回忆监督将记忆学习和动作训练解耦。作者的 **7.1倍**加速特指H20上64次写入、batch8的第三阶段训练单步，不包含全部记忆预训练和离线缓存，也不是机器人执行加速（§5.4）。[方法与实验](https://arxiv.org/html/2611.35793v1#S4) · [作者项目页](https://mem-ttt.github.io/)。本轮未确认源码仓库，尚未复现。\n\nEnglish: Mem-TTT trains a recall-supervised multimodal memory bank before adapting the action expert. Its causal cache speeds a specific training stage; online fast-weight updates and trial resets should not be mistaken for training-free lifelong improvement.\n\n## 3. Gated RSI：把反复练习、验收和训练程序修改拆成对照\n\n**Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation**\n\n作者：Zeyu Wang、Xian Wang、Yuxuan Li、Pengbin Feng等（完整名单见[候选列表](#candidates)）。首次提交 2026-11-27；当前版本 2611.36868v1，版本日期 2026-11-27。标签：机器人 / RSI。arXiv 预印本，本轮未确认正式录用。[官方记录](https://arxiv.org/abs/2611.36868v1)。\n\n每轮从保留策略出发，采样环境经历、训练LoRA候选，再在相同的新验证摆放上与父策略配对验收；语言模型可以根据过去轮次记录修改训练程序。正式测试使用与训练、验收、审计隔离的1000个新摆放。它明确区分“最新策略继续采数据”和“始终由初始策略采数据”，而两组学习器都会更新权重（§4–5）。\n\n12轮固定GRPO配方后，递归采样相对非递归对照的Fresh优势为Goal **+7.30pp**、Spatial **+8.63pp**；相对初始策略的自身提升其实是 **+3.54pp、+7.38pp**，不能混用（Table4）。这是有参数训练的自改进，不是冻结机器人策略只改memory。\n\n**与你方向的关系：**很值得对照其隔离测试、配对种子和不接受退化更新的设计。要警惕：元层组每轮训练两个候选，固定程序只有一个，因此程序修改收益包含额外搜索；置信区间条件于已运行种子；延长实验事后排除了一个异常种子。所谓约一半GPU成本还将RL的213.4 GPU小时调参计入基线，且不含LLM推理费用。原实验多用单张A80080GB，部分2–3张；不能直接换算你的A100墙钟时间（§5.4、§6.4、Appendix A/C）。\n\n[方法、对照及附录](https://arxiv.org/html/2611.36868v1)。论文列出的项目站本轮403，代码可获取性不确定；不据论文的开源承诺声称已验证代码。\n\nEnglish: Gated RSI evaluates data recursion, update selection and program adaptation with separated validation and test placements. It trains policy adapters; candidate-search budgets, tuning-cost accounting and excluded continuation seeds limit broad efficiency claims.\n\n## 两个方向优先的补充\n\n- **GroundedDream（世界模型）**：训练条件critic，使视频世界模型在冻结V-JEPA空间中的动作后果更接近参考轨迹，再在该世界里训练策略。四项真机任务相对SFT平均+20pp，每任务50次（§4.3/Figure7）。世界模型后训练和策略RL都有参数更新；参考轨迹未覆盖状态的泛化仍未解决。[原文](https://arxiv.org/html/2611.36926v1#S4.SS3)\n- **EM-WAM（世界动作模型）**：内部刷新信号决定保留哪些历史，外部意外事件另存并直接调制动作。RMBench-Dynamic为58.8%，对照LingBot-VA44.6%，每任务100回合；RMBench81.7%中的外部基线引用自另一论文，不能视作全部同配方重跑（§3–5、Tables1–2）。需训练视频和动作专家；事件库每回合清空，而混合历史缓存仍随条目累积，不是M²-WAM式固定总存储。[原文](https://arxiv.org/html/2611.35690v1#S3)\n\n另一个直接邻近项 **SReWAM** 已列入WAM短名单：仿真冻结主干但训练TTT慢参数；真实实验则微调三种策略。LIBERO-Plus收益为+1.8/+0.7pp，同检查点Reset→Full只增加0.97pp；真机100%来自一个任务的30+10次试验，不能外推普遍鲁棒性。[§3.4、§4.5–4.6](https://arxiv.org/html/2611.36798v1)\n\n## 版本更新：不计入22篇新候选\n\n- [WAtcher: Watching Ahead for Safe Robotic Manipulation with Efficient World-Action Models](https://arxiv.org/abs/2611.34124v2)：2611.34124v2，首次 2026-11-25，修订 2026-11-26，本轮11月30日RSS发现。仅核实版本与日期，未逐版本审计改动，不宣称方法有重大更新。\n- [PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling](https://arxiv.org/abs/2611.31901v2)：2611.31901v2，首次 2026-11-24，修订 2026-11-26，本轮11月30日RSS发现。仅核实版本与日期，未逐版本审计改动，不宣称方法有重大更新。\n- [DriftWAM: Faster World-Action Models via Action-Aware Video Drifting](https://arxiv.org/abs/2611.33797v2)：2611.33797v2，首次 2026-11-25，修订 2026-11-26，本轮11月30日RSS发现。仅核实版本与日期，未逐版本审计改动，不宣称方法有重大更新。\n\n来源：[cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV)及各版本官方摘要/HTML。未下载PDF集合、未调用付费模型、未改正式精读库。\n",

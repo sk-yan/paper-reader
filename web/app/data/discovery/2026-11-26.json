@@ -7,17 +7,68 @@
     {
       "id": "2611.33915",
       "label": "SEEK",
-      "reason": "冻结模型，积累程序和动作效果证据；需分开演化尝试和冻结快照评测。"
+      "reason": "持久保存程序和动作实际效果，与你的跨尝试经验方向直接相关；重点是继承了什么，以及对照是否隔离了继承收益。",
+      "readingGuide": {
+        "essential": true,
+        "role": "方法近邻",
+        "focus": [
+          {
+            "section": "§3：执行知识与程序更新",
+            "question": "追踪成功和失败经验如何进入持久证据库，再如何约束下一次程序修改。",
+            "url": "https://arxiv.org/html/2611.33915v1#S3"
+          },
+          {
+            "section": "§4.1 / 4.3 / 4.6：继承与评测",
+            "question": "对照有继承和无继承，核对演化布局、测试布局、知识快照和回合重置。",
+            "url": "https://arxiv.org/html/2611.33915v1#S4"
+          }
+        ],
+        "caution": "测试集内不断积累：评测回合从指定知识快照副本开始，回合结束后不保留新增修改。"
+      }
     },
     {
       "id": "2611.33710",
       "label": "M²-WAM",
-      "reason": "训练型视觉/动作双模态分层记忆；在线状态大小有界，主要作用于同一 episode。"
+      "reason": "可借鉴视觉与已执行动作如何联合压缩为有界状态，适合做记忆效率对照；其学习范围与跨回合技能库不同。",
+      "readingGuide": {
+        "essential": false,
+        "role": "记忆架构参考",
+        "focus": [
+          {
+            "section": "§3：短期队列与长期状态",
+            "question": "看条目移出队列后如何写入门控状态，特别关注动作前缀是否来自真实已执行动作。",
+            "url": "https://arxiv.org/html/2611.33710v1#S3"
+          },
+          {
+            "section": "§4 / Appendix A.2：实验与训练",
+            "question": "核对历史构造、梯度截断和显存成本，不只看最终成功率。",
+            "url": "https://arxiv.org/html/2611.33710v1"
+          }
+        ],
+        "caution": "固定大小在线状态意味着免训练或训练便宜；模块与策略需要训练，主要解决回合内历史依赖。"
+      }
     },
     {
       "id": "2611.33794",
       "label": "SealedLoop",
-      "reason": "外部封存评审与配对序贯检验控制错误接受；统计保证依赖采样条件且会增加评估成本。"
+      "reason": "你的系统要判断新记忆或新技能是否真有提升，可借鉴循环外独立验收、配对评测及失败回滚。",
+      "readingGuide": {
+        "essential": true,
+        "role": "验收协议参考",
+        "focus": [
+          {
+            "section": "§3.3–3.4：接受与回滚规则",
+            "question": "看评审信息怎样与改进器隔离，序贯置信区间何时允许接受新版本。",
+            "url": "https://arxiv.org/html/2611.33794v1#S3"
+          },
+          {
+            "section": "§5.4–5.5：实验与代价",
+            "question": "检查配对评估的额外预算及失败案例，不把有限场景结果扩大为可靠真机保证。",
+            "url": "https://arxiv.org/html/2611.33794v1#S5"
+          }
+        ],
+        "caution": "封存评审保证绝对安全或永不误判；统计保证有条件，有限预算可能漏掉小收益。"
+      }
     }
   ],
   "reportMarkdown": "# 2026-11-26 每日论文发现\n\n本期 **12 篇新候选、1 篇版本更新**。最值得一起读的是 SEEK、M²-WAM 和 SealedLoop：分别帮助理解跨尝试经验、任务内记忆，以及怎样判断“确实变好了”。这是每日候选初筛，不是完整精读入库。\n\n## 检索范围与时间\n\n按洛杉矶 11 月 26 日记期。计划早间运行，实际抓取在当地下午，UTC 为 11 月 27 日 01:21 起。上一轮成功查询为 UTC 11 月 25 日 16:11，保留 48 小时交叠至 **11 月 23 日 16:11 UTC**。本期以 26 日公告的精确版本为准，首次提交日期大多为 25 日；不能按上次抓取时间直接删掉尚未公告的旧提交。\n\ncs.RO、cs.AI、cs.CL、cs.CV 首轮成功；cs.LG 首轮超时，独立重试成功，确认同一公告批次并补查新增标题。五类共 1,556 条分类记录（跨类重复）；首轮四类有 209 条去重关键词匹配，重试未重新计算统一匹配总数。API 只查最近更新 100 条，非全网或全 arXiv 覆盖。本轮从有界池人工初筛 12 篇，剩余匹配未穷尽。\n\n| 主题 | 本轮保留新候选 | 短名单 | 优先 |\n| --- | --- | --- | --- |\n| 世界模型 | 3 | 3 | WorldReforge（仅摘要初筛） |\n| 机器人 | 4 | 3 | SEEK |\n| Agent Memory | 3 | 3 | M²-WAM |\n| RSI | 4 | 3 | SEEK |\n| 世界动作模型 | 3 | 3 | M²-WAM |\n\n跨方向论文只算一次，以上不能相加当作独立论文总数。\n\n## 1. SEEK：保留程序，也保留动作究竟产生了什么效果\n\n**SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation**\n\n作者：Zeyang Guan、Qihao Zhao、Rui Gong、Zhang Haitian、Yalun Dai、Yangyu Huang、Lingao Xiao、Haozhe Du、Xuehui Yu、Ye Lu、Jianjun Gao、Ruoyu Wang、Haowen Bai、Hao Li、Scarlett Li、Kim-Hui Yap。首次提交 2026-11-25；版本 2611.33915v1，修订 2026-11-25。标签：机器人 / RSI。预印本，未确认正式录用。[官方记录](https://arxiv.org/abs/2611.33915v1)。\n\n底层模型固定；可执行程序根据当前观测决定动作，持久证据库记录成功与失败动作的实测效果。RoboDojo 42 项任务中，10 次演化后的快照相对无继承对照，成功率从 19.7% 到 48.0%。关键边界：随后每个评测回合从指定快照的独立副本开始，回合内可修订，但结束后丢弃更新；不是测试集内不断积累。导师解读：它与你的跨尝试记忆方向非常近，应优先比较 carryover 对照、演化布局与测试布局隔离，而非只看曲线。另有小规模真机展示，但不能把仿真总分直接当真机证据。[§3、§4.1/4.3/4.6](https://arxiv.org/html/2611.33915v1)\n\n已确认[作者代码仓库](https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation)可访问，尚未复现。官方运行说明需要模型 API、仿真和视觉模型；冻结参数不代表无推理成本。\n\nEnglish: SEEK retains executable procedures and action-effect evidence with fixed model weights. Its main evaluation resets each episode to a designated knowledge snapshot and discards episode-local updates, separating development carryover from evaluation adaptation.\n\n## 2. M²-WAM：记忆可以很长，但不必无限保存每帧\n\n**$\\mathrm{M}^{2}$-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models**\n\n作者：Xiaopeng Zhang、Weiqi Yuan、Xin Zhu、Jiaxi Huang、Yueqi Hu、Yin Zhang、Jian Yao、Yanjie Li。首次提交 2026-11-25；版本 2611.33710v1，修订 2026-11-25。标签：Agent Memory / 世界动作模型。预印本，未确认正式录用。[官方记录](https://arxiv.org/abs/2611.33710v1)。\n\n近期视觉与动作历史放入短期队列，被移出的条目通过门控 delta 更新压入固定大小长期状态。它训练记忆读写模块、动作前缀编码器以及两套 DiT，不是冻结 WAM 外挂文本库。作者在 MIKASA-Robo、RMBench 上相对 Fast-WAM 报告平均成功率分别提高 53.2、61.2 个百分点，并有三项真机任务。导师解读：它解决的是回合内历史依赖与存储增长，不应据此宣称跨回合技能自进化；复现要核对历史构造、梯度截断与实际执行动作前缀。[§3–4、Appendix A.2](https://arxiv.org/html/2611.33710v1)\n\n代码仓库本轮未独立确认，不猜测链接。GPU 需求需结合训练配置进一步核对，不能仅从固定大小在线记忆推断训练便宜。\n\nEnglish: M²-WAM compresses visual and executed-action histories into bounded online state, but its modules are trained. Episode memory efficiency and cross-episode self-improvement are different claims.\n\n## 3. SealedLoop：系统说进步了，谁来独立验收？\n\n**Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies**\n\n作者：Zilin Huang、Zhengyang Wan、Kangan Qian、Zihao Sheng、Sikai Chen。首次提交 2026-11-25；版本 2611.33794v1，修订 2026-11-25。标签：RSI。预印本，未确认正式录用。[官方记录](https://arxiv.org/abs/2611.33794v1)。\n\n把改进过程看不到的评审放在循环外，在配对条件下比较新旧策略，用序贯置信区间决定接受、拒绝或预算耗尽后回滚。它不是新记忆模块；实验包含策略重训练。一个驾驶改进循环的最终 PDMS 为 0.674，循环内 critic 对应为 0.649；这不是所有实验的统一提升。真车实验两版本均未完成主路线，不能宣传成已实现可靠驾驶。导师解读：值得借鉴的是独立验收与失败回滚，不是“封存评审绝不会错”；统计保证有条件，有限预算也可能错失小收益。[§3.3–3.4、§5.4–5.5](https://arxiv.org/html/2611.33794v1)\n\n代码仓库本轮未独立确认。实际成本主要还包括成对评测，不能只比较训练或记忆开销。\n\nEnglish: SealedLoop tests improvement using evidence unavailable to the improver. Its conditional statistical guarantees and additional paired-evaluation budget should be distinguished from unconditional safety or universal performance gains.\n\n## 世界模型补充：WorldReforge（仅摘要初筛）\n\n[Beyond the Happy Path](https://arxiv.org/abs/2611.33925v1)通过失败抓取、滑移等仿真数据补成功示范的盲区，并训练局部交互与表面对应信号。与当前方向的联系是：经验不应只保存成功案例。不过训练数据收益是否能迁移到冻结策略的外部记忆，仍需实验，不能直接类推。\n\n## 更新与证据边界\n\n- [Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts](https://arxiv.org/abs/2611.28732v2)：2611.28732v2；首次提交 2026-11-21，修订 2026-11-25。只核对版本存在，未审计改动。\n\n优先三篇核对官方方法和实验关键段落，其余仅官方摘要初筛。尚未完成统一全文、代码、种子与显著性审计；未确认录用不挂会议标签。保留已精读论文状态，不上传完整摘要、PDF、原图或全文译文。\n\n来源：[cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV)。[全部候选](#candidates) · [筛选附录](#screening)\n",
