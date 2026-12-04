@@ -37,6 +37,15 @@
 .index-results p { margin: 0; font-size: 14px; }
 .index-results p span { margin-left: 18px; font-size: 12px; }
 .index-results small { font-size: 12px; }
+.index-account { position: relative; font: 14px/1.6 var(--font-ui); color: #53655c; }
+.index-account-link, .index-account summary { padding: 5px 0; border: 0; background: transparent; color: #216252; font: inherit; cursor: pointer; }
+.index-account-link:hover, .index-account summary:hover { text-decoration: underline; text-underline-offset: 4px; }
+.index-account-panel { position: absolute; right: 0; top: 100%; z-index: 3; width: min(290px, calc(100vw - 40px)); padding: 17px; border: 1px solid #c8d6ce; border-radius: 5px; background: #fcfcfa; box-shadow: 0 5px 16px #243c3614; }
+.index-account-panel p { margin: 5px 0 10px; }
+.index-account-panel button { display: block; width: 100%; padding: 7px 0; text-align: left; font: inherit; color: #216252; background: transparent; border: 0; border-top: 1px solid #dce4df; }
+.index-account [role="status"]:not(:empty) { display: block; }
+.index-progress { align-self: start; justify-self: end; max-width: 100%; padding: 6px; border: 1px solid #dce4df; border-radius: 4px; background: transparent; color: #53655c; font: 14px var(--font-ui); }
+.index-progress.is-complete { background: #e8f1ec; color: #125c49; border-color: #b8d6c5; }
 .index-list { list-style: none; padding: 0; margin: 0; }
 .index-list > li { display: grid; grid-template-columns: 38px minmax(0, 1fr) 90px; gap: 18px; border-top: 1px solid #dce4df; padding: 26px 0; }
 .index-number { padding-top: 3px; font: 15px var(--font-mono); color: #83928a; }
@@ -141,6 +150,8 @@
   .index-list article { grid-column: 1 / -1; }
   .index-list h2 { font-size: 23px; }
   .index-read { grid-column: 1 / -1; justify-self: start; }
+  .index-progress { grid-column: 1 / -1; justify-self: start; }
+  .index-account-panel { position: static; margin-top: 6px; box-shadow: none; }
   .index-summary { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .index-read[aria-pressed="true"] span { animation: none; } }

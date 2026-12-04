@@ -76,20 +76,6 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
         </section>
         {latestDiscovery ? <aside className="discovery-entry" aria-label="最新每日发现"><a href={withBasePath(`/discovery/${latestDiscovery.date}/`)}>每日发现 · {latestDiscovery.date} →</a><span>{latestDiscovery.candidateCount} 篇新稿候选 · {latestDiscovery.updateCount} 篇旧稿更新 · 尚未完整精读</span></aside> : null}
         <section className="index-controls" aria-label="论文检索与筛选">
-          {cloudConfigured && <section aria-label="个人阅读同步">
-            <strong>个人阅读进度</strong>{" "}
-            {cloud.phase==="guest" ? <button onClick={cloud.login}>用 GitHub 登录</button> :
-             cloud.phase==="loading" ? "正在核对账号…" :
-             <><span>{cloud.phase==="ready"?"已连接私人数据库":cloud.phase==="denied"?"此账号不是论文库拥有者":"无法核对数据库，请刷新重试"}</span>{" "}<button onClick={cloud.logout}>退出</button></>}
-            {cloud.phase==="ready" && <>
-              {legacy.length>0 && <button disabled={!enabled} onClick={()=>cloud.save(legacy,"read",true)}>合并本机 {legacy.length} 篇已读（保留已有云记录）</button>}
-              {storageUnavailable && <span>无法检查此浏览器的旧标记，请逐篇确认，或在原浏览器合并。</span>}
-              {unknown.length>0 && !legacy.length && !storageUnavailable && <button disabled={!enabled} onClick={()=>{
-                if(window.confirm("请先在所有使用过的浏览器合并已读标记。确认剩余 "+unknown.length+" 篇都未读？若不确定，请取消并逐篇标记。"))void cloud.save(unknown,"unread",true);
-              }}>核对剩余 {unknown.length} 篇待确认</button>}
-            </>}
-            <span role="status">{cloud.busy?"正在保存…":cloud.notice}</span>
-          </section>}
           <label className="index-search"><span>搜索论文</span><input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="标题、作者、方法或关键词…" /></label>
           <div className="index-topics" role="group" aria-label="按主题筛选">
             <button type="button" aria-pressed={collection === "all"} onClick={() => setCollection("all")}>全部主题 <small>{papers.length}</small></button>
@@ -102,7 +88,30 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
           </div>
         </section>
         {selectedCollection?.archived ? <p>此主题已停止关注，历史内容与原链接保留，不纳入后续每日推荐。</p> : null}
-        <div className="index-results"><p role="status">{selectedCollection?.titleZh || "全部论文"} · {visible.length} 篇<span>按最近更新排序</span></p><small>{cloudConfigured ? "个人进度仅对拥有者可见，未确认不等于未读。" : storageUnavailable ? "无法保存到浏览器，已读标记仅在本次页面有效。" : "已读标记仅保存在当前浏览器。"}</small></div>
+        <div className="index-results">
+          <p role="status">{selectedCollection?.titleZh || "全部论文"} · {visible.length} 篇<span>按最近更新排序</span></p>
+          {!cloudConfigured ? <small>{storageUnavailable ? "无法保存到浏览器，已读标记仅在本次页面有效。" : "已读标记仅保存在当前浏览器。"}</small> :
+            <div className="index-account" aria-label="个人阅读同步">
+              {cloud.phase === "guest" ? <button className="index-account-link" onClick={cloud.login}>用 GitHub 登录 <span aria-hidden="true">↗</span></button>
+                : cloud.phase === "loading" ? <small>正在同步…</small>
+                : <details>
+                    <summary>{cloud.phase === "ready" ? "阅读同步" : "同步异常"}{cloud.phase === "ready" && legacy.length > 0 && <small> · 可合并 {legacy.length} 篇</small>}</summary>
+                    <div className="index-account-panel">
+                      <strong>{cloud.phase === "ready" ? "私人阅读记录" : cloud.phase === "denied" ? "仅限论文库拥有者" : "无法读取进度，请刷新重试"}</strong>
+                      {cloud.phase === "ready" && <>
+                        <p>仅你可见。待确认的论文不会自动计入未读。</p>
+                        {legacy.length>0 && <button disabled={!enabled} onClick={()=>cloud.save(legacy,"read",true)}>合并本机 {legacy.length} 篇已读（保留已有云记录）</button>}
+                        {storageUnavailable && <span>无法检查此浏览器的旧标记，请逐篇确认，或在原浏览器合并。</span>}
+                        {unknown.length>0 && !legacy.length && !storageUnavailable && <button disabled={!enabled} onClick={()=>{
+                          if(window.confirm("请先在所有使用过的浏览器合并已读标记。确认剩余 "+unknown.length+" 篇都未读？若不确定，请取消并逐篇标记。"))void cloud.save(unknown,"unread",true);
+                        }}>核对剩余 {unknown.length} 篇待确认</button>}
+                      </>}
+                      <button onClick={cloud.logout}>退出登录</button>
+                    </div>
+                  </details>}
+              <small role="status">{cloud.busy ? "正在保存…" : cloud.notice}</small>
+            </div>}
+        </div>
         <section id="paper-list" aria-label="论文列表" tabIndex={-1}>
           {!visible.length ? <div className="index-empty"><h2>{selectedCollection && !papers.some((paper) => paper.collection === collection) ? "这个主题还没有论文" : "没有找到符合条件的论文"}</h2><p>可以调整筛选，或回到 Codex 聊天添加下一篇。</p><button type="button" onClick={clear}>查看全部论文</button></div>
             : view === "cards" ? <div className="library-grid">{visible.map((paper, index) => <PaperCard key={paper.slug} paper={paper} index={index} readDisabled={cloudConfigured && !enabled} isRead={readPapers.has(paper.slug)} onToggleRead={toggleRead} />)}</div>
@@ -116,9 +125,13 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
                   <p className="index-title-zh">{paper.titleZh}</p><p className="index-summary">{paper.summary}</p>
                   <footer><span>更新于 {paper.updatedAt}</span>{paper.href ? <a href={withBasePath(paper.href)}>阅读精读 →</a> : <span>{paper.stage} · {paper.progress}%</span>}{paper.codeUrl ? <a href={paper.codeUrl} target="_blank" rel="noreferrer">GitHub ↗</a> : null}</footer>
                 </article>
-                {cloudConfigured && cloud.phase==="ready" ? <label>我的进度 <select disabled={!enabled} value={cloud.rows.get(paper.slug)??"unknown"} onChange={e=>cloud.save([paper.slug],e.target.value as ReadingStatus)}>
-                  <option value="unknown" disabled>{readingLabels.unknown}</option>{(["unread","reading","read"] as const).map(s=><option key={s} value={s}>{readingLabels[s]}</option>)}</select></label>:null}
-                <button type="button" disabled={cloudConfigured && !enabled} className="index-read" aria-pressed={isRead} aria-label={`${isRead ? "取消" : "标记"}已读：${paper.titleEn}`} onClick={() => toggleRead(paper.slug)}><span aria-hidden="true">{isRead ? "✓" : "○"}</span>{isRead ? "已读" : "标记已读"}</button>
+                {cloudConfigured ? cloud.phase === "ready" && <select
+                  className={isRead ? "index-progress is-complete" : "index-progress"}
+                  aria-label={`${paper.titleEn} 的阅读进度`} disabled={!enabled}
+                  value={cloud.rows.get(paper.slug) ?? "unknown"} onChange={e=>cloud.save([paper.slug],e.target.value as ReadingStatus)}>
+                  <option value="unknown" disabled>{readingLabels.unknown}</option>
+                  {(["unread","reading","read"] as const).map(s=><option key={s} value={s}>{readingLabels[s]}</option>)}
+                </select> : <button type="button" className="index-read" aria-pressed={isRead} aria-label={`${isRead ? "取消" : "标记"}已读：${paper.titleEn}`} onClick={() => toggleRead(paper.slug)}><span aria-hidden="true">{isRead ? "✓" : "○"}</span>{isRead ? "已读" : "标记已读"}</button>}
               </li>;
             })}</ol>}
         </section>
