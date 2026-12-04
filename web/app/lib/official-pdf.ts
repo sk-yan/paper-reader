@@ -1,7 +1,7 @@
 // Explicit opt-in: do not change existing licensed bilingual readers or older entries.
 export const officialPdfReaders = [
   "gems", "skillplumber", "embodied-harness", "mem-x", "sana-robot",
-  "leanwam", "dreamcatcher", "seek", "sealedloop",
+  "leanwam", "dreamcatcher", "seek", "sealedloop", "embodievo",
 ] as const;
 
 export function getOfficialPdfUrl(slug: string, href: string): string | null {

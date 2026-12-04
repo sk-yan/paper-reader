@@ -74,7 +74,7 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
             <p aria-label="当前关注方向">关注：{researchFocus.map((topic) => topic.label).join(" · ")}</p></div>
           <button className="index-add" type="button" onClick={() => setIsCreateOpen(true)}>＋ 添加论文</button>
         </section>
-        {latestDiscovery ? <aside className="discovery-entry" aria-label="最新每日发现"><a href={withBasePath(`/discovery/${latestDiscovery.date}/`)}>每日发现 · {latestDiscovery.date} →</a><span>{latestDiscovery.candidateCount} 篇新稿候选 · {latestDiscovery.updateCount} 篇旧稿更新 · 尚未完整精读</span></aside> : null}
+        {latestDiscovery ? <aside className="discovery-entry" aria-label="最新每日发现"><a href={withBasePath(`/discovery/${latestDiscovery.date}/`)}>每日发现 · {latestDiscovery.date} →</a><span>{latestDiscovery.candidateCount} 篇新稿候选 · {latestDiscovery.updateCount} 篇旧稿更新 · 查看推荐理由与精读入口</span></aside> : null}
         <section className="index-controls" aria-label="论文检索与筛选">
           <label className="index-search"><span>搜索论文</span><input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="标题、作者、方法或关键词…" /></label>
           <div className="index-topics" role="group" aria-label="按主题筛选">

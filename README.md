@@ -21,7 +21,7 @@ configuration, user accounts, API keys, or build/dependency caches.
 
 中文：这是可开源维护的论文精读库，不再只是 Skill。先读
 [在线精读库](https://sk-yan.github.io/paper-reader/)，也可以查看
-[34 篇报告的 Markdown](readings/README.md) 或 [web 源码说明](web/README.md)。
+[36 篇报告的 Markdown](readings/README.md) 或 [web 源码说明](web/README.md)。
 
 ## Run the reader
 
@@ -52,14 +52,14 @@ still requires an agent/model and source-extraction tools.
 
 ## Paper content is not all MIT
 
-The current collection has **34 original reading reports**. Thirteen source versions
+The current collection has **36 original reading reports**. Fourteen source versions
 permit redistribution under their recorded licenses, so their bilingual full text
-and figures are included. For the other twenty-one, the public reader contains the
+and figures are included. For the other twenty-two, the public reader contains the
 report and official source link, but no copied full text, full translation, PDF,
 or original figures. This means reuse permission has not been confirmed—not that
 the original paper is unavailable to read.
 
-Eight full-text entries use CC BY 4.0. World-Ego, RoboMemory, LoCo-WAM,
+Nine full-text entries use CC BY 4.0. World-Ego, RoboMemory, LoCo-WAM,
 RoboLiveMem and Agent-on-Guard use
 **CC BY-NC-SA 4.0**: attribution, noncommercial use and share-alike apply to their
 source materials and adaptations. The software MIT license does not override them.

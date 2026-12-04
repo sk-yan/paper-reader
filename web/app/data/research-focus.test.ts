@@ -18,6 +18,6 @@ describe("active research focus", () => {
     expect(readFileSync("app/collections/latent-reasoning/page.tsx", "utf8")).toContain("initialCollection={collection.slug}");
     const historical = { ...libraryPapers[0], collection: "latent-reasoning" };
     expect(cataloguePapers([historical], { query: "", collection: "all", status: "all", read: "all" }, new Set())).toEqual([historical]);
-    expect(libraryPapers).toHaveLength(34);
+    expect(libraryPapers).toHaveLength(36);
   });
 });

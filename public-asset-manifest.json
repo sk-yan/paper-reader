@@ -1508,5 +1508,82 @@
     "license": "CC-BY-4.0",
     "bytes": 19435,
     "sha256": "8ba19871a9e8c96080a511df98177f19d0eec653e96153df594751e9dab1acde"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig1.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 33564,
+    "sha256": "c6ab2d8c07c2e9929a9e11eddeeca13438740699d2dcc301446a2cb982513f2b"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig10.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 49060,
+    "sha256": "bbcdc8cdfcba709cf52fcdfe4bc72d922c3cb2ff1fed288f5ede53c66a862610"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig11.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 47533,
+    "sha256": "15c2336c8429d2b023b79f7810b046f87eb50c632e76aa29459dd47e3a08f072"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig2.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 347435,
+    "sha256": "996ef54843ca79a914e09024052110b55a98399957502727b8f89888ec8ab75c"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig3.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 25380,
+    "sha256": "bc7272ee1562a0b2018c94834f37747b85ee9014fc936de5801191b3771e2e34"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig4.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 63828,
+    "sha256": "e10b6f77030beedb0e11ec9ea1009ca39524e6d68034dc1998db18a2cbac03d8"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig5.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 18441,
+    "sha256": "59258ead9791982abfdcaf057bbabb52088c28dccd4ce393710d69520c78bfc7"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig6.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 88132,
+    "sha256": "7e8ecc7f98042e886db365b55be73e3491f50fe7b468543716c53ddfcfdb6c80"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig7.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 67582,
+    "sha256": "6753a4f6a179ae56ed4ee2eacd259baac5931fdcd7dc8f33b539aed033284046"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig8.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 89762,
+    "sha256": "372fbb9a5759970e66d34ee889588ae47eec2630f21ec622a1387d75c9572c7b"
+  },
+  {
+    "path": "web/public/papers/lapa/assets/fig9.png",
+    "slug": "lapa",
+    "license": "CC-BY-4.0",
+    "bytes": 162891,
+    "sha256": "c143da61183faf9cc539f8e8902b2bcc44a38f263b42f81afc8aaaf826b77da9"
   }
 ]

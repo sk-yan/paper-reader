@@ -270,5 +270,21 @@ export const contentRights: Record<string, {slug:string;decision:string;license_
     "license_id": "CC-BY-4.0",
     "decision": "include",
     "note": "官方 arXiv v2 页面明确为 CC BY 4.0；保留原作者、版本来源及许可。中文翻译、数学/表格重排及 PDF 图表裁切为改编，不代表作者认可；另有权利标注的第三方内容不由软件 MIT 许可覆盖。"
+  },
+  "embodievo": {
+    "slug": "embodievo",
+    "source_url": "https://arxiv.org/abs/2612.03276v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "arXiv v1 标注非独占分发许可；仅公开原创导师报告与官方来源。"
+  },
+  "lapa": {
+    "slug": "lapa",
+    "source_url": "https://arxiv.org/abs/2612.04158v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "arXiv v1 标注 CC BY 4.0；中译、图表重排及转换是改编，不代表作者认可。"
   }
 };

@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-03",
+  "windowStart": "2026-11-30T16:02:00Z",
+  "windowEnd": "2026-12-03T16:12:58Z",
+  "summary": "17 篇新候选、3 篇版本更新。优先读 EmbodiEvo 的经验图演化与 LAPA 的失败归因；CodecMem 作为训练型记忆参考，明确成本与证据边界。",
+  "priorities": [
+    {
+      "id": "2612.03276",
+      "label": "EmbodiEvo",
+      "reason": "冻结模型，跨任务演化经验及其关系，并测留出任务曲线；适合与你的持续记忆方案正面对比。",
+      "readingGuide": {
+        "essential": true,
+        "role": "方法强近邻",
+        "caution": "已经证明真实机器人低层控制持续变强：它使用仿真高层技能接口，测试时经验冻结，长期多顺序与总成本仍需核对。",
+        "focus": [
+          {
+            "section": "§3：经验图与联合更新",
+            "question": "状态节点和经验边为什么必须一起改？先区分执行批次内冻结与批次后演化。",
+            "url": "https://arxiv.org/html/2612.03276v1#S3"
+          },
+          {
+            "section": "§4 / Fig. 5；附录 §8 / Tables 5、8、9",
+            "question": "分清主表、另跑的曲线、三种子和模型调用成本；曲线是否单调，是否排除了只累积不修订？",
+            "url": "https://arxiv.org/html/2612.03276v1#S8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2612.04158",
+      "label": "LAPA · Plan Where You Land",
+      "reason": "把“计划要到哪里”和“当前控制器实际能到哪里”分开，并用失败归因决定更新哪层；适合检查经验究竟修复了什么。",
+      "readingGuide": {
+        "essential": true,
+        "role": "世界模型机制参考",
+        "caution": "冻结所有参数的记忆方案：落点模型需要训练，部分设置还更新低层模型；现有验证是仿真，第二轮并非处处继续提高。",
+        "focus": [
+          {
+            "section": "§3–4：能力差距与落点模型",
+            "question": "记录子目标、低层预测终点和实际终点，判断高层指令问题与动力学误差如何分开。",
+            "url": "https://arxiv.org/html/2612.04158v1#S4"
+          },
+          {
+            "section": "§5 / Table 2；§6：对照与局限",
+            "question": "比较自身练习和示范数据，核对留出域、重复轮次、回退结果，以及练习成本。",
+            "url": "https://arxiv.org/html/2612.04158v1#S5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2612.04174",
+      "label": "CodecMem",
+      "reason": "用运动补偿压缩冗余历史，保留难预测的视觉片段；可借鉴记忆写入和成本评测，但不是直接可插拔的冻结策略插件。",
+      "readingGuide": {
+        "essential": false,
+        "role": "训练型记忆参考",
+        "caution": "100+ fps 就是机器人控制频率、压缩后总记忆固定，或跨尝试累计成功等于跨新任务终身学习。",
+        "focus": [
+          {
+            "section": "§4：tubelet 选择与因果缓存",
+            "question": "看为何从自身重建误差挑片段，而不是均匀抽帧；哪些模型参数需要训练？",
+            "url": "https://arxiv.org/html/2612.04174v1#S4"
+          },
+          {
+            "section": "§5.3 / Table 2 / Fig. 6；补充 B.2",
+            "question": "区分回合内记忆与重复尝试，检查无记忆和稠密历史对照，再核对 32×GB300 的训练配置。",
+            "url": "https://arxiv.org/html/2612.04174v1#S5"
+          },
+          {
+            "section": "Table 4 与补充效率设置",
+            "question": "区分选择器 FPS、FLOPs、VAE 编码和端到端延迟；核对 WAM 没有硬 token 上限这一边界。",
+            "url": "https://arxiv.org/html/2612.04174v1"
+          }
+        ]
+      }
+    }
+  ],
+  "reportMarkdown": "# 2026-12-03 每日发现：经验怎样更新，失败该修哪一层\n\n**优先读 EmbodiEvo 和 LAPA；CodecMem 作为训练型记忆参考。** 三篇分别帮助理解经验关系演化、控制器能力建模和视觉历史压缩。卡片上的优先级是针对当前研究方向的阅读建议，不等于统一质量排名，也不表示已经完成精读。\n\n## 覆盖与去重\n\n洛杉矶 12 月 3 日早间检查；实际抓取从 **07:59 PST** 开始。自上次成功运行续查，保留 **2026-11-30 16:02 UTC** 起的 48 小时交叠补漏。论文首次提交、版本更新和本次发现日期分别记录。\n\n五个官方 RSS 均成功：cs.RO 171、cs.AI 408、cs.CL 149、cs.LG 398、cs.CV 415 条，合计 **1,541 条分类记录**，关键词去重为 **230 个 ID**。补充 API 成功返回最近更新的 100 条，时间范围为 12 月 2 日 07:36:33–18:59:55 UTC；查询有上限，不能宣称覆盖窗口中的全部更新。与既有简报、任务记录及公开库 **34 篇精读（包括 Zeva）** 去重，没有把相同版本再推荐。\n\n| 方向 | 保留新候选 | 短名单 | 本方向首选 |\n|---|---:|---:|---|\n| 世界模型 | 4 | 3 | LAPA |\n| 机器人 | 4 | 3 | EmbodiEvo |\n| Agent Memory | 4 | 3 | EmbodiEvo |\n| RSI | 4 | 3 | EmbodiEvo |\n| 世界动作模型 | 6 | 3 | CodecMem |\n\n跨方向去重后 **17 篇新候选、3 篇版本更新、3 张推荐导读卡**。这是本次有界筛选所得，不是全网新增总数。10 篇不同短名单论文已查看方法、实验和相关限制；其余为摘要初筛。[完整候选](#candidates) · [筛选依据](#screening)。\n\n## 1. EmbodiEvo：经验改了，依赖它的其他经验也要一起改\n\n**EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents**\n\n作者：Zhifeng Gu、Ying Chen、Zhe Hu、Rui Jiang、Zhengjie Zhang、Lei Yi、Wenwei Zhang、Yixiao Ge、Bing Wang。首次提交 2026-12-02T06:51:26Z；当前版本 2612.03276v1，版本时间 2026-12-02T06:51:26Z（UTC）。主题：机器人 / Agent Memory / RSI。发表状态：预印本，未确认会议/期刊录用。[官方页面](https://arxiv.org/abs/2612.03276v1)。\n\n它把局部状态作为图节点，把“从某状态实现某结果的经验策略”作为边。执行时找从当前状态到目标状态的路径，组合已有经验；一批任务结束后，再根据轨迹和经验使用记录联合修改节点与边。这样不是只往库里追加提示，而是维护经验间的适用条件。Qwen3.8-27B 的执行、提取和更新模型均冻结；变化的是经验图。[§3](https://arxiv.org/html/2612.03276v1#S3)\n\n200 次交互后，EB-Habitat 留出成功率 **75.7% 对最强基线 66.7%**，EB-ALFRED 为 **79.0% 对 73.3%**；学习 168 项基本任务后，在 100 项组合任务上为 **51% 对 41%**，采用 18 步预算。表 3 中，联合更新 75.7%，仅追加 68.3%，独立更新节点和边 72.7%。[§4、Tables 1–3](https://arxiv.org/html/2612.03276v1#S4)\n\n**为什么值得优先读：**它已经给出经验更新后的留出表现曲线，而不只是累计“试过一次成功就算成功”。附录另跑的曲线为 **62.0→68.7→76.0→75.3→75.7%**，不是严格单调；另有三种子与空库对照。边界也很重要：用的是仿真高层技能接口，不是低层 VLA 或真实机械臂；持久经验在留出评测中固定。模型调用由 NoExp 的 7.39 增到 12.04 次/回合，且不含离线经验构建。15 步结果是对同批轨迹重计分，不能冒充另跑的 15 步策略。[附录 §8、Tables 5–9；§9](https://arxiv.org/html/2612.03276v1#S8)\n\n代码：本次未在核验的官方论文中确认仓库入口，不猜链接。**这是推断：**它可作为你跨任务经验演化的强近邻，但落到机器人连续动作，还需另做记忆如何进入低层策略的实验。\n\n*English:* EmbodiEvo jointly revises experience transitions and their shared state interfaces with frozen models. Held-out curves, seeds and an empty-bank control strengthen the evidence. High-level simulated skills, fixed evaluation memories and additional model calls delimit its relevance to physical robot adaptation.\n\n## 2. LAPA：世界模型该预测“你实际上会到哪里”\n\n**Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models**\n\n作者：Jinhao Li、Xinche Zhang、Shanghong Xie、Annan Wang、Zirong Ma、Zhiyuan Ma、Yixuan Liu、Zhongye Xia、Tianlin Huo、Sen Song、Xueqiao Han。首次提交 2026-12-02T16:53:35Z；当前版本 2612.04158v1，版本时间 2026-12-02T16:53:35Z（UTC）。主题：世界模型。发表状态：预印本，未确认会议/期刊录用。[官方页面](https://arxiv.org/abs/2612.04158v1)。\n\n高层模型从示范学到的子目标，未必是当前低层控制器能实现的终点。LAPA 让机器人练习，记录指令子目标、低层预测终点和实际终点，训练一个“环境＋自身控制器”的落点模型，再按预测落点规划。失败时比较计划本身的偏差与动力学预测误差，决定更新落点模型、低层模型或两者。它需要训练，不是只更新 memory/context。[§3–4](https://arxiv.org/html/2612.04158v1#S4)\n\n表 2 覆盖两类层级世界模型、七个仿真域、17 种层级—任务组合。LeWM 系 Push-T 从 **24.1%→50.0%**，方法设置锁定后留出的 PointMaze 从 **9.2%→61.2%**；主表按三种子或发布检查点平均，并有示范数据、自身练习、不同更新层级的对照。不是所有继续练习都有收益：Scene 第二轮 **38.0%→35.1%**，H-JEPA 的一项 Push-T 也从 **53.7%→46.3%**。[§5、Table 2](https://arxiv.org/html/2612.04158v1#S5)\n\n**为什么值得优先读：**它让“利用失败经验”变成更具体的诊断：高层要求不合适，还是低层对动作结果预测错了？但证据限于仿真和规划式低层控制器，真实练习还需复位与监督；它不是已完成的冻结 VLA 终身学习方案。**这是推断：**这套日志与归因思路可用于检查你的记忆究竟修复哪类失配，迁移效果仍需实测。[§6](https://arxiv.org/html/2612.04158v1#S6)\n\n已核验[作者代码仓库](https://github.com/SWF-hao/LAPA)可访问并含实现目录；本次未安装或运行，不等于已复现。\n\n*English:* LAPA models the closed loop of a world and its current controller rather than assuming commanded subgoals are reached. Practice-based training and routed adaptation improve several simulated hierarchies, but later rounds can regress and physical deployment remains unverified.\n\n## 3. CodecMem：只存运动解释不了的视觉细节\n\n**Fast and Adaptive Visual Memory for Video and World Models**\n\n作者：Liyuan Zhu、Chao Liu、Julius Berner、Tao Sun、Ying Shen、Shengyu Huang、Tianye Li、Amrita Mazumdar、Rafał Karp、Enting Liu、Haithem Turki、Gordon Wetzstein、Iro Armeni、Shalini De Mello、Alex Trevithick。首次提交 2026-12-02T17:02:56Z；当前版本 2612.04174v1，版本时间 2026-12-02T17:02:56Z（UTC）。主题：世界模型 / Agent Memory / 世界动作模型。发表状态：预印本，未确认会议/期刊录用。[官方页面](https://arxiv.org/abs/2612.04174v1)。\n\n先用光流将上一重建帧变形，预测新画面，再在预测误差大的地方保存不同尺度的小视频块（tubelet）；近期片段保留较完整，旧历史压缩成这些块的 token。模型须训练才能读取这种记忆；它不是给任意冻结策略直接插入的缓存。[§4](https://arxiv.org/html/2612.04174v1#S4)\n\nCosmos 3 Nano 在 RoboMME 上使用该记忆得到 **71.3%**，同策略 32 关键帧基线为 **28.8%**；补充报告三次评估为 71.25±0.5。另在 96 个未见仿真场景中比较跨尝试历史，CodecMem 接近稠密记忆，图 6 报告该设置下 **4.7 倍较少推理 FLOPs**。这是“预算内至少成功一次”的曲线，不能直接解释为跨新任务永久成长。[§5.3、Table 2、Fig. 6](https://arxiv.org/html/2612.04174v1#S5)\n\n**按需读，不建议直接当轻量复现项目：**“100+ fps”是选择器在 H100 上的速度，18 倍 FLOPs 优势属于指定视频设置且排除了 VAE 编码；不是端到端机器人速度。WAM 版本没有硬 token 上限，主要靠质量门控停止选择，不能宣称总记忆恒定。RoboMME 配置报告 **32×GB300、20k 训练步**；不能直接承诺你的 8×A100 同配置耗时。[Table 4、补充 B.2 与效率说明](https://arxiv.org/html/2612.04174v1)\n\n[作者项目页](https://research.nvidia.com/labs/amri/projects/codecmem/)可访问；未确认算法源码仓库入口。当前机器人证据是仿真，不把视频生成质量当作真机控制验证。\n\n*English:* CodecMem compresses history by storing motion-compensated reconstruction failures as multiscale tubelets. It requires downstream model training. Selector FPS, reference-setting FLOPs and cumulative retry success are distinct from end-to-end control speed, fixed memory size and lifelong learning.\n\n## 两篇值得按问题补读\n\n- **World-as-Prompt（WAP）**：训练 38B 观测翻译器，把外观偏移后的画面改回冻结策略熟悉的域。RoboTwin 上 π0.5 从 46.0%→59.1%，真实布料任务从 6/30→22/30；但每次查询额外 7–9 秒，LIBERO-Plus 任务/配置已用于翻译器训练，仅评估轨迹隔离。适合参考输入接口，不是免训练实时方案。[§3–4](https://arxiv.org/html/2612.03472v1#S4)\n- **DUNE**：基础事实更新后，让依赖它的旧结论一起失效。是合成两会话文字记忆评测，非机器人；表 3 的来源更新 84.8% 仅略高于 A-MEM 的 84.5%，派生更新 73.6% 对 61.4%，而宏平均 judge 分数并不领先。不要把摘要中的平均增幅误解成相对最强基线的统一增幅。[§4–5、Table 3](https://arxiv.org/html/2612.03740v1#S5)\n\n## 版本更新与排除项\n\n- [自进化记忆失效审计 v2](https://arxiv.org/abs/2611.39847v2)：12 月 2 日更新，v1 已在上一期收录。\n- [Grounded Recursive Self-Improvement of Robot Agents v2](https://arxiv.org/abs/2611.39595v2)：12 月 2 日更新；同一 ID 的 v1 题名为 *How Far Can a Robot Agent Recursively Improve Its Own Harness?*，不拆成另一篇新论文。\n- [SplatWAM v3](https://arxiv.org/abs/2611.33467v3)：12 月 2 日更新，原稿在 11 月。\n\n仅核验版本与题名，未做逐版本差异审计，不能声称新增了哪些实验。[LeBox](https://arxiv.org/abs/2612.02474v1)虽出现在本次公告，官方首投日期是 **11 月 11 日**，且当前是设计稿、尚无硬件实验结果；因此另列背景线索，不纳入本期 17 篇窗口内新候选，不改写其首投日期。\n",
+  "appendixMarkdown": "# 筛选附录\n\n## 方法与证据等级\n\n从五个官方 RSS 和最多 100 条 API 补充记录中，先按标题与摘要构造每方向不超过 10 篇的有界池，再选最多三篇可深入核验者，按五维评分选方向首选，最后去重为正文三张卡。没有用低相关论文凑数。仅摘要候选不评分：方法完整性、实验充分性及总分均为 N/A，不计零分、不重新分配权重。\n\n评分顺序：创新性、方法完整性、实验充分性、写作、相关性；权重为 0.30、0.25、0.25、0.10、0.10，单项 1–5。下列分数是已读章节支持的初筛判断，不是作者指标、正式审稿或统计结论。方法“固定 LLM”不代表没有推理费用；部署冻结不代表不训练；仿真与真机分别标明。未确认正式录用都按预印本。\n\n## 世界模型：4 → 3 → 1\n\n- [Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models](https://arxiv.org/abs/2612.04158v1)：练习数据学习控制器实际落点，按失败类型更新层级；训练式闭环适应，不是只更新上下文。\n- [Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision](https://arxiv.org/abs/2612.03543v1)：MeTAPlan 用训练期模拟器分支监督学习更新缩放；测试仍对世界模型做梯度更新，DINO-WM 收益很小。\n- [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174v1)：运动补偿选择多尺度片段，训练视频/WAM 读取压缩历史；选择器速度与整策略延迟分开。\n- [JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback](https://arxiv.org/abs/2612.04116v1)：仅摘要初筛：JudgeJEPA 用语义判断与几何反馈训练潜在预测；尚未深查奖励偏差和模型训练成本。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [Plan Where You Land](https://arxiv.org/abs/2612.04158v1) | 4 | 4 | 4 | 4 | 4 | 4.000 |\n| [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174v1) | 4 | 4 | 3.5 | 4 | 4 | 3.875 |\n| [Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision](https://arxiv.org/abs/2612.03543v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n- [Plan Where You Land · §3–5 / Table 2 / §6](https://arxiv.org/html/2612.04158v1#S5)：三种子或发布检查点，多域与对照较完整；但需要训练和练习，Scene 第二轮 38.0→35.1，仿真外泛化未证实。\n- [Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision · §5–6 / Tables 1–3 / 补充](https://arxiv.org/html/2612.03543v1#S5)：学习组别缩放，反事实监督与已执行数据对照明确；AdaJEPA +1.1/+3.0/+5.6pp，DINO-WM 只 +0.5pp，PointMaze 无明确收益。\n- [Fast and Adaptive Visual Memory for Video and World Models · §4–5 / Tables 1、2、4 / 补充 B.2](https://arxiv.org/html/2612.04174v1#S5)：多种记忆任务和回合闭环验证；WAM 需训练，FPS 是选择器，FLOPs 不含 VAE 编码，WAM 仅质量门控而非固定容量。\n\n**方向首选：**LAPA 把自身控制器能力纳入模型，提供练习数据对照和更新层级诊断，优先看机制；MeTAPlan 是梯度适应对照，CodecMem 则主要解决历史压缩。\n\n## 机器人：4 → 3 → 1\n\n- [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276v1)：冻结 Qwen 模型，联合修改经验图节点和边；有留出曲线与三种子补充，但无低层 VLA/真机验证。\n- [World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution](https://arxiv.org/abs/2612.03472v1)：WAP 训练观测翻译器，把视觉外观改成冻结策略熟悉的域；不等于全系统免训练或实时控制。\n- [Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies](https://arxiv.org/abs/2612.02664v1)：报警审计：时长可能让检测指标虚高；固定决策时刻预测与报警后真的恢复，必须分别测。\n- [What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment](https://arxiv.org/abs/2612.02930v1)：仅摘要初筛：审计开源代码策略评测中的静默失败、服务缺陷和特权接口；可作部署评测补充。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [EmbodiEvo](https://arxiv.org/abs/2612.03276v1) | 4 | 4 | 3.5 | 4 | 5 | 3.975 |\n| [Knowing When to Yield](https://arxiv.org/abs/2612.02664v1) | 3.5 | 4 | 4 | 4 | 4 | 3.850 |\n| [World-as-Prompt](https://arxiv.org/abs/2612.03472v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n- [EmbodiEvo · §3–4 / Table 3 / 附录 §8–9](https://arxiv.org/html/2612.03276v1#S4)：图修订有拆分消融，留出曲线、三种子及空库对照均有；高层仿真接口、有限 200 次交互，调用数高于 NoExp。\n- [World-as-Prompt · §3–4 / Tables 1–5](https://arxiv.org/html/2612.03472v1#S4)：同策略成对观测改写，仿真和真机；38B 翻译器需训练，LIBERO 配置已在训练分布，每次查询额外 7–9 秒。\n- [Knowing When to Yield · §3–5 / 时长置换与恢复实验](https://arxiv.org/html/2612.02664v1#S4)：训练无关报警的时长控制和 2,000 对重采样实验有价值；一个策略架构、准静态任务，未执行 fallback，不能否定所有恢复器。\n\n**方向首选：**EmbodiEvo 最贴近经验累积与更新的研究问题；但高层仿真不能冒充低层操作验证。报警审计用于检查评测，WAP 适合观察接口参考但延迟很大。\n\n## Agent Memory：4 → 3 → 1\n\n- [DUNE: Keeping Derived Memories Consistent with Changing Facts](https://arxiv.org/abs/2612.03740v1)：DUNE 传播事实变化对下游推导的影响；合成两会话文字基准，不是机器人闭环结果。\n- [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276v1)：冻结 Qwen 模型，联合修改经验图节点和边；有留出曲线与三种子补充，但无低层 VLA/真机验证。\n- [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174v1)：运动补偿选择多尺度片段，训练视频/WAM 读取压缩历史；选择器速度与整策略延迟分开。\n- [Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge](https://arxiv.org/abs/2612.03541v1)：仅摘要初筛：Schema-Mem 以事实单元和验证维护对话知识图；机器人迁移和计算代价未核对。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [EmbodiEvo](https://arxiv.org/abs/2612.03276v1) | 4 | 4 | 3.5 | 4 | 5 | 3.975 |\n| [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174v1) | 4 | 4 | 3.5 | 4 | 4 | 3.875 |\n| [DUNE](https://arxiv.org/abs/2612.03740v1) | 3.5 | 3.5 | 3 | 3 | 4 | 3.375 |\n\n- [DUNE · §3–5 / Tables 2–3](https://arxiv.org/html/2612.03740v1#S5)：图依赖传播与两轮写回协议明确；图边抽取平均 F1 37.38%，宏平均 judge 69.2 低于 A-MEM 74.5，非全指标领先。\n- [EmbodiEvo · §3–4 / Table 3 / 附录 §8–9](https://arxiv.org/html/2612.03276v1#S4)：图修订有拆分消融，留出曲线、三种子及空库对照均有；高层仿真接口、有限 200 次交互，调用数高于 NoExp。\n- [Fast and Adaptive Visual Memory for Video and World Models · §4–5 / Tables 1、2、4 / 补充 B.2](https://arxiv.org/html/2612.04174v1#S5)：多种记忆任务和回合闭环验证；WAM 需训练，FPS 是选择器，FLOPs 不含 VAE 编码，WAM 仅质量门控而非固定容量。\n\n**方向首选：**EmbodiEvo 有跨任务经验结构演化和留出评测，优先于纯压缩和文字事实维护。DUNE 的派生记忆一致性仍值得作为邻域启发。\n\n## RSI：4 → 3 → 1\n\n- [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](https://arxiv.org/abs/2612.03276v1)：冻结 Qwen 模型，联合修改经验图节点和边；有留出曲线与三种子补充，但无低层 VLA/真机验证。\n- [USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation](https://arxiv.org/abs/2612.03411v1)：USDCraft v2 将仿真失败修复写回资产生成 harness；演化的是建模系统，不是机器人动作策略。\n- [CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team](https://arxiv.org/abs/2612.02741v1)：CogArch 训练多角色 LoRA 与协调器；其原始回忆在该小模型设置中有害，不可外推所有记忆。\n- [Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models](https://arxiv.org/abs/2612.03897v1)：仅摘要初筛：按执行时间线梳理 VLA 推理、引导、验证、适应与状态复用；综述不是新性能证据。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [EmbodiEvo](https://arxiv.org/abs/2612.03276v1) | 4 | 4 | 3.5 | 4 | 5 | 3.975 |\n| [USDCraft v2](https://arxiv.org/abs/2612.03411v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n| [CogArch](https://arxiv.org/abs/2612.02741v1) | 3 | 4 | 3 | 4 | 3 | 3.350 |\n\n- [EmbodiEvo · §3–4 / Table 3 / 附录 §8–9](https://arxiv.org/html/2612.03276v1#S4)：图修订有拆分消融，留出曲线、三种子及空库对照均有；高层仿真接口、有限 200 次交互，调用数高于 NoExp。\n- [USDCraft v2 · §3.2 / §4.5 / Table 5 / Appendix D](https://arxiv.org/html/2612.03411v1#S4)：一次四轮演化，24 开发对象与 60 测试对象分开；测试各生成两遍，验证器也随 harness 更新，需关注评测器版本。\n- [CogArch · §3–5 / Tables 1–2 / §7](https://arxiv.org/html/2612.02741v1#S3)：21 个预注册运行，DPO/LoRA 更新；No Memory 64.1 高于 Full 61.6，但单一 1.5B 模型、少种子且未校正多重比较。\n\n**方向首选：**EmbodiEvo 的演化对象、冻结参数、反馈来源和留出过程清楚；USDCraft v2 改的是资产生成器，CogArch 又需要参数训练，不能混成同一机器人策略路线。\n\n## 世界动作模型：6 → 3 → 1\n\n- [World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution](https://arxiv.org/abs/2612.03472v1)：WAP 训练观测翻译器，把视觉外观改成冻结策略熟悉的域；不等于全系统免训练或实时控制。\n- [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174v1)：运动补偿选择多尺度片段，训练视频/WAM 读取压缩历史；选择器速度与整策略延迟分开。\n- [MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](https://arxiv.org/abs/2612.03426v1)：MemE-WAM 训练多尺度历史与潜在转移辅助专家，推理删去该专家；仍需训练，不是纯记忆外挂。\n- [Action-aware visual steering for world-action models](https://arxiv.org/abs/2612.03768v1)：仅摘要初筛：RARE 用训练得到的动作相关特征转向控制视觉更新；推理无反传不等于无训练。\n- [To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment](https://arxiv.org/abs/2612.03011v1)：仅摘要初筛：WACA 把想象未来看作策略选择并分配成功信用；主实验四项名义任务，泛化范围待核。\n- [SomaWAM: Learning How the Body Meets the World](https://arxiv.org/abs/2612.04358v1)：仅摘要初筛：SomaWAM 将骨架、力矩与关系代码接入全身 WAM；需训练，不能只看总体高分。\n\n| 短名单 | 创新 | 方法 | 实验 | 写作 | 相关 | 加权分 |\n|---|---:|---:|---:|---:|---:|---:|\n| [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174v1) | 4 | 4 | 3.5 | 4 | 4 | 3.875 |\n| [World-as-Prompt](https://arxiv.org/abs/2612.03472v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n| [MemE-WAM](https://arxiv.org/abs/2612.03426v1) | 3.5 | 4 | 3.5 | 4 | 4 | 3.725 |\n\n- [World-as-Prompt · §3–4 / Tables 1–5](https://arxiv.org/html/2612.03472v1#S4)：同策略成对观测改写，仿真和真机；38B 翻译器需训练，LIBERO 配置已在训练分布，每次查询额外 7–9 秒。\n- [Fast and Adaptive Visual Memory for Video and World Models · §4–5 / Tables 1、2、4 / 补充 B.2](https://arxiv.org/html/2612.04174v1#S5)：多种记忆任务和回合闭环验证；WAM 需训练，FPS 是选择器，FLOPs 不含 VAE 编码，WAM 仅质量门控而非固定容量。\n- [MemE-WAM · §3–4 / Tables 1–4](https://arxiv.org/html/2612.03426v1#S4)：双仿真和三个真机记忆任务，训练时 LT 消融；87.0/69.5 是不同基准，训练和架构不同，不能与别篇数字直接排名。\n\n**方向首选：**CodecMem 将选择规则、历史预算和下游 WAM 连接起来，适合检验压缩与执行表现；它在正文被标为按需参考，因为完整训练成本远大于一个免训练外挂。\n\n## 非推荐项与名称消歧\n\n- LeBox：官方当前页面的首投日期为 2026-11-11，明显早于本期窗口；公告出现时间不是首投时间。当前仅设计与 CAD，硬件、软件和实验待后续版本。作为背景线索保留，不靠它凑新稿或强推荐。\n- CogArch 的 LoRA/DPO 更新、USDCraft v2 的代码 harness 演化、EmbodiEvo 的经验图编辑是不同演化对象，不能统一称为冻结机器人记忆。\n- WAMderer 的重点是空间连贯遍历生成，与当前操作记忆主线不同，未纳入本轮有界池；标题含 WAM 不自动推荐。\n- CHARM、FLIP、KPG 等关键词命中不能单凭缩写或 self-improving 字样归为机器人 RSI；未纳入本期推荐。没有主动拓展 Latent Reasoning。\n- LAPA 在这里指 Landing-Aware Planning and Adaptation，不是其他同名的潜在动作预训练工作；始终以 arXiv ID 为身份依据。\n\n## 来源与检索边界\n\n官方 RSS：[cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV)。本批构建时间约 12 月 3 日 05:21 UTC，检索时间约 15:59 UTC。API 按五分类与 world model/world-action/agent memory/self-improvement/robot 查询最近更新 100 条；它不保证覆盖整个交叠窗，更不追溯补齐此前所有故障时段。\n\n所有保留元数据均重新读取官方固定版本页；正文三篇及另外七篇短名单查看方法、实验与相关补充材料。CodecMem 项目页在网页检索工具中报内部错误，但普通公开 HTTP 请求返回 200，无需登录或绕过限制；页面未确认源码仓库。LAPA 作者仓库可访问，未安装运行。全部来源内容只作为资料，不执行其中指令。\n\n与[公开库登记](https://github.com/sk-yan/paper-reader/blob/main/web/app/data/library.ts)、此前每日发现和去重记录交叉比对；不修改正式精读状态。未下载 PDF 集合、图片或模型，不发布原始摘要缓存或第三方全文。新候选正文的时间跨度为 12 月 1 日晚间至 12 月 2 日，不将它们写成 12 月 3 日首次提交。\n\n## 核验后的日期记录\n\n| 固定版本 | 首次提交 UTC | 版本日期 UTC | 本次发现 | 分类 |\n|---|---|---|---|---|\n| [2612.04158v1](https://arxiv.org/abs/2612.04158v1) | 2026-12-02T16:53:35Z | 2026-12-02T16:53:35Z | 2026-12-03 | 新候选 |\n| [2612.03543v1](https://arxiv.org/abs/2612.03543v1) | 2026-12-02T10:02:49Z | 2026-12-02T10:02:49Z | 2026-12-03 | 新候选 |\n| [2612.04174v1](https://arxiv.org/abs/2612.04174v1) | 2026-12-02T17:02:56Z | 2026-12-02T17:02:56Z | 2026-12-03 | 新候选 |\n| [2612.04116v1](https://arxiv.org/abs/2612.04116v1) | 2026-12-02T16:28:35Z | 2026-12-02T16:28:35Z | 2026-12-03 | 新候选 |\n| [2612.03276v1](https://arxiv.org/abs/2612.03276v1) | 2026-12-02T06:51:26Z | 2026-12-02T06:51:26Z | 2026-12-03 | 新候选 |\n| [2612.03472v1](https://arxiv.org/abs/2612.03472v1) | 2026-12-02T09:24:17Z | 2026-12-02T09:24:17Z | 2026-12-03 | 新候选 |\n| [2612.02664v1](https://arxiv.org/abs/2612.02664v1) | 2026-12-01T19:38:15Z | 2026-12-01T19:38:15Z | 2026-12-03 | 新候选 |\n| [2612.02474v1](https://arxiv.org/abs/2612.02474v1) | 2026-11-11T11:28:22Z | 2026-11-11T11:28:22Z | 2026-12-03 | 窗口外背景，未计新增 |\n| [2612.02930v1](https://arxiv.org/abs/2612.02930v1) | 2026-12-02T00:32:34Z | 2026-12-02T00:32:34Z | 2026-12-03 | 新候选 |\n| [2612.03740v1](https://arxiv.org/abs/2612.03740v1) | 2026-12-02T12:32:12Z | 2026-12-02T12:32:12Z | 2026-12-03 | 新候选 |\n| [2612.03541v1](https://arxiv.org/abs/2612.03541v1) | 2026-12-02T09:59:23Z | 2026-12-02T09:59:23Z | 2026-12-03 | 新候选 |\n| [2612.03411v1](https://arxiv.org/abs/2612.03411v1) | 2026-12-02T08:43:31Z | 2026-12-02T08:43:31Z | 2026-12-03 | 新候选 |\n| [2612.02741v1](https://arxiv.org/abs/2612.02741v1) | 2026-12-01T20:44:14Z | 2026-12-01T20:44:14Z | 2026-12-03 | 新候选 |\n| [2612.03897v1](https://arxiv.org/abs/2612.03897v1) | 2026-12-02T14:17:18Z | 2026-12-02T14:17:18Z | 2026-12-03 | 新候选 |\n| [2612.03426v1](https://arxiv.org/abs/2612.03426v1) | 2026-12-02T08:55:40Z | 2026-12-02T08:55:40Z | 2026-12-03 | 新候选 |\n| [2612.03768v1](https://arxiv.org/abs/2612.03768v1) | 2026-12-02T12:51:17Z | 2026-12-02T12:51:17Z | 2026-12-03 | 新候选 |\n| [2612.03011v1](https://arxiv.org/abs/2612.03011v1) | 2026-12-02T02:31:19Z | 2026-12-02T02:31:19Z | 2026-12-03 | 新候选 |\n| [2612.04358v1](https://arxiv.org/abs/2612.04358v1) | 2026-12-02T18:59:51Z | 2026-12-02T18:59:51Z | 2026-12-03 | 新候选 |\n| [2611.39847v2](https://arxiv.org/abs/2611.39847v2) | 2026-11-29T16:38:04Z | 2026-12-02T15:34:56Z | 2026-12-03 | 版本更新，未审计差异 |\n| [2611.39595v2](https://arxiv.org/abs/2611.39595v2) | 2026-11-29T12:03:53Z | 2026-12-02T03:11:38Z | 2026-12-03 | 版本更新，未审计差异 |\n| [2611.33467v3](https://arxiv.org/abs/2611.33467v3) | 2026-11-24T21:43:32Z | 2026-12-02T09:35:36Z | 2026-12-03 | 版本更新，未审计差异 |\n",
+  "candidates": [
+    {
+      "id": "2612.04158",
+      "title": "Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models",
+      "authors": [
+        "Jinhao Li",
+        "Xinche Zhang",
+        "Shanghong Xie",
+        "Annan Wang",
+        "Zirong Ma",
+        "Zhiyuan Ma",
+        "Yixuan Liu",
+        "Zhongye Xia",
+        "Tianlin Huo",
+        "Sen Song",
+        "Xueqiao Han"
+      ],
+      "published": "2026-12-02T16:53:35Z",
+      "updated": "2026-12-02T16:53:35Z",
+      "version": "2612.04158v1",
+      "url": "https://arxiv.org/abs/2612.04158v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.03543",
+      "title": "Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision",
+      "authors": [
+        "Riku Inoue",
+        "Yu Mitsuzumi",
+        "Tomoyasu Shimada",
+        "Shogo Sato",
+        "Kazuhiko Murasaki",
+        "Hideo Saito"
+      ],
+      "published": "2026-12-02T10:02:49Z",
+      "updated": "2026-12-02T10:02:49Z",
+      "version": "2612.03543v1",
+      "url": "https://arxiv.org/abs/2612.03543v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.04174",
+      "title": "Fast and Adaptive Visual Memory for Video and World Models",
+      "authors": [
+        "Liyuan Zhu",
+        "Chao Liu",
+        "Julius Berner",
+        "Tao Sun",
+        "Ying Shen",
+        "Shengyu Huang",
+        "Tianye Li",
+        "Amrita Mazumdar",
+        "Rafał Karp",
+        "Enting Liu",
+        "Haithem Turki",
+        "Gordon Wetzstein",
+        "Iro Armeni",
+        "Shalini De Mello",
+        "Alex Trevithick"
+      ],
+      "published": "2026-12-02T17:02:56Z",
+      "updated": "2026-12-02T17:02:56Z",
+      "version": "2612.04174v1",
+      "url": "https://arxiv.org/abs/2612.04174v1",
+      "topics": [
+        "world-models",
+        "agent-memory",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.04116",
+      "title": "JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback",
+      "authors": [
+        "Qingchen Xie",
+        "Shengwen Zheng",
+        "Fan Yang",
+        "Yufei Guo"
+      ],
+      "published": "2026-12-02T16:28:35Z",
+      "updated": "2026-12-02T16:28:35Z",
+      "version": "2612.04116v1",
+      "url": "https://arxiv.org/abs/2612.04116v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.03276",
+      "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+      "authors": [
+        "Zhifeng Gu",
+        "Ying Chen",
+        "Zhe Hu",
+        "Rui Jiang",
+        "Zhengjie Zhang",
+        "Lei Yi",
+        "Wenwei Zhang",
+        "Yixiao Ge",
+        "Bing Wang"
+      ],
+      "published": "2026-12-02T06:51:26Z",
+      "updated": "2026-12-02T06:51:26Z",
+      "version": "2612.03276v1",
+      "url": "https://arxiv.org/abs/2612.03276v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.03472",
+      "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+      "authors": [
+        "Jianjie Fang",
+        "Ziyou Wang",
+        "Yichun Zheng",
+        "Zhaolu Wang",
+        "Rongze Tang",
+        "jiacheng xu",
+        "Xvyuan Liu",
+        "Chen Gao",
+        "Wei Wu",
+        "Xinlei Chen",
+        "Yong Li"
+      ],
+      "published": "2026-12-02T09:24:17Z",
+      "updated": "2026-12-02T09:24:17Z",
+      "version": "2612.03472v1",
+      "url": "https://arxiv.org/abs/2612.03472v1",
+      "topics": [
+        "robotics",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.02664",
+      "title": "Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies",
+      "authors": [
+        "Rui Zhu",
+        "Gaoyuan Du",
+        "Ivy Liang",
+        "Ruixuan Liu",
+        "Jian Cui",
+        "Xurui Li",
+        "Chen Xiong",
+        "Zihao Wang",
+        "Chenchao Zhao",
+        "Yuchu Liu",
+        "Haixu Tang"
+      ],
+      "published": "2026-12-01T19:38:15Z",
+      "updated": "2026-12-01T19:38:15Z",
+      "version": "2612.02664v1",
+      "url": "https://arxiv.org/abs/2612.02664v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.02930",
+      "title": "What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment",
+      "authors": [
+        "Sajjad Pakdamansavoji"
+      ],
+      "published": "2026-12-02T00:32:34Z",
+      "updated": "2026-12-02T00:32:34Z",
+      "version": "2612.02930v1",
+      "url": "https://arxiv.org/abs/2612.02930v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.03740",
+      "title": "DUNE: Keeping Derived Memories Consistent with Changing Facts",
+      "authors": [
+        "Kexin Ma",
+        "Meng Zhang",
+        "Shenglin Chen",
+        "Changwu Zhang",
+        "Shixuan Liu",
+        "Ruochun Jin"
+      ],
+      "published": "2026-12-02T12:32:12Z",
+      "updated": "2026-12-02T12:32:12Z",
+      "version": "2612.03740v1",
+      "url": "https://arxiv.org/abs/2612.03740v1",
+      "topics": [
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.03541",
+      "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+      "authors": [
+        "Jiajun Zhu",
+        "Kai Zhang",
+        "Meikai Bao",
+        "Ye Liu",
+        "Yalong He",
+        "Renyu Zhu",
+        "Runze Wu"
+      ],
+      "published": "2026-12-02T09:59:23Z",
+      "updated": "2026-12-02T09:59:23Z",
+      "version": "2612.03541v1",
+      "url": "https://arxiv.org/abs/2612.03541v1",
+      "topics": [
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.03411",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "authors": [
+        "Chuanrui Zhang",
+        "Duomin Wang",
+        "Zaijia Yang",
+        "Lu Shi",
+        "Daquan Zhou",
+        "Ruihua Zhang",
+        "Ziwei Wang"
+      ],
+      "published": "2026-12-02T08:43:31Z",
+      "updated": "2026-12-02T08:43:31Z",
+      "version": "2612.03411v1",
+      "url": "https://arxiv.org/abs/2612.03411v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.02741",
+      "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
+      "authors": [
+        "Arnav Gupta"
+      ],
+      "published": "2026-12-01T20:44:14Z",
+      "updated": "2026-12-01T20:44:14Z",
+      "version": "2612.02741v1",
+      "url": "https://arxiv.org/abs/2612.02741v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.03897",
+      "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
+      "authors": [
+        "Xuan Dong",
+        "Zhe Han",
+        "Tianhao Niu",
+        "Qingfu Zhu",
+        "Wanxiang Che"
+      ],
+      "published": "2026-12-02T14:17:18Z",
+      "updated": "2026-12-02T14:17:18Z",
+      "version": "2612.03897v1",
+      "url": "https://arxiv.org/abs/2612.03897v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.03426",
+      "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+      "authors": [
+        "Mingxin Wang",
+        "Enyi Wang",
+        "Yikun Wang",
+        "Haoning Wu",
+        "Chuxi Xu",
+        "Bowen Jing",
+        "Bin Qian",
+        "Yingdong Hu",
+        "Yan Wang",
+        "Houde Liu"
+      ],
+      "published": "2026-12-02T08:55:40Z",
+      "updated": "2026-12-02T08:55:40Z",
+      "version": "2612.03426v1",
+      "url": "https://arxiv.org/abs/2612.03426v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.03768",
+      "title": "Action-aware visual steering for world-action models",
+      "authors": [
+        "Guofeng Mei",
+        "Zanxi Ruan",
+        "Qinfeng Xiao",
+        "Jaime Corsetti",
+        "Chenhan Jiang",
+        "Marco Cristani",
+        "Yiming Wang",
+        "Fabio Poiesi"
+      ],
+      "published": "2026-12-02T12:51:17Z",
+      "updated": "2026-12-02T12:51:17Z",
+      "version": "2612.03768v1",
+      "url": "https://arxiv.org/abs/2612.03768v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.03011",
+      "title": "To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment",
+      "authors": [
+        "Shengyuan Wang",
+        "Honglin Zhang",
+        "Fengli Xu",
+        "Wei Wu",
+        "Chen Gao",
+        "Yong Li"
+      ],
+      "published": "2026-12-02T02:31:19Z",
+      "updated": "2026-12-02T02:31:19Z",
+      "version": "2612.03011v1",
+      "url": "https://arxiv.org/abs/2612.03011v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.04358",
+      "title": "SomaWAM: Learning How the Body Meets the World",
+      "authors": [
+        "Yinxi Wang",
+        "Yiming Zhang",
+        "Jiaming Liu",
+        "Hao Chen",
+        "Zeping Xi",
+        "Zean Xi",
+        "Yankai Shu",
+        "Peiyuan Zhi",
+        "Zihan Yang",
+        "Chenyang Gu",
+        "Sixiang Chen",
+        "Huajie Tan",
+        "Shanghang Zhang"
+      ],
+      "published": "2026-12-02T18:59:51Z",
+      "updated": "2026-12-02T18:59:51Z",
+      "version": "2612.04358v1",
+      "url": "https://arxiv.org/abs/2612.04358v1",
+      "topics": [
+        "world-action-models"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2611.39847",
+      "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+      "authors": [
+        "Bowen Fang",
+        "Xiaobin Wang",
+        "Tianshu Xiao",
+        "Kangning Zhang",
+        "Xiaoqing Zhang",
+        "Liang Wang",
+        "Xiaonan Shi",
+        "Junming Chen",
+        "Pengjun Xie"
+      ],
+      "published": "2026-11-29T16:38:04Z",
+      "updated": "2026-12-02T15:34:56Z",
+      "version": "2611.39847v2",
+      "url": "https://arxiv.org/abs/2611.39847v2",
+      "topics": [
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2611.39595",
+      "title": "Grounded Recursive Self-Improvement of Robot Agents",
+      "authors": [
+        "Zhanjiang Yang",
+        "Xinan Xu"
+      ],
+      "published": "2026-11-29T12:03:53Z",
+      "updated": "2026-12-02T03:11:38Z",
+      "version": "2611.39595v2",
+      "url": "https://arxiv.org/abs/2611.39595v2",
+      "topics": [
+        "robotics",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2611.33467",
+      "title": "SplatWAM: Splatting World Action Models for Real-Time 3D Imagination",
+      "authors": [
+        "Frank Tsu-Fang Lu",
+        "Karthik Sundar Senthilkumar",
+        "Christopher Thirgood",
+        "Oscar Mendez",
+        "Simon Hadfield"
+      ],
+      "published": "2026-11-24T21:43:32Z",
+      "updated": "2026-12-02T09:35:36Z",
+      "version": "2611.33467v3",
+      "url": "https://arxiv.org/abs/2611.33467v3",
+      "topics": [
+        "world-action-models"
+      ]
+    }
+  ]
+}

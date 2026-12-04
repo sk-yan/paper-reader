@@ -610,5 +610,41 @@
       "readings/zeva/"
     ],
     "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "embodievo",
+    "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+    "authors": "Zhifeng Gu, Ying Chen, Zhe Hu, Rui Jiang, Zhengjie Zhang, Lei Yi, Wenwei Zhang, Yixiao Ge, Bing Wang",
+    "year": 2026,
+    "reviewed_at": "2026-12-03",
+    "source_url": "https://arxiv.org/abs/2612.03276v1",
+    "license_url": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+    "license_id": "LicenseRef-arXiv-nonexclusive-distrib-1.0",
+    "decision": "exclude",
+    "note": "arXiv v1 标注非独占分发许可；仅公开原创导师报告与官方来源。",
+    "content_paths": [
+      "web/app/data/papers/embodievo/paper.ts",
+      "web/app/data/papers/embodievo/report.ts",
+      "readings/embodievo/"
+    ],
+    "report_license": "CC-BY-4.0"
+  },
+  {
+    "slug": "lapa",
+    "source_url": "https://arxiv.org/abs/2612.04158v1",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_id": "CC-BY-4.0",
+    "decision": "include",
+    "note": "arXiv v1 标注 CC BY 4.0；中译、图表重排及转换是改编，不代表作者认可。",
+    "title": "Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models",
+    "authors": "Jinhao Li, Xinche Zhang, Shanghong Xie, Annan Wang, Zirong Ma, Zhiyuan Ma, Yixuan Liu, Zhongye Xia, Tianlin Huo, Sen Song, Xueqiao Han",
+    "year": 2026,
+    "reviewed_at": "2026-12-03",
+    "content_paths": [
+      "web/app/data/papers/lapa/paper.ts",
+      "web/app/data/papers/lapa/report.ts",
+      "readings/lapa/"
+    ],
+    "report_license": "CC-BY-4.0"
   }
 ]

@@ -1,9 +1,11 @@
 # 论文精读目录
 
-34 篇导师报告可在 GitHub 阅读；制作状态以网站卡片为准。完整版包含许可范围内的原文、译文与图表；报告版只有原创分析与官方来源。
+36 篇导师报告可在 GitHub 阅读；制作状态以网站卡片为准。完整版包含许可范围内的原文、译文与图表；报告版只有原创分析与官方来源。
 
 | 论文 | 精读报告 | 双语全文 | 内容许可 |
 | --- | --- | --- | --- |
+| EmbodiEvo | [导师报告](embodievo/report.md) | [官方原文](https://arxiv.org/abs/2612.03276v1) | 原创报告 |
+| LAPA · Plan Where You Land | [导师报告](lapa/report.md) | [全文中英对照](lapa/paper.md) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining | [阅读报告](openwam/report.md) | [中英对照](openwam/paper.md) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence | [阅读报告](zetta/report.md) | [中英对照](zetta/paper.md) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Self-Evolving World Models for LLM Agent Planning | [阅读报告](worldevolver/report.md) | [官方原文](https://arxiv.org/abs/2606.30639v1) | 仅公开原创报告 |

@@ -54166,5 +54166,8931 @@
       ]
     ],
     "method": "reviewed-bibliography"
+  },
+  "lapa-b0001": {
+    "hash": "361bdc10",
+    "ends": [
+      [
+        154,
+        144
+      ],
+      [
+        264,
+        192
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0002": {
+    "hash": "ec35b72f",
+    "ends": [
+      [
+        73,
+        20
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0003": {
+    "hash": "e22bce06",
+    "ends": [
+      [
+        8,
+        2
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0004": {
+    "hash": "8bdae955",
+    "ends": [
+      [
+        136,
+        39
+      ],
+      [
+        269,
+        79
+      ],
+      [
+        574,
+        181
+      ],
+      [
+        968,
+        286
+      ],
+      [
+        1145,
+        341
+      ],
+      [
+        1524,
+        468
+      ],
+      [
+        1763,
+        543
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0005": {
+    "hash": "417838ac",
+    "ends": [
+      [
+        14,
+        4
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0006": {
+    "hash": "ac1a289a",
+    "ends": [
+      [
+        78,
+        24
+      ],
+      [
+        376,
+        164
+      ],
+      [
+        469,
+        205
+      ],
+      [
+        567,
+        256
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0007": {
+    "hash": "42ba5990",
+    "ends": [
+      [
+        370,
+        159
+      ],
+      [
+        544,
+        225
+      ],
+      [
+        797,
+        310
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0008": {
+    "hash": "e902f3de",
+    "ends": [
+      [
+        278,
+        87
+      ],
+      [
+        384,
+        120
+      ],
+      [
+        511,
+        164
+      ],
+      [
+        553,
+        178
+      ],
+      [
+        710,
+        234
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0009": {
+    "hash": "32df127f",
+    "ends": [
+      [
+        84,
+        28
+      ],
+      [
+        424,
+        152
+      ],
+      [
+        553,
+        192
+      ],
+      [
+        636,
+        215
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0010": {
+    "hash": "3b6cf3b2",
+    "ends": [
+      [
+        145,
+        49
+      ],
+      [
+        286,
+        84
+      ],
+      [
+        870,
+        259
+      ],
+      [
+        1095,
+        324
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0011": {
+    "hash": "8020f1b1",
+    "ends": [
+      [
+        344,
+        136
+      ],
+      [
+        646,
+        257
+      ],
+      [
+        754,
+        289
+      ],
+      [
+        923,
+        339
+      ],
+      [
+        945,
+        346
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0012": {
+    "hash": "be18f64d",
+    "ends": [
+      [
+        304,
+        80
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0013": {
+    "hash": "cbb1954c",
+    "ends": [
+      [
+        261,
+        80
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0014": {
+    "hash": "552e1f23",
+    "ends": [
+      [
+        288,
+        98
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0015": {
+    "hash": "cb8fc696",
+    "ends": [
+      [
+        57,
+        25
+      ],
+      [
+        82,
+        35
+      ],
+      [
+        235,
+        110
+      ],
+      [
+        394,
+        166
+      ],
+      [
+        422,
+        178
+      ],
+      [
+        670,
+        280
+      ],
+      [
+        698,
+        290
+      ],
+      [
+        751,
+        318
+      ],
+      [
+        1025,
+        409
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0016": {
+    "hash": "ecdd8c1f",
+    "ends": [
+      [
+        14,
+        6
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0017": {
+    "hash": "bd9590c3",
+    "ends": [
+      [
+        177,
+        56
+      ],
+      [
+        205,
+        71
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0018": {
+    "hash": "70f395fc",
+    "ends": [
+      [
+        41,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0019": {
+    "hash": "ec27d304",
+    "ends": [
+      [
+        347,
+        192
+      ],
+      [
+        524,
+        270
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0020": {
+    "hash": "b679b427",
+    "ends": [
+      [
+        51,
+        17
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0021": {
+    "hash": "62e88b1a",
+    "ends": [
+      [
+        190,
+        77
+      ],
+      [
+        635,
+        290
+      ],
+      [
+        714,
+        315
+      ],
+      [
+        950,
+        381
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0022": {
+    "hash": "2245616",
+    "ends": [
+      [
+        62,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0023": {
+    "hash": "d4beb6f6",
+    "ends": [
+      [
+        208,
+        86
+      ],
+      [
+        486,
+        232
+      ],
+      [
+        675,
+        300
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0024": {
+    "hash": "7d997f6e",
+    "ends": [
+      [
+        20,
+        6
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0025": {
+    "hash": "5b16226",
+    "ends": [
+      [
+        21,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0026": {
+    "hash": "39c66c0c",
+    "ends": [
+      [
+        169,
+        88
+      ],
+      [
+        482,
+        264
+      ],
+      [
+        658,
+        346
+      ],
+      [
+        997,
+        519
+      ],
+      [
+        1093,
+        579
+      ],
+      [
+        1297,
+        651
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0027": {
+    "hash": "94cb8432",
+    "ends": [
+      [
+        16,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0028": {
+    "hash": "159d0a06",
+    "ends": [
+      [
+        84,
+        50
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0029": {
+    "hash": "d26cf3d",
+    "ends": [
+      [
+        132,
+        132
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0030": {
+    "hash": "b1987d8e",
+    "ends": [
+      [
+        149,
+        71
+      ],
+      [
+        331,
+        204
+      ],
+      [
+        410,
+        247
+      ],
+      [
+        591,
+        320
+      ],
+      [
+        859,
+        466
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0031": {
+    "hash": "5049a3",
+    "ends": [
+      [
+        37,
+        13
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0032": {
+    "hash": "a175a11a",
+    "ends": [
+      [
+        106,
+        25
+      ],
+      [
+        191,
+        55
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0033": {
+    "hash": "94f88fef",
+    "ends": [
+      [
+        36,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0034": {
+    "hash": "e76d4287",
+    "ends": [
+      [
+        316,
+        157
+      ],
+      [
+        456,
+        219
+      ],
+      [
+        869,
+        547
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0035": {
+    "hash": "fada41d2",
+    "ends": [
+      [
+        147,
+        79
+      ],
+      [
+        320,
+        176
+      ],
+      [
+        375,
+        196
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0036": {
+    "hash": "bdb9f4f5",
+    "ends": [
+      [
+        33,
+        6
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0037": {
+    "hash": "305c231e",
+    "ends": [
+      [
+        149,
+        97
+      ],
+      [
+        395,
+        266
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0038": {
+    "hash": "c4c72d24",
+    "ends": [
+      [
+        31,
+        11
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0039": {
+    "hash": "5bebf6aa",
+    "ends": [
+      [
+        266,
+        172
+      ],
+      [
+        316,
+        209
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0040": {
+    "hash": "cc0a084b",
+    "ends": [
+      [
+        213,
+        213
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0041": {
+    "hash": "3b5b1cda",
+    "ends": [
+      [
+        53,
+        35
+      ],
+      [
+        173,
+        125
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0042": {
+    "hash": "5819ea3a",
+    "ends": [
+      [
+        165,
+        63
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0043": {
+    "hash": "c3b0438",
+    "ends": [
+      [
+        29,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0044": {
+    "hash": "b6d9df0a",
+    "ends": [
+      [
+        327,
+        150
+      ],
+      [
+        385,
+        177
+      ],
+      [
+        599,
+        307
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0045": {
+    "hash": "483effe4",
+    "ends": [
+      [
+        41,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0046": {
+    "hash": "ef7b8327",
+    "ends": [
+      [
+        731,
+        397
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0047": {
+    "hash": "5824e2eb",
+    "ends": [
+      [
+        123,
+        54
+      ],
+      [
+        338,
+        138
+      ],
+      [
+        491,
+        184
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0048": {
+    "hash": "fd2d87b0",
+    "ends": [
+      [
+        20,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0049": {
+    "hash": "8178d93a",
+    "ends": [
+      [
+        148,
+        77
+      ],
+      [
+        363,
+        252
+      ],
+      [
+        390,
+        261
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0050": {
+    "hash": "100c1d6b",
+    "ends": [
+      [
+        75,
+        75
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0051": {
+    "hash": "efb6cb85",
+    "ends": [
+      [
+        73,
+        26
+      ],
+      [
+        290,
+        109
+      ],
+      [
+        459,
+        161
+      ],
+      [
+        542,
+        192
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0052": {
+    "hash": "ff965175",
+    "ends": [
+      [
+        39,
+        11
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0053": {
+    "hash": "715e2f1d",
+    "ends": [
+      [
+        213,
+        69
+      ],
+      [
+        373,
+        120
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0054": {
+    "hash": "51323b5c",
+    "ends": [
+      [
+        21,
+        8
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0055": {
+    "hash": "4e6bcd8",
+    "ends": [
+      [
+        217,
+        116
+      ],
+      [
+        276,
+        131
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0056": {
+    "hash": "9485b567",
+    "ends": [
+      [
+        31,
+        11
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0057": {
+    "hash": "fcf5768",
+    "ends": [
+      [
+        83,
+        32
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0058": {
+    "hash": "46964a21",
+    "ends": [
+      [
+        64,
+        64
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0059": {
+    "hash": "bcca6d53",
+    "ends": [
+      [
+        185,
+        75
+      ],
+      [
+        458,
+        221
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0060": {
+    "hash": "3a128128",
+    "ends": [
+      [
+        23,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0061": {
+    "hash": "72f8d388",
+    "ends": [
+      [
+        61,
+        18
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0062": {
+    "hash": "871a58ed",
+    "ends": [
+      [
+        64,
+        64
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0063": {
+    "hash": "6794f007",
+    "ends": [
+      [
+        30,
+        16
+      ],
+      [
+        207,
+        76
+      ],
+      [
+        242,
+        98
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0064": {
+    "hash": "74e944a",
+    "ends": [
+      [
+        21,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0065": {
+    "hash": "2fcb9d5e",
+    "ends": [
+      [
+        234,
+        80
+      ],
+      [
+        317,
+        124
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0066": {
+    "hash": "c89e9d01",
+    "ends": [
+      [
+        32,
+        10
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0067": {
+    "hash": "19369f23",
+    "ends": [
+      [
+        337,
+        147
+      ],
+      [
+        445,
+        184
+      ],
+      [
+        746,
+        300
+      ],
+      [
+        988,
+        417
+      ],
+      [
+        1099,
+        449
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0068": {
+    "hash": "c288a786",
+    "ends": [
+      [
+        16,
+        10
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0069": {
+    "hash": "2314be4b",
+    "ends": [
+      [
+        54,
+        26
+      ],
+      [
+        238,
+        96
+      ],
+      [
+        426,
+        170
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0070": {
+    "hash": "3774014d",
+    "ends": [
+      [
+        29,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0071": {
+    "hash": "f89f7914",
+    "ends": [
+      [
+        84,
+        73
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0072": {
+    "hash": "fdfecd93",
+    "ends": [
+      [
+        50,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0073": {
+    "hash": "65585be4",
+    "ends": [
+      [
+        44,
+        23
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0074": {
+    "hash": "5aaaf5ed",
+    "ends": [
+      [
+        71,
+        47
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0075": {
+    "hash": "5cf4a9d5",
+    "ends": [
+      [
+        80,
+        63
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0076": {
+    "hash": "b0b2ff65",
+    "ends": [
+      [
+        107,
+        93
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0077": {
+    "hash": "7a1770cf",
+    "ends": [
+      [
+        108,
+        100
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0078": {
+    "hash": "3a26e4b4",
+    "ends": [
+      [
+        12,
+        9
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0079": {
+    "hash": "2e66b58",
+    "ends": [
+      [
+        10,
+        9
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0080": {
+    "hash": "8087731e",
+    "ends": [
+      [
+        76,
+        50
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0081": {
+    "hash": "39749b71",
+    "ends": [
+      [
+        61,
+        53
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0082": {
+    "hash": "b7ea8baf",
+    "ends": [
+      [
+        66,
+        52
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0083": {
+    "hash": "ce157907",
+    "ends": [
+      [
+        13,
+        4
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0084": {
+    "hash": "63fe050c",
+    "ends": [
+      [
+        180,
+        67
+      ],
+      [
+        203,
+        77
+      ],
+      [
+        268,
+        101
+      ],
+      [
+        390,
+        147
+      ],
+      [
+        500,
+        182
+      ],
+      [
+        602,
+        216
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0085": {
+    "hash": "9bcffa90",
+    "ends": [
+      [
+        9,
+        8
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0086": {
+    "hash": "24d213d9",
+    "ends": [
+      [
+        28,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0087": {
+    "hash": "ed4e5d31",
+    "ends": [
+      [
+        73,
+        31
+      ],
+      [
+        495,
+        230
+      ],
+      [
+        782,
+        324
+      ],
+      [
+        1028,
+        398
+      ],
+      [
+        1177,
+        470
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0088": {
+    "hash": "6726a8b7",
+    "ends": [
+      [
+        8,
+        4
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0089": {
+    "hash": "7fda2eb1",
+    "ends": [
+      [
+        429,
+        193
+      ],
+      [
+        860,
+        379
+      ],
+      [
+        943,
+        400
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0090": {
+    "hash": "e05bbf6b",
+    "ends": [
+      [
+        23,
+        10
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0091": {
+    "hash": "ae21ef38",
+    "ends": [
+      [
+        394,
+        141
+      ],
+      [
+        582,
+        215
+      ],
+      [
+        884,
+        303
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0092": {
+    "hash": "5e13b2ea",
+    "ends": [
+      [
+        52,
+        24
+      ],
+      [
+        204,
+        74
+      ],
+      [
+        387,
+        139
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0093": {
+    "hash": "cc950d60",
+    "ends": [
+      [
+        158,
+        148
+      ],
+      [
+        220,
+        210
+      ],
+      [
+        523,
+        338
+      ],
+      [
+        599,
+        394
+      ],
+      [
+        672,
+        453
+      ],
+      [
+        791,
+        559
+      ],
+      [
+        853,
+        615
+      ],
+      [
+        926,
+        671
+      ],
+      [
+        1000,
+        731
+      ],
+      [
+        1268,
+        845
+      ],
+      [
+        1331,
+        893
+      ],
+      [
+        1387,
+        941
+      ],
+      [
+        1460,
+        995
+      ],
+      [
+        1527,
+        1051
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0094": {
+    "hash": "4a82f122",
+    "ends": [
+      [
+        57,
+        19
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0095": {
+    "hash": "ee5eb899",
+    "ends": [
+      [
+        161,
+        46
+      ],
+      [
+        327,
+        96
+      ],
+      [
+        551,
+        207
+      ],
+      [
+        671,
+        255
+      ],
+      [
+        1151,
+        410
+      ],
+      [
+        1464,
+        524
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0096": {
+    "hash": "a0d769bf",
+    "ends": [
+      [
+        53,
+        24
+      ],
+      [
+        335,
+        154
+      ],
+      [
+        458,
+        203
+      ],
+      [
+        625,
+        287
+      ],
+      [
+        1133,
+        484
+      ],
+      [
+        1224,
+        519
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0097": {
+    "hash": "39bf77be",
+    "ends": [
+      [
+        193,
+        161
+      ],
+      [
+        293,
+        259
+      ],
+      [
+        388,
+        352
+      ],
+      [
+        493,
+        455
+      ],
+      [
+        596,
+        556
+      ],
+      [
+        695,
+        653
+      ],
+      [
+        804,
+        750
+      ],
+      [
+        916,
+        850
+      ],
+      [
+        1026,
+        948
+      ],
+      [
+        1125,
+        1040
+      ],
+      [
+        1216,
+        1124
+      ],
+      [
+        1318,
+        1219
+      ],
+      [
+        1430,
+        1319
+      ],
+      [
+        1525,
+        1407
+      ],
+      [
+        1634,
+        1504
+      ],
+      [
+        1742,
+        1600
+      ],
+      [
+        1837,
+        1688
+      ],
+      [
+        1942,
+        1781
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0098": {
+    "hash": "1f3c3e19",
+    "ends": [
+      [
+        47,
+        22
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0099": {
+    "hash": "386b5b57",
+    "ends": [
+      [
+        116,
+        47
+      ],
+      [
+        295,
+        114
+      ],
+      [
+        538,
+        233
+      ],
+      [
+        787,
+        323
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0100": {
+    "hash": "f90d73dc",
+    "ends": [
+      [
+        48,
+        18
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0101": {
+    "hash": "5ada7a52",
+    "ends": [
+      [
+        104,
+        52
+      ],
+      [
+        258,
+        140
+      ],
+      [
+        598,
+        248
+      ],
+      [
+        854,
+        336
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0102": {
+    "hash": "25b66610",
+    "ends": [
+      [
+        92,
+        34
+      ],
+      [
+        230,
+        95
+      ],
+      [
+        347,
+        139
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0103": {
+    "hash": "d1caf777",
+    "ends": [
+      [
+        104,
+        29
+      ],
+      [
+        230,
+        97
+      ],
+      [
+        323,
+        139
+      ],
+      [
+        487,
+        208
+      ],
+      [
+        627,
+        279
+      ],
+      [
+        730,
+        314
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0104": {
+    "hash": "62950167",
+    "ends": [
+      [
+        50,
+        17
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0105": {
+    "hash": "5a6d56f7",
+    "ends": [
+      [
+        41,
+        11
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0106": {
+    "hash": "e63004df",
+    "ends": [
+      [
+        276,
+        103
+      ],
+      [
+        406,
+        184
+      ],
+      [
+        469,
+        210
+      ],
+      [
+        606,
+        264
+      ],
+      [
+        857,
+        356
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0107": {
+    "hash": "712ac056",
+    "ends": [
+      [
+        58,
+        18
+      ],
+      [
+        285,
+        114
+      ],
+      [
+        541,
+        226
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0108": {
+    "hash": "5703d94f",
+    "ends": [
+      [
+        13,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0109": {
+    "hash": "dcac1313",
+    "ends": [
+      [
+        174,
+        43
+      ],
+      [
+        601,
+        238
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0110": {
+    "hash": "7e92daf2",
+    "ends": [
+      [
+        67,
+        26
+      ],
+      [
+        226,
+        91
+      ],
+      [
+        346,
+        137
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0111": {
+    "hash": "a01e6d2d",
+    "ends": [
+      [
+        46,
+        14
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0112": {
+    "hash": "14e7338f",
+    "ends": [
+      [
+        294,
+        101
+      ],
+      [
+        510,
+        176
+      ],
+      [
+        802,
+        312
+      ],
+      [
+        1011,
+        420
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0113": {
+    "hash": "bc402f05",
+    "ends": [
+      [
+        68,
+        21
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0114": {
+    "hash": "3037c849",
+    "ends": [
+      [
+        126,
+        36
+      ],
+      [
+        289,
+        103
+      ],
+      [
+        496,
+        161
+      ],
+      [
+        587,
+        195
+      ],
+      [
+        770,
+        273
+      ],
+      [
+        876,
+        311
+      ],
+      [
+        1155,
+        419
+      ],
+      [
+        1397,
+        525
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0115": {
+    "hash": "1815ff1f",
+    "ends": [
+      [
+        28,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0116": {
+    "hash": "78d8ed22",
+    "ends": [
+      [
+        193,
+        62
+      ],
+      [
+        282,
+        91
+      ],
+      [
+        571,
+        178
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0117": {
+    "hash": "92393a3e",
+    "ends": [
+      [
+        12,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0118": {
+    "hash": "7072d67e",
+    "ends": [
+      [
+        234,
+        68
+      ],
+      [
+        502,
+        180
+      ],
+      [
+        556,
+        199
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0119": {
+    "hash": "73123ebe",
+    "ends": [
+      [
+        16,
+        4
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0120": {
+    "hash": "5322b7a9",
+    "ends": [
+      [
+        126,
+        43
+      ],
+      [
+        267,
+        78
+      ],
+      [
+        463,
+        127
+      ],
+      [
+        533,
+        146
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0121": {
+    "hash": "7f0dc34f",
+    "ends": [
+      [
+        10,
+        4
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0122": {
+    "hash": "f5dd9123",
+    "ends": [
+      [
+        221,
+        221
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0123": {
+    "hash": "c2d76e07",
+    "ends": [
+      [
+        223,
+        223
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0124": {
+    "hash": "b75aa167",
+    "ends": [
+      [
+        182,
+        182
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0125": {
+    "hash": "9cba95d",
+    "ends": [
+      [
+        176,
+        176
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0126": {
+    "hash": "67c809d7",
+    "ends": [
+      [
+        276,
+        276
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0127": {
+    "hash": "649ae983",
+    "ends": [
+      [
+        271,
+        271
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0128": {
+    "hash": "fb898daf",
+    "ends": [
+      [
+        229,
+        229
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0129": {
+    "hash": "6514bca5",
+    "ends": [
+      [
+        246,
+        246
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0130": {
+    "hash": "6a27431f",
+    "ends": [
+      [
+        234,
+        234
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0131": {
+    "hash": "da265511",
+    "ends": [
+      [
+        258,
+        258
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0132": {
+    "hash": "5c3616b7",
+    "ends": [
+      [
+        229,
+        229
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0133": {
+    "hash": "81b0ca31",
+    "ends": [
+      [
+        290,
+        290
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0134": {
+    "hash": "ccb5704f",
+    "ends": [
+      [
+        201,
+        201
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0135": {
+    "hash": "54014749",
+    "ends": [
+      [
+        218,
+        218
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0136": {
+    "hash": "c238e1b7",
+    "ends": [
+      [
+        237,
+        237
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0137": {
+    "hash": "e57329c7",
+    "ends": [
+      [
+        194,
+        194
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0138": {
+    "hash": "9a66007",
+    "ends": [
+      [
+        174,
+        174
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0139": {
+    "hash": "7fa89865",
+    "ends": [
+      [
+        184,
+        184
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0140": {
+    "hash": "d50710a7",
+    "ends": [
+      [
+        171,
+        171
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0141": {
+    "hash": "8d856dff",
+    "ends": [
+      [
+        158,
+        158
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0142": {
+    "hash": "9232b663",
+    "ends": [
+      [
+        209,
+        209
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0143": {
+    "hash": "56722de7",
+    "ends": [
+      [
+        148,
+        148
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0144": {
+    "hash": "ea2d2029",
+    "ends": [
+      [
+        242,
+        242
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0145": {
+    "hash": "f93cc2d1",
+    "ends": [
+      [
+        194,
+        194
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0146": {
+    "hash": "f6b9b023",
+    "ends": [
+      [
+        99,
+        99
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0147": {
+    "hash": "e65c672b",
+    "ends": [
+      [
+        199,
+        199
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0148": {
+    "hash": "451cb45b",
+    "ends": [
+      [
+        313,
+        313
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0149": {
+    "hash": "f367f5ed",
+    "ends": [
+      [
+        278,
+        278
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0150": {
+    "hash": "2dd8637",
+    "ends": [
+      [
+        271,
+        271
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0151": {
+    "hash": "6e638f3f",
+    "ends": [
+      [
+        224,
+        224
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0152": {
+    "hash": "6c4963ed",
+    "ends": [
+      [
+        200,
+        200
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0153": {
+    "hash": "759539b",
+    "ends": [
+      [
+        209,
+        209
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0154": {
+    "hash": "b399c851",
+    "ends": [
+      [
+        198,
+        198
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0155": {
+    "hash": "66317bdf",
+    "ends": [
+      [
+        219,
+        219
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0156": {
+    "hash": "a3d6f533",
+    "ends": [
+      [
+        205,
+        205
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0157": {
+    "hash": "eed7ca01",
+    "ends": [
+      [
+        130,
+        130
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0158": {
+    "hash": "4138b591",
+    "ends": [
+      [
+        200,
+        200
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0159": {
+    "hash": "f79f3203",
+    "ends": [
+      [
+        193,
+        193
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0160": {
+    "hash": "66c70963",
+    "ends": [
+      [
+        253,
+        253
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0161": {
+    "hash": "82f22697",
+    "ends": [
+      [
+        244,
+        244
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0162": {
+    "hash": "ea8ac357",
+    "ends": [
+      [
+        214,
+        214
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0163": {
+    "hash": "d5619149",
+    "ends": [
+      [
+        146,
+        146
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0164": {
+    "hash": "1dccaba7",
+    "ends": [
+      [
+        274,
+        274
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0165": {
+    "hash": "c690f33f",
+    "ends": [
+      [
+        196,
+        196
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0166": {
+    "hash": "fbd551bf",
+    "ends": [
+      [
+        96,
+        96
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0167": {
+    "hash": "92993957",
+    "ends": [
+      [
+        266,
+        266
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0168": {
+    "hash": "622d5ccf",
+    "ends": [
+      [
+        155,
+        155
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0169": {
+    "hash": "8bb1396d",
+    "ends": [
+      [
+        210,
+        210
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0170": {
+    "hash": "6354148b",
+    "ends": [
+      [
+        153,
+        153
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0171": {
+    "hash": "26002be7",
+    "ends": [
+      [
+        200,
+        200
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0172": {
+    "hash": "94dcb599",
+    "ends": [
+      [
+        236,
+        236
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0173": {
+    "hash": "10daee4b",
+    "ends": [
+      [
+        221,
+        221
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0174": {
+    "hash": "1b7ed6d7",
+    "ends": [
+      [
+        283,
+        283
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0175": {
+    "hash": "d853b58b",
+    "ends": [
+      [
+        225,
+        225
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0176": {
+    "hash": "beab2893",
+    "ends": [
+      [
+        245,
+        245
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0177": {
+    "hash": "fd43f1bd",
+    "ends": [
+      [
+        218,
+        218
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0178": {
+    "hash": "b2f7f7cd",
+    "ends": [
+      [
+        268,
+        268
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0179": {
+    "hash": "ae81f193",
+    "ends": [
+      [
+        207,
+        207
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0180": {
+    "hash": "452c75e5",
+    "ends": [
+      [
+        180,
+        180
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0181": {
+    "hash": "275add65",
+    "ends": [
+      [
+        38,
+        8
+      ],
+      [
+        319,
+        95
+      ],
+      [
+        399,
+        123
+      ],
+      [
+        432,
+        136
+      ],
+      [
+        579,
+        185
+      ],
+      [
+        640,
+        209
+      ],
+      [
+        704,
+        231
+      ],
+      [
+        746,
+        245
+      ],
+      [
+        1032,
+        328
+      ],
+      [
+        1082,
+        349
+      ],
+      [
+        1202,
+        399
+      ],
+      [
+        1270,
+        422
+      ],
+      [
+        1294,
+        435
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0182": {
+    "hash": "a2aa4b52",
+    "ends": [
+      [
+        33,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0183": {
+    "hash": "889f5e32",
+    "ends": [
+      [
+        98,
+        39
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0184": {
+    "hash": "a299b497",
+    "ends": [
+      [
+        89,
+        31
+      ],
+      [
+        266,
+        94
+      ],
+      [
+        434,
+        156
+      ],
+      [
+        509,
+        206
+      ],
+      [
+        559,
+        229
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0185": {
+    "hash": "30101929",
+    "ends": [
+      [
+        31,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0186": {
+    "hash": "aaf47cb4",
+    "ends": [
+      [
+        231,
+        76
+      ],
+      [
+        256,
+        88
+      ],
+      [
+        417,
+        135
+      ],
+      [
+        638,
+        201
+      ],
+      [
+        909,
+        273
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0187": {
+    "hash": "ea2e48ef",
+    "ends": [
+      [
+        23,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0188": {
+    "hash": "1815d196",
+    "ends": [
+      [
+        26,
+        19
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0189": {
+    "hash": "55697453",
+    "ends": [
+      [
+        133,
+        56
+      ],
+      [
+        207,
+        75
+      ],
+      [
+        231,
+        99
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0190": {
+    "hash": "a8cd1bac",
+    "ends": [
+      [
+        62,
+        43
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0191": {
+    "hash": "c3c0245e",
+    "ends": [
+      [
+        179,
+        78
+      ],
+      [
+        265,
+        108
+      ],
+      [
+        412,
+        163
+      ],
+      [
+        436,
+        187
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0192": {
+    "hash": "c64d9ba3",
+    "ends": [
+      [
+        50,
+        36
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0193": {
+    "hash": "6a76e7e8",
+    "ends": [
+      [
+        147,
+        57
+      ],
+      [
+        182,
+        76
+      ],
+      [
+        231,
+        95
+      ],
+      [
+        251,
+        115
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0194": {
+    "hash": "7b25baca",
+    "ends": [
+      [
+        20,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0195": {
+    "hash": "2457c8ee",
+    "ends": [
+      [
+        176,
+        40
+      ],
+      [
+        248,
+        74
+      ],
+      [
+        425,
+        148
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0196": {
+    "hash": "d75d42b0",
+    "ends": [
+      [
+        34,
+        27
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0197": {
+    "hash": "7ac12cd3",
+    "ends": [
+      [
+        131,
+        47
+      ],
+      [
+        216,
+        73
+      ],
+      [
+        222,
+        77
+      ],
+      [
+        719,
+        281
+      ],
+      [
+        894,
+        343
+      ],
+      [
+        980,
+        374
+      ],
+      [
+        1004,
+        398
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0198": {
+    "hash": "8d8c6c5a",
+    "ends": [
+      [
+        66,
+        46
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0199": {
+    "hash": "22027741",
+    "ends": [
+      [
+        343,
+        136
+      ],
+      [
+        349,
+        140
+      ],
+      [
+        832,
+        317
+      ],
+      [
+        1052,
+        413
+      ],
+      [
+        1135,
+        446
+      ],
+      [
+        1185,
+        466
+      ],
+      [
+        1203,
+        474
+      ],
+      [
+        1390,
+        536
+      ],
+      [
+        1414,
+        560
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0200": {
+    "hash": "e70a2ac8",
+    "ends": [
+      [
+        41,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0201": {
+    "hash": "73258d67",
+    "ends": [
+      [
+        375,
+        203
+      ],
+      [
+        492,
+        236
+      ],
+      [
+        541,
+        264
+      ],
+      [
+        1063,
+        430
+      ],
+      [
+        1202,
+        488
+      ],
+      [
+        1437,
+        559
+      ],
+      [
+        1519,
+        587
+      ],
+      [
+        1759,
+        656
+      ],
+      [
+        1822,
+        686
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0202": {
+    "hash": "53f03303",
+    "ends": [
+      [
+        33,
+        19
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0203": {
+    "hash": "3ff773af",
+    "ends": [
+      [
+        141,
+        66
+      ],
+      [
+        324,
+        142
+      ],
+      [
+        640,
+        254
+      ],
+      [
+        1147,
+        415
+      ],
+      [
+        1526,
+        541
+      ],
+      [
+        1632,
+        574
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0204": {
+    "hash": "3b36df2f",
+    "ends": [
+      [
+        335,
+        141
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0205": {
+    "hash": "1b4c67d4",
+    "ends": [
+      [
+        106,
+        82
+      ],
+      [
+        182,
+        150
+      ],
+      [
+        238,
+        201
+      ],
+      [
+        301,
+        252
+      ],
+      [
+        358,
+        299
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0206": {
+    "hash": "a0d6a10c",
+    "ends": [
+      [
+        34,
+        21
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0207": {
+    "hash": "c93f6e6c",
+    "ends": [
+      [
+        375,
+        158
+      ],
+      [
+        741,
+        333
+      ],
+      [
+        1077,
+        462
+      ],
+      [
+        1217,
+        507
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0208": {
+    "hash": "3f0d10c3",
+    "ends": [
+      [
+        33,
+        9
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0209": {
+    "hash": "904b0f97",
+    "ends": [
+      [
+        197,
+        86
+      ],
+      [
+        236,
+        100
+      ],
+      [
+        494,
+        193
+      ],
+      [
+        716,
+        263
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0210": {
+    "hash": "161ee077",
+    "ends": [
+      [
+        44,
+        21
+      ],
+      [
+        403,
+        143
+      ],
+      [
+        555,
+        193
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0211": {
+    "hash": "dd335397",
+    "ends": [
+      [
+        45,
+        14
+      ],
+      [
+        178,
+        64
+      ],
+      [
+        388,
+        140
+      ],
+      [
+        612,
+        209
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0212": {
+    "hash": "3675b89",
+    "ends": [
+      [
+        57,
+        23
+      ],
+      [
+        121,
+        49
+      ],
+      [
+        231,
+        85
+      ],
+      [
+        295,
+        107
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0213": {
+    "hash": "3620a2a9",
+    "ends": [
+      [
+        36,
+        13
+      ],
+      [
+        156,
+        67
+      ],
+      [
+        294,
+        117
+      ],
+      [
+        356,
+        147
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0214": {
+    "hash": "a9f69787",
+    "ends": [
+      [
+        228,
+        83
+      ],
+      [
+        312,
+        131
+      ],
+      [
+        433,
+        178
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0215": {
+    "hash": "e8332ffa",
+    "ends": [
+      [
+        23,
+        8
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0216": {
+    "hash": "661819dd",
+    "ends": [
+      [
+        36,
+        9
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0217": {
+    "hash": "287f0911",
+    "ends": [
+      [
+        143,
+        45
+      ],
+      [
+        241,
+        69
+      ],
+      [
+        864,
+        268
+      ],
+      [
+        1086,
+        329
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0218": {
+    "hash": "240388c1",
+    "ends": [
+      [
+        45,
+        11
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0219": {
+    "hash": "5fa4cf00",
+    "ends": [
+      [
+        327,
+        144
+      ],
+      [
+        447,
+        180
+      ],
+      [
+        688,
+        237
+      ],
+      [
+        770,
+        271
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0220": {
+    "hash": "434c8ced",
+    "ends": [
+      [
+        47,
+        14
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0221": {
+    "hash": "64b908da",
+    "ends": [
+      [
+        349,
+        159
+      ],
+      [
+        730,
+        298
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0222": {
+    "hash": "b53eb88b",
+    "ends": [
+      [
+        59,
+        19
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0223": {
+    "hash": "c70be648",
+    "ends": [
+      [
+        242,
+        116
+      ],
+      [
+        317,
+        143
+      ],
+      [
+        469,
+        217
+      ],
+      [
+        666,
+        286
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0224": {
+    "hash": "5aa3f06c",
+    "ends": [
+      [
+        49,
+        14
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0225": {
+    "hash": "aed3c46e",
+    "ends": [
+      [
+        267,
+        114
+      ],
+      [
+        372,
+        143
+      ],
+      [
+        461,
+        171
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0226": {
+    "hash": "5ecb7457",
+    "ends": [
+      [
+        9,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0227": {
+    "hash": "c8fd7786",
+    "ends": [
+      [
+        125,
+        78
+      ],
+      [
+        275,
+        131
+      ],
+      [
+        543,
+        270
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0228": {
+    "hash": "5e50bc17",
+    "ends": [
+      [
+        40,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0229": {
+    "hash": "2bbfaa7a",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0230": {
+    "hash": "dfa465b8",
+    "ends": [
+      [
+        14,
+        4
+      ],
+      [
+        278,
+        158
+      ],
+      [
+        506,
+        263
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0231": {
+    "hash": "85069b05",
+    "ends": [
+      [
+        44,
+        44
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0232": {
+    "hash": "c4a858f1",
+    "ends": [
+      [
+        207,
+        131
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0233": {
+    "hash": "ea605907",
+    "ends": [
+      [
+        162,
+        162
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0234": {
+    "hash": "14c1131f",
+    "ends": [
+      [
+        40,
+        11
+      ],
+      [
+        136,
+        41
+      ],
+      [
+        290,
+        127
+      ],
+      [
+        487,
+        231
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0235": {
+    "hash": "dfc4b7ba",
+    "ends": [
+      [
+        26,
+        10
+      ],
+      [
+        107,
+        58
+      ],
+      [
+        230,
+        141
+      ],
+      [
+        235,
+        144
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0236": {
+    "hash": "bdd4107",
+    "ends": [
+      [
+        516,
+        516
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0237": {
+    "hash": "39022eed",
+    "ends": [
+      [
+        23,
+        10
+      ],
+      [
+        100,
+        43
+      ],
+      [
+        258,
+        107
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0238": {
+    "hash": "e87b813",
+    "ends": [
+      [
+        280,
+        280
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0239": {
+    "hash": "dab4e74d",
+    "ends": [
+      [
+        130,
+        81
+      ],
+      [
+        307,
+        145
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0240": {
+    "hash": "28b9d31c",
+    "ends": [
+      [
+        17,
+        10
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0241": {
+    "hash": "dac8567",
+    "ends": [
+      [
+        57,
+        14
+      ],
+      [
+        359,
+        99
+      ],
+      [
+        641,
+        206
+      ],
+      [
+        828,
+        281
+      ],
+      [
+        926,
+        316
+      ],
+      [
+        1057,
+        372
+      ],
+      [
+        1345,
+        471
+      ],
+      [
+        1591,
+        567
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0242": {
+    "hash": "32351bb6",
+    "ends": [
+      [
+        309,
+        159
+      ],
+      [
+        437,
+        202
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0243": {
+    "hash": "5b6824ce",
+    "ends": [
+      [
+        35,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0244": {
+    "hash": "2bbfaa7a",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0245": {
+    "hash": "2b5b0226",
+    "ends": [
+      [
+        10,
+        4
+      ],
+      [
+        36,
+        26
+      ],
+      [
+        59,
+        38
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0246": {
+    "hash": "76549135",
+    "ends": [
+      [
+        238,
+        238
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0247": {
+    "hash": "5a926ef9",
+    "ends": [
+      [
+        107,
+        67
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0248": {
+    "hash": "234a8897",
+    "ends": [
+      [
+        133,
+        133
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0249": {
+    "hash": "7e56bce4",
+    "ends": [
+      [
+        202,
+        178
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0250": {
+    "hash": "89825c14",
+    "ends": [
+      [
+        24,
+        13
+      ],
+      [
+        116,
+        81
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0251": {
+    "hash": "dc02c097",
+    "ends": [
+      [
+        262,
+        262
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0252": {
+    "hash": "a4f7f3fb",
+    "ends": [
+      [
+        62,
+        41
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0253": {
+    "hash": "2d1b6187",
+    "ends": [
+      [
+        99,
+        99
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0254": {
+    "hash": "1d9c1c58",
+    "ends": [
+      [
+        13,
+        8
+      ],
+      [
+        80,
+        52
+      ],
+      [
+        85,
+        55
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0255": {
+    "hash": "8cde6407",
+    "ends": [
+      [
+        241,
+        241
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0256": {
+    "hash": "cd2d3b5d",
+    "ends": [
+      [
+        43,
+        29
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0257": {
+    "hash": "ecdefd73",
+    "ends": [
+      [
+        110,
+        110
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0258": {
+    "hash": "42dcd751",
+    "ends": [
+      [
+        23,
+        10
+      ],
+      [
+        61,
+        40
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0259": {
+    "hash": "cb5bcd0b",
+    "ends": [
+      [
+        123,
+        123
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0260": {
+    "hash": "fa102db1",
+    "ends": [
+      [
+        66,
+        24
+      ],
+      [
+        363,
+        206
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0261": {
+    "hash": "eae83b80",
+    "ends": [
+      [
+        20,
+        8
+      ],
+      [
+        146,
+        130
+      ],
+      [
+        173,
+        148
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0262": {
+    "hash": "155b3985",
+    "ends": [
+      [
+        246,
+        246
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0263": {
+    "hash": "54f0cacb",
+    "ends": [
+      [
+        54,
+        26
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0264": {
+    "hash": "8435069e",
+    "ends": [
+      [
+        17,
+        10
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0265": {
+    "hash": "5d64cb07",
+    "ends": [
+      [
+        34,
+        14
+      ],
+      [
+        158,
+        60
+      ],
+      [
+        427,
+        143
+      ],
+      [
+        582,
+        194
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0266": {
+    "hash": "9b6a674d",
+    "ends": [
+      [
+        27,
+        9
+      ],
+      [
+        101,
+        43
+      ],
+      [
+        149,
+        68
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0267": {
+    "hash": "2606d063",
+    "ends": [
+      [
+        222,
+        222
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0268": {
+    "hash": "29f1287c",
+    "ends": [
+      [
+        144,
+        41
+      ],
+      [
+        326,
+        111
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0269": {
+    "hash": "e8d7ac0e",
+    "ends": [
+      [
+        18,
+        7
+      ],
+      [
+        202,
+        70
+      ],
+      [
+        286,
+        102
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0270": {
+    "hash": "7c7d5306",
+    "ends": [
+      [
+        45,
+        18
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0271": {
+    "hash": "2bbfaa7a",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0272": {
+    "hash": "b5d8f076",
+    "ends": [
+      [
+        7,
+        4
+      ],
+      [
+        51,
+        42
+      ],
+      [
+        118,
+        78
+      ],
+      [
+        154,
+        102
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0273": {
+    "hash": "8d1ffd95",
+    "ends": [
+      [
+        112,
+        112
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0274": {
+    "hash": "870b016d",
+    "ends": [
+      [
+        15,
+        11
+      ],
+      [
+        83,
+        42
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0275": {
+    "hash": "246610b8",
+    "ends": [
+      [
+        37,
+        24
+      ],
+      [
+        90,
+        38
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0276": {
+    "hash": "a83360a3",
+    "ends": [
+      [
+        45,
+        45
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0277": {
+    "hash": "7f61ad7d",
+    "ends": [
+      [
+        122,
+        64
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0278": {
+    "hash": "8905db63",
+    "ends": [
+      [
+        10,
+        9
+      ],
+      [
+        101,
+        50
+      ],
+      [
+        172,
+        85
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0279": {
+    "hash": "464a1b13",
+    "ends": [
+      [
+        31,
+        31
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0280": {
+    "hash": "b04c3f1",
+    "ends": [
+      [
+        31,
+        17
+      ],
+      [
+        84,
+        39
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0281": {
+    "hash": "f40db647",
+    "ends": [
+      [
+        80,
+        80
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0282": {
+    "hash": "5692ff51",
+    "ends": [
+      [
+        92,
+        64
+      ],
+      [
+        123,
+        70
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0283": {
+    "hash": "3ae692b7",
+    "ends": [
+      [
+        132,
+        132
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0284": {
+    "hash": "120fbcaf",
+    "ends": [
+      [
+        27,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0285": {
+    "hash": "fa1e8fdf",
+    "ends": [
+      [
+        81,
+        81
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0286": {
+    "hash": "5849d249",
+    "ends": [
+      [
+        28,
+        10
+      ],
+      [
+        87,
+        29
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0287": {
+    "hash": "4d815fa3",
+    "ends": [
+      [
+        87,
+        87
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0288": {
+    "hash": "cc322fa8",
+    "ends": [
+      [
+        148,
+        62
+      ],
+      [
+        216,
+        95
+      ],
+      [
+        371,
+        179
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0289": {
+    "hash": "ebfb6639",
+    "ends": [
+      [
+        18,
+        6
+      ],
+      [
+        122,
+        36
+      ],
+      [
+        181,
+        72
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0290": {
+    "hash": "dc25ec39",
+    "ends": [
+      [
+        216,
+        216
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0291": {
+    "hash": "83cd7868",
+    "ends": [
+      [
+        145,
+        42
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0292": {
+    "hash": "5219065b",
+    "ends": [
+      [
+        29,
+        12
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0293": {
+    "hash": "3cfe0a2e",
+    "ends": [
+      [
+        60,
+        17
+      ],
+      [
+        334,
+        122
+      ],
+      [
+        573,
+        217
+      ],
+      [
+        764,
+        299
+      ],
+      [
+        1007,
+        419
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0294": {
+    "hash": "614212c5",
+    "ends": [
+      [
+        9,
+        4
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0295": {
+    "hash": "f4948975",
+    "ends": [
+      [
+        549,
+        203
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0296": {
+    "hash": "9e269ee1",
+    "ends": [
+      [
+        38,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0297": {
+    "hash": "3013f7f8",
+    "ends": [
+      [
+        8,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0298": {
+    "hash": "f8f9554",
+    "ends": [
+      [
+        95,
+        73
+      ],
+      [
+        99,
+        75
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0299": {
+    "hash": "39f3f4cb",
+    "ends": [
+      [
+        155,
+        155
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0300": {
+    "hash": "b65bc740",
+    "ends": [
+      [
+        29,
+        13
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0301": {
+    "hash": "98d77cdf",
+    "ends": [
+      [
+        101,
+        101
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0302": {
+    "hash": "2bbfaa7a",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0303": {
+    "hash": "a4588b22",
+    "ends": [
+      [
+        104,
+        76
+      ],
+      [
+        151,
+        85
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0304": {
+    "hash": "eae5c76b",
+    "ends": [
+      [
+        152,
+        152
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0305": {
+    "hash": "ab1c054b",
+    "ends": [
+      [
+        45,
+        13
+      ],
+      [
+        111,
+        35
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0306": {
+    "hash": "ff3fc7df",
+    "ends": [
+      [
+        171,
+        171
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0307": {
+    "hash": "4a5e726",
+    "ends": [
+      [
+        37,
+        11
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0308": {
+    "hash": "8da78335",
+    "ends": [
+      [
+        41,
+        12
+      ],
+      [
+        255,
+        85
+      ],
+      [
+        611,
+        271
+      ],
+      [
+        630,
+        278
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0309": {
+    "hash": "4ceda54b",
+    "ends": [
+      [
+        28,
+        10
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0310": {
+    "hash": "b5dc9f4f",
+    "ends": [
+      [
+        20,
+        7
+      ],
+      [
+        83,
+        37
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0311": {
+    "hash": "61f6219f",
+    "ends": [
+      [
+        55,
+        55
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0312": {
+    "hash": "843ccdc5",
+    "ends": [
+      [
+        36,
+        14
+      ],
+      [
+        110,
+        51
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0313": {
+    "hash": "a8693ba7",
+    "ends": [
+      [
+        116,
+        116
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0314": {
+    "hash": "676ebeb4",
+    "ends": [
+      [
+        8,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0315": {
+    "hash": "4dd6666a",
+    "ends": [
+      [
+        46,
+        28
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0316": {
+    "hash": "594d6d97",
+    "ends": [
+      [
+        119,
+        119
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0317": {
+    "hash": "b4e12786",
+    "ends": [
+      [
+        180,
+        92
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0318": {
+    "hash": "2609ed07",
+    "ends": [
+      [
+        67,
+        67
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0319": {
+    "hash": "2bbfaa7a",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0320": {
+    "hash": "1852f1c1",
+    "ends": [
+      [
+        81,
+        43
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0321": {
+    "hash": "ae4d3f31",
+    "ends": [
+      [
+        126,
+        126
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0322": {
+    "hash": "75c15d5",
+    "ends": [
+      [
+        63,
+        33
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0323": {
+    "hash": "2c0a8d7f",
+    "ends": [
+      [
+        116,
+        116
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0324": {
+    "hash": "2c713c81",
+    "ends": [
+      [
+        96,
+        66
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0325": {
+    "hash": "e1866e26",
+    "ends": [
+      [
+        168,
+        81
+      ],
+      [
+        291,
+        128
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0326": {
+    "hash": "a0706b06",
+    "ends": [
+      [
+        57,
+        17
+      ],
+      [
+        91,
+        48
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0327": {
+    "hash": "5a8d0d7b",
+    "ends": [
+      [
+        141,
+        141
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0328": {
+    "hash": "39edcaf0",
+    "ends": [
+      [
+        78,
+        46
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0329": {
+    "hash": "36a4e505",
+    "ends": [
+      [
+        76,
+        76
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0330": {
+    "hash": "c44bcb16",
+    "ends": [
+      [
+        58,
+        40
+      ],
+      [
+        222,
+        101
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0331": {
+    "hash": "978beba3",
+    "ends": [
+      [
+        207,
+        127
+      ],
+      [
+        258,
+        153
+      ],
+      [
+        486,
+        238
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0332": {
+    "hash": "2fd47dbe",
+    "ends": [
+      [
+        45,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0333": {
+    "hash": "94228001",
+    "ends": [
+      [
+        190,
+        111
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0334": {
+    "hash": "b0fe7534",
+    "ends": [
+      [
+        8,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0335": {
+    "hash": "6e1f5fa8",
+    "ends": [
+      [
+        113,
+        89
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0336": {
+    "hash": "a628c93f",
+    "ends": [
+      [
+        124,
+        124
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0337": {
+    "hash": "1756beb",
+    "ends": [
+      [
+        63,
+        35
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0338": {
+    "hash": "956dad17",
+    "ends": [
+      [
+        147,
+        147
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0339": {
+    "hash": "2bbfaa7a",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0340": {
+    "hash": "ba8a153c",
+    "ends": [
+      [
+        69,
+        34
+      ],
+      [
+        74,
+        37
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0341": {
+    "hash": "5ef71cc7",
+    "ends": [
+      [
+        174,
+        174
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0342": {
+    "hash": "ce7e70fd",
+    "ends": [
+      [
+        192,
+        94
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0343": {
+    "hash": "34af470c",
+    "ends": [
+      [
+        237,
+        87
+      ],
+      [
+        533,
+        214
+      ],
+      [
+        590,
+        235
+      ],
+      [
+        773,
+        293
+      ],
+      [
+        992,
+        373
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0344": {
+    "hash": "39e36672",
+    "ends": [
+      [
+        47,
+        20
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0345": {
+    "hash": "1aa078ff",
+    "ends": [
+      [
+        19,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0346": {
+    "hash": "c76a740a",
+    "ends": [
+      [
+        234,
+        177
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0347": {
+    "hash": "52bb956f",
+    "ends": [
+      [
+        53,
+        53
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0348": {
+    "hash": "b7e39cd",
+    "ends": [
+      [
+        13,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0349": {
+    "hash": "adf7662d",
+    "ends": [
+      [
+        80,
+        80
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0350": {
+    "hash": "4ad0c7d",
+    "ends": [
+      [
+        176,
+        71
+      ],
+      [
+        261,
+        96
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0351": {
+    "hash": "63aad747",
+    "ends": [
+      [
+        26,
+        9
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0352": {
+    "hash": "f0b818fa",
+    "ends": [
+      [
+        100,
+        38
+      ],
+      [
+        133,
+        56
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0353": {
+    "hash": "4caa56e8",
+    "ends": [
+      [
+        163,
+        55
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0354": {
+    "hash": "dbfb6eb8",
+    "ends": [
+      [
+        99,
+        42
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0355": {
+    "hash": "11cf1c2b",
+    "ends": [
+      [
+        65,
+        25
+      ],
+      [
+        380,
+        169
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0356": {
+    "hash": "1868c58e",
+    "ends": [
+      [
+        58,
+        17
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0357": {
+    "hash": "7c1aa6f",
+    "ends": [
+      [
+        135,
+        38
+      ],
+      [
+        455,
+        241
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0358": {
+    "hash": "5158e926",
+    "ends": [
+      [
+        14,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0359": {
+    "hash": "4c75a811",
+    "ends": [
+      [
+        138,
+        59
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0360": {
+    "hash": "47c6be6b",
+    "ends": [
+      [
+        135,
+        135
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0361": {
+    "hash": "a6587d41",
+    "ends": [
+      [
+        4,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0362": {
+    "hash": "1f4aac45",
+    "ends": [
+      [
+        80,
+        80
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0363": {
+    "hash": "c6e7b098",
+    "ends": [
+      [
+        243,
+        98
+      ],
+      [
+        357,
+        185
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0364": {
+    "hash": "2bbfaa7a",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0365": {
+    "hash": "782e8060",
+    "ends": [
+      [
+        104,
+        34
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0366": {
+    "hash": "599ad47f",
+    "ends": [
+      [
+        77,
+        77
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0367": {
+    "hash": "6e842fbd",
+    "ends": [
+      [
+        118,
+        93
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0368": {
+    "hash": "6b9a6b91",
+    "ends": [
+      [
+        100,
+        100
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0369": {
+    "hash": "ed05f05d",
+    "ends": [
+      [
+        22,
+        9
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0370": {
+    "hash": "771ea3",
+    "ends": [
+      [
+        151,
+        151
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0371": {
+    "hash": "f5e1d0ae",
+    "ends": [
+      [
+        26,
+        9
+      ],
+      [
+        105,
+        49
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0372": {
+    "hash": "717a0f7",
+    "ends": [
+      [
+        217,
+        217
+      ]
+    ],
+    "method": "bibliography-or-equation"
+  },
+  "lapa-b0373": {
+    "hash": "7fd5f135",
+    "ends": [
+      [
+        78,
+        38
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0374": {
+    "hash": "d75f4db1",
+    "ends": [
+      [
+        157,
+        50
+      ],
+      [
+        383,
+        173
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0375": {
+    "hash": "e2e9dac3",
+    "ends": [
+      [
+        204,
+        96
+      ],
+      [
+        457,
+        174
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0376": {
+    "hash": "47b1e715",
+    "ends": [
+      [
+        28,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0377": {
+    "hash": "f0ed5235",
+    "ends": [
+      [
+        72,
+        24
+      ],
+      [
+        187,
+        60
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0378": {
+    "hash": "693729aa",
+    "ends": [
+      [
+        41,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0379": {
+    "hash": "bf6a6f8b",
+    "ends": [
+      [
+        89,
+        29
+      ],
+      [
+        327,
+        116
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0380": {
+    "hash": "bd29f867",
+    "ends": [
+      [
+        54,
+        19
+      ],
+      [
+        312,
+        131
+      ],
+      [
+        381,
+        155
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0381": {
+    "hash": "f7f7b854",
+    "ends": [
+      [
+        147,
+        120
+      ],
+      [
+        181,
+        154
+      ],
+      [
+        215,
+        188
+      ],
+      [
+        252,
+        225
+      ],
+      [
+        287,
+        260
+      ],
+      [
+        327,
+        300
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0382": {
+    "hash": "23fc5101",
+    "ends": [
+      [
+        53,
+        18
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0383": {
+    "hash": "8d46fc55",
+    "ends": [
+      [
+        167,
+        66
+      ],
+      [
+        212,
+        89
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0384": {
+    "hash": "1535d699",
+    "ends": [
+      [
+        166,
+        59
+      ],
+      [
+        286,
+        100
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0385": {
+    "hash": "8d6d6a6f",
+    "ends": [
+      [
+        219,
+        145
+      ],
+      [
+        290,
+        215
+      ],
+      [
+        352,
+        277
+      ],
+      [
+        406,
+        331
+      ],
+      [
+        469,
+        394
+      ],
+      [
+        525,
+        450
+      ],
+      [
+        589,
+        514
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0386": {
+    "hash": "a947ec0",
+    "ends": [
+      [
+        59,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0387": {
+    "hash": "c81eefc",
+    "ends": [
+      [
+        307,
+        125
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0388": {
+    "hash": "6e49fbcf",
+    "ends": [
+      [
+        73,
+        27
+      ],
+      [
+        144,
+        60
+      ],
+      [
+        326,
+        138
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0389": {
+    "hash": "1a2e80f0",
+    "ends": [
+      [
+        187,
+        137
+      ],
+      [
+        276,
+        226
+      ],
+      [
+        317,
+        267
+      ],
+      [
+        362,
+        312
+      ],
+      [
+        406,
+        356
+      ],
+      [
+        448,
+        398
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0390": {
+    "hash": "27ffc4e1",
+    "ends": [
+      [
+        282,
+        124
+      ],
+      [
+        365,
+        172
+      ],
+      [
+        519,
+        223
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0391": {
+    "hash": "82284f3d",
+    "ends": [
+      [
+        27,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0392": {
+    "hash": "5f658112",
+    "ends": [
+      [
+        97,
+        35
+      ],
+      [
+        173,
+        71
+      ],
+      [
+        566,
+        245
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0393": {
+    "hash": "44500786",
+    "ends": [
+      [
+        102,
+        54
+      ],
+      [
+        349,
+        189
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0394": {
+    "hash": "27e0a479",
+    "ends": [
+      [
+        538,
+        451
+      ],
+      [
+        660,
+        549
+      ],
+      [
+        738,
+        624
+      ],
+      [
+        818,
+        701
+      ],
+      [
+        900,
+        779
+      ],
+      [
+        983,
+        858
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0395": {
+    "hash": "83916890",
+    "ends": [
+      [
+        256,
+        136
+      ],
+      [
+        398,
+        181
+      ],
+      [
+        651,
+        251
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0396": {
+    "hash": "a1076183",
+    "ends": [
+      [
+        51,
+        20
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0397": {
+    "hash": "2c8072c3",
+    "ends": [
+      [
+        365,
+        140
+      ],
+      [
+        579,
+        232
+      ],
+      [
+        732,
+        296
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0398": {
+    "hash": "a64a210e",
+    "ends": [
+      [
+        286,
+        129
+      ],
+      [
+        328,
+        162
+      ],
+      [
+        436,
+        203
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0399": {
+    "hash": "1b1c5c95",
+    "ends": [
+      [
+        317,
+        203
+      ],
+      [
+        414,
+        292
+      ],
+      [
+        515,
+        393
+      ],
+      [
+        613,
+        491
+      ],
+      [
+        711,
+        589
+      ],
+      [
+        808,
+        686
+      ],
+      [
+        902,
+        776
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0400": {
+    "hash": "50d58a24",
+    "ends": [
+      [
+        260,
+        152
+      ],
+      [
+        352,
+        190
+      ],
+      [
+        554,
+        242
+      ],
+      [
+        620,
+        273
+      ],
+      [
+        789,
+        360
+      ],
+      [
+        845,
+        384
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0401": {
+    "hash": "7359ff25",
+    "ends": [
+      [
+        25,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0402": {
+    "hash": "d9a17233",
+    "ends": [
+      [
+        39,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0403": {
+    "hash": "f005ecfe",
+    "ends": [
+      [
+        331,
+        156
+      ],
+      [
+        489,
+        223
+      ],
+      [
+        549,
+        239
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0404": {
+    "hash": "315e4f4f",
+    "ends": [
+      [
+        422,
+        126
+      ],
+      [
+        532,
+        150
+      ],
+      [
+        629,
+        187
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0405": {
+    "hash": "a822c2bc",
+    "ends": [
+      [
+        66,
+        19
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0406": {
+    "hash": "1875949",
+    "ends": [
+      [
+        52,
+        38
+      ],
+      [
+        144,
+        108
+      ],
+      [
+        210,
+        148
+      ],
+      [
+        266,
+        180
+      ],
+      [
+        347,
+        224
+      ],
+      [
+        416,
+        263
+      ],
+      [
+        489,
+        302
+      ],
+      [
+        585,
+        376
+      ],
+      [
+        654,
+        425
+      ],
+      [
+        746,
+        493
+      ],
+      [
+        801,
+        532
+      ],
+      [
+        896,
+        592
+      ],
+      [
+        994,
+        651
+      ],
+      [
+        1072,
+        691
+      ],
+      [
+        1159,
+        759
+      ],
+      [
+        1250,
+        794
+      ],
+      [
+        1344,
+        855
+      ],
+      [
+        1465,
+        935
+      ],
+      [
+        1580,
+        1002
+      ],
+      [
+        1669,
+        1068
+      ],
+      [
+        1764,
+        1143
+      ],
+      [
+        1863,
+        1204
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0407": {
+    "hash": "2f994abf",
+    "ends": [
+      [
+        15,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0408": {
+    "hash": "8433494",
+    "ends": [
+      [
+        62,
+        17
+      ],
+      [
+        318,
+        162
+      ],
+      [
+        527,
+        251
+      ],
+      [
+        899,
+        405
+      ],
+      [
+        953,
+        419
+      ],
+      [
+        1284,
+        587
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0409": {
+    "hash": "12a719",
+    "ends": [
+      [
+        54,
+        17
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0410": {
+    "hash": "6f8012ab",
+    "ends": [
+      [
+        7,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0411": {
+    "hash": "932a206c",
+    "ends": [
+      [
+        491,
+        293
+      ],
+      [
+        584,
+        317
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0412": {
+    "hash": "74e944a",
+    "ends": [
+      [
+        21,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0413": {
+    "hash": "7f9e6671",
+    "ends": [
+      [
+        401,
+        149
+      ],
+      [
+        462,
+        162
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0414": {
+    "hash": "8302eb53",
+    "ends": [
+      [
+        25,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0415": {
+    "hash": "98ebd255",
+    "ends": [
+      [
+        233,
+        111
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0416": {
+    "hash": "43b30914",
+    "ends": [
+      [
+        22,
+        14
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0417": {
+    "hash": "32ffde49",
+    "ends": [
+      [
+        296,
+        188
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0418": {
+    "hash": "e3b031f3",
+    "ends": [
+      [
+        22,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0419": {
+    "hash": "80fa1094",
+    "ends": [
+      [
+        438,
+        193
+      ],
+      [
+        498,
+        213
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0420": {
+    "hash": "c977b4de",
+    "ends": [
+      [
+        38,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0421": {
+    "hash": "8f5c052d",
+    "ends": [
+      [
+        246,
+        124
+      ],
+      [
+        348,
+        177
+      ],
+      [
+        440,
+        205
+      ],
+      [
+        571,
+        283
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0422": {
+    "hash": "1e4fceb6",
+    "ends": [
+      [
+        23,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0423": {
+    "hash": "a6ea35de",
+    "ends": [
+      [
+        17,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0424": {
+    "hash": "5c478c9d",
+    "ends": [
+      [
+        123,
+        76
+      ],
+      [
+        340,
+        137
+      ],
+      [
+        459,
+        173
+      ],
+      [
+        774,
+        272
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0425": {
+    "hash": "17300ece",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0426": {
+    "hash": "5bf8e828",
+    "ends": [
+      [
+        216,
+        69
+      ],
+      [
+        281,
+        88
+      ],
+      [
+        438,
+        130
+      ],
+      [
+        574,
+        179
+      ],
+      [
+        613,
+        199
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0427": {
+    "hash": "ead0a6e5",
+    "ends": [
+      [
+        17,
+        6
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0428": {
+    "hash": "13b649e4",
+    "ends": [
+      [
+        164,
+        43
+      ],
+      [
+        288,
+        106
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0429": {
+    "hash": "cce1d1c7",
+    "ends": [
+      [
+        15,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0430": {
+    "hash": "7eeea9fa",
+    "ends": [
+      [
+        28,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0431": {
+    "hash": "ce4455a8",
+    "ends": [
+      [
+        210,
+        69
+      ],
+      [
+        568,
+        219
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0432": {
+    "hash": "e937ec2",
+    "ends": [
+      [
+        29,
+        18
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0433": {
+    "hash": "8b22398",
+    "ends": [
+      [
+        91,
+        81
+      ],
+      [
+        142,
+        129
+      ],
+      [
+        200,
+        177
+      ],
+      [
+        267,
+        230
+      ],
+      [
+        330,
+        286
+      ],
+      [
+        395,
+        343
+      ],
+      [
+        454,
+        395
+      ],
+      [
+        533,
+        448
+      ],
+      [
+        606,
+        502
+      ],
+      [
+        674,
+        557
+      ],
+      [
+        730,
+        610
+      ],
+      [
+        807,
+        675
+      ],
+      [
+        861,
+        726
+      ],
+      [
+        913,
+        775
+      ],
+      [
+        965,
+        824
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0434": {
+    "hash": "1e476b9e",
+    "ends": [
+      [
+        44,
+        26
+      ],
+      [
+        82,
+        40
+      ],
+      [
+        327,
+        136
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0435": {
+    "hash": "e9519f7d",
+    "ends": [
+      [
+        91,
+        81
+      ],
+      [
+        143,
+        130
+      ],
+      [
+        214,
+        182
+      ],
+      [
+        272,
+        230
+      ],
+      [
+        338,
+        282
+      ],
+      [
+        397,
+        334
+      ],
+      [
+        460,
+        389
+      ],
+      [
+        520,
+        442
+      ],
+      [
+        591,
+        494
+      ],
+      [
+        655,
+        545
+      ],
+      [
+        709,
+        596
+      ],
+      [
+        786,
+        661
+      ],
+      [
+        840,
+        712
+      ],
+      [
+        893,
+        762
+      ],
+      [
+        944,
+        810
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0436": {
+    "hash": "f71ae004",
+    "ends": [
+      [
+        87,
+        47
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0437": {
+    "hash": "329f197e",
+    "ends": [
+      [
+        79,
+        69
+      ],
+      [
+        124,
+        111
+      ],
+      [
+        175,
+        152
+      ],
+      [
+        235,
+        198
+      ],
+      [
+        289,
+        245
+      ],
+      [
+        346,
+        294
+      ],
+      [
+        399,
+        340
+      ],
+      [
+        469,
+        384
+      ],
+      [
+        535,
+        431
+      ],
+      [
+        594,
+        477
+      ],
+      [
+        641,
+        521
+      ],
+      [
+        711,
+        579
+      ],
+      [
+        757,
+        622
+      ],
+      [
+        802,
+        664
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0438": {
+    "hash": "9a1343f4",
+    "ends": [
+      [
+        54,
+        30
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0439": {
+    "hash": "e9a14b12",
+    "ends": [
+      [
+        91,
+        81
+      ],
+      [
+        143,
+        130
+      ],
+      [
+        212,
+        180
+      ],
+      [
+        270,
+        228
+      ],
+      [
+        336,
+        280
+      ],
+      [
+        396,
+        333
+      ],
+      [
+        459,
+        388
+      ],
+      [
+        518,
+        440
+      ],
+      [
+        594,
+        490
+      ],
+      [
+        671,
+        548
+      ],
+      [
+        739,
+        603
+      ],
+      [
+        795,
+        656
+      ],
+      [
+        872,
+        721
+      ],
+      [
+        925,
+        771
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0440": {
+    "hash": "baf536b2",
+    "ends": [
+      [
+        71,
+        39
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0441": {
+    "hash": "6177ccc0",
+    "ends": [
+      [
+        91,
+        81
+      ],
+      [
+        141,
+        128
+      ],
+      [
+        208,
+        176
+      ],
+      [
+        264,
+        222
+      ],
+      [
+        328,
+        272
+      ],
+      [
+        395,
+        332
+      ],
+      [
+        457,
+        386
+      ],
+      [
+        516,
+        438
+      ],
+      [
+        591,
+        487
+      ],
+      [
+        659,
+        536
+      ],
+      [
+        727,
+        591
+      ],
+      [
+        783,
+        644
+      ],
+      [
+        864,
+        713
+      ],
+      [
+        921,
+        767
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0442": {
+    "hash": "47b94e09",
+    "ends": [
+      [
+        41,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0443": {
+    "hash": "33615eb0",
+    "ends": [
+      [
+        285,
+        91
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0444": {
+    "hash": "4598942b",
+    "ends": [
+      [
+        121,
+        43
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0445": {
+    "hash": "9ecff34f",
+    "ends": [
+      [
+        152,
+        131
+      ],
+      [
+        272,
+        243
+      ],
+      [
+        393,
+        348
+      ],
+      [
+        491,
+        432
+      ],
+      [
+        597,
+        527
+      ],
+      [
+        704,
+        627
+      ],
+      [
+        805,
+        718
+      ],
+      [
+        917,
+        818
+      ],
+      [
+        1016,
+        905
+      ],
+      [
+        1121,
+        1002
+      ],
+      [
+        1228,
+        1093
+      ],
+      [
+        1326,
+        1177
+      ],
+      [
+        1418,
+        1258
+      ],
+      [
+        1516,
+        1349
+      ],
+      [
+        1617,
+        1440
+      ],
+      [
+        1719,
+        1530
+      ],
+      [
+        1818,
+        1617
+      ],
+      [
+        1931,
+        1722
+      ],
+      [
+        2050,
+        1825
+      ],
+      [
+        2151,
+        1912
+      ],
+      [
+        2255,
+        2005
+      ],
+      [
+        2362,
+        2105
+      ],
+      [
+        2463,
+        2196
+      ],
+      [
+        2579,
+        2300
+      ],
+      [
+        2685,
+        2394
+      ],
+      [
+        2791,
+        2492
+      ],
+      [
+        2898,
+        2583
+      ],
+      [
+        3008,
+        2679
+      ],
+      [
+        3107,
+        2767
+      ],
+      [
+        3205,
+        2858
+      ],
+      [
+        3306,
+        2949
+      ],
+      [
+        3412,
+        3043
+      ],
+      [
+        3511,
+        3130
+      ],
+      [
+        3635,
+        3246
+      ],
+      [
+        3756,
+        3351
+      ],
+      [
+        3854,
+        3435
+      ],
+      [
+        3960,
+        3530
+      ],
+      [
+        4067,
+        3630
+      ],
+      [
+        4168,
+        3721
+      ],
+      [
+        4270,
+        3811
+      ],
+      [
+        4368,
+        3897
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0446": {
+    "hash": "753ac6e8",
+    "ends": [
+      [
+        56,
+        20
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0447": {
+    "hash": "522c6aeb",
+    "ends": [
+      [
+        23,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0448": {
+    "hash": "75d8877e",
+    "ends": [
+      [
+        117,
+        37
+      ],
+      [
+        292,
+        118
+      ],
+      [
+        521,
+        185
+      ],
+      [
+        681,
+        281
+      ],
+      [
+        977,
+        422
+      ],
+      [
+        1197,
+        487
+      ],
+      [
+        1254,
+        508
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0449": {
+    "hash": "bb9f0436",
+    "ends": [
+      [
+        18,
+        13
+      ],
+      [
+        144,
+        56
+      ],
+      [
+        291,
+        117
+      ],
+      [
+        340,
+        131
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0450": {
+    "hash": "efee096",
+    "ends": [
+      [
+        71,
+        63
+      ],
+      [
+        116,
+        98
+      ],
+      [
+        205,
+        155
+      ],
+      [
+        248,
+        190
+      ],
+      [
+        300,
+        229
+      ],
+      [
+        367,
+        272
+      ],
+      [
+        421,
+        313
+      ],
+      [
+        475,
+        354
+      ],
+      [
+        541,
+        402
+      ],
+      [
+        610,
+        446
+      ],
+      [
+        679,
+        491
+      ],
+      [
+        747,
+        542
+      ],
+      [
+        816,
+        587
+      ],
+      [
+        885,
+        631
+      ],
+      [
+        935,
+        667
+      ],
+      [
+        984,
+        703
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0451": {
+    "hash": "9b0bc27a",
+    "ends": [
+      [
+        39,
+        15
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0452": {
+    "hash": "19c5f59a",
+    "ends": [
+      [
+        353,
+        144
+      ],
+      [
+        405,
+        165
+      ],
+      [
+        573,
+        228
+      ],
+      [
+        835,
+        314
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0453": {
+    "hash": "2b5f4d7a",
+    "ends": [
+      [
+        193,
+        63
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0454": {
+    "hash": "283e40be",
+    "ends": [
+      [
+        108,
+        81
+      ],
+      [
+        171,
+        133
+      ],
+      [
+        224,
+        179
+      ],
+      [
+        283,
+        224
+      ],
+      [
+        338,
+        271
+      ],
+      [
+        390,
+        316
+      ],
+      [
+        436,
+        359
+      ],
+      [
+        498,
+        410
+      ],
+      [
+        551,
+        456
+      ],
+      [
+        607,
+        504
+      ],
+      [
+        660,
+        550
+      ],
+      [
+        716,
+        590
+      ],
+      [
+        781,
+        644
+      ],
+      [
+        834,
+        690
+      ],
+      [
+        894,
+        736
+      ],
+      [
+        950,
+        784
+      ],
+      [
+        1003,
+        830
+      ],
+      [
+        1049,
+        870
+      ],
+      [
+        1112,
+        922
+      ],
+      [
+        1164,
+        967
+      ],
+      [
+        1224,
+        1013
+      ],
+      [
+        1280,
+        1061
+      ],
+      [
+        1332,
+        1106
+      ],
+      [
+        1387,
+        1145
+      ],
+      [
+        1432,
+        1184
+      ],
+      [
+        1478,
+        1227
+      ],
+      [
+        1544,
+        1282
+      ],
+      [
+        1597,
+        1328
+      ],
+      [
+        1656,
+        1373
+      ],
+      [
+        1712,
+        1421
+      ],
+      [
+        1765,
+        1467
+      ],
+      [
+        1819,
+        1505
+      ],
+      [
+        1865,
+        1545
+      ],
+      [
+        1910,
+        1587
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0455": {
+    "hash": "202c229d",
+    "ends": [
+      [
+        45,
+        16
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0456": {
+    "hash": "77bb97b0",
+    "ends": [
+      [
+        281,
+        108
+      ],
+      [
+        353,
+        140
+      ],
+      [
+        549,
+        246
+      ],
+      [
+        822,
+        362
+      ],
+      [
+        931,
+        415
+      ],
+      [
+        1105,
+        498
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0457": {
+    "hash": "d8fe056f",
+    "ends": [
+      [
+        108,
+        35
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0458": {
+    "hash": "f53f9e7f",
+    "ends": [
+      [
+        117,
+        95
+      ],
+      [
+        171,
+        147
+      ],
+      [
+        219,
+        193
+      ],
+      [
+        267,
+        239
+      ],
+      [
+        315,
+        285
+      ],
+      [
+        363,
+        332
+      ],
+      [
+        407,
+        375
+      ],
+      [
+        456,
+        423
+      ],
+      [
+        505,
+        471
+      ],
+      [
+        560,
+        524
+      ],
+      [
+        607,
+        569
+      ],
+      [
+        652,
+        612
+      ],
+      [
+        701,
+        660
+      ],
+      [
+        745,
+        703
+      ],
+      [
+        802,
+        758
+      ],
+      [
+        849,
+        803
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0459": {
+    "hash": "8b6d13d8",
+    "ends": [
+      [
+        30,
+        17
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0460": {
+    "hash": "79c2016d",
+    "ends": [
+      [
+        422,
+        193
+      ],
+      [
+        683,
+        263
+      ],
+      [
+        803,
+        306
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0461": {
+    "hash": "263089da",
+    "ends": [
+      [
+        165,
+        55
+      ],
+      [
+        226,
+        84
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0462": {
+    "hash": "f006d0a2",
+    "ends": [
+      [
+        108,
+        92
+      ],
+      [
+        164,
+        142
+      ],
+      [
+        216,
+        191
+      ],
+      [
+        271,
+        242
+      ],
+      [
+        328,
+        293
+      ],
+      [
+        382,
+        344
+      ],
+      [
+        438,
+        396
+      ],
+      [
+        496,
+        448
+      ],
+      [
+        548,
+        497
+      ],
+      [
+        603,
+        548
+      ],
+      [
+        659,
+        598
+      ],
+      [
+        711,
+        647
+      ],
+      [
+        765,
+        697
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0463": {
+    "hash": "e27f48ba",
+    "ends": [
+      [
+        38,
+        9
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0464": {
+    "hash": "f05e4168",
+    "ends": [
+      [
+        131,
+        45
+      ],
+      [
+        385,
+        198
+      ],
+      [
+        490,
+        270
+      ],
+      [
+        705,
+        339
+      ],
+      [
+        1021,
+        487
+      ],
+      [
+        1133,
+        518
+      ],
+      [
+        1342,
+        643
+      ],
+      [
+        1428,
+        675
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0465": {
+    "hash": "8ee05d5f",
+    "ends": [
+      [
+        183,
+        97
+      ],
+      [
+        244,
+        122
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0466": {
+    "hash": "25edb932",
+    "ends": [
+      [
+        136,
+        120
+      ],
+      [
+        197,
+        175
+      ],
+      [
+        252,
+        227
+      ],
+      [
+        310,
+        281
+      ],
+      [
+        384,
+        352
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0467": {
+    "hash": "face7087",
+    "ends": [
+      [
+        34,
+        14
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0468": {
+    "hash": "f07ff5e5",
+    "ends": [
+      [
+        238,
+        110
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0469": {
+    "hash": "13472e66",
+    "ends": [
+      [
+        13,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0470": {
+    "hash": "fc569d0c",
+    "ends": [
+      [
+        202,
+        112
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0471": {
+    "hash": "4b5a8f74",
+    "ends": [
+      [
+        4,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0472": {
+    "hash": "7dc18702",
+    "ends": [
+      [
+        196,
+        67
+      ],
+      [
+        462,
+        178
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0473": {
+    "hash": "9860c68",
+    "ends": [
+      [
+        12,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0474": {
+    "hash": "9b493ad1",
+    "ends": [
+      [
+        239,
+        96
+      ],
+      [
+        392,
+        142
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0475": {
+    "hash": "b021833d",
+    "ends": [
+      [
+        33,
+        17
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0476": {
+    "hash": "cb69b884",
+    "ends": [
+      [
+        85,
+        20
+      ],
+      [
+        244,
+        73
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0477": {
+    "hash": "5a74393a",
+    "ends": [
+      [
+        32,
+        11
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0478": {
+    "hash": "a6134ff",
+    "ends": [
+      [
+        75,
+        38
+      ],
+      [
+        572,
+        189
+      ],
+      [
+        686,
+        219
+      ],
+      [
+        856,
+        288
+      ],
+      [
+        958,
+        314
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0479": {
+    "hash": "184d4863",
+    "ends": [
+      [
+        6,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0480": {
+    "hash": "ea10fc18",
+    "ends": [
+      [
+        196,
+        51
+      ],
+      [
+        523,
+        179
+      ],
+      [
+        600,
+        211
+      ],
+      [
+        745,
+        267
+      ],
+      [
+        973,
+        321
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0481": {
+    "hash": "4fe8c815",
+    "ends": [
+      [
+        11,
+        3
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0482": {
+    "hash": "a1a213f3",
+    "ends": [
+      [
+        137,
+        45
+      ],
+      [
+        480,
+        158
+      ],
+      [
+        700,
+        228
+      ],
+      [
+        972,
+        354
+      ],
+      [
+        1239,
+        440
+      ],
+      [
+        1327,
+        489
+      ],
+      [
+        1523,
+        545
+      ],
+      [
+        1676,
+        593
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0483": {
+    "hash": "e5e8d08c",
+    "ends": [
+      [
+        58,
+        25
+      ],
+      [
+        204,
+        74
+      ],
+      [
+        364,
+        129
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0484": {
+    "hash": "ad28ec8a",
+    "ends": [
+      [
+        109,
+        97
+      ],
+      [
+        192,
+        143
+      ],
+      [
+        252,
+        201
+      ],
+      [
+        312,
+        259
+      ],
+      [
+        372,
+        317
+      ],
+      [
+        500,
+        367
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0485": {
+    "hash": "b09acf4f",
+    "ends": [
+      [
+        31,
+        19
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0486": {
+    "hash": "546c75cb",
+    "ends": [
+      [
+        148,
+        38
+      ],
+      [
+        324,
+        103
+      ],
+      [
+        539,
+        200
+      ],
+      [
+        828,
+        309
+      ],
+      [
+        1066,
+        408
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0487": {
+    "hash": "5db7a2ed",
+    "ends": [
+      [
+        124,
+        47
+      ],
+      [
+        296,
+        94
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0488": {
+    "hash": "709ce183",
+    "ends": [
+      [
+        168,
+        108
+      ],
+      [
+        225,
+        159
+      ],
+      [
+        275,
+        207
+      ],
+      [
+        325,
+        255
+      ],
+      [
+        382,
+        306
+      ],
+      [
+        432,
+        354
+      ],
+      [
+        481,
+        401
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0489": {
+    "hash": "42a871de",
+    "ends": [
+      [
+        8,
+        4
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0490": {
+    "hash": "de396f77",
+    "ends": [
+      [
+        33,
+        13
+      ],
+      [
+        377,
+        202
+      ],
+      [
+        685,
+        307
+      ],
+      [
+        1098,
+        510
+      ],
+      [
+        1189,
+        571
+      ],
+      [
+        1327,
+        623
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0491": {
+    "hash": "371d4375",
+    "ends": [
+      [
+        105,
+        44
+      ],
+      [
+        271,
+        123
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0492": {
+    "hash": "c4d5da3d",
+    "ends": [
+      [
+        134,
+        114
+      ],
+      [
+        247,
+        205
+      ],
+      [
+        295,
+        247
+      ],
+      [
+        393,
+        332
+      ],
+      [
+        492,
+        412
+      ],
+      [
+        586,
+        495
+      ],
+      [
+        681,
+        574
+      ],
+      [
+        777,
+        657
+      ],
+      [
+        877,
+        746
+      ],
+      [
+        960,
+        826
+      ],
+      [
+        1073,
+        917
+      ],
+      [
+        1121,
+        959
+      ],
+      [
+        1220,
+        1045
+      ],
+      [
+        1316,
+        1130
+      ],
+      [
+        1412,
+        1210
+      ],
+      [
+        1510,
+        1295
+      ],
+      [
+        1612,
+        1386
+      ],
+      [
+        1698,
+        1469
+      ],
+      [
+        1807,
+        1556
+      ],
+      [
+        1855,
+        1598
+      ],
+      [
+        1954,
+        1684
+      ],
+      [
+        2050,
+        1769
+      ],
+      [
+        2145,
+        1848
+      ],
+      [
+        2242,
+        1932
+      ],
+      [
+        2343,
+        2022
+      ],
+      [
+        2430,
+        2106
+      ],
+      [
+        2491,
+        2156
+      ],
+      [
+        2585,
+        2239
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0493": {
+    "hash": "a632e69b",
+    "ends": [
+      [
+        7,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0494": {
+    "hash": "c3986237",
+    "ends": [
+      [
+        255,
+        85
+      ],
+      [
+        395,
+        139
+      ],
+      [
+        644,
+        229
+      ],
+      [
+        716,
+        254
+      ],
+      [
+        889,
+        306
+      ],
+      [
+        1135,
+        385
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0495": {
+    "hash": "d796794a",
+    "ends": [
+      [
+        64,
+        46
+      ],
+      [
+        242,
+        123
+      ],
+      [
+        330,
+        161
+      ],
+      [
+        478,
+        223
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0496": {
+    "hash": "798669de",
+    "ends": [
+      [
+        230,
+        179
+      ],
+      [
+        298,
+        245
+      ],
+      [
+        369,
+        314
+      ],
+      [
+        437,
+        380
+      ],
+      [
+        515,
+        456
+      ],
+      [
+        751,
+        692
+      ],
+      [
+        860,
+        801
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0497": {
+    "hash": "b9cd15f",
+    "ends": [
+      [
+        8,
+        8
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0498": {
+    "hash": "3a68d09a",
+    "ends": [
+      [
+        246,
+        95
+      ],
+      [
+        455,
+        170
+      ],
+      [
+        524,
+        198
+      ],
+      [
+        704,
+        266
+      ],
+      [
+        912,
+        381
+      ],
+      [
+        1164,
+        502
+      ],
+      [
+        1370,
+        591
+      ],
+      [
+        1576,
+        683
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0499": {
+    "hash": "d7ae5cd5",
+    "ends": [
+      [
+        66,
+        44
+      ],
+      [
+        144,
+        69
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0500": {
+    "hash": "c618ca",
+    "ends": [
+      [
+        230,
+        179
+      ],
+      [
+        298,
+        245
+      ],
+      [
+        366,
+        311
+      ],
+      [
+        434,
+        377
+      ],
+      [
+        512,
+        453
+      ],
+      [
+        750,
+        691
+      ],
+      [
+        859,
+        800
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0501": {
+    "hash": "11a74ebb",
+    "ends": [
+      [
+        5,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0502": {
+    "hash": "c2101bc9",
+    "ends": [
+      [
+        227,
+        95
+      ],
+      [
+        444,
+        191
+      ],
+      [
+        568,
+        250
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0503": {
+    "hash": "21fa4724",
+    "ends": [
+      [
+        62,
+        40
+      ],
+      [
+        146,
+        63
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0504": {
+    "hash": "68d0df86",
+    "ends": [
+      [
+        230,
+        179
+      ],
+      [
+        298,
+        245
+      ],
+      [
+        366,
+        311
+      ],
+      [
+        434,
+        377
+      ],
+      [
+        512,
+        453
+      ],
+      [
+        745,
+        686
+      ],
+      [
+        854,
+        795
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0505": {
+    "hash": "ba411424",
+    "ends": [
+      [
+        16,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0506": {
+    "hash": "a511808",
+    "ends": [
+      [
+        488,
+        190
+      ],
+      [
+        706,
+        292
+      ],
+      [
+        954,
+        412
+      ],
+      [
+        1051,
+        461
+      ],
+      [
+        1376,
+        652
+      ],
+      [
+        1701,
+        782
+      ],
+      [
+        1882,
+        871
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0507": {
+    "hash": "dd5469f5",
+    "ends": [
+      [
+        59,
+        37
+      ],
+      [
+        137,
+        59
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0508": {
+    "hash": "751d80c6",
+    "ends": [
+      [
+        230,
+        179
+      ],
+      [
+        298,
+        245
+      ],
+      [
+        366,
+        311
+      ],
+      [
+        434,
+        377
+      ],
+      [
+        512,
+        453
+      ],
+      [
+        750,
+        691
+      ],
+      [
+        859,
+        800
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0509": {
+    "hash": "56b89d14",
+    "ends": [
+      [
+        81,
+        49
+      ],
+      [
+        104,
+        56
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0510": {
+    "hash": "f1e4c962",
+    "ends": [
+      [
+        193,
+        150
+      ],
+      [
+        249,
+        204
+      ],
+      [
+        309,
+        262
+      ],
+      [
+        364,
+        315
+      ],
+      [
+        428,
+        377
+      ],
+      [
+        610,
+        559
+      ],
+      [
+        695,
+        644
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0511": {
+    "hash": "fc33ca1a",
+    "ends": [
+      [
+        13,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0512": {
+    "hash": "c080f2af",
+    "ends": [
+      [
+        270,
+        116
+      ],
+      [
+        433,
+        166
+      ],
+      [
+        655,
+        250
+      ],
+      [
+        860,
+        309
+      ],
+      [
+        1116,
+        415
+      ],
+      [
+        1166,
+        437
+      ],
+      [
+        1481,
+        531
+      ],
+      [
+        1514,
+        545
+      ],
+      [
+        1723,
+        611
+      ],
+      [
+        2019,
+        716
+      ],
+      [
+        2286,
+        854
+      ],
+      [
+        2611,
+        974
+      ],
+      [
+        3039,
+        1117
+      ],
+      [
+        3191,
+        1184
+      ],
+      [
+        3574,
+        1379
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0513": {
+    "hash": "86136db6",
+    "ends": [
+      [
+        346,
+        138
+      ],
+      [
+        494,
+        200
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0514": {
+    "hash": "b293212b",
+    "ends": [
+      [
+        190,
+        153
+      ],
+      [
+        592,
+        445
+      ],
+      [
+        652,
+        503
+      ],
+      [
+        712,
+        561
+      ],
+      [
+        774,
+        621
+      ],
+      [
+        834,
+        679
+      ],
+      [
+        1004,
+        849
+      ],
+      [
+        1081,
+        926
+      ],
+      [
+        1483,
+        1218
+      ],
+      [
+        1543,
+        1276
+      ],
+      [
+        1603,
+        1334
+      ],
+      [
+        1665,
+        1394
+      ],
+      [
+        1725,
+        1452
+      ],
+      [
+        1887,
+        1614
+      ],
+      [
+        1964,
+        1691
+      ],
+      [
+        2266,
+        1933
+      ],
+      [
+        2326,
+        1991
+      ],
+      [
+        2386,
+        2049
+      ],
+      [
+        2446,
+        2107
+      ],
+      [
+        2506,
+        2165
+      ],
+      [
+        2670,
+        2329
+      ],
+      [
+        2747,
+        2406
+      ],
+      [
+        3119,
+        2668
+      ],
+      [
+        3181,
+        2728
+      ],
+      [
+        3244,
+        2789
+      ],
+      [
+        3304,
+        2847
+      ],
+      [
+        3364,
+        2905
+      ],
+      [
+        3532,
+        3073
+      ],
+      [
+        3608,
+        3149
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0515": {
+    "hash": "f9be3cda",
+    "ends": [
+      [
+        8,
+        5
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0516": {
+    "hash": "b34d7ce6",
+    "ends": [
+      [
+        242,
+        99
+      ],
+      [
+        286,
+        127
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0517": {
+    "hash": "2efd24c7",
+    "ends": [
+      [
+        70,
+        20
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0518": {
+    "hash": "4300c96b",
+    "ends": [
+      [
+        62,
+        27
+      ],
+      [
+        219,
+        79
+      ],
+      [
+        382,
+        125
+      ],
+      [
+        465,
+        146
+      ],
+      [
+        664,
+        233
+      ],
+      [
+        712,
+        247
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0519": {
+    "hash": "5644a129",
+    "ends": [
+      [
+        47,
+        20
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0520": {
+    "hash": "c2ad977b",
+    "ends": [
+      [
+        264,
+        125
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0521": {
+    "hash": "6bd01901",
+    "ends": [
+      [
+        67,
+        31
+      ],
+      [
+        169,
+        74
+      ],
+      [
+        210,
+        91
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0522": {
+    "hash": "cc1d6481",
+    "ends": [
+      [
+        128,
+        109
+      ],
+      [
+        180,
+        147
+      ],
+      [
+        276,
+        243
+      ],
+      [
+        371,
+        338
+      ],
+      [
+        465,
+        432
+      ],
+      [
+        556,
+        523
+      ],
+      [
+        645,
+        612
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0523": {
+    "hash": "8a0749e6",
+    "ends": [
+      [
+        49,
+        25
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0524": {
+    "hash": "f6db4835",
+    "ends": [
+      [
+        242,
+        116
+      ],
+      [
+        355,
+        161
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0525": {
+    "hash": "82a92375",
+    "ends": [
+      [
+        116,
+        52
+      ],
+      [
+        210,
+        89
+      ],
+      [
+        269,
+        130
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0526": {
+    "hash": "1c55e081",
+    "ends": [
+      [
+        99,
+        79
+      ],
+      [
+        180,
+        158
+      ],
+      [
+        255,
+        231
+      ],
+      [
+        330,
+        304
+      ],
+      [
+        403,
+        376
+      ],
+      [
+        474,
+        446
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0527": {
+    "hash": "41726fcc",
+    "ends": [
+      [
+        56,
+        20
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0528": {
+    "hash": "ad58ee1d",
+    "ends": [
+      [
+        130,
+        34
+      ],
+      [
+        408,
+        178
+      ],
+      [
+        476,
+        198
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0529": {
+    "hash": "5692aee1",
+    "ends": [
+      [
+        173,
+        70
+      ],
+      [
+        396,
+        168
+      ],
+      [
+        600,
+        228
+      ],
+      [
+        789,
+        319
+      ],
+      [
+        1001,
+        411
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0530": {
+    "hash": "b653ae02",
+    "ends": [
+      [
+        53,
+        18
+      ],
+      [
+        170,
+        68
+      ],
+      [
+        258,
+        130
+      ],
+      [
+        297,
+        146
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0531": {
+    "hash": "84135306",
+    "ends": [
+      [
+        136,
+        97
+      ],
+      [
+        261,
+        222
+      ],
+      [
+        357,
+        318
+      ],
+      [
+        446,
+        407
+      ],
+      [
+        537,
+        498
+      ],
+      [
+        627,
+        588
+      ],
+      [
+        713,
+        674
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0532": {
+    "hash": "798d7745",
+    "ends": [
+      [
+        49,
+        26
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0533": {
+    "hash": "e6bb3465",
+    "ends": [
+      [
+        99,
+        29
+      ],
+      [
+        328,
+        96
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0534": {
+    "hash": "88af8bc3",
+    "ends": [
+      [
+        248,
+        119
+      ],
+      [
+        372,
+        160
+      ],
+      [
+        563,
+        260
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0535": {
+    "hash": "e2bcf02f",
+    "ends": [
+      [
+        129,
+        45
+      ],
+      [
+        186,
+        80
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0536": {
+    "hash": "19bc630",
+    "ends": [
+      [
+        84,
+        62
+      ],
+      [
+        157,
+        135
+      ],
+      [
+        224,
+        202
+      ],
+      [
+        292,
+        270
+      ],
+      [
+        337,
+        308
+      ],
+      [
+        380,
+        344
+      ]
+    ],
+    "method": "structural-table-rows"
+  },
+  "lapa-b0537": {
+    "hash": "72949066",
+    "ends": [
+      [
+        10,
+        7
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0538": {
+    "hash": "e497aebb",
+    "ends": [
+      [
+        259,
+        147
+      ],
+      [
+        441,
+        224
+      ],
+      [
+        475,
+        237
+      ],
+      [
+        915,
+        412
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0539": {
+    "hash": "d0859b84",
+    "ends": [
+      [
+        24,
+        13
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "lapa-b0540": {
+    "hash": "571eddce",
+    "ends": [
+      [
+        160,
+        77
+      ],
+      [
+        500,
+        221
+      ],
+      [
+        587,
+        243
+      ]
+    ],
+    "method": "author-aligned-sentence-translation"
+  },
+  "embodievo-source-notice": {
+    "hash": "63a74b3f",
+    "ends": [
+      [
+        141,
+        74
+      ]
+    ],
+    "method": "reviewed-source-notice"
   }
 }

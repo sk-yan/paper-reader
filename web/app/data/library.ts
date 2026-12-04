@@ -2,6 +2,23 @@ import type { LibraryPaper } from "../lib/library";
 
 export const libraryPapers: LibraryPaper[] = [
   {
+    slug: "embodievo", collection: "world-models",
+    titleEn: "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+    titleZh: "EmbodiEvo：具身智能体如何持续修订经验及其连接",
+    authors: "Zhifeng Gu et al.", year: 2026, domains: ["Agent Memory","Robotics","Self-Improving Agents"],
+    publication: {kind:"preprint",status:"preprint",venue:"arXiv",year:2026,url:"https://arxiv.org/abs/2612.03276v1"},
+    status:"completed",progress:100,stage:"13 章原创导师精读 · 官方原文对读",
+    summary:"共享状态如何把旧经验接成新策略？沿一次有向路径读懂联合编辑，并分清只追加、独立编辑和空库调用对照。",updatedAt:"2026-12-03",href:"/papers/embodievo"
+  },
+  {
+    slug: "lapa", collection: "world-models",
+    titleEn: "Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models",
+    titleZh: "LAPA：按自己的实际落点规划", authors:"Jinhao Li et al.",year:2026,domains:["World Models","Planning","Closed-Loop Adaptation"],
+    publication:{kind:"preprint",status:"preprint",venue:"arXiv",year:2026,url:"https://arxiv.org/abs/2612.04158v1"},
+    status:"completed",progress:100,stage:"全文及附录中英对照 · 11 图 33 表 · 13 章导师精读",
+    summary:"区分命令、低层预报和实际落点，通过两个留出域检验该更新哪一层。方法、主表与算力口径均配具体解释。",updatedAt:"2026-12-03",href:"/papers/lapa",codeUrl:"https://github.com/SWF-hao/LAPA"
+  },
+  {
     "slug": "zeva",
     "collection": "world-models",
     "titleEn": "Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation",

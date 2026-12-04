@@ -1,0 +1,1 @@
+Jinhao Li, Xinche Zhang, Shanghong Xie, Annan Wang, Zirong Ma, Zhiyuan Ma, Yixuan Liu, Zhongye Xia, Tianlin Huo, Sen Song, Xueqiao Han (2026). [arXiv:2612.04158v1](https://arxiv.org/abs/2612.04158v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原文与图表归作者。译文、公式与表格重排、图像格式转换为改编；不代表作者认可。

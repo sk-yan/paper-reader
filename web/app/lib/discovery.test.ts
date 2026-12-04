@@ -16,7 +16,7 @@ describe("public daily discovery", () => {
     const digest = discoveryDigests.find((item) => item.date === "2026-11-20")!;
     expect(digest.candidates).toHaveLength(44);
     expect(digest.updates).toHaveLength(2);
-    expect(libraryPapers).toHaveLength(34);
+    expect(libraryPapers).toHaveLength(36);
   });
   for (const digest of discoveryDigests) {
     it(`${digest.date}: validates IDs, dates, priorities, and public-only text`, () => {

@@ -1,0 +1,4879 @@
+{
+  "title": "Plan Where You Land",
+  "authors": "Jinhao Li, Xinche Zhang, Shanghong Xie, Annan Wang, Zirong Ma, Zhiyuan Ma, Yixuan Liu, Zhongye Xia, Tianlin Huo, Sen Song, Xueqiao Han",
+  "version": "2612.04158v1",
+  "source": "https://arxiv.org/html/2612.04158v1",
+  "pdf_pages": 47,
+  "figures": 11,
+  "tables": 33,
+  "blocks": [
+    {
+      "id": "lapa-b0001",
+      "source_anchor": "pdf-p1",
+      "page": 1,
+      "section": "front",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0002",
+      "source_anchor": "front",
+      "page": 1,
+      "section": "front",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0003",
+      "source_anchor": "abstract1",
+      "page": null,
+      "section": "front",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0004",
+      "source_anchor": "abstract1.1",
+      "page": 1,
+      "section": "front",
+      "kind": "paragraph",
+      "groups": 7,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0005",
+      "source_anchor": "S1",
+      "page": null,
+      "section": "S1",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0006",
+      "source_anchor": "S1.F1",
+      "page": 2,
+      "section": "S1",
+      "kind": "figure-caption",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0007",
+      "source_anchor": "S1.p1.1",
+      "page": 1,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0008",
+      "source_anchor": "S1.p2.1",
+      "page": 1,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0009",
+      "source_anchor": "S1.p3.1",
+      "page": 1,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0010",
+      "source_anchor": "S1.p4.1",
+      "page": 2,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0011",
+      "source_anchor": "S1.p5.1",
+      "page": 2,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0012",
+      "source_anchor": "S1.I1.i1.p1.1",
+      "page": 2,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0013",
+      "source_anchor": "S1.I1.i2.p1.1",
+      "page": 2,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0014",
+      "source_anchor": "S1.I1.i3.p1.1",
+      "page": null,
+      "section": "S1",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0015",
+      "source_anchor": "S1.F2",
+      "page": 3,
+      "section": "S1",
+      "kind": "figure-caption",
+      "groups": 9,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0016",
+      "source_anchor": "S2",
+      "page": null,
+      "section": "S2",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0017",
+      "source_anchor": "S2.p1.1",
+      "page": 3,
+      "section": "S2",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0018",
+      "source_anchor": "S2.SS0.SSS0.Px1",
+      "page": 3,
+      "section": "S2",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0019",
+      "source_anchor": "S2.SS0.SSS0.Px1.p1.1",
+      "page": 3,
+      "section": "S2",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0020",
+      "source_anchor": "S2.SS0.SSS0.Px2",
+      "page": 3,
+      "section": "S2",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0021",
+      "source_anchor": "S2.SS0.SSS0.Px2.p1.1",
+      "page": 3,
+      "section": "S2",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0022",
+      "source_anchor": "S2.SS0.SSS0.Px3",
+      "page": 4,
+      "section": "S2",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0023",
+      "source_anchor": "S2.SS0.SSS0.Px3.p1.1",
+      "page": 4,
+      "section": "S2",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0024",
+      "source_anchor": "S3",
+      "page": null,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0025",
+      "source_anchor": "S3.SS0.SSS0.Px1",
+      "page": null,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0026",
+      "source_anchor": "S3.SS0.SSS0.Px1.p1.1",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0027",
+      "source_anchor": "S3.SS0.SSS0.Px2",
+      "page": null,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0028",
+      "source_anchor": "S3.SS0.SSS0.Px2.p1.1",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0029",
+      "source_anchor": "S3.E1",
+      "page": null,
+      "section": "S3",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0030",
+      "source_anchor": "S3.SS0.SSS0.Px2.p1.2",
+      "page": 4,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0031",
+      "source_anchor": "S3.SS0.SSS0.Px3",
+      "page": 4,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0032",
+      "source_anchor": "S3.SS0.SSS0.Px3.p1.1",
+      "page": 4,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0033",
+      "source_anchor": "Thmproposition1",
+      "page": 4,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0034",
+      "source_anchor": "Thmproposition1.p1.1",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0035",
+      "source_anchor": "S3.SS0.SSS0.Px3.p2.1",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0036",
+      "source_anchor": "S3.SS0.SSS0.Px4",
+      "page": 4,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0037",
+      "source_anchor": "S3.SS0.SSS0.Px4.p1.1",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0038",
+      "source_anchor": "Thmproposition2",
+      "page": 4,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0039",
+      "source_anchor": "Thmproposition2.p1.1",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0040",
+      "source_anchor": "S3.EGx1",
+      "page": null,
+      "section": "S3",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0041",
+      "source_anchor": "Thmproposition2.p1.2",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0042",
+      "source_anchor": "S3.SS0.SSS0.Px4.p2.1",
+      "page": null,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0043",
+      "source_anchor": "S3.SS0.SSS0.Px5",
+      "page": 5,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0044",
+      "source_anchor": "S3.SS0.SSS0.Px5.p1.1",
+      "page": 5,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0045",
+      "source_anchor": "Thmproposition3",
+      "page": 5,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0046",
+      "source_anchor": "Thmproposition3.p1.1",
+      "page": 5,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0047",
+      "source_anchor": "S3.SS0.SSS0.Px5.p2.1",
+      "page": 5,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0048",
+      "source_anchor": "S3.SS0.SSS0.Px6",
+      "page": null,
+      "section": "S3",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0049",
+      "source_anchor": "S3.SS0.SSS0.Px6.p1.1",
+      "page": 5,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0050",
+      "source_anchor": "S3.E2",
+      "page": null,
+      "section": "S3",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0051",
+      "source_anchor": "S3.SS0.SSS0.Px6.p1.2",
+      "page": 5,
+      "section": "S3",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0052",
+      "source_anchor": "S4",
+      "page": 5,
+      "section": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0053",
+      "source_anchor": "S4.p1.1",
+      "page": 5,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0054",
+      "source_anchor": "S4.SS0.SSS0.Px1",
+      "page": null,
+      "section": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0055",
+      "source_anchor": "S4.SS0.SSS0.Px1.p1.1",
+      "page": 5,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0056",
+      "source_anchor": "S4.SS0.SSS0.Px2",
+      "page": 6,
+      "section": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0057",
+      "source_anchor": "S4.SS0.SSS0.Px2.p1.1",
+      "page": null,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0058",
+      "source_anchor": "S4.E3",
+      "page": null,
+      "section": "S4",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0059",
+      "source_anchor": "S4.SS0.SSS0.Px2.p1.2",
+      "page": null,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0060",
+      "source_anchor": "S4.SS0.SSS0.Px3",
+      "page": null,
+      "section": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0061",
+      "source_anchor": "S4.SS0.SSS0.Px3.p1.1",
+      "page": 6,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0062",
+      "source_anchor": "S4.E4",
+      "page": null,
+      "section": "S4",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0063",
+      "source_anchor": "S4.SS0.SSS0.Px3.p1.2",
+      "page": 6,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0064",
+      "source_anchor": "S4.SS0.SSS0.Px4",
+      "page": null,
+      "section": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0065",
+      "source_anchor": "S4.SS0.SSS0.Px4.p1.1",
+      "page": 6,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0066",
+      "source_anchor": "S4.SS0.SSS0.Px5",
+      "page": 6,
+      "section": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0067",
+      "source_anchor": "S4.SS0.SSS0.Px5.p1.1",
+      "page": 6,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0068",
+      "source_anchor": "S4.SS0.SSS0.Px6",
+      "page": null,
+      "section": "S4",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0069",
+      "source_anchor": "S4.SS0.SSS0.Px6.p1.1",
+      "page": 6,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0070",
+      "source_anchor": "alg1",
+      "page": null,
+      "section": "S4",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0071",
+      "source_anchor": "alg1.l0",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0072",
+      "source_anchor": "alg1.l1",
+      "page": 6,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0073",
+      "source_anchor": "alg1.l2",
+      "page": 6,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0074",
+      "source_anchor": "alg1.l3",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0075",
+      "source_anchor": "alg1.l4",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0076",
+      "source_anchor": "alg1.l5",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0077",
+      "source_anchor": "alg1.l6",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0078",
+      "source_anchor": "alg1.l7",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0079",
+      "source_anchor": "alg1.l8",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0080",
+      "source_anchor": "alg1.l9",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0081",
+      "source_anchor": "alg1.l10",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0082",
+      "source_anchor": "alg1.l11",
+      "page": null,
+      "section": "S4",
+      "kind": "algorithm",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0083",
+      "source_anchor": "S5",
+      "page": null,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0084",
+      "source_anchor": "S5.p1.1",
+      "page": 7,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0085",
+      "source_anchor": "S5.SS1",
+      "page": null,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0086",
+      "source_anchor": "S5.SS1.SSS0.Px1",
+      "page": null,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0087",
+      "source_anchor": "S5.SS1.SSS0.Px1.p1.1",
+      "page": 7,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0088",
+      "source_anchor": "S5.SS1.SSS0.Px2",
+      "page": null,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0089",
+      "source_anchor": "S5.SS1.SSS0.Px2.p1.1",
+      "page": 7,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0090",
+      "source_anchor": "S5.SS1.SSS0.Px3",
+      "page": null,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0091",
+      "source_anchor": "S5.SS1.SSS0.Px3.p1.1",
+      "page": 7,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0092",
+      "source_anchor": "S5.T1",
+      "page": 8,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0093",
+      "source_anchor": "S5.T1",
+      "page": null,
+      "section": "S5",
+      "kind": "table",
+      "groups": 14,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0094",
+      "source_anchor": "S5.SS2",
+      "page": 7,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0095",
+      "source_anchor": "S5.SS2.p1.1",
+      "page": 7,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0096",
+      "source_anchor": "S5.T2",
+      "page": 9,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0097",
+      "source_anchor": "S5.T2",
+      "page": null,
+      "section": "S5",
+      "kind": "table",
+      "groups": 18,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0098",
+      "source_anchor": "S5.SS3",
+      "page": null,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0099",
+      "source_anchor": "S5.SS3.p1.1",
+      "page": null,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0100",
+      "source_anchor": "S5.SS3.SSS0.Px1",
+      "page": 8,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0101",
+      "source_anchor": "S5.SS3.SSS0.Px1.p1.1",
+      "page": null,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0102",
+      "source_anchor": "S5.F3",
+      "page": null,
+      "section": "S5",
+      "kind": "figure-caption",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0103",
+      "source_anchor": "S5.F4",
+      "page": 10,
+      "section": "S5",
+      "kind": "figure-caption",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0104",
+      "source_anchor": "S5.SS4",
+      "page": 8,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0105",
+      "source_anchor": "S5.SS4.SSS0.Px1",
+      "page": 3,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0106",
+      "source_anchor": "S5.SS4.SSS0.Px1.p1.1",
+      "page": 8,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0107",
+      "source_anchor": "S5.SS4.SSS0.Px1.p2.1",
+      "page": 9,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0108",
+      "source_anchor": "S5.SS4.SSS0.Px2",
+      "page": null,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0109",
+      "source_anchor": "S5.SS4.SSS0.Px2.p1.1",
+      "page": 9,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0110",
+      "source_anchor": "S5.F5",
+      "page": 10,
+      "section": "S5",
+      "kind": "figure-caption",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0111",
+      "source_anchor": "S5.SS4.SSS0.Px3",
+      "page": 10,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0112",
+      "source_anchor": "S5.SS4.SSS0.Px3.p1.1",
+      "page": 10,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0113",
+      "source_anchor": "S5.SS5",
+      "page": 11,
+      "section": "S5",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0114",
+      "source_anchor": "S5.SS5.p1.1",
+      "page": 11,
+      "section": "S5",
+      "kind": "paragraph",
+      "groups": 8,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0115",
+      "source_anchor": "S6",
+      "page": 11,
+      "section": "S6",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0116",
+      "source_anchor": "S6.p1.1",
+      "page": 11,
+      "section": "S6",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0117",
+      "source_anchor": "S6.SS0.SSS0.Px1",
+      "page": null,
+      "section": "S6",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0118",
+      "source_anchor": "S6.SS0.SSS0.Px1.p1.1",
+      "page": 11,
+      "section": "S6",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0119",
+      "source_anchor": "Sx1",
+      "page": null,
+      "section": "impact",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0120",
+      "source_anchor": "Sx1.p1.1",
+      "page": 11,
+      "section": "impact",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0121",
+      "source_anchor": "bib",
+      "page": null,
+      "section": "bib",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0122",
+      "source_anchor": "bib.bib1",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0123",
+      "source_anchor": "bib.bib2",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0124",
+      "source_anchor": "bib.bib3",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0125",
+      "source_anchor": "bib.bib4",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0126",
+      "source_anchor": "bib.bib5",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0127",
+      "source_anchor": "bib.bib6",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0128",
+      "source_anchor": "bib.bib7",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0129",
+      "source_anchor": "bib.bib8",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0130",
+      "source_anchor": "bib.bib9",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0131",
+      "source_anchor": "bib.bib10",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0132",
+      "source_anchor": "bib.bib11",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0133",
+      "source_anchor": "bib.bib12",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0134",
+      "source_anchor": "bib.bib13",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0135",
+      "source_anchor": "bib.bib14",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0136",
+      "source_anchor": "bib.bib15",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0137",
+      "source_anchor": "bib.bib16",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0138",
+      "source_anchor": "bib.bib17",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0139",
+      "source_anchor": "bib.bib18",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0140",
+      "source_anchor": "bib.bib19",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0141",
+      "source_anchor": "bib.bib20",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0142",
+      "source_anchor": "bib.bib21",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0143",
+      "source_anchor": "bib.bib22",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0144",
+      "source_anchor": "bib.bib23",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0145",
+      "source_anchor": "bib.bib24",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0146",
+      "source_anchor": "bib.bib25",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0147",
+      "source_anchor": "bib.bib26",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0148",
+      "source_anchor": "bib.bib27",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0149",
+      "source_anchor": "bib.bib28",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0150",
+      "source_anchor": "bib.bib29",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0151",
+      "source_anchor": "bib.bib30",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0152",
+      "source_anchor": "bib.bib31",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0153",
+      "source_anchor": "bib.bib32",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0154",
+      "source_anchor": "bib.bib33",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0155",
+      "source_anchor": "bib.bib34",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0156",
+      "source_anchor": "bib.bib35",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0157",
+      "source_anchor": "bib.bib36",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0158",
+      "source_anchor": "bib.bib37",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0159",
+      "source_anchor": "bib.bib38",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0160",
+      "source_anchor": "bib.bib39",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0161",
+      "source_anchor": "bib.bib40",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0162",
+      "source_anchor": "bib.bib41",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0163",
+      "source_anchor": "bib.bib42",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0164",
+      "source_anchor": "bib.bib43",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0165",
+      "source_anchor": "bib.bib44",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0166",
+      "source_anchor": "bib.bib45",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0167",
+      "source_anchor": "bib.bib46",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0168",
+      "source_anchor": "bib.bib47",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0169",
+      "source_anchor": "bib.bib48",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0170",
+      "source_anchor": "bib.bib49",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0171",
+      "source_anchor": "bib.bib50",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0172",
+      "source_anchor": "bib.bib51",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0173",
+      "source_anchor": "bib.bib52",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0174",
+      "source_anchor": "bib.bib53",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0175",
+      "source_anchor": "bib.bib54",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0176",
+      "source_anchor": "bib.bib55",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0177",
+      "source_anchor": "bib.bib56",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0178",
+      "source_anchor": "bib.bib57",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0179",
+      "source_anchor": "bib.bib58",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0180",
+      "source_anchor": "bib.bib59",
+      "page": null,
+      "section": "bib",
+      "kind": "reference",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0181",
+      "source_anchor": "p3.1",
+      "page": null,
+      "section": "appendix-guide",
+      "kind": "paragraph",
+      "groups": 13,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0182",
+      "source_anchor": "S7",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0183",
+      "source_anchor": "S7.p1.1",
+      "page": 15,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0184",
+      "source_anchor": "S7.F6",
+      "page": 15,
+      "section": "S7",
+      "kind": "figure-caption",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0185",
+      "source_anchor": "S7.SS1",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0186",
+      "source_anchor": "S7.SS1.p1.1",
+      "page": 15,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0187",
+      "source_anchor": "S7.SS2",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0188",
+      "source_anchor": "S7.SS2.SSS0.Px1",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0189",
+      "source_anchor": "S7.SS2.SSS0.Px1.p1.1",
+      "page": 16,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0190",
+      "source_anchor": "S7.SS2.SSS0.Px2",
+      "page": 16,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0191",
+      "source_anchor": "S7.SS2.SSS0.Px2.p1.1",
+      "page": 16,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0192",
+      "source_anchor": "S7.SS2.SSS0.Px3",
+      "page": 16,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0193",
+      "source_anchor": "S7.SS2.SSS0.Px3.p1.1",
+      "page": 16,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0194",
+      "source_anchor": "S7.SS3",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0195",
+      "source_anchor": "S7.SS3.p1.1",
+      "page": 16,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0196",
+      "source_anchor": "S7.SS3.SSS0.Px1",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0197",
+      "source_anchor": "S7.SS3.SSS0.Px1.p1.1",
+      "page": 16,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 7,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0198",
+      "source_anchor": "S7.SS3.SSS0.Px2",
+      "page": 16,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0199",
+      "source_anchor": "S7.SS3.SSS0.Px2.p1.1",
+      "page": null,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 9,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0200",
+      "source_anchor": "S7.SS4",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0201",
+      "source_anchor": "S7.SS4.p1.1",
+      "page": 16,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 9,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0202",
+      "source_anchor": "S7.SS4.SSS0.Px1",
+      "page": 17,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0203",
+      "source_anchor": "S7.SS4.SSS0.Px1.p1.1",
+      "page": 17,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0204",
+      "source_anchor": "S7.T3",
+      "page": 17,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0205",
+      "source_anchor": "S7.T3",
+      "page": null,
+      "section": "S7",
+      "kind": "table",
+      "groups": 5,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0206",
+      "source_anchor": "S7.SS5",
+      "page": null,
+      "section": "S7",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0207",
+      "source_anchor": "S7.SS5.p1.1",
+      "page": 17,
+      "section": "S7",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0208",
+      "source_anchor": "S8",
+      "page": null,
+      "section": "S8",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0209",
+      "source_anchor": "S8.p1.1",
+      "page": 18,
+      "section": "S8",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0210",
+      "source_anchor": "S8.F7",
+      "page": 18,
+      "section": "S8",
+      "kind": "figure-caption",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0211",
+      "source_anchor": "S8.F8",
+      "page": 19,
+      "section": "S8",
+      "kind": "figure-caption",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0212",
+      "source_anchor": "S8.F9",
+      "page": 20,
+      "section": "S8",
+      "kind": "figure-caption",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0213",
+      "source_anchor": "S8.F10",
+      "page": 20,
+      "section": "S8",
+      "kind": "figure-caption",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0214",
+      "source_anchor": "S8.F11",
+      "page": 21,
+      "section": "S8",
+      "kind": "figure-caption",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0215",
+      "source_anchor": "S9",
+      "page": null,
+      "section": "S9",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0216",
+      "source_anchor": "S9.SS0.SSS0.Px1",
+      "page": 21,
+      "section": "S9",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0217",
+      "source_anchor": "S9.SS0.SSS0.Px1.p1.1",
+      "page": 21,
+      "section": "S9",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0218",
+      "source_anchor": "S9.SS0.SSS0.Px2",
+      "page": 21,
+      "section": "S9",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0219",
+      "source_anchor": "S9.SS0.SSS0.Px2.p1.1",
+      "page": 21,
+      "section": "S9",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0220",
+      "source_anchor": "S9.SS0.SSS0.Px3",
+      "page": 21,
+      "section": "S9",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0221",
+      "source_anchor": "S9.SS0.SSS0.Px3.p1.1",
+      "page": 21,
+      "section": "S9",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0222",
+      "source_anchor": "S9.SS0.SSS0.Px4",
+      "page": 21,
+      "section": "S9",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0223",
+      "source_anchor": "S9.SS0.SSS0.Px4.p1.1",
+      "page": 21,
+      "section": "S9",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0224",
+      "source_anchor": "S9.SS0.SSS0.Px5",
+      "page": 22,
+      "section": "S9",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0225",
+      "source_anchor": "S9.SS0.SSS0.Px5.p1.1",
+      "page": 22,
+      "section": "S9",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0226",
+      "source_anchor": "S10",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0227",
+      "source_anchor": "S10.p1.1",
+      "page": 22,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0228",
+      "source_anchor": "S10.SS1",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0229",
+      "source_anchor": "S10.SS1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0230",
+      "source_anchor": "S10.SS1.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0231",
+      "source_anchor": "S10.E1",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0232",
+      "source_anchor": "S10.SS1.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0233",
+      "source_anchor": "S10.E2",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0234",
+      "source_anchor": "S10.SS1.p2.1",
+      "page": 22,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0235",
+      "source_anchor": "S10.SS1.p3.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0236",
+      "source_anchor": "S10.EGx2",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0237",
+      "source_anchor": "S10.SS1.p4.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0238",
+      "source_anchor": "S10.EGx3",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0239",
+      "source_anchor": "S10.SS1.p4.2",
+      "page": 23,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0240",
+      "source_anchor": "Thmremark1",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0241",
+      "source_anchor": "Thmremark1.p1.1",
+      "page": 23,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 8,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0242",
+      "source_anchor": "Thmremark1.p2.1",
+      "page": 23,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0243",
+      "source_anchor": "S10.SS2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0244",
+      "source_anchor": "S10.SS2.2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0245",
+      "source_anchor": "S10.SS2.p1.1",
+      "page": 23,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0246",
+      "source_anchor": "S10.EGx4",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0247",
+      "source_anchor": "S10.SS2.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0248",
+      "source_anchor": "S10.E6",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0249",
+      "source_anchor": "S10.SS2.p1.3",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0250",
+      "source_anchor": "S10.SS2.p2.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0251",
+      "source_anchor": "S10.EGx5",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0252",
+      "source_anchor": "S10.SS2.p2.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0253",
+      "source_anchor": "S10.E8",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0254",
+      "source_anchor": "S10.SS2.p3.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0255",
+      "source_anchor": "S10.EGx6",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0256",
+      "source_anchor": "S10.SS2.p3.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0257",
+      "source_anchor": "S10.E10",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0258",
+      "source_anchor": "S10.SS2.p4.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0259",
+      "source_anchor": "S10.E11",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0260",
+      "source_anchor": "S10.SS2.p4.2",
+      "page": 24,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0261",
+      "source_anchor": "S10.SS2.p5.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0262",
+      "source_anchor": "S10.EGx7",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0263",
+      "source_anchor": "S10.SS2.p5.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0264",
+      "source_anchor": "Thmremark2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0265",
+      "source_anchor": "Thmremark2.p1.1",
+      "page": 24,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0266",
+      "source_anchor": "Thmremark2.p2.1",
+      "page": 24,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0267",
+      "source_anchor": "S10.EGx8",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0268",
+      "source_anchor": "Thmremark2.p2.2",
+      "page": 24,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0269",
+      "source_anchor": "Thmremark2.p3.1",
+      "page": 24,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0270",
+      "source_anchor": "S10.SS3",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0271",
+      "source_anchor": "S10.SS3.2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0272",
+      "source_anchor": "S10.SS3.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0273",
+      "source_anchor": "S10.E14",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0274",
+      "source_anchor": "S10.SS3.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0275",
+      "source_anchor": "S10.SS3.p2.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0276",
+      "source_anchor": "S10.E15",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0277",
+      "source_anchor": "S10.SS3.p2.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0278",
+      "source_anchor": "S10.SS3.p3.1",
+      "page": 24,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0279",
+      "source_anchor": "S10.E16",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0280",
+      "source_anchor": "S10.SS3.p4.1",
+      "page": 24,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0281",
+      "source_anchor": "S10.E17",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0282",
+      "source_anchor": "S10.SS3.p4.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0283",
+      "source_anchor": "S10.E18",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0284",
+      "source_anchor": "S10.SS3.p4.3",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0285",
+      "source_anchor": "S10.E19",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0286",
+      "source_anchor": "S10.SS3.p5.1",
+      "page": 25,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0287",
+      "source_anchor": "S10.E20",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0288",
+      "source_anchor": "S10.SS3.p5.2",
+      "page": 25,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0289",
+      "source_anchor": "S10.SS3.p6.1",
+      "page": 25,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0290",
+      "source_anchor": "S10.EGx9",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0291",
+      "source_anchor": "S10.SS3.p6.2",
+      "page": 25,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0292",
+      "source_anchor": "Thmremark3",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0293",
+      "source_anchor": "Thmremark3.p1.1",
+      "page": 25,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0294",
+      "source_anchor": "Thmremark4",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0295",
+      "source_anchor": "Thmremark4.p1.1",
+      "page": 25,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0296",
+      "source_anchor": "S10.SS4",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0297",
+      "source_anchor": "Thmlemma1",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0298",
+      "source_anchor": "Thmlemma1.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0299",
+      "source_anchor": "S10.E22",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0300",
+      "source_anchor": "Thmlemma1.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0301",
+      "source_anchor": "S10.E23",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0302",
+      "source_anchor": "S10.SS4.2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0303",
+      "source_anchor": "S10.SS4.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0304",
+      "source_anchor": "S10.E24",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0305",
+      "source_anchor": "S10.SS4.p1.2",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0306",
+      "source_anchor": "S10.E25",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0307",
+      "source_anchor": "S10.SS4.p1.3",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0308",
+      "source_anchor": "S10.SS4.p2.1",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0309",
+      "source_anchor": "S10.SS5",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0310",
+      "source_anchor": "S10.SS5.p1.1",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0311",
+      "source_anchor": "S10.E26",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0312",
+      "source_anchor": "S10.SS5.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0313",
+      "source_anchor": "S10.E27",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0314",
+      "source_anchor": "Thmlemma2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0315",
+      "source_anchor": "Thmlemma2.p1.1",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0316",
+      "source_anchor": "S10.E28",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0317",
+      "source_anchor": "Thmlemma2.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0318",
+      "source_anchor": "S10.E29",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0319",
+      "source_anchor": "S10.SS5.2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0320",
+      "source_anchor": "S10.SS5.p2.1",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0321",
+      "source_anchor": "S10.E30",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0322",
+      "source_anchor": "S10.SS5.p2.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0323",
+      "source_anchor": "S10.E31",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0324",
+      "source_anchor": "S10.SS5.p2.3",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0325",
+      "source_anchor": "S10.SS5.p3.1",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0326",
+      "source_anchor": "S10.SS5.p4.1",
+      "page": 26,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0327",
+      "source_anchor": "S10.E32",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0328",
+      "source_anchor": "S10.SS5.p4.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0329",
+      "source_anchor": "S10.E33",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0330",
+      "source_anchor": "S10.SS5.p4.3",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0331",
+      "source_anchor": "S10.SS5.p5.1",
+      "page": 27,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0332",
+      "source_anchor": "S10.SS6",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0333",
+      "source_anchor": "S10.SS6.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0334",
+      "source_anchor": "Thmlemma3",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0335",
+      "source_anchor": "Thmlemma3.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0336",
+      "source_anchor": "S10.E34",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0337",
+      "source_anchor": "Thmlemma3.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0338",
+      "source_anchor": "S10.E35",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0339",
+      "source_anchor": "S10.SS6.2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0340",
+      "source_anchor": "S10.SS6.p2.1",
+      "page": 27,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0341",
+      "source_anchor": "S10.E36",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0342",
+      "source_anchor": "S10.SS6.p2.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0343",
+      "source_anchor": "S10.SS6.p3.1",
+      "page": 27,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0344",
+      "source_anchor": "S10.SS7",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0345",
+      "source_anchor": "S10.SS7.SSS0.Px1",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0346",
+      "source_anchor": "S10.SS7.SSS0.Px1.p1.1",
+      "page": 27,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0347",
+      "source_anchor": "S10.E37",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0348",
+      "source_anchor": "S10.SS7.SSS0.Px1.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0349",
+      "source_anchor": "S10.E38",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0350",
+      "source_anchor": "S10.SS7.SSS0.Px1.p1.3",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0351",
+      "source_anchor": "S10.SS7.SSS0.Px2",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0352",
+      "source_anchor": "S10.SS7.SSS0.Px2.p1.1",
+      "page": 28,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0353",
+      "source_anchor": "S10.I1.i1.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0354",
+      "source_anchor": "S10.I1.i2.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0355",
+      "source_anchor": "S10.SS7.SSS0.Px2.p1.2",
+      "page": 28,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0356",
+      "source_anchor": "S10.SS7.SSS0.Px3",
+      "page": 28,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0357",
+      "source_anchor": "S10.SS7.SSS0.Px3.p1.1",
+      "page": 28,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0358",
+      "source_anchor": "Thmproposition4",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0359",
+      "source_anchor": "Thmproposition4.p1.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0360",
+      "source_anchor": "S10.E39",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0361",
+      "source_anchor": "Thmproposition4.p1.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0362",
+      "source_anchor": "S10.E40",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0363",
+      "source_anchor": "Thmproposition4.p1.3",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0364",
+      "source_anchor": "S10.SS7.SSS0.Px3.1",
+      "page": null,
+      "section": "S10",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0365",
+      "source_anchor": "S10.SS7.SSS0.Px3.p2.1",
+      "page": 28,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0366",
+      "source_anchor": "S10.E41",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0367",
+      "source_anchor": "S10.SS7.SSS0.Px3.p2.2",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0368",
+      "source_anchor": "S10.E42",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0369",
+      "source_anchor": "S10.SS7.SSS0.Px3.p2.3",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0370",
+      "source_anchor": "S10.EGx10",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0371",
+      "source_anchor": "S10.SS7.SSS0.Px3.p2.4",
+      "page": 28,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0372",
+      "source_anchor": "S10.EGx11",
+      "page": null,
+      "section": "S10",
+      "kind": "equation",
+      "groups": 1,
+      "method": "bibliography-or-equation"
+    },
+    {
+      "id": "lapa-b0373",
+      "source_anchor": "S10.SS7.SSS0.Px3.p2.5",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0374",
+      "source_anchor": "S10.SS7.SSS0.Px3.p3.1",
+      "page": 28,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0375",
+      "source_anchor": "S10.SS7.SSS0.Px3.p4.1",
+      "page": null,
+      "section": "S10",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0376",
+      "source_anchor": "S11",
+      "page": null,
+      "section": "S11",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0377",
+      "source_anchor": "S11.p1.1",
+      "page": 29,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0378",
+      "source_anchor": "S11.SS1",
+      "page": null,
+      "section": "S11",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0379",
+      "source_anchor": "S11.SS1.p1.1",
+      "page": 29,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0380",
+      "source_anchor": "S11.T4",
+      "page": null,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0381",
+      "source_anchor": "S11.T4",
+      "page": null,
+      "section": "S11",
+      "kind": "table",
+      "groups": 6,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0382",
+      "source_anchor": "S11.SS2",
+      "page": null,
+      "section": "S11",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0383",
+      "source_anchor": "S11.SS2.p1.1",
+      "page": 29,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0384",
+      "source_anchor": "S11.T5",
+      "page": 29,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0385",
+      "source_anchor": "S11.T5",
+      "page": null,
+      "section": "S11",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0386",
+      "source_anchor": "S11.SS3",
+      "page": null,
+      "section": "S11",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0387",
+      "source_anchor": "S11.SS3.p1.1",
+      "page": null,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0388",
+      "source_anchor": "S11.T6",
+      "page": 30,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0389",
+      "source_anchor": "S11.T6",
+      "page": null,
+      "section": "S11",
+      "kind": "table",
+      "groups": 6,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0390",
+      "source_anchor": "S11.SS3.p2.1",
+      "page": null,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0391",
+      "source_anchor": "S11.SS4",
+      "page": null,
+      "section": "S11",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0392",
+      "source_anchor": "S11.SS4.p1.1",
+      "page": 30,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0393",
+      "source_anchor": "S11.T7",
+      "page": 30,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0394",
+      "source_anchor": "S11.T7",
+      "page": null,
+      "section": "S11",
+      "kind": "table",
+      "groups": 6,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0395",
+      "source_anchor": "S11.SS4.p2.1",
+      "page": 27,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0396",
+      "source_anchor": "S11.SS5",
+      "page": null,
+      "section": "S11",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0397",
+      "source_anchor": "S11.SS5.p1.1",
+      "page": 30,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0398",
+      "source_anchor": "S11.T8",
+      "page": 31,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0399",
+      "source_anchor": "S11.T8",
+      "page": null,
+      "section": "S11",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0400",
+      "source_anchor": "S11.SS5.p2.1",
+      "page": 30,
+      "section": "S11",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0401",
+      "source_anchor": "S12",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0402",
+      "source_anchor": "S12.SS1",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0403",
+      "source_anchor": "S12.SS1.p1.1",
+      "page": 31,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0404",
+      "source_anchor": "S12.SS1.p2.1",
+      "page": 31,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0405",
+      "source_anchor": "S12.T9",
+      "page": 31,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0406",
+      "source_anchor": "S12.T9",
+      "page": 31,
+      "section": "S12",
+      "kind": "table",
+      "groups": 22,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0407",
+      "source_anchor": "S12.SS2",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0408",
+      "source_anchor": "S12.SS2.p1.1",
+      "page": 32,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0409",
+      "source_anchor": "S12.SS3",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0410",
+      "source_anchor": "S12.SS3.SSS0.Px1",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0411",
+      "source_anchor": "S12.SS3.SSS0.Px1.p1.1",
+      "page": null,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0412",
+      "source_anchor": "S12.SS3.SSS0.Px2",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0413",
+      "source_anchor": "S12.SS3.SSS0.Px2.p1.1",
+      "page": 32,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0414",
+      "source_anchor": "S12.SS3.SSS0.Px3",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0415",
+      "source_anchor": "S12.SS3.SSS0.Px3.p1.1",
+      "page": null,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0416",
+      "source_anchor": "S12.SS3.SSS0.Px4",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0417",
+      "source_anchor": "S12.SS3.SSS0.Px4.p1.1",
+      "page": 32,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0418",
+      "source_anchor": "S12.SS3.SSS0.Px5",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0419",
+      "source_anchor": "S12.SS3.SSS0.Px5.p1.1",
+      "page": 32,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0420",
+      "source_anchor": "S12.SS4",
+      "page": null,
+      "section": "S12",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0421",
+      "source_anchor": "S12.SS4.p1.1",
+      "page": 32,
+      "section": "S12",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0422",
+      "source_anchor": "S13",
+      "page": null,
+      "section": "S13",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0423",
+      "source_anchor": "S13.SS0.SSS0.Px1",
+      "page": null,
+      "section": "S13",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0424",
+      "source_anchor": "S13.SS0.SSS0.Px1.p1.1",
+      "page": null,
+      "section": "S13",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0425",
+      "source_anchor": "S13.SS0.SSS0.Px2",
+      "page": null,
+      "section": "S13",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0426",
+      "source_anchor": "S13.SS0.SSS0.Px2.p1.1",
+      "page": 33,
+      "section": "S13",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0427",
+      "source_anchor": "S13.SS0.SSS0.Px3",
+      "page": null,
+      "section": "S13",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0428",
+      "source_anchor": "S13.SS0.SSS0.Px3.p1.1",
+      "page": 33,
+      "section": "S13",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0429",
+      "source_anchor": "S14",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0430",
+      "source_anchor": "S14.SS1",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0431",
+      "source_anchor": "S14.SS1.p1.1",
+      "page": 33,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0432",
+      "source_anchor": "S14.T10",
+      "page": null,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0433",
+      "source_anchor": "S14.T10",
+      "page": 33,
+      "section": "S14",
+      "kind": "table",
+      "groups": 15,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0434",
+      "source_anchor": "S14.T11",
+      "page": 34,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0435",
+      "source_anchor": "S14.T11",
+      "page": 34,
+      "section": "S14",
+      "kind": "table",
+      "groups": 15,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0436",
+      "source_anchor": "S14.T12",
+      "page": 34,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0437",
+      "source_anchor": "S14.T12",
+      "page": 34,
+      "section": "S14",
+      "kind": "table",
+      "groups": 14,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0438",
+      "source_anchor": "S14.T13",
+      "page": 35,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0439",
+      "source_anchor": "S14.T13",
+      "page": 35,
+      "section": "S14",
+      "kind": "table",
+      "groups": 14,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0440",
+      "source_anchor": "S14.T14",
+      "page": 35,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0441",
+      "source_anchor": "S14.T14",
+      "page": 35,
+      "section": "S14",
+      "kind": "table",
+      "groups": 14,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0442",
+      "source_anchor": "S14.SS2",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0443",
+      "source_anchor": "S14.SS2.p1.1",
+      "page": 33,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0444",
+      "source_anchor": "S14.T15",
+      "page": 36,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0445",
+      "source_anchor": "S14.T15",
+      "page": null,
+      "section": "S14",
+      "kind": "table",
+      "groups": 41,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0446",
+      "source_anchor": "S14.SS3",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0447",
+      "source_anchor": "S14.SS3.SSS0.Px1",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0448",
+      "source_anchor": "S14.SS3.SSS0.Px1.p1.1",
+      "page": null,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 7,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0449",
+      "source_anchor": "S14.T16",
+      "page": null,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0450",
+      "source_anchor": "S14.T16",
+      "page": 37,
+      "section": "S14",
+      "kind": "table",
+      "groups": 16,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0451",
+      "source_anchor": "S14.SS4",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0452",
+      "source_anchor": "S14.SS4.p1.1",
+      "page": 34,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0453",
+      "source_anchor": "S14.T17",
+      "page": 38,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0454",
+      "source_anchor": "S14.T17",
+      "page": 38,
+      "section": "S14",
+      "kind": "table",
+      "groups": 34,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0455",
+      "source_anchor": "S14.SS5",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0456",
+      "source_anchor": "S14.SS5.p1.1",
+      "page": 35,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0457",
+      "source_anchor": "S14.T18",
+      "page": 39,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0458",
+      "source_anchor": "S14.T18",
+      "page": 39,
+      "section": "S14",
+      "kind": "table",
+      "groups": 16,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0459",
+      "source_anchor": "S14.SS6",
+      "page": null,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0460",
+      "source_anchor": "S14.SS6.p1.1",
+      "page": 36,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0461",
+      "source_anchor": "S14.T19",
+      "page": 39,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0462",
+      "source_anchor": "S14.T19",
+      "page": null,
+      "section": "S14",
+      "kind": "table",
+      "groups": 13,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0463",
+      "source_anchor": "S14.SS6.SSS0.Px1",
+      "page": 36,
+      "section": "S14",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0464",
+      "source_anchor": "S14.SS6.SSS0.Px1.p1.1",
+      "page": 36,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 8,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0465",
+      "source_anchor": "S14.T20",
+      "page": 39,
+      "section": "S14",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0466",
+      "source_anchor": "S14.T20",
+      "page": null,
+      "section": "S14",
+      "kind": "table",
+      "groups": 5,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0467",
+      "source_anchor": "S15",
+      "page": null,
+      "section": "S15",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0468",
+      "source_anchor": "S15.p1.1",
+      "page": 37,
+      "section": "S15",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0469",
+      "source_anchor": "S15.SS0.SSS0.Px1",
+      "page": null,
+      "section": "S15",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0470",
+      "source_anchor": "S15.SS0.SSS0.Px1.p1.1",
+      "page": 37,
+      "section": "S15",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0471",
+      "source_anchor": "S15.SS0.SSS0.Px2",
+      "page": null,
+      "section": "S15",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0472",
+      "source_anchor": "S15.SS0.SSS0.Px2.p1.1",
+      "page": 37,
+      "section": "S15",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0473",
+      "source_anchor": "S15.SS0.SSS0.Px3",
+      "page": null,
+      "section": "S15",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0474",
+      "source_anchor": "S15.SS0.SSS0.Px3.p1.1",
+      "page": 37,
+      "section": "S15",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0475",
+      "source_anchor": "S16",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0476",
+      "source_anchor": "S16.p1.1",
+      "page": 40,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0477",
+      "source_anchor": "S16.SS0.SSS0.Px1",
+      "page": 40,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0478",
+      "source_anchor": "S16.SS0.SSS0.Px1.p1.1",
+      "page": 40,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0479",
+      "source_anchor": "S16.SS0.SSS0.Px2",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0480",
+      "source_anchor": "S16.SS0.SSS0.Px2.p1.1",
+      "page": 40,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0481",
+      "source_anchor": "S16.SS0.SSS0.Px3",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0482",
+      "source_anchor": "S16.SS0.SSS0.Px3.p1.1",
+      "page": null,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 8,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0483",
+      "source_anchor": "S16.T21",
+      "page": 40,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0484",
+      "source_anchor": "S16.T21",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 6,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0485",
+      "source_anchor": "S16.SS0.SSS0.Px4",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0486",
+      "source_anchor": "S16.SS0.SSS0.Px4.p1.1",
+      "page": 41,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0487",
+      "source_anchor": "S16.T22",
+      "page": 41,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0488",
+      "source_anchor": "S16.T22",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0489",
+      "source_anchor": "S16.SS0.SSS0.Px5",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0490",
+      "source_anchor": "S16.SS0.SSS0.Px5.p1.1",
+      "page": 41,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0491",
+      "source_anchor": "S16.T23",
+      "page": 42,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0492",
+      "source_anchor": "S16.T23",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 28,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0493",
+      "source_anchor": "S16.SS0.SSS0.Px6",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0494",
+      "source_anchor": "S16.SS0.SSS0.Px6.p1.1",
+      "page": 42,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0495",
+      "source_anchor": "S16.T24",
+      "page": 42,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0496",
+      "source_anchor": "S16.T24",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0497",
+      "source_anchor": "S16.SS0.SSS0.Px7",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0498",
+      "source_anchor": "S16.SS0.SSS0.Px7.p1.1",
+      "page": 42,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 8,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0499",
+      "source_anchor": "S16.T25",
+      "page": 43,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0500",
+      "source_anchor": "S16.T25",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0501",
+      "source_anchor": "S16.SS0.SSS0.Px8",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0502",
+      "source_anchor": "S16.SS0.SSS0.Px8.p1.1",
+      "page": 43,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0503",
+      "source_anchor": "S16.T26",
+      "page": 43,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0504",
+      "source_anchor": "S16.T26",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0505",
+      "source_anchor": "S16.SS0.SSS0.Px9",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0506",
+      "source_anchor": "S16.SS0.SSS0.Px9.p1.1",
+      "page": 43,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 7,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0507",
+      "source_anchor": "S16.T27",
+      "page": 44,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0508",
+      "source_anchor": "S16.T27",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0509",
+      "source_anchor": "S16.T28",
+      "page": 44,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0510",
+      "source_anchor": "S16.T28",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0511",
+      "source_anchor": "S16.SS0.SSS0.Px10",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0512",
+      "source_anchor": "S16.SS0.SSS0.Px10.p1.1",
+      "page": 44,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 15,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0513",
+      "source_anchor": "S16.T29",
+      "page": 45,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0514",
+      "source_anchor": "S16.T29",
+      "page": null,
+      "section": "S16",
+      "kind": "table",
+      "groups": 29,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0515",
+      "source_anchor": "S16.SS0.SSS0.Px11",
+      "page": null,
+      "section": "S16",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0516",
+      "source_anchor": "S16.SS0.SSS0.Px11.p1.1",
+      "page": 45,
+      "section": "S16",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0517",
+      "source_anchor": "S17",
+      "page": null,
+      "section": "S17",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0518",
+      "source_anchor": "S17.p1.1",
+      "page": 45,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 6,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0519",
+      "source_anchor": "S17.SS1",
+      "page": null,
+      "section": "S17",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0520",
+      "source_anchor": "S17.SS1.p1.1",
+      "page": 45,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0521",
+      "source_anchor": "S17.T30",
+      "page": 45,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0522",
+      "source_anchor": "S17.T30",
+      "page": null,
+      "section": "S17",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0523",
+      "source_anchor": "S17.SS2",
+      "page": null,
+      "section": "S17",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0524",
+      "source_anchor": "S17.SS2.p1.1",
+      "page": 46,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0525",
+      "source_anchor": "S17.T31",
+      "page": null,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0526",
+      "source_anchor": "S17.T31",
+      "page": null,
+      "section": "S17",
+      "kind": "table",
+      "groups": 6,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0527",
+      "source_anchor": "S17.SS3",
+      "page": null,
+      "section": "S17",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0528",
+      "source_anchor": "S17.SS3.p1.1",
+      "page": 46,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0529",
+      "source_anchor": "S17.SS3.p2.1",
+      "page": 46,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 5,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0530",
+      "source_anchor": "S17.T32",
+      "page": 46,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0531",
+      "source_anchor": "S17.T32",
+      "page": null,
+      "section": "S17",
+      "kind": "table",
+      "groups": 7,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0532",
+      "source_anchor": "S17.SS4",
+      "page": null,
+      "section": "S17",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0533",
+      "source_anchor": "S17.SS4.p1.1",
+      "page": 46,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0534",
+      "source_anchor": "S17.SS4.p2.1",
+      "page": 46,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0535",
+      "source_anchor": "S17.T33",
+      "page": 47,
+      "section": "S17",
+      "kind": "paragraph",
+      "groups": 2,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0536",
+      "source_anchor": "S17.T33",
+      "page": 47,
+      "section": "S17",
+      "kind": "table",
+      "groups": 6,
+      "method": "structural-table-rows"
+    },
+    {
+      "id": "lapa-b0537",
+      "source_anchor": "S18",
+      "page": null,
+      "section": "S18",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0538",
+      "source_anchor": "S18.p1.1",
+      "page": null,
+      "section": "S18",
+      "kind": "paragraph",
+      "groups": 4,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0539",
+      "source_anchor": "S18.SS0.SSS0.Px1",
+      "page": null,
+      "section": "S18",
+      "kind": "heading",
+      "groups": 1,
+      "method": "author-aligned-sentence-translation"
+    },
+    {
+      "id": "lapa-b0540",
+      "source_anchor": "S18.SS0.SSS0.Px1.p1.1",
+      "page": null,
+      "section": "S18",
+      "kind": "paragraph",
+      "groups": 3,
+      "method": "author-aligned-sentence-translation"
+    }
+  ],
+  "glossary": {
+    "competence gap": "能力缺口：当前控制器平均落点与子目标之差",
+    "landing kernel": "落点核：给定起点和命令的闭环结果分布",
+    "planned miss": "计划偏差",
+    "model error": "模型误差",
+    "practice episode": "使用当前规划器进行的练习回合",
+    "held-out": "留出，不用于此处调参或更新"
+  }
+}

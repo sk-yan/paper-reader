@@ -10,8 +10,9 @@ const sections: PaperSection[] = [{id:"source-notice",titleEn:"Source",titleZh:"
 const meta = {slug:"gems",readerLabel:"GEMS",eyebrow:"PAPER",title:"GEMS",authors:"Authors",affiliations:"",pdfHref:"https://arxiv.org/pdf/2611.25134v1",pageCount:11};
 
 describe("official PDF reading surface", () => {
-  it("opts in exactly the nine newly ingested report-only papers", () => {
-    expect(officialPdfReaders).toHaveLength(9);
+  it("opts in the reviewed report-only papers, including EmbodiEvo", () => {
+    expect(officialPdfReaders).toContain("embodievo");
+    expect(officialPdfReaders).toHaveLength(10);
     for (const slug of officialPdfReaders) {
       const rights = contentRights[slug];
       expect(rights.decision).toBe("exclude");

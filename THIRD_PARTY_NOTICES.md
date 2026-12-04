@@ -6,6 +6,10 @@ The maintainer created Chinese translations, Markdown layout, figure/table crops
 
 ## Full-text entries
 
+### Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models
+
+Jinhao Li, Xinche Zhang, Shanghong Xie, Annan Wang, Zirong Ma, Zhiyuan Ma, Yixuan Liu, Zhongye Xia, Tianlin Huo, Sen Song and Xueqiao Han (2026). [Exact source](https://arxiv.org/abs/2612.04158v1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The bilingual companion translates and reflows text, mathematics and tables. Figures are from the authors; Figure 2 is rasterized from their SVG. No author endorsement is implied.
+
 ### OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining
 
 Yuran Wang et al. (2026). [Exact source version](https://arxiv.org/abs/2609.07398v1) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -55,6 +59,8 @@ Xu et al. (2026). [Exact source version](https://arxiv.org/abs/2510.08553v2) · 
 Applies to `web/app/data/papers/memoir/paper.ts`, `web/app/data/papers/memoir/report.ts`, `readings/memoir/` and the assets assigned to this paper in [public-asset-manifest.json](public-asset-manifest.json).
 
 ## Report-only entries
+
+**EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents** — Zhifeng Gu et al. (2026), [arXiv:2612.03276v1](https://arxiv.org/abs/2612.03276v1), [arXiv nonexclusive distribution](https://arxiv.org/licenses/nonexclusive-distrib/1.0/). Independent mentor commentary with official PDF link/embed only; the repository does not mirror the paper or a full translation.
 
 The following papers are freely readable at their official source, but a license allowing this repository to redistribute their complete text, complete translation, PDF and original media has not been confirmed. Only independent reading analysis, metadata and links are included. This is a conservative publication decision, not a claim that reuse is impossible under every exception or separate permission.
 
