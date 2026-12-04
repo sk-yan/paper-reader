@@ -9,7 +9,7 @@ import { PaperCard } from "./PaperLibraryApp";
 import { CreatePaperDialog } from "./CreatePaperDialog";
 import { researchFocus } from "../data/research-focus";
 import {cloudConfigured, useCloudReading} from "./useCloudReading";
-import {newMarks, readingLabels, type ReadingStatus} from "../lib/cloud-reading";
+import {newMarks} from "../lib/cloud-reading";
 
 const statusLabels = { completed: "精读已完成", reading: "精读中", queued: "待读" };
 
@@ -22,7 +22,7 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
   const [query, setQuery] = useState("");
   const [collection, setCollection] = useState(initialCollection);
   const [status, setStatus] = useState<LibraryFilter>("all");
-  const [read, setRead] = useState<ReadFilter | "reading" | "unknown">("all");
+  const [read, setRead] = useState<ReadFilter>("all");
   const [view, setView] = useState<"list" | "cards">("list");
   const [localRead, setReadPapers] = useState<Set<string>>(new Set());
   const cloud=useCloudReading();
@@ -30,7 +30,6 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
   const readPapers=useMemo(()=>cloudConfigured ? new Set([...cloud.rows].filter(([,s])=>s==="read").map(([k])=>k)) : localRead,[cloud.rows,localRead]);
   const slugs=useMemo(()=>new Set(papers.map(p=>p.slug)),[papers]);
   const legacy=newMarks(localRead,cloud.rows,slugs);
-  const unknown=newMarks(slugs,cloud.rows,slugs);
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [storageUnavailable, setStorageUnavailable] = useState(false);
 
@@ -42,9 +41,10 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
     return () => window.clearTimeout(timer);
   }, []);
 
-  const visible = useMemo(() => cataloguePapers(papers, { query, collection, status, read: cloudConfigured || read==="reading" || read==="unknown" ? "all" : read }, readPapers)
-    .filter(p=>!cloudConfigured || read==="all" || (cloud.phase==="ready" && (cloud.rows.get(p.slug)??"unknown")===read)),
-    [papers, query, collection, status, read, readPapers, cloud.phase, cloud.rows]);
+  const progressAvailable = !cloudConfigured || cloud.phase === "ready";
+  const activeReadFilter = progressAvailable ? read : "all";
+  const visible = useMemo(() => cataloguePapers(papers, { query, collection, status, read: activeReadFilter }, readPapers),
+    [papers, query, collection, status, activeReadFilter, readPapers]);
   const selectedCollection = collections.find((item) => item.slug === collection);
   const toggleRead = (slug: string) => {
     if(cloudConfigured){if(enabled)void cloud.save([slug],readPapers.has(slug)?"unread":"read");return;}
@@ -83,7 +83,7 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
           </div>
           <div className="index-options">
             <label>制作状态<select value={status} onChange={(event) => setStatus(event.target.value as LibraryFilter)}><option value="all">全部状态</option>{Object.entries(statusLabels).map(([value, label]) => <option value={value} key={value}>{label}</option>)}</select></label>
-            <label>我的阅读<select value={read} disabled={cloudConfigured && cloud.phase!=="ready"} onChange={(event) => setRead(event.target.value as typeof read)}><option value="all">全部</option><option value="unread">未读</option><option value="read">已读</option>{cloudConfigured && <><option value="reading">在读</option><option value="unknown">待确认</option></>}</select></label>
+            <label>我的阅读<select value={activeReadFilter} disabled={!progressAvailable} onChange={(event) => setRead(event.target.value as ReadFilter)}><option value="all">全部</option><option value="unread">未读</option><option value="read">已读</option></select></label>
             <div className="index-view" role="group" aria-label="目录显示方式"><button type="button" aria-pressed={view === "list"} onClick={() => setView("list")}>列表</button><button type="button" aria-pressed={view === "cards"} onClick={() => setView("cards")}>翻转卡片</button></div>
           </div>
         </section>
@@ -99,12 +99,9 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
                     <div className="index-account-panel">
                       <strong>{cloud.phase === "ready" ? "私人阅读记录" : cloud.phase === "denied" ? "仅限论文库拥有者" : "无法读取进度，请刷新重试"}</strong>
                       {cloud.phase === "ready" && <>
-                        <p>仅你可见。待确认的论文不会自动计入未读。</p>
+                        <p>仅你可见。点“未读”标为已读，再点一次可撤销。</p>
                         {legacy.length>0 && <button disabled={!enabled} onClick={()=>cloud.save(legacy,"read",true)}>合并本机 {legacy.length} 篇已读（保留已有云记录）</button>}
                         {storageUnavailable && <span>无法检查此浏览器的旧标记，请逐篇确认，或在原浏览器合并。</span>}
-                        {unknown.length>0 && !legacy.length && !storageUnavailable && <button disabled={!enabled} onClick={()=>{
-                          if(window.confirm("请先在所有使用过的浏览器合并已读标记。确认剩余 "+unknown.length+" 篇都未读？若不确定，请取消并逐篇标记。"))void cloud.save(unknown,"unread",true);
-                        }}>核对剩余 {unknown.length} 篇待确认</button>}
                       </>}
                       <button onClick={cloud.logout}>退出登录</button>
                     </div>
@@ -125,13 +122,10 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
                   <p className="index-title-zh">{paper.titleZh}</p><p className="index-summary">{paper.summary}</p>
                   <footer><span>更新于 {paper.updatedAt}</span>{paper.href ? <a href={withBasePath(paper.href)}>阅读精读 →</a> : <span>{paper.stage} · {paper.progress}%</span>}{paper.codeUrl ? <a href={paper.codeUrl} target="_blank" rel="noreferrer">GitHub ↗</a> : null}</footer>
                 </article>
-                {cloudConfigured ? cloud.phase === "ready" && <select
-                  className={isRead ? "index-progress is-complete" : "index-progress"}
-                  aria-label={`${paper.titleEn} 的阅读进度`} disabled={!enabled}
-                  value={cloud.rows.get(paper.slug) ?? "unknown"} onChange={e=>cloud.save([paper.slug],e.target.value as ReadingStatus)}>
-                  <option value="unknown" disabled>{readingLabels.unknown}</option>
-                  {(["unread","reading","read"] as const).map(s=><option key={s} value={s}>{readingLabels[s]}</option>)}
-                </select> : <button type="button" className="index-read" aria-pressed={isRead} aria-label={`${isRead ? "取消" : "标记"}已读：${paper.titleEn}`} onClick={() => toggleRead(paper.slug)}><span aria-hidden="true">{isRead ? "✓" : "○"}</span>{isRead ? "已读" : "标记已读"}</button>}
+                {progressAvailable && <button type="button" className="index-read" disabled={cloudConfigured && !enabled}
+                  aria-pressed={isRead} aria-label={`${paper.titleEn}：已读标记`} onClick={() => toggleRead(paper.slug)}>
+                  <span aria-hidden="true">{isRead ? "✓" : "○"}</span>{isRead ? "已读" : "未读"}
+                </button>}
               </li>;
             })}</ol>}
         </section>

@@ -88,8 +88,8 @@ export function PaperCard({
               onClick={() => onToggleRead(paper.slug)}
               type="button"
             >
-              <i aria-hidden="true">✓</i>
-              标记已读
+              <i aria-hidden="true">○</i>
+              未读
             </button>
           </div>
 
@@ -199,7 +199,7 @@ export function PaperCard({
               type="button"
             >
               <span aria-hidden="true">↶</span>
-              翻回查看
+              标为未读
             </button>
             {paper.href ? (
             <a

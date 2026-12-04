@@ -50,9 +50,9 @@ describe("collection paper shelf", () => {
     expect(source).toContain("library-card__face--front");
     expect(source).toContain("library-card__face--back");
     expect(source).toContain("aria-pressed={isRead}");
-    expect(source).toContain("标记已读");
+    expect(source).toContain("标记为已读");
     expect(source).toContain("已完成阅读");
-    expect(source).toContain("翻回查看");
+    expect(source).toContain("标为未读");
   });
 
   it("uses a reduced-motion-aware 3D flip treatment", () => {

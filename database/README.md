@@ -5,7 +5,7 @@
 2. 在 Supabase Authentication 设置允许 GitHub provider。按[官方步骤](https://supabase.com/docs/guides/auth/social-sign-in/auth-github)创建 GitHub OAuth App，回调为项目控制台提供的 /auth/v1/callback。Client Secret 只填入 Supabase 控制台。关闭不需的登录方式。Site URL 和精确 redirect allowlist 都填 https://sk-yan.github.io/paper-reader/；不要加通配符。
 3. GitHub 仓库 Settings → Secrets and variables → Actions → Variables：设置 ATLAS_DB_URL（https://项目号.supabase.co，不带末尾斜杠）和 ATLAS_DB_PUBLISHABLE_KEY（sb_publishable_ 开头）。这两个值会进入公开 JS。严禁填 secret/service_role、数据库密码或 GitHub token。重新运行 Publish Paper Atlas frontend 工作流。
 4. 用保存旧标记的浏览器进入首页，用 GitHub 登录，点“合并本机 N 篇已读”。按账号和论文主键只插入缺少的记录，多次运行不会覆盖已有记录；旧标记不删除。其他用过的浏览器也应登录合并。若发生冲突，以云端为准，拥有者可手工修正。老域名或不同浏览器的 localStorage 无法跨域自动读取。
-5. 缺行 = 待确认，不是未读。可在列表中逐篇指定，也可以在核对旧浏览器和已读名单后明确确认剩余未读。卡片只在云端保存并回读成功后翻面。首次导入的完成时间是**确认/导入时间**，不是历史真实完读日期。
+5. 页面只有未读和已读：没有记录及原来的在读均显示未读。点一次标为已读，再点一次恢复未读。首次打开不批量写库；既有已读记录不变。卡片在云端保存并回读成功后翻面。旧标记的导入时间不是历史真实完读日期。显示的默认未读不改变下方重写前核对规则。
 6. 第二台设备登录：同一论文应显示相同状态；无痕未登录、另一 GitHub 账号均不能获得拥有者数据。断网后尝试标记，不应显示保存成功。不要把真实阅读清单、截图、访问令牌、SQL 查询结果提交到 Git。
 
 ## 重写前与发布前都查
