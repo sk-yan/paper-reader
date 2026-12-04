@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-04",
+  "windowStart": "2026-12-01T15:59:00Z",
+  "windowEnd": "2026-12-04T16:09:56Z",
+  "summary": "优先读 Pass-Critic 和 LoopEngine：前者在冻结策略上测跨回合经验，后者用新采轨迹更新策略。S²Mem 按需参考，用反事实区分“记住了”与“动作真的用了”。",
+  "priorities": [
+    {
+      "id": "2612.05317",
+      "label": "Pass-Critic",
+      "reason": "同一冻结策略、相同种子和预算，对比保留、打乱和关闭记忆；是设计操作域纵向实验时必须正面对照的工作。",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结策略与跨回合记忆的直接近邻",
+        "caution": "已经证明跨新任务持续增长：任务切换会清库，千回合实验测的是任务内复用。",
+        "focus": [
+          {
+            "section": "方法：同一阶段的旧判断如何复用",
+            "question": "历史改变的是候选生成、候选评价，还是动作策略参数？",
+            "url": "https://arxiv.org/html/2612.05317v1#Sx3"
+          },
+          {
+            "section": "表 4：Rep10 顺序部署",
+            "question": "找出配对的 memory-off 与 shuffled 两行；为什么不能用另一个 200 回合实验的 58.5% 作起点？",
+            "url": "https://arxiv.org/html/2612.05317v1#Sx4.T4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2612.06147",
+      "label": "LoopEngine",
+      "reason": "它同时改变策略参数和下一轮采样分布；固定旧轨迹的消融可以帮助区分“练得更久”与“采到了新的失败”。",
+      "readingGuide": {
+        "essential": true,
+        "role": "多轮策略后训练对照",
+        "caution": "零梯度记忆策略：每轮都实际做后训练；证明策略更强不等于证明改进算法自身也变强。",
+        "focus": [
+          {
+            "section": "§3：跨轮参照与两阶段训练",
+            "question": "一组轨迹全成功时，拿什么作参照还能得到相对反馈？",
+            "url": "https://arxiv.org/html/2612.06147v1#S3"
+          },
+          {
+            "section": "图 6 / 附表 6：固定轨迹对照",
+            "question": "从哪一轮开始各方法的轨迹不再相同？为什么第一轮不能检验重新部署的贡献？",
+            "url": "https://arxiv.org/html/2612.06147v1#A1.T6"
+          },
+          {
+            "section": "表 3：Franka 真机",
+            "question": "检查每个种子试验数及最难任务，不要把四任务平均读成每任务都解决了。",
+            "url": "https://arxiv.org/html/2612.06147v1#S4.T3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "2612.06133",
+      "label": "S²Mem",
+      "reason": "若要证明机器人用到了记忆，表 7 的反事实操作比单独删除模块更有区分力。",
+      "readingGuide": {
+        "essential": false,
+        "role": "记忆依赖性评测参考",
+        "caution": "92% 是整机成功率或跨回合学习率：它是配对干预的目标切换率。",
+        "focus": [
+          {
+            "section": "§3：关键帧与表征训练",
+            "question": "模型怎么在旧帧离开窗口时决定留下什么？为什么只有存储还不够？",
+            "url": "https://arxiv.org/html/2612.06133v1#S3"
+          },
+          {
+            "section": "表 7：只换视觉历史",
+            "question": "当前输入和机器人状态历史不变时，目标选择是否随替换的历史改变？",
+            "url": "https://arxiv.org/html/2612.06133v1#S4.T7"
+          }
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "id": "2612.06147",
+      "version": "2612.06147v1",
+      "title": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+      "authors": [
+        "Bofang Jia",
+        "Runxu He",
+        "Xinyang Song",
+        "Fengyin Ke",
+        "Jingbo Gao",
+        "Qi Zhang",
+        "Wei Xiao",
+        "Zhenyu Wu",
+        "Haichao Liu",
+        "Haoqian Wang",
+        "Shizhe Zhang",
+        "Jingsong Liang",
+        "Yingqi Zheng",
+        "Peizhi Tang",
+        "Minghui Lin",
+        "Yuquan Xue",
+        "Xiaofeng Wang",
+        "Zheng Zhu",
+        "Wanhua Li",
+        "Ziwei Wang"
+      ],
+      "published": "2026-12-03T17:41:07Z",
+      "updated": "2026-12-03T17:41:07Z",
+      "url": "https://arxiv.org/abs/2612.06147v1",
+      "topics": [
+        "robotics",
+        "rsi",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.05317",
+      "version": "2612.05317v1",
+      "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "authors": [
+        "Jianheng Hu",
+        "Yunpeng Zhang",
+        "Dongfang Xu",
+        "Dalong Du",
+        "Shuai Shen",
+        "Yang Li"
+      ],
+      "published": "2026-12-03T09:19:27Z",
+      "updated": "2026-12-03T09:19:27Z",
+      "url": "https://arxiv.org/abs/2612.05317v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.06133",
+      "version": "2612.06133v1",
+      "title": "S²Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+      "authors": [
+        "Jiahang Bai",
+        "Leyang Wang",
+        "Zixuan Huang",
+        "Wenxuan Guo",
+        "Xutao Sun",
+        "Kaixi Ying",
+        "Xiaowen Qin",
+        "Ze Chen",
+        "Erjin Zhou",
+        "Yixing Gao"
+      ],
+      "published": "2026-12-03T17:35:14Z",
+      "updated": "2026-12-03T17:35:14Z",
+      "url": "https://arxiv.org/abs/2612.06133v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.04886",
+      "version": "2612.04886v1",
+      "title": "Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules",
+      "authors": [
+        "Tianqi Wang",
+        "Yang Chen",
+        "Jie Zhang",
+        "Li Shen",
+        "Dongjie Wang",
+        "Chuan Guo",
+        "Jingcai Guo"
+      ],
+      "published": "2026-12-03T03:06:36Z",
+      "updated": "2026-12-03T03:06:36Z",
+      "url": "https://arxiv.org/abs/2612.04886v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.05396",
+      "version": "2612.05396v1",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "authors": [
+        "Kaining Ying",
+        "Hengrui Hu",
+        "Siyu Ren",
+        "Fengjiao Chen",
+        "Xuezhi Cao",
+        "Henghui Ding"
+      ],
+      "published": "2026-12-03T10:08:36Z",
+      "updated": "2026-12-03T10:08:36Z",
+      "url": "https://arxiv.org/abs/2612.05396v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.06167",
+      "version": "2612.06167v1",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "authors": [
+        "Anja Surina",
+        "Thomas Foster",
+        "Louis Kirsch",
+        "Edward Hughes"
+      ],
+      "published": "2026-12-03T17:55:15Z",
+      "updated": "2026-12-03T17:55:15Z",
+      "url": "https://arxiv.org/abs/2612.06167v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.06185",
+      "version": "2612.06185v1",
+      "title": "WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning",
+      "authors": [
+        "Zhihao Sun",
+        "Xinjiang Wang",
+        "Yujian Hu",
+        "Liu Liu",
+        "Yuhan Guo",
+        "Haoyi Jiang",
+        "Xia Chen",
+        "Taojun Ding",
+        "Zhizhong Su",
+        "Yu-Gang Jiang",
+        "Zuxuan Wu"
+      ],
+      "published": "2026-12-03T18:10:25Z",
+      "updated": "2026-12-03T18:10:25Z",
+      "url": "https://arxiv.org/abs/2612.06185v1",
+      "topics": [
+        "robotics",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.06308",
+      "version": "2612.06308v1",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "authors": [
+        "Ziyao Shangguan",
+        "Ann Song",
+        "Tesca Fitzgerald"
+      ],
+      "published": "2026-12-03T18:59:09Z",
+      "updated": "2026-12-03T18:59:09Z",
+      "url": "https://arxiv.org/abs/2612.06308v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.05971",
+      "version": "2612.05971v1",
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "authors": [
+        "Dongming Wu",
+        "Xilin He",
+        "Yijia Fan",
+        "Hangjian Ye",
+        "Jiaxu Wang",
+        "Ryan Ji",
+        "Shuo Jiang",
+        "Runwei Guan",
+        "Peiwen Sun",
+        "Fei Zhou",
+        "Chuang Yu",
+        "Mingxing Wen",
+        "Xiangyu Yue"
+      ],
+      "published": "2026-12-03T15:56:28Z",
+      "updated": "2026-12-03T15:56:28Z",
+      "url": "https://arxiv.org/abs/2612.05971v1",
+      "topics": [
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.04773",
+      "version": "2612.04773v1",
+      "title": "Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design",
+      "authors": [
+        "Yin Ching Zhao",
+        "Harrison Ou"
+      ],
+      "published": "2026-12-03T00:45:14Z",
+      "updated": "2026-12-03T00:45:14Z",
+      "url": "https://arxiv.org/abs/2612.04773v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.06312",
+      "version": "2612.06312v1",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ],
+      "published": "2026-12-03T18:59:23Z",
+      "updated": "2026-12-03T18:59:23Z",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.05645",
+      "version": "2612.05645v1",
+      "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
+      "authors": [
+        "Haoyue Zhang",
+        "Zeyu Liu",
+        "Jinghe Zhao",
+        "Hualei Zhang",
+        "Jie Zhang",
+        "Song Guo"
+      ],
+      "published": "2026-12-03T13:07:41Z",
+      "updated": "2026-12-03T13:07:41Z",
+      "url": "https://arxiv.org/abs/2612.05645v1",
+      "topics": [
+        "agent-memory"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2602.02369",
+      "version": "2602.02369v2",
+      "title": "Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback",
+      "authors": [
+        "Yaolun Zhang",
+        "Yiran Wu",
+        "Maxwell Yang",
+        "Yijiong Yu",
+        "Qingyun Wu",
+        "Huazheng Wang"
+      ],
+      "published": "2026-02-02T17:34:50Z",
+      "updated": "2026-12-02T20:51:08Z",
+      "url": "https://arxiv.org/abs/2602.02369v2",
+      "topics": [
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.01440",
+      "version": "2612.01440v2",
+      "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+      "authors": [
+        "Yinan Zhu",
+        "Jianjie Fang",
+        "Lizhi Sun",
+        "Ziyou Wang",
+        "Jiacheng Xu",
+        "Haoyang Wang",
+        "Chen Gao",
+        "Xinlei Chen"
+      ],
+      "published": "2026-12-01T09:58:07Z",
+      "updated": "2026-12-03T12:33:51Z",
+      "url": "https://arxiv.org/abs/2612.01440v2",
+      "topics": [
+        "world-action-models"
+      ]
+    }
+  ],
+  "reportMarkdown": "# 12 月 4 日｜机器人到底从上一次部署学到了什么？\n\n按洛杉矶日期记发现日。五类 arXiv RSS（RO/AI/CL/LG/CV）分别返回 175/419/184/368/391 条公告，含跨类与修订；关键词合并后 243 个编号。API 按更新时间取最近 100 条，实际覆盖 12 月 3 日 08:27–18:59 UTC，并不穷尽回溯窗口。首次提交与修订按版本页核对；与 12 月 3 日简报及已入库版本去重。各方向本期入池：世界模型 2，机器人 5，Agent Memory 3，RSI 3，世界动作模型 4；跨方向不重复计入总数。12 篇新稿均首投于 12 月 3 日 UTC，另列 2 篇旧稿更新。以下推荐按预印本处理。\n\n**Pass-Critic｜最直接的实验近邻。** 当机器人在错误阶段提出一个看似合理的动作时，批评器不只给一个分数，还区分这个动作此刻是否适用。把阶段、判定和执行结果留给同任务后续回合，旧记录既能参与候选评价，也会改变下一次更可能生成哪类候选。部署时 π0.5 与批评器权重固定，不等于批评器无需事先训练和校准。RoboTwin Rep10 每任务连续 100 回合、合计 1000 回合；相同预算和种子下，关记忆 59.0%，开记忆 61.1%（+2.1 个百分点，配对 95% CI [0.4,3.7]）；打乱关联后为 59.1%。这不是「另一个 200 回合实验的 58.5%→61.1%」，也不是跨任务知识不断增长：换任务时重置。真机展示的是定性恢复案例。[表 4](https://arxiv.org/html/2612.05317v1#Sx4.T4) · [作者代码入口](https://github.com/dreamkeeperhu/Pass-Critic)\n\n**LoopEngine｜策略越练越强，不等于记忆越存越好。** 先以成功轨迹做自模仿，再以成功和失败的相对反馈更新策略，随后部署新权重收集下一批数据。仅在当前组内比较时，若全成功或全失败就缺少区分信号；引入上一轮结果作参照后，可以给更多组反馈。固定初始轨迹继续训练的对照在第三轮后改善很小。RoboTwin 50 任务中，π0.5 的 clean/randomized 均值从 83.65% 到 89.34%，Long-WAM 从 94.31% 到 95.28%，同一套算法不意味着相同提升空间。Franka 四项任务从 48.2% 到 72.0%，每个种子 50 次、三种子；最难的 Tube 仍只有 39.3%。它使用二值任务结果做参数后训练，不是冻结底座的外部记忆方案。[表 2](https://arxiv.org/html/2612.06147v1#S4.T2) · [训练消融](https://arxiv.org/html/2612.06147v1#A1.T6) · [作者代码入口](https://github.com/BofangJia/LoopEngine)\n\n**S²Mem｜借它的检验，不必照搬它的模型。** 训练中用 LoRA 约束视觉语言骨干的更新，训练动作专家，并让记忆查询重建被遮蔽的历史特征。结果不只是“库存里有这帧”：在当前输入及机器人状态历史不变时，只交换视觉历史，正确目标切换率为 92%，而同组两条轨迹都完成任务的比例为 86%。RMBench 的 85.3%（384/450）才是另一套任务成功率。论文也评估了真实双臂平台；本研究的历史证据主要来自同一回合，不占跨回合永久经验的结论。已核实[项目页](https://jiahangbai.github.io/S2Mem/)，未确认独立实现仓库。[表 2](https://arxiv.org/html/2612.06133v1#S4.T2) · [表 7](https://arxiv.org/html/2612.06133v1#S4.T7)\n\n**English.** Pass-Critic tests within-task experience reuse under frozen deployment weights. LoopEngine instead retrains and redeploys the policy. S²Mem provides a complementary intervention: swap visual history and test whether the action target changes.\n\n[筛选与评分](#screening) · [完整候选](#candidates)",
+  "appendixMarkdown": "# 筛选附录\n\n回溯起点取上次成功采集（12 月 3 日约 15:59 UTC）前 48 小时。候选池有上限，不是全站计数。以下判断是初筛，不是复现结果。分项顺序：创新、方法、实验、表达、相关性；权重 30/25/25/10/10%。仅摘要条目不补分。世界动作模型方向选 WISES，是由于问题直接涉及 WAM 模块间遗忘；LoopEngine 的 Long-WAM 是跨底座验证。机器人侧优先考察策略部署，记忆侧优先考察匹配的跨回合对照，因此两方向首选不同。\n\n## 世界模型：池 2 → 短名单 1 → WBench-Long\n\n- [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396v1)：840 段会话评长程一致性；回访通过不代表物体状态一直保真。 **短名单**。\n- [Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](https://arxiv.org/abs/2612.06312v1)：低预算训练视频扩散世界模型，标题成本不能外推到机器人闭环。 候选。\n\n## 机器人：池 5 → 短名单 3 → LoopEngine\n\n- [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147v1)：有重部署、固定轨迹消融和真实硬件。 **短名单**。\n- [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317v1)：关闭、打乱和分通路对照区分记录内容与额外解码。 **短名单**。\n- [S²Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133v1)：可用反事实检验行动是否依赖历史。 **短名单**。\n- [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.06185v1)：跨本体世界—动作表示，作为底座线索。 候选。\n- [Introspective Features for Failure Prediction in Vision-Language-Action Models](https://arxiv.org/abs/2612.06308v1)：利用 VLA 内部特征预测失败；能预警不等于能恢复。 候选。\n\n## Agent Memory：池 3 → 短名单 2 → Pass-Critic\n\n- [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317v1)：关闭、打乱和分通路对照区分记录内容与额外解码。 **短名单**。\n- [S²Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133v1)：可用反事实检验行动是否依赖历史。 **短名单**。\n- [E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries](https://arxiv.org/abs/2612.05645v1)：用语义边界约束经验演化，需进一步检查任务迁移。 候选。\n\n## RSI：池 3 → 短名单 2 → LoopEngine\n\n- [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147v1)：有重部署、固定轨迹消融和真实硬件。 **短名单**。\n- [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167v1)：同一批目标由初始和演化后的编辑器分别修改；五种模型上验证分数上升，编辑质量却没有一致提升。 **短名单**。\n- [Self-Modification Without Self-Improvement? Self-Applying Improvers under Matched Budgets in LLM-Driven Algorithm Design](https://arxiv.org/abs/2612.04773v1)：匹配预算检验自修改是否优于普通迭代。 候选。\n\n## 世界动作模型：池 4 → 短名单 2 → Continual Imitation Learning in World Action Models\n\n- [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147v1)：有重部署、固定轨迹消融和真实硬件。 **短名单**。\n- [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](https://arxiv.org/abs/2612.04886v1)：冻结共享世界模型、扩展任务参数；LIBERO 比较只按上下文选技能与按预测变化重排。 **短名单**。\n- [WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.06185v1)：跨本体世界—动作表示，作为底座线索。 候选。\n- [Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971v1)：训练时预测画面、推理时输出动作，适合作信息通道对照。 候选。\n\n## 已查方法与实验的短名单（分数仅在本期内解释）\n\n- [Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317v1)：4 / 4.5 / 4.5 / 4 / 5 → **4.35**。关闭、打乱和分通路对照区分记录内容与额外解码。\n- [LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147v1)：4 / 4.5 / 4.5 / 4 / 4.5 → **4.30**。有重部署、固定轨迹消融和真实硬件。\n- [S²Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models](https://arxiv.org/abs/2612.06133v1)：4 / 4 / 4.5 / 4 / 4.5 → **4.17**。可用反事实检验行动是否依赖历史。\n- [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396v1)：4 / 4 / 4 / 4 / 4 → **4.00**。840 段会话评长程一致性；回访通过不代表物体状态一直保真。\n- [Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules](https://arxiv.org/abs/2612.04886v1)：4 / 4 / 4 / 4 / 4 → **4.00**。冻结共享世界模型、扩展任务参数；LIBERO 比较只按上下文选技能与按预测变化重排。\n- [Waiting for Gödel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167v1)：4 / 4 / 3.5 / 4 / 4 → **3.88**。同一批目标由初始和演化后的编辑器分别修改；五种模型上验证分数上升，编辑质量却没有一致提升。\n\n其余均为仅摘要初筛，方法完整性、实验充分性与总分 N/A。方向首选不等于每篇都应做 13 章精读：本期只将最接近当前部署研究问题的两篇标为优先读。\n- 版本更新：[Live-Evo: Online Evolution of Agentic Memory from Continuous Feedback](https://arxiv.org/abs/2602.02369v2)；首投 2026-02-02，修订 2026-12-02。未逐版比对，不推断修改内容。\n- 版本更新：[DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models](https://arxiv.org/abs/2612.01440v2)；首投 2026-12-01，修订 2026-12-03。未逐版比对，不推断修改内容。\n\n对照记录：[WBench-Long 回访指标](https://arxiv.org/html/2612.05396v1#S4)将重访分数与匹配的非重访位置比较；[WISES](https://arxiv.org/html/2612.04886v1)考察顺序模仿训练后，世界预测如何帮助选回旧技能；[编辑器评估](https://arxiv.org/html/2612.06167v1#S4)区分“被改的系统更强”和“负责修改的系统变得更会修改”。三者分别是评测、参数隔离和 RSI 归因参考。"
+}
