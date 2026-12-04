@@ -53,11 +53,13 @@ export function PaperCard({
   index,
   isRead,
   onToggleRead,
+  readDisabled = false,
 }: {
   paper: LibraryPaper;
   index: number;
   isRead: boolean;
   onToggleRead: (slug: string) => void;
+  readDisabled?: boolean;
 }) {
   const status = statusMeta[paper.status];
 
@@ -80,6 +82,7 @@ export function PaperCard({
             </span>
             <button
               aria-label={`将 ${paper.titleEn} 标记为已读`}
+              disabled={readDisabled}
               aria-pressed={isRead}
               className="library-read-toggle"
               onClick={() => onToggleRead(paper.slug)}
@@ -190,6 +193,7 @@ export function PaperCard({
           <div className="library-card__back-actions">
             <button
               aria-label={`取消 ${paper.titleEn} 的已读标记`}
+              disabled={readDisabled}
               aria-pressed={isRead}
               onClick={() => onToggleRead(paper.slug)}
               type="button"
