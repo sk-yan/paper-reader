@@ -48,6 +48,8 @@ By default, also produce meaning-based sentence/group mappings for the entire su
 
 ### 4. Write the report
 
+Apply the mandatory [mentor interpretation rule](references/report-contract.md#mentor-interpretation-rule) to every new paper. Work through the central mechanism with a concrete example and teach the decisive comparison from the source. Author the notes in the report; never fill them with a generic chapter-end template.
+
 Follow the report contract exactly: 13 numbered chapters, evidence-bound conclusions, fact/evaluation separation, plain-language `导师解读` after every substantive subsection, five research directions, and 10 answered reading-check questions. Each mentor paragraph must explain what the subsection is doing, the causal sequence, why the design is necessary, and the practical consequence instead of paraphrasing the preceding prose. Label unsupported analysis `这是推断`; use `不确定` when evidence is insufficient.
 
 ### 5. Add the reader route
@@ -57,6 +59,8 @@ Store the paper-specific PDF, extracted figures, and typed data; create `/papers
 Reuse shared bidirectional hover highlighting and click-pinned positioning. Hover previews both languages without scrolling; leaving clears only the preview. Keep keyboard/touch behavior and Markdown structure intact. Apply this in the shared reader, not per-paper interaction forks.
 
 ### 6. Validate and publish
+
+Run the report contract's closed-paper teaching check on the rendered notes before marking the paper complete. If the reader cannot replay the mechanism or distinguish evidence from a missing control, revise the explanation even when all structural tests pass.
 
 Resolve the application root (this repository uses `web/`). Run the mandatory alignment gate from the skill root, against the new route and the full registered reader set:
 

@@ -30,22 +30,19 @@ LaTeX control words.
 
 ## Mentor interpretation rule
 
-After every substantive method, formula/algorithm, experiment, cost, critique, comparison, reproduction, or research-direction subsection, add one standalone block:
+Keep the 13-chapter outline; **do not template the teaching**. After each substantive subsection, write an original Chinese block beginning with `> **导师解读**：`. One block can connect adjacent short equations or paragraphs. Write it in the paper's report Markdown itself. Do not substitute profile interpolation, a shared chapter-end fallback, or paraphrases of the preceding paragraph.
 
-```markdown
-> **导师解读**：这一节是在做……首先……然后……之所以这样设计，是因为……
-```
+- **讲机制：让读者亲自走一遍。** Pick a concrete case that exposes why the mechanism is needed. Trace what is known at the decision point, what is computed, read or updated, and what output changes the next decision. Walk the central formula or algorithm through one value, branch or limiting case. Show what would go wrong under a plausible alternative. Prefer a case in the paper and cite its location. Mark invented conditions or numbers as `教学例（非论文实验）`; an untested explanation is `这是推断`, not an ablation result.
+- **读实验：从要区分的解释出发。** For each key experiment, point to the original table rows, figure axes or ablation. Identify the two conditions, what changed, what actually stayed fixed, and what was counted (unit, denominator, budget or time axis as relevant). Interpret the verified result in plain Chinese: which explanation does the comparison favor, and which can it not separate? Distinguish method comparisons from learning curves, percentage points from relative changes, and cumulative success from per-attempt performance. If the decisive control, uncertainty estimate or matching protocol is missing, say so; a proposed control is not a reported result.
+- **换论文类型，换讲法。** For a benchmark, score the same behavior under the old and new rule to reveal the shortcut. For a system, follow one decision across components and find the comparison that isolates the claimed gain. For theory without experiments, work a minimal example and show which assumption the conclusion needs; do not invent a control group.
 
-The paragraph must use original, plain Chinese; state what the subsection does and which problem it resolves; explain the causal order and why the steps are necessary; and make the practical consequence clear. Keep paper facts separate from analysis and label any unsupported extension `这是推断`.
+**Worked examples — calibrate the reasoning, do not reuse the wording:**
 
-One mentor block may summarize a tightly connected group of short paragraphs or equations. Do not mechanically repeat one after every bullet, table row, or reading-check answer. The goal is conceptual teaching, not duplicated text.
+> **导师解读**：教学例（非论文实验）：夹爪两次都到了试管口，一次抬起，一次滑落。写入时结果已经发生，所以 Zeva 的合并分数可以同时比较阶段和效果；下次生成动作时，新效果还没发生，只能先用当前阶段找过去的效果，再交给策略决定动作。若用下一步的真实效果作查询，就把未来信息泄露给了策略。这里解释的是写入和读取为何不对称，不是声称合并规则一定能区分每次滑落。（Zeva，式 8–11）
 
-When retrofitting an existing library, audit every registered report rather
-than updating only the example paper. If notes are composed programmatically,
-verify the final rendered Markdown still has all 13 chapter headings, preserve
-blank lines before the next heading, and ensure repeated composition is
-idempotent. Count checks are structural only: manually verify that each note
-explains the corresponding subsection and is grounded in the paper.
+> **导师解读**：Robo-Cortex 表 2 的第一轮里，Basic 和加短期记忆的配置都有 IGNav 成功率：36.11% 对 40.18%。这是同一轮两种配置相差 4.07 个百分点。第三轮完整系统是 44.29%，但没有第三轮 Basic 那一格；拿它减第一轮的 36.11%，轮次与系统配置同时变了。因此前一比较支持短期记忆在这个设置下有帮助，后一差值不能单独归因于长期记忆积累。想检验积累，需要同轮、同任务与同预算的记忆开关对照。
+
+**Before marking a report complete**, read its actual exported mentor text alongside the cited source. Could a student, with the paper closed, replay the key decision, explain why a specified control matters, and name one claim the evidence does not establish? If replacing the paper name leaves the explanation equally usable, or the paragraph merely tells the student to “注意输入输出 / 结合消融理解”, rewrite it. Heading counts, mentor labels and a successful build are not evidence of teaching quality.
 
 ## Required opening
 
@@ -213,6 +210,8 @@ Provide exactly 10 questions and answers spanning:
 Questions must test understanding rather than recall of section titles.
 
 ## Final report checks
+
+For an authorized library retrofit, check every in-scope report after rendering; preserve heading boundaries and ensure repeated composition does not duplicate notes. These structural checks supplement, rather than replace, the mentor review above.
 
 - Exactly 13 numbered `##` chapters.
 - Exactly five directions in Chapter 12.

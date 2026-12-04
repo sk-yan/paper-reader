@@ -122,8 +122,11 @@ Next, it teaches the paper in a fixed 13-chapter report: background, problem
 definition, method, formulas, experiments, cost, real contributions, related
 work, reproduction, research ideas, and reading-check questions. Paper facts,
 evaluation, inference, and uncertainty stay visibly separate. Every substantive
-subsection ends with a concise mentor explanation of what the section is doing,
-how its steps connect, and why the design is needed.
+subsection ends with a paper-specific mentor explanation. The reader follows a
+concrete example through the mechanism and learns which comparison supports
+the claim, what changed between conditions, and what remains untested.
+See the [mentor writing standard and worked examples](references/report-contract.md#mentor-interpretation-rule);
+generic chapter-end templates do not meet the standard.
 
 Finally, it adds the PDF, figures, bilingual content, report, route, and library
 card to an existing web reader. Structural checks, a production build, and
