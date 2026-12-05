@@ -1,4 +1,15 @@
 /* Content-first directory: quiet typography, visible papers, one click to read. */
+.catalogue-desks { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:20px 0; }
+.catalogue-desks a { --ink:#425950; display:block; color:var(--ink); padding:13px 16px; border:1px solid #d4dfd9; border-top:3px solid var(--ink); }
+.catalogue-desks a[data-desk="ysk"] { --ink:#216252; }
+.catalogue-desks a[data-desk="ls"] { --ink:#74532e; }
+.catalogue-desks a[aria-current] { background:#eef3ed; outline:1px solid var(--ink); }
+.catalogue-desks a:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+.catalogue-desks a strong { font:600 23px var(--font-serif-zh); }
+.catalogue-desks a span { margin-left:10px; }
+.catalogue-desks a small { display:block; margin-top:5px; font-size:15px; line-height:1.5; }
+.catalogue-track-note { font-size:15px; color:#426155; line-height:1.6; }
+@media(max-width:650px) { .catalogue-desks { grid-template-columns:1fr; gap:6px; } .catalogue-desks a { padding:8px 12px; } }
 .paper-index { height: 100dvh; overflow-y: auto; background: #fcfcfa; color: #243c36; }
 .paper-index a { color: inherit; text-decoration: none; }
 .paper-index a:hover { color: #087360; text-decoration: underline; text-underline-offset: 5px; }

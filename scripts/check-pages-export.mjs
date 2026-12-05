@@ -10,7 +10,7 @@ const collectionRoutes=fs.readdirSync(path.join(root,'web/app/collections'),{wit
   .map(entry=>`/collections/${entry.name}/`);
 const discoveryDates=fs.readdirSync(path.join(root,'web/app/data/discovery'))
   .filter(name=>/^\d{4}-\d{2}-\d{2}\.json$/.test(name)).map(name=>name.slice(0,-5));
-const routes=['/','/discovery/',...discoveryDates.map(date=>`/discovery/${date}/`),...collectionRoutes,...papers.map(p=>`/papers/${p.slug}/`)];
+const routes=['/','/tracks/ysk/','/tracks/ls/','/discovery/',...discoveryDates.map(date=>`/discovery/${date}/`),...collectionRoutes,...papers.map(p=>`/papers/${p.slug}/`)];
 const errors=[];
 for(const route of routes){
   const file=path.join(output,route.slice(1),'index.html');

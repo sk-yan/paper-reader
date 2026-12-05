@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { cataloguePapers, type ReadFilter } from "../lib/catalogue";
-import { formatPublicationLabel, type LibraryFilter, type LibraryPaper, type PaperCollection } from "../lib/library";
+import { formatPublicationLabel, papersForTrack, researchTracks, type ResearchTrack, type LibraryFilter, type LibraryPaper, type PaperCollection } from "../lib/library";
 import { READ_PAPERS_STORAGE_KEY, parseReadPapers, serializeReadPapers, toggleReadPaper } from "../lib/read-papers";
 import { withBasePath } from "../lib/site-url";
 import { PaperCard } from "./PaperLibraryApp";
@@ -13,10 +13,11 @@ import {newMarks} from "../lib/cloud-reading";
 
 const statusLabels = { completed: "精读已完成", reading: "精读中", queued: "待读" };
 
-export function PaperIndexApp({ papers, collections, initialCollection = "all", latestDiscovery }: {
+export function PaperIndexApp({ papers, collections, initialCollection = "all", track = "all", latestDiscovery }: {
   papers: LibraryPaper[];
   collections: PaperCollection[];
   initialCollection?: string;
+  track?: ResearchTrack | "all";
   latestDiscovery?: { date: string; candidateCount: number; updateCount: number };
 }) {
   const [query, setQuery] = useState("");
@@ -43,8 +44,9 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
 
   const progressAvailable = !cloudConfigured || cloud.phase === "ready";
   const activeReadFilter = progressAvailable ? read : "all";
-  const visible = useMemo(() => cataloguePapers(papers, { query, collection, status, read: activeReadFilter }, readPapers),
-    [papers, query, collection, status, activeReadFilter, readPapers]);
+  const scoped = useMemo(() => papersForTrack(papers, track), [papers, track]);
+  const visible = useMemo(() => cataloguePapers(scoped, { query, collection, status, read: activeReadFilter }, readPapers),
+    [scoped, query, collection, status, activeReadFilter, readPapers]);
   const selectedCollection = collections.find((item) => item.slug === collection);
   const toggleRead = (slug: string) => {
     if(cloudConfigured){if(enabled)void cloud.save([slug],readPapers.has(slug)?"unread":"read");return;}
@@ -69,17 +71,24 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
       </header>
       <div className="index-container">
         <section className="index-heading">
-          <div><p className="index-eyebrow">READING NOTES / 研究笔记</p><h1>论文精读<span>从问题读到方法，从结果读到边界。</span></h1>
+          <div><p className="index-eyebrow">READING NOTES / 研究笔记</p><h1>{track === "all" ? "论文精读" : `${track} 的精读库`}<span>从问题读到方法，从结果读到边界。</span></h1>
             <p>逐篇整理方法、图表、实验和导师解读。选一篇，直接开始读。</p>
             <p aria-label="当前关注方向">关注：{researchFocus.map((topic) => topic.label).join(" · ")}</p></div>
           <button className="index-add" type="button" onClick={() => setIsCreateOpen(true)}>＋ 添加论文</button>
         </section>
         {latestDiscovery ? <aside className="discovery-entry" aria-label="最新每日发现"><a href={withBasePath(`/discovery/${latestDiscovery.date}/`)}>每日发现 · {latestDiscovery.date} →</a><span>{latestDiscovery.candidateCount} 篇新稿候选 · {latestDiscovery.updateCount} 篇旧稿更新 · 查看推荐理由与精读入口</span></aside> : null}
+        <nav className="catalogue-desks" aria-label="按研究线浏览精读库">
+          {(["all", ...researchTracks] as const).map(t => <a key={t} data-desk={t} aria-current={track === t ? "page" : undefined}
+            href={withBasePath(t === "all" ? "/" : `/tracks/${t}/`)}>
+            <strong>{t === "all" ? "全库" : t}</strong><span>{papersForTrack(papers,t).length} 篇</span>
+            <small>{t === "all" ? "同篇只计一次" : t === "ysk" ? "跨回合经验、策略评测与信用分配" : "回合内恢复、时序证据与视频异常"}</small>
+          </a>)}
+        </nav>
         <section className="index-controls" aria-label="论文检索与筛选">
           <label className="index-search"><span>搜索论文</span><input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="标题、作者、方法或关键词…" /></label>
           <div className="index-topics" role="group" aria-label="按主题筛选">
-            <button type="button" aria-pressed={collection === "all"} onClick={() => setCollection("all")}>全部主题 <small>{papers.length}</small></button>
-            {collections.filter((item) => !item.archived || collection === item.slug).map((item) => <button type="button" key={item.slug} aria-pressed={collection === item.slug} onClick={() => setCollection(item.slug)}>{item.titleZh}{item.archived ? "（已归档）" : ""} <small>{papers.filter((paper) => paper.collection === item.slug).length}</small></button>)}
+            <button type="button" aria-pressed={collection === "all"} onClick={() => setCollection("all")}>全部主题 <small>{scoped.length}</small></button>
+            {collections.filter((item) => !item.archived || collection === item.slug).map((item) => <button type="button" key={item.slug} aria-pressed={collection === item.slug} onClick={() => setCollection(item.slug)}>{item.titleZh}{item.archived ? "（已归档）" : ""} <small>{scoped.filter((paper) => paper.collection === item.slug).length}</small></button>)}
           </div>
           <div className="index-options">
             <label>制作状态<select value={status} onChange={(event) => setStatus(event.target.value as LibraryFilter)}><option value="all">全部状态</option>{Object.entries(statusLabels).map(([value, label]) => <option value={value} key={value}>{label}</option>)}</select></label>
@@ -89,7 +98,7 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
         </section>
         {selectedCollection?.archived ? <p>此主题已停止关注，历史内容与原链接保留，不纳入后续每日推荐。</p> : null}
         <div className="index-results">
-          <p role="status">{selectedCollection?.titleZh || "全部论文"} · {visible.length} 篇<span>按最近更新排序</span></p>
+          <p role="status">{track === "all" ? "" : `${track} / `}{selectedCollection?.titleZh || "全部论文"} · {visible.length} 篇<span>按最近更新排序</span></p>
           {!cloudConfigured ? <small>{storageUnavailable ? "无法保存到浏览器，已读标记仅在本次页面有效。" : "已读标记仅保存在当前浏览器。"}</small> :
             <div className="index-account" aria-label="个人阅读同步">
               {cloud.phase === "guest" ? <button className="index-account-link" onClick={cloud.login}>用 GitHub 登录 <span aria-hidden="true">↗</span></button>
@@ -111,7 +120,7 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
         </div>
         <section id="paper-list" aria-label="论文列表" tabIndex={-1}>
           {!visible.length ? <div className="index-empty"><h2>{selectedCollection && !papers.some((paper) => paper.collection === collection) ? "这个主题还没有论文" : "没有找到符合条件的论文"}</h2><p>可以调整筛选，或回到 Codex 聊天添加下一篇。</p><button type="button" onClick={clear}>查看全部论文</button></div>
-            : view === "cards" ? <div className="library-grid">{visible.map((paper, index) => <PaperCard key={paper.slug} paper={paper} index={index} readDisabled={cloudConfigured && !enabled} isRead={readPapers.has(paper.slug)} onToggleRead={toggleRead} />)}</div>
+            : view === "cards" ? <div className="library-grid">{visible.map((paper, index) => <PaperCard key={paper.slug} paper={paper} track={track === "all" ? undefined : track} index={index} readDisabled={cloudConfigured && !enabled} isRead={readPapers.has(paper.slug)} onToggleRead={toggleRead} />)}</div>
             : <ol className="index-list">{visible.map((paper, index) => {
               const isRead = readPapers.has(paper.slug);
               return <li key={paper.slug} className={isRead ? "is-read" : ""}>
@@ -120,6 +129,7 @@ export function PaperIndexApp({ papers, collections, initialCollection = "all", 
                   <div className="index-paper-meta"><span>{collections.find((item) => item.slug === paper.collection)?.titleZh || "未分类"}</span><a href={paper.publication.url} target="_blank" rel="noreferrer">{formatPublicationLabel(paper.publication)}</a><span>{statusLabels[paper.status]}</span></div>
                   <h2>{paper.href ? <a href={withBasePath(paper.href)}>{paper.titleEn}</a> : paper.titleEn}</h2>
                   <p className="index-title-zh">{paper.titleZh}</p><p className="index-summary">{paper.summary}</p>
+                  <p className="catalogue-track-note"><strong>{researchTracks.filter(t=>paper.trackNotes?.[t]).join(" / ")}</strong>{track !== "all" && ` · ${paper.trackNotes?.[track]}`}</p>
                   <footer><span>更新于 {paper.updatedAt}</span>{paper.href ? <a href={withBasePath(paper.href)}>阅读精读 →</a> : <span>{paper.stage} · {paper.progress}%</span>}{paper.codeUrl ? <a href={paper.codeUrl} target="_blank" rel="noreferrer">GitHub ↗</a> : null}</footer>
                 </article>
                 {progressAvailable && <button type="button" className="index-read" disabled={cloudConfigured && !enabled}

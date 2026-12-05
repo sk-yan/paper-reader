@@ -3,6 +3,7 @@
 ## [打开精读库前端 →](https://sk-yan.github.io/paper-reader/)
 
 直接在浏览器阅读，无需下载代码、安装依赖或启动本地服务。
+[ysk 精读库](https://sk-yan.github.io/paper-reader/tracks/ysk/) · [ls 精读库](https://sk-yan.github.io/paper-reader/tracks/ls/) ·
 [世界模型书架](https://sk-yan.github.io/paper-reader/collections/world-models/) · [OpenWAM 精读](https://sk-yan.github.io/paper-reader/papers/openwam/)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)

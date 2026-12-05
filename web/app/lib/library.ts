@@ -33,6 +33,7 @@ export type PaperCollection = {
 };
 
 export type LibraryPaper = {
+  trackNotes?: Partial<Record<ResearchTrack, string>>;
   archived?: boolean;
   slug: string;
   collection: CollectionSlug;
@@ -53,6 +54,12 @@ export type LibraryPaper = {
 };
 
 export type LibraryCounts = Record<LibraryFilter, number>;
+
+export const researchTracks = ["ysk", "ls"] as const;
+export type ResearchTrack = typeof researchTracks[number];
+export function papersForTrack(papers: LibraryPaper[], track: ResearchTrack | "all") {
+  return track === "all" ? papers : papers.filter(p => Boolean(p.trackNotes?.[track]));
+}
 
 export function formatPublicationLabel(
   publication: PaperPublication,

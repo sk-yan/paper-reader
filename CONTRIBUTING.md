@@ -1,5 +1,11 @@
 # Maintaining Paper Atlas
 
+Each active entry in `web/app/data/library.ts` has one canonical slug and a
+`trackNotes` object: include `ysk`, `ls`, or both, with a short reading reason
+grounded in the paper for each applicable track. These keys select catalogue
+views, not owners or reading-progress namespaces. Do not duplicate an entry,
+reader route, or database row when a paper fits both tracks.
+
 Use `web/` as the reader project when invoking the skill:
 
 ```text

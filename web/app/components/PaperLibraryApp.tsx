@@ -10,6 +10,7 @@ import {
   type LibraryPaper,
   type PaperCollection,
   type PaperStatus,
+  type ResearchTrack,
 } from "../lib/library";
 import {
   READ_PAPERS_STORAGE_KEY,
@@ -54,12 +55,14 @@ export function PaperCard({
   isRead,
   onToggleRead,
   readDisabled = false,
+  track,
 }: {
   paper: LibraryPaper;
   index: number;
   isRead: boolean;
   onToggleRead: (slug: string) => void;
   readDisabled?: boolean;
+  track?: ResearchTrack;
 }) {
   const status = statusMeta[paper.status];
 
@@ -132,7 +135,7 @@ export function PaperCard({
             <h2>{paper.titleEn}</h2>
             <h3>{paper.titleZh}</h3>
             <p className="library-card__authors">{paper.authors}</p>
-            <p className="library-card__summary">{paper.summary}</p>
+            <p className="library-card__summary">{track ? paper.trackNotes?.[track] ?? paper.summary : paper.summary}</p>
           </div>
 
           <div className="library-card__domains" aria-label="论文领域">
