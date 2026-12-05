@@ -124,31 +124,6 @@
       }
     },
     {
-      "id": "2611.25855",
-      "title": "HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents",
-      "authors": [
-        "Yifan Lu",
-        "Gaoyang Guo",
-        "Wen Chen",
-        "Ziyun Zou",
-        "Jian Wu",
-        "Han Zhu",
-        "Imran Razzak"
-      ],
-      "published": "2026-11-19T10:08:26Z",
-      "updated": "2026-11-19T10:08:26Z",
-      "version": "2611.25855v1",
-      "url": "https://arxiv.org/abs/2611.25855v1",
-      "topics": [
-        "agent-memory"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "随偏好变化更新用户信念，评价对象是个性化请求，不是机器人执行经验。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
       "id": "2611.25614",
       "title": "Don't Lose the Future: Latent-Aware 4-Bit Quantization of World Action Models",
       "authors": [
@@ -490,27 +465,6 @@
       }
     },
     {
-      "id": "2611.23067",
-      "title": "Values Shape What Self-Improving Coding Agents Build",
-      "authors": [
-        "Jason Liang",
-        "Dylan Waldner",
-        "Risto Miikkulainen"
-      ],
-      "published": "2026-11-17T16:56:46Z",
-      "updated": "2026-11-17T16:56:46Z",
-      "version": "2611.23067v1",
-      "url": "https://arxiv.org/abs/2611.23067v1",
-      "topics": [
-        "rsi"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "自改进代码智能体的价值约束与产物偏好，不是多轮动作功劳分配。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
       "id": "2611.25529",
       "title": "CoachSI: Self-Improvement of Robot Policies with a Language Coach",
       "authors": [
@@ -704,32 +658,6 @@
       }
     },
     {
-      "id": "2611.25619",
-      "title": "Cyber-Physical RSI for AI-RAN: A Case Study",
-      "authors": [
-        "Binghan Wu",
-        "Kai Zeng",
-        "Zhiqi Li",
-        "Zhigang Wang",
-        "Yang Liu",
-        "Ya-Qin Zhang",
-        "Joseph Sifakis",
-        "Ye Ouyang"
-      ],
-      "published": "2026-11-19T07:04:55Z",
-      "updated": "2026-11-19T07:04:55Z",
-      "version": "2611.25619v1",
-      "url": "https://arxiv.org/abs/2611.25619v1",
-      "topics": [
-        "rsi"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "无线网络控制的反馈循环；通信指标不能直接解释具身策略失效。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
       "id": "2611.24940",
       "title": "$Z$-sight: Unifying Vision-Language-Action and Latent World Modeling",
       "authors": [
@@ -759,26 +687,6 @@
       "reassessment": {
         "label": "背景 · 暂缓",
         "note": "统一潜在动力学与动作生成，偏底座设计；未把部署经验作为待检验变量。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
-      "id": "2611.25407",
-      "title": "ChronoDossier: Long-Form Personas as Temporal Memory Representations",
-      "authors": [
-        "Noah Sturgill",
-        "Jinho D. Choi"
-      ],
-      "published": "2026-11-19T02:48:39Z",
-      "updated": "2026-11-19T02:48:39Z",
-      "version": "2611.25407v1",
-      "url": "https://arxiv.org/abs/2611.25407v1",
-      "topics": [
-        "agent-memory"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "按时间建立合成人物档案，适用于个人偏好更新，不是操作域记忆。",
         "basis": "摘要与原期材料初筛"
       }
     },
@@ -940,28 +848,6 @@
       "reassessment": {
         "label": "ysk · 按需参考",
         "note": "目标不动，只改变观察和采样方式；区分更多证据与更强策略。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
-      "id": "2611.25705",
-      "title": "STARK: Moving towards Personalized Agents That Truly Learn and Remember",
-      "authors": [
-        "Aryan Jain",
-        "Abhishek Jha",
-        "Anish Nediyanchath",
-        "Promod Yenigalla"
-      ],
-      "published": "2026-11-19T08:19:28Z",
-      "updated": "2026-11-19T08:19:28Z",
-      "version": "2611.25705v1",
-      "url": "https://arxiv.org/abs/2611.25705v1",
-      "topics": [
-        "agent-memory"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "个性化事件关系图回答行为偏好，不直接评估动作或视频异常。",
         "basis": "摘要与原期材料初筛"
       }
     },
@@ -1237,5 +1123,6 @@
         "basis": "摘要与原期材料初筛"
       }
     }
-  ]
+  ],
+  "scopeRemovals": 5
 }

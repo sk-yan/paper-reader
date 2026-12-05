@@ -321,31 +321,6 @@
       }
     },
     {
-      "id": "2612.03541",
-      "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
-      "authors": [
-        "Jiajun Zhu",
-        "Kai Zhang",
-        "Meikai Bao",
-        "Ye Liu",
-        "Yalong He",
-        "Renyu Zhu",
-        "Runze Wu"
-      ],
-      "published": "2026-12-02T09:59:23Z",
-      "updated": "2026-12-02T09:59:23Z",
-      "version": "2612.03541v1",
-      "url": "https://arxiv.org/abs/2612.03541v1",
-      "topics": [
-        "agent-memory"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "长对话知识架构偏陈述性事实，缺少机器人行为接口。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
       "id": "2612.03411",
       "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
       "authors": [
@@ -367,25 +342,6 @@
       "reassessment": {
         "label": "背景 · 暂缓",
         "note": "仿真对象的生成工具链，与当前要区分的干预效果关系较远。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
-      "id": "2612.02741",
-      "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
-      "authors": [
-        "Arnav Gupta"
-      ],
-      "published": "2026-12-01T20:44:14Z",
-      "updated": "2026-12-01T20:44:14Z",
-      "version": "2612.02741v1",
-      "url": "https://arxiv.org/abs/2612.02741v1",
-      "topics": [
-        "rsi"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "协作语言模型的协调者选择专家答案；不直接研究多步动作的价值归属。",
         "basis": "摘要与原期材料初筛"
       }
     },
@@ -595,5 +551,6 @@
         "basis": "摘要与原期材料初筛"
       }
     }
-  ]
+  ],
+  "scopeRemovals": 2
 }

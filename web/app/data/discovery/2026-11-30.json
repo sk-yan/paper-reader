@@ -136,36 +136,6 @@
       }
     },
     {
-      "id": "2611.36784",
-      "version": "2611.36784v1",
-      "title": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
-      "authors": [
-        "Rui Li",
-        "Zixuan Hu",
-        "Fucheng Cai",
-        "Chenxi Li",
-        "Zhangrui Zhao",
-        "Minting Pan",
-        "Lei Bai",
-        "Weinan Zhang",
-        "Lingyu Duan",
-        "Wangmeng Zuo",
-        "Dongzhan Zhou"
-      ],
-      "published": "2026-11-27T01:49:47Z",
-      "updated": "2026-11-27T01:49:47Z",
-      "url": "https://arxiv.org/abs/2611.36784v1",
-      "topics": [
-        "world-models"
-      ],
-      "announcementDate": "2026-11-30",
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "科学仪器资产与仿真工具集，对当前阅读问题不是必要先修。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
       "id": "2611.36088",
       "version": "2611.36088v1",
       "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
@@ -791,5 +761,6 @@
         "basis": "摘要与原期材料初筛"
       }
     }
-  ]
+  ],
+  "scopeRemovals": 1
 }

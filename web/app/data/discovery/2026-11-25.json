@@ -324,34 +324,6 @@
       }
     },
     {
-      "id": "2611.32508",
-      "version": "2611.32508v1",
-      "title": "RecurSciBench: Benchmarking Recursive Self-Improvement in Data-Driven Scientific Research",
-      "published": "2026-11-24T12:38:22Z",
-      "updated": "2026-11-24T12:38:22Z",
-      "authors": [
-        "Wenxi Xu",
-        "Chuan Qin",
-        "Zihan Wang",
-        "Zixing Chen",
-        "Le Zhang",
-        "Jingbo Zhou",
-        "Hao Wang",
-        "Yuanchun Zhou",
-        "Hengshu Zhu"
-      ],
-      "url": "https://arxiv.org/abs/2611.32508v1",
-      "topics": [
-        "rsi"
-      ],
-      "announcementDate": "2026-11-25",
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "递归科学研究基准按研究轮次迭代，暂作背景。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
       "id": "2611.32564",
       "version": "2611.32564v1",
       "title": "MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory",
@@ -484,5 +456,6 @@
         "basis": "摘要与原期材料初筛"
       }
     }
-  ]
+  ],
+  "scopeRemovals": 1
 }

@@ -78,6 +78,7 @@ export function DailyDiscoveryApp({ digest, dates }: { digest: DiscoveryDigest; 
         <p className="index-eyebrow">DAILY DISCOVERY / {digest.date}</p>
         <h1>每日发现<span>今天，有哪些论文值得读？</span></h1>
         <p>{digest.summary}</p>
+        {Boolean(digest.scopeRemovals) && <p className="discovery-boundary">方向复审后移除 {digest.scopeRemovals} 条不相关记录。列表和计数为保留结果；原期筛选文字记载的是当时的检索范围。</p>}
         <div className="discovery-stats"><span><b>{digest.candidates.length}</b> 新稿候选</span><span><b>{digest.updates.length}</b> 旧稿更新</span><span><b>{digest.priorities.length}</b> 推荐导读</span></div>
         <p className="discovery-boundary">初筛不等于完整精读；已完成的推荐会显示「打开导师精读」，其余候选不会计入「精读已完成」。</p>
       </header>

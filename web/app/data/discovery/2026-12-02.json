@@ -532,26 +532,6 @@
       }
     },
     {
-      "id": "2612.00733",
-      "title": "MESH: Co-Evolving Beliefs and Solutions for Recursively Self-Improving Discovery",
-      "authors": [
-        "Sizhe Tang",
-        "Tian Lan"
-      ],
-      "published": "2026-12-01T02:13:12Z",
-      "updated": "2026-12-01T02:13:12Z",
-      "version": "2612.00733v1",
-      "url": "https://arxiv.org/abs/2612.00733v1",
-      "topics": [
-        "rsi"
-      ],
-      "reassessment": {
-        "label": "背景 · 暂缓",
-        "note": "信念与候选解共同进化，偏科学搜索，不是机器人失败反馈。",
-        "basis": "摘要与原期材料初筛"
-      }
-    },
-    {
       "id": "2611.39595",
       "title": "How Far Can a Robot Agent Recursively Improve Its Own Harness?",
       "authors": [
@@ -827,5 +807,6 @@
         "basis": "摘要与原期材料初筛"
       }
     }
-  ]
+  ],
+  "scopeRemovals": 1
 }

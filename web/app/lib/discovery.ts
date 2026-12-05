@@ -35,6 +35,7 @@ export function readingPriorityLabel(guide?: DiscoveryReadingGuide) {
 
 export type DiscoveryDigest = {
   date: string;
+  scopeRemovals?: number;
   windowStart: string;
   windowEnd: string;
   summary: string;

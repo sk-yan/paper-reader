@@ -14,7 +14,8 @@ describe("public daily discovery", () => {
   });
   it("keeps candidate counts separate from completed readings", () => {
     const digest = discoveryDigests.find((item) => item.date === "2026-11-20")!;
-    expect(digest.candidates).toHaveLength(44);
+    expect(digest.candidates).toHaveLength(39);
+    expect(digest.scopeRemovals).toBe(5);
     expect(digest.updates).toHaveLength(2);
     expect(libraryPapers).toHaveLength(36);
   });
@@ -44,7 +45,7 @@ describe("public daily discovery", () => {
     const papers = discoveryDigests.find((d) => d.date === "2026-11-20")!.candidates;
     expect(filterDiscoveryPapers(papers, "CoachSI", "all").map((p) => p.id)).toEqual(["2611.25529"]);
     expect(filterDiscoveryPapers(papers, "CoachSI", "agent-memory")).toEqual([]);
-    expect(filterDiscoveryPapers(papers, "", "rsi")).toHaveLength(10);
+    expect(filterDiscoveryPapers(papers, "", "rsi")).toHaveLength(8);
     expect(filterDiscoveryPapers(papers, "  2611.25134  ", "all")).toHaveLength(1);
     expect(filterDiscoveryPapers(papers, "missing-paper", "all")).toEqual([]);
   });
