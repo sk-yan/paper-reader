@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-05",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.05569",
+        "label": "SPACE",
+        "reason": "给一局失败的手机操作打分时，选对下一步却点错按钮，不该和整步计划错误得到同样的反馈。SPACE 用在线进展和视觉执行反馈拆开这两种错误，是逐步信用分配的直接对照。",
+        "section": "§3.2–3.3、§4.6；附录 B.2 的算例",
+        "question": "沿同一条轨迹分别算步骤进展和动作权重；撤掉其中一项后，哪种失败又被错奖或错罚？",
+        "sectionUrl": "https://arxiv.org/html/2612.05569v1"
+      },
+      {
+        "id": "2612.05757",
+        "label": "CARAT",
+        "reason": "同样数量的 rollout，生成的 token 数和可比较的成败样本数可能都不同。可借它设计采样预算对照：如果方法收益来自多看到了几组成败分叉，就不能都算给新的信用信号。",
+        "section": "§4.1、§4.3：组内对比与逐批采样",
+        "question": "一组回答全对或全错时，再采一次是否划算？为什么按条数计费和按 token 计费会作出不同决定？",
+        "sectionUrl": "https://arxiv.org/html/2612.05757v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.05272",
+        "label": "The Good, the Bad, and the Spurious",
+        "reason": "模型把镜头字幕或画质当成异常线索了吗？这篇不只展示热图，还改变选定特征的激活，比较同一检测器在不同类别、数据集上的反应，适合借来做机制分析。",
+        "section": "表 1 与附录表 15–16：从特征可视化到干预",
+        "question": "在 CoReVAD 中把图像质量伪影特征置零，为什么 UCF-Crime 总体 AUC 上升，在 XD-Violence 却下降？先核对数据集，再区分置零与负向放大。",
+        "sectionUrl": "https://arxiv.org/html/2612.05272v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-02T16:03:51Z",
+  "windowEnd": "2026-12-05T16:04:27Z",
+  "summary": "五类 RSS 无新公告；交叠窗口补收 3 篇预印本。ysk 看步骤信用分配与采样预算，ls 看视频异常检测器的伪线索干预。",
+  "priorities": [
+    {
+      "id": "2612.05569",
+      "label": "SPACE",
+      "reason": "给一局失败的手机操作打分时，选对下一步却点错按钮，不该和整步计划错误得到同样的反馈。SPACE 用在线进展和视觉执行反馈拆开这两种错误，是逐步信用分配的直接对照。",
+      "readingGuide": {
+        "essential": true,
+        "role": "多轮 Agent RL",
+        "focus": [
+          {
+            "section": "§3.2–3.3、§4.6；附录 B.2 的算例",
+            "question": "沿同一条轨迹分别算步骤进展和动作权重；撤掉其中一项后，哪种失败又被错奖或错罚？",
+            "url": "https://arxiv.org/html/2612.05569v1"
+          },
+          {
+            "section": "§4.1–4.2：四个移动交互基准",
+            "question": "模型规模和任务集匹配时，相对 GRPO 的优势是否一致？",
+            "url": "https://arxiv.org/html/2612.05569v1"
+          }
+        ],
+        "caution": "它用可执行状态检查和界面反馈做 RL 训练，不是只凭稀疏终局奖励学出的通用价值函数。"
+      }
+    },
+    {
+      "id": "2612.05757",
+      "label": "CARAT",
+      "reason": "同样数量的 rollout，生成的 token 数和可比较的成败样本数可能都不同。可借它设计采样预算对照：如果方法收益来自多看到了几组成败分叉，就不能都算给新的信用信号。",
+      "readingGuide": {
+        "essential": false,
+        "role": "多轮 Agent RL 的采样对照",
+        "focus": [
+          {
+            "section": "§4.1、§4.3：组内对比与逐批采样",
+            "question": "一组回答全对或全错时，再采一次是否划算？为什么按条数计费和按 token 计费会作出不同决定？",
+            "url": "https://arxiv.org/html/2612.05757v1"
+          },
+          {
+            "section": "表 1：相同墙钟时间的数学推理",
+            "question": "先看每百万 token 产生的有效对比量，再看最终答题正确率。",
+            "url": "https://arxiv.org/html/2612.05757v1"
+          }
+        ],
+        "caution": "它训练数学推理策略并调整采样，不是多轮 Agent 的逐步信用估计，也未测机器人。"
+      }
+    },
+    {
+      "id": "2612.05272",
+      "label": "The Good, the Bad, and the Spurious",
+      "reason": "模型把镜头字幕或画质当成异常线索了吗？这篇不只展示热图，还改变选定特征的激活，比较同一检测器在不同类别、数据集上的反应，适合借来做机制分析。",
+      "readingGuide": {
+        "essential": true,
+        "role": "视频异常检测",
+        "focus": [
+          {
+            "section": "表 1 与附录表 15–16：从特征可视化到干预",
+            "question": "在 CoReVAD 中把图像质量伪影特征置零，为什么 UCF-Crime 总体 AUC 上升，在 XD-Violence 却下降？先核对数据集，再区分置零与负向放大。",
+            "url": "https://arxiv.org/html/2612.05272v1"
+          },
+          {
+            "section": "§3：稀疏特征与代表帧",
+            "question": "特征被命名为“伪线索”之前，作者怎样把激活追溯到具体区域？关联、干预与泛化各由哪一步支持？",
+            "url": "https://arxiv.org/html/2612.05272v1"
+          }
+        ],
+        "caution": "这是训练稀疏表征后对已有检测器做诊断；不是所有模型都会受益的去偏算法，也不能把帧级 AUC 解释为事件边界定位精度。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 5 日｜两类失败，三种读法\n\n今日五个 arXiv 分类 RSS 均成功返回空公告。下列三篇都是 **12 月 3 日首次提交的 v1，12 月 5 日在交叠窗口补收**，不是周六新发，也不是旧版本更新。正式精读库未增加条目。\n\n## ysk｜先分功劳，再算采样账\n**SPACE（首读）。** 在手机界面上，“本该进设置页，却点到旁边”与“点得很准，但本不该进设置页”是两种错误。作者用步骤进展分配跨步反馈，再按执行前后的画面校准动作权重。论文报告四个移动交互基准上，相比 GRPO，4B 与 9B 模型的平均任务成功率分别高 14.3 和 5.7 个百分点。先看 §4.6 的消融，不要把整套方法的总差值当成任意单一项的效果。实验用 GUI 状态检查，不是实体机器人或仅有终局奖赏的对照。[原文及实验](https://arxiv.org/html/2612.05569v1) · [作者代码](https://github.com/lrandirene/SPACE-GUI)。\n\n**CARAT（实验设计参考）。** 一组推理全对或全错，花了生成成本却没有组内成败反差。作者按预期 token 代价分批追加 rollout，而不只按题分配固定条数。表 1 在匹配墙钟时间的数学推理实验中报告，每 token 的有效对比量约为 GRPO 的 2.4–2.5 倍；这是定义好的采样指标，不是准确率乘了 2.5。适合作训练预算的控制，不是给中间动作分功劳的替代方案。[方法与表 1](https://arxiv.org/html/2612.05757v1)。\n\n## ls｜检测器到底看了什么\n**The Good, the Bad, and the Spurious（首读）。** 先用稀疏自编码器拆解视觉表征，把活跃特征对应回代表帧，再修改激活，观察检测输出是否改变。附录表 15–16 的反例值得先读：在 CoReVAD 上，抑制若干伪线索能提高 UCF-Crime 的总体表现；换到 XD-Violence，去掉图像质量或覆盖文字特征反而降低总体 AUC。做分析时应并排报告数据集、类别和干预强度，不把一个方向的变化推广成通用规律。它给的是干预对照，不是新弱监督训练方法。今天没有第二篇足够匹配的候选。[原文与附录](https://arxiv.org/html/2612.05272v1)。\n\n三篇均以 arXiv 预印本列出；除 SPACE 外未确认作者代码入口。各结论来自论文，不代表独立复现。完整范围与筛选见[筛选依据](#screening)。\n\n**English.** Three Dec 3 preprints were recovered in the overlap window. SPACE separates progress from execution credit; CARAT controls for sampling cost. The VAD study tests whether editing apparent shortcuts helps across datasets, finding that the direction can reverse.",
+  "appendixMarkdown": "## 覆盖与筛选\n\n- 洛杉矶 12 月 5 日检查。交叠起点为上一日成功 API 检查前 48 小时（12 月 2 日 16:03:51 UTC）；初检略放宽到 16:00，最终以正文窗口去重。\n- [cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 各返回 0 条；世界模型、WAM、机器人、Agent Memory、RSI 广义 API 最近 100 版本均已见。不能据此断言全网无新增。补查机器人抓取恢复、失败检测、跨回合词簇在指定提交窗口命中 0 篇。无经核实的重要版本更新。\n- 专题首投检索：多轮/组相对/信用分配查询返回 3 篇，视频异常查询返回 1 篇。回查正式库、旧简报和已推荐版本后，保留 3 篇。排除 [AudioAgentBench](https://arxiv.org/abs/2612.04598v1)：逐轮评测语音工具调用有价值，但不是这次所需的训练信用信号或视觉异常干预。\n- 初筛分（创新、方法、实验、写作、相关，各 1–5；权重 30/25/25/10/10%）：SPACE 4/4/4/4/5＝4.10，CARAT 4/4/3/4/3＝3.65，视频异常特征干预 4/4/4/4/5＝4.10。依据原文相应方法、实验与对照，不比较跨领域绝对高低。ysk 池 3→短名单 2→首选 SPACE，CARAT 为预算参照；ls 池 1→1→1。其余观察方向无新入选项，不补旧稿。\n- 广义 API 按最近更新限量，专题补查按首投时间和公开关键词限量，二者都不是全领域穷举。",
+  "candidates": [
+    {
+      "id": "2612.05569",
+      "title": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning",
+      "authors": [
+        "Run Liu",
+        "Jiaxin Guo",
+        "Zhongwang Lun",
+        "Haosen Dong",
+        "Xuyi Yang",
+        "Chenxu Zhang",
+        "KaiKai Wang",
+        "Chen Yao",
+        "Xiaobin Hu"
+      ],
+      "published": "2026-12-03T12:21:09Z",
+      "updated": "2026-12-03T12:21:09Z",
+      "version": "2612.05569v1",
+      "url": "https://arxiv.org/abs/2612.05569v1",
+      "topics": [
+        "多轮 Agent RL"
+      ]
+    },
+    {
+      "id": "2612.05757",
+      "title": "CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization",
+      "authors": [
+        "Caleb Nguyen",
+        "Meilin Chen",
+        "Nadia Kowalski",
+        "Arjun Subramanian"
+      ],
+      "published": "2026-12-03T14:10:00Z",
+      "updated": "2026-12-03T14:10:00Z",
+      "version": "2612.05757v1",
+      "url": "https://arxiv.org/abs/2612.05757v1",
+      "topics": [
+        "多轮 Agent RL 的采样对照"
+      ]
+    },
+    {
+      "id": "2612.05272",
+      "title": "The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection",
+      "authors": [
+        "Juheon Park",
+        "Hankyul Jo",
+        "Haedong Jeong",
+        "Jaehyup Lee"
+      ],
+      "published": "2026-12-03T08:54:59Z",
+      "updated": "2026-12-03T08:54:59Z",
+      "version": "2612.05272v1",
+      "url": "https://arxiv.org/abs/2612.05272v1",
+      "topics": [
+        "视频异常检测"
+      ]
+    }
+  ],
+  "updates": []
+}
