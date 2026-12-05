@@ -36,6 +36,10 @@ Resolve the source and an existing paper-reader web project. Use the site path s
 
 Derive a stable slug, search for prior work, and resume rather than duplicate. Create the progress file specified by the project contract. Register truthful metadata with `status: "reading"`, an explicit high-level `collection`, and structured `publication` evidence. Name a conference or journal only when acceptance is confirmed by an official venue, publisher, or paper record; label workshop papers as workshops, and use `arXiv` preprint status for unconfirmed or under-review work. Add optional `codeUrl` only when the paper, author project page, or official research organization identifies the repository; omit it rather than guessing or linking a third-party reproduction. Reuse an existing collection when justified, otherwise use `uncategorized`. Never infer `world-models` merely because the current library began with that topic. Replace at most one appropriate example card. Publish an intermediate state only when processing spans multiple turns and the user benefits from seeing progress.
 
+### Research-track assignment (automatic in Paper Atlas)
+
+On a target with ysk/ls catalogue views, follow [the research-track contract](references/research-track-contract.md) for every new or resumed formal reading. Deduplicate first, choose the applicable track(s) from the paper's evidence, and write a distinct Chinese reading reason for each in the same entry's `trackNotes`. Do not ask the user to choose a track in routine cases. Never create per-track copies or change personal read status. Before release, verify that the paper appears exactly once in the full library and on each intended track, with the same reader link.
+
 ### 2. Build a source map
 
 Recover bibliographic metadata, abstract, sections, equations, algorithms, figures, tables, appendices, and references. Prefer selectable text; use OCR only when required. Use HTML only to repair layout or formulas and record that fallback. The paper remains the source of truth.

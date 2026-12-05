@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { cataloguePapers } from "./catalogue";
-import { libraryPapers } from "../data/library";
+import { libraryPapers, publishedPapers } from "../data/library";
 import { papersForTrack, researchTracks } from "./library";
 
 const filters = { query: "", collection: "all", status: "all", read: "all" } as const;
@@ -9,9 +9,31 @@ describe("content-first catalogue", () => {
   it("assigns every active paper to a research track without copying entries", () => {
     const groups = researchTracks.map(t => papersForTrack(libraryPapers, t));
     expect(new Set(groups.flat())).toEqual(new Set(libraryPapers));
-    expect(groups.map(g => g.length)).toEqual([23,15]);
-    expect(groups[0].filter(p => groups[1].includes(p))).toHaveLength(6);
-    for(const paper of libraryPapers) expect(paper.archived).not.toBe(true);
+    for(const paper of libraryPapers) {
+      expect(paper.archived).not.toBe(true);
+      if (paper.href) expect(paper.href.replace(/\/$/,""), paper.slug).toBe(`/papers/${paper.slug}`);
+      const notes = Object.entries(paper.trackNotes ?? {});
+      expect(notes.length, paper.slug).toBeGreaterThan(0);
+      const reasons = notes.map(([track,reason]) => {
+        expect([...researchTracks] as string[]).toContain(track);
+        expect(reason, paper.slug).toMatch(/[\u3400-\u9fff]/u);
+        return reason.trim().replace(/\s+/g," ");
+      });
+      expect(new Set(reasons).size, paper.slug).toBe(notes.length);
+      for(const track of researchTracks) {
+        expect(papersForTrack(libraryPapers,track).filter(p=>p.slug===paper.slug))
+          .toHaveLength(paper.trackNotes?.[track] ? 1 : 0);
+      }
+    }
+  });
+  it("never forks a paper identity or slug for a second track or new arXiv revision", () => {
+    const identities = publishedPapers.map(p=>{
+      const url = new URL(p.publication.url);
+      const id = url.hostname === "arxiv.org" && /^\/(?:abs|pdf)\/(.+?)(?:v\d+)?(?:\.pdf)?\/?$/.exec(url.pathname);
+      return id ? "arxiv:"+id[1] : p.publication.url.toLowerCase().replace(/\/$/,"");
+    });
+    expect(new Set(identities).size).toBe(publishedPapers.length);
+    expect(new Set(publishedPapers.map(p=>p.slug)).size).toBe(publishedPapers.length);
   });
   it("uses the same canonical slug and read mark on both desks", () => {
     const marks = new Set(["zetta"]);

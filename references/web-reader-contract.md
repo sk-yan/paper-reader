@@ -60,6 +60,7 @@ The registry consumes this type or an equivalent typed schema:
 type LibraryPaper = {
   slug: string;
   collection: string;
+  trackNotes?: Partial<Record<"ysk" | "ls", string>>; // Required for active entries on the two-track Atlas.
   titleEn: string;
   titleZh: string;
   authors: string;
@@ -85,6 +86,8 @@ type LibraryPaper = {
 ```
 
 Rules:
+
+- On the two-track Atlas, apply [the research-track contract](research-track-contract.md) before registration and release. Track views filter the canonical entry; they are not collections or accounts.
 
 - Use verified bibliographic metadata.
 - Name a conference or journal only when an official venue, publisher, or paper record confirms acceptance.

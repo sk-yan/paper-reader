@@ -15,10 +15,11 @@ describe("paper collections", () => {
       expect(libraryPapers.some(p => p.slug === paper.slug)).toBe(false);
     }
   });
-  it("places all current papers in World Models", () => {
+  it("shows active world-model entries, without pulling in archived reports", () => {
     const papers = papersForCollection(libraryPapers, "world-models");
 
-    expect(papers).toHaveLength(32);
+    expect(papers.map(p=>p.slug)).toContain("openwam");
+    expect(papers).toHaveLength(libraryPapers.filter(p=>p.collection==="world-models").length);
     expect(
       papers.every((paper) => paper.collection === "world-models"),
     ).toBe(true);
@@ -53,8 +54,8 @@ describe("paper collections", () => {
     });
     expect(papersForCollection(libraryPapers, "latent-reasoning")).toEqual([]);
     expect(summaries[0]).toMatchObject({
-      paperCount: 32,
-      latestUpdate: "2026-12-03",
+      paperCount: libraryPapers.filter(p=>p.collection==="world-models").length,
+      latestUpdate: libraryPapers.filter(p=>p.collection==="world-models").map(p=>p.updatedAt).sort().at(-1),
       href: "/collections/world-models",
     });
   });

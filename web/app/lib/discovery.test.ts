@@ -17,7 +17,7 @@ describe("public daily discovery", () => {
     expect(digest.candidates).toHaveLength(39);
     expect(digest.scopeRemovals).toBe(5);
     expect(digest.updates).toHaveLength(2);
-    expect(libraryPapers).toHaveLength(32);
+    expect(libraryPapers.some(p => p.slug === "gems")).toBe(false); // archived report, still in the original digest
   });
   for (const digest of discoveryDigests) {
     it(`${digest.date}: validates IDs, dates, priorities, and public-only text`, () => {
