@@ -34,6 +34,7 @@ export function readingPriorityLabel(guide?: DiscoveryReadingGuide) {
 }
 
 export type DiscoveryDigest = {
+  trackPicks: Record<"ysk" | "ls", {id: string; label: string; reason: string; section: string; question: string; sectionUrl?: string}[]>;
   date: string;
   scopeRemovals?: number;
   windowStart: string;

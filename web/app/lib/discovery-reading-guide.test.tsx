@@ -10,13 +10,25 @@ describe("recommendation reading guidance", () => {
   it("keeps the original shortlist and shows both retrospective tracks", () => {
     const digest = discoveryDigests.find(item => item.date === "2026-12-04")!;
     const html = renderToStaticMarkup(<DailyDiscoveryApp digest={digest} dates={[digest.date]} />);
-    expect(html).toContain("ysk · 优先读");
-    expect(html).toContain("ls · 优先读");
+    expect(html).toContain('id="desk-ysk"');
+    expect(html).toContain('id="desk-ls"');
     expect(html).toContain("Introspective Features for Failure Prediction");
-    expect(html).toContain("原期推荐（历史记录）");
+    expect(html).toContain("原期简报与推荐（历史记录）");
     expect(digest.priorities.map(p => p.label)).toContain("LoopEngine");
   });
   for (const digest of discoveryDigests) {
+    it(`${digest.date}: independent desks link to real candidates, with specific guidance`, () => {
+      for (const picks of Object.values(digest.trackPicks)) {
+        expect(picks.length).toBeLessThanOrEqual(2);
+        expect(new Set(picks.map(p=>p.id)).size).toBe(picks.length);
+        for (const p of picks) {
+          expect([...digest.candidates,...digest.updates].some(x=>x.id===p.id)).toBe(true);
+          expect(p.section.length).toBeGreaterThan(3);
+          expect(p.question.length).toBeGreaterThan(10);
+          expect(p.reason.length).toBeGreaterThan(10);
+        }
+      }
+    });
     it(`${digest.date}: every recommendation explains why, what to read and its limits`, () => {
       for (const pick of digest.priorities) {
         const paper = digest.candidates.find((item) => item.id === pick.id)!;
@@ -66,11 +78,10 @@ describe("recommendation reading guidance", () => {
     const digest = discoveryDigests.find((item) => item.date === "2026-11-23")!;
     const html = renderToStaticMarkup(<DailyDiscoveryApp digest={digest} dates={[digest.date]} />);
     expect(html).toContain("为什么推荐，重点读哪里");
-    expect(html).toContain("只看优先读");
+    expect(html).toContain("跳到研究线推荐");
     expect(html).toContain("精读已入库");
-    expect(html).toContain("按需参考");
-    expect(html.match(/class="discovery-priority-card"/g)).toHaveLength(3);
-    expect(html.match(/class="discovery-guide-reason"/g)).toHaveLength(3);
+    expect(html.match(/class="discovery-priority-card"/g)).toHaveLength(4);
+    expect(html.match(/class="discovery-guide-reason"/g)).toHaveLength(4);
   });
 
   it("does not show empty recommendations on zero-new days", () => {
@@ -78,5 +89,6 @@ describe("recommendation reading guidance", () => {
     const html = renderToStaticMarkup(<DailyDiscoveryApp digest={digest} dates={[digest.date]} />);
     expect(html).not.toContain('id="reading-guide-title"');
     expect(html).not.toContain("只看优先读");
+    expect(html.match(/本期没有与这条研究线足够相关的论文/g)).toHaveLength(2);
   });
 });
