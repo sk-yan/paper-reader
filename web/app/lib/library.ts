@@ -33,6 +33,7 @@ export type PaperCollection = {
 };
 
 export type LibraryPaper = {
+  archived?: boolean;
   slug: string;
   collection: CollectionSlug;
   titleEn: string;

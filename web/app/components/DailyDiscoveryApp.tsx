@@ -10,12 +10,12 @@ import { researchFocus } from "../data/research-focus";
 import { filterDiscoveryPapers, type DiscoveryDigest, type DiscoveryPaper, type DiscoveryPriority } from "../lib/discovery";
 import { DiscoveryReadingGuide, ReadingGuideBadge } from "./DiscoveryReadingGuide";
 import { withBasePath } from "../lib/site-url";
-import { libraryPapers } from "../data/library";
+import { publishedPapers } from "../data/library";
 
 type View = "brief" | "candidates" | "screening";
 const topicName = (slug: string) => researchFocus.find((topic) => topic.slug === slug)?.label ?? slug;
 // Match the exact reviewed version, not merely a title or a newer arXiv revision.
-const readingFor = (paper: DiscoveryPaper) => libraryPapers.find((entry) => entry.publication.url === paper.url && entry.href);
+const readingFor = (paper: DiscoveryPaper) => publishedPapers.find((entry) => entry.publication.url === paper.url && entry.href);
 
 function Reassessment({paper}: {paper: DiscoveryPaper}) {
   const review = paper.reassessment;
@@ -29,7 +29,7 @@ function DiscoveryList({ papers, priorities = [], updates = false }: { papers: D
   return <ol className="index-list discovery-list">{papers.map((paper, i) => { const reading = readingFor(paper); const pick = priorities.find((item) => item.id === paper.id); return <li key={paper.id}>
     <span className="index-number" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
     <article>
-      <div className="index-paper-meta"><span>{reading?.status === "completed" ? "精读已入库" : reading ? "精读制作中" : updates ? "旧稿更新" : "新论文候选 · 未完成精读"}</span><span>{paper.topics.map(topicName).join(" / ")}</span></div>
+      <div className="index-paper-meta"><span>{reading?.archived ? "历史报告 · 已移出库" : reading?.status === "completed" ? "精读已入库" : reading ? "精读制作中" : updates ? "旧稿更新" : "新论文候选 · 未完成精读"}</span><span>{paper.topics.map(topicName).join(" / ")}</span></div>
       <h2><a href={paper.url} target="_blank" rel="noreferrer">{paper.title}</a></h2>
       <p className="index-title-zh">{paper.authors.slice(0, 3).join(" · ")}{paper.authors.length > 3 ? " 等" : ""}</p>
       <Reassessment paper={paper} />
@@ -96,7 +96,7 @@ export function DailyDiscoveryApp({ digest, dates }: { digest: DiscoveryDigest; 
               const paper = pool.get(pick.id)!;
               const reading = readingFor(paper);
               return <article className="discovery-priority-card" key={paper.id}>
-                <small className="desk-kicker">{track.toUpperCase()} / 0{i+1}　·　{reading?.status === "completed" ? "精读已入库" : reading ? "精读制作中" : "候选初筛"}</small>
+                <small className="desk-kicker">{track.toUpperCase()} / 0{i+1}　·　{reading?.archived ? "历史报告 · 已移出库" : reading?.status === "completed" ? "精读已入库" : reading ? "精读制作中" : "候选初筛"}</small>
                 <h3 className="desk-title"><a href={paper.url} title={paper.title}>{pick.label}</a></h3>
                 <h4 className="discovery-guide-heading">为什么推荐</h4><p className="discovery-guide-reason">{pick.reason}</p>
                 <h4 className="discovery-guide-heading">重点读哪里</h4><p><a href={pick.sectionUrl ?? paper.url} target="_blank" rel="noreferrer"><strong>{pick.section} ↗</strong></a><br/>{pick.question}</p>

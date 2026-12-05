@@ -1,6 +1,6 @@
 import { readFileSync, existsSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { libraryPapers } from "../data/library";
+import { publishedPapers as libraryPapers } from "../data/library";
 import { discoveryDigests } from "../data/discovery";
 import { contentRights } from "../data/content-rights";
 

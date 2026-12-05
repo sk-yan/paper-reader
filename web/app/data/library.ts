@@ -1,6 +1,6 @@
 import type { LibraryPaper } from "../lib/library";
 
-export const libraryPapers: LibraryPaper[] = [
+export const publishedPapers: LibraryPaper[] = [
   {
     slug: "embodievo", collection: "world-models",
     titleEn: "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
@@ -517,6 +517,7 @@ export const libraryPapers: LibraryPaper[] = [
   },
   {
     "slug": "gems",
+    archived: true,
     "collection": "world-models",
     "titleEn": "GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning",
     "titleZh": "GEMS：用生成子目标与真实经验支持长程世界模型规划",
@@ -567,6 +568,7 @@ export const libraryPapers: LibraryPaper[] = [
   },
   {
     "slug": "skillplumber",
+    archived: true,
     "collection": "world-models",
     "titleEn": "Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills",
     "titleZh": "SkillPlumber：按指令覆盖证据修订智能体技能",
@@ -745,6 +747,7 @@ export const libraryPapers: LibraryPaper[] = [
   },
   {
     "slug": "reset",
+    archived: true,
     "collection": "world-models",
     "titleEn": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
     "titleZh": "RESET：从单次示范重建验证世界并演化跨形态机器人技能",
@@ -771,6 +774,7 @@ export const libraryPapers: LibraryPaper[] = [
   },
   {
     "slug": "leanwam",
+    archived: true,
     "collection": "world-models",
     "titleEn": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
     "titleZh": "LeanWAM：从冻结视频模型学习轻量潜在世界动作模型",
@@ -899,3 +903,6 @@ export const libraryPapers: LibraryPaper[] = [
     "href": "/papers/sealedloop"
   }
 ];
+
+// Archived reports keep their original URLs, but never enter the active catalogue.
+export const libraryPapers = publishedPapers.filter(paper => !paper.archived);

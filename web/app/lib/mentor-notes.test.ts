@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { libraryPapers } from "../data/library";
+import { publishedPapers as libraryPapers } from "../data/library";
 import { mentorGuides } from "../data/mentor-guides";
 import { reportMarkdown } from "../data/report";
 import { wemReportMarkdown } from "../data/wem-report";

@@ -43,7 +43,7 @@ import {
   searchRecords,
   type SearchResult,
 } from "../lib/search";
-import { libraryPapers } from "../data/library";
+import { publishedPapers } from "../data/library";
 import { contentRights } from "../data/content-rights";
 import { mentorGuides } from "../data/mentor-guides";
 import { formatPublicationLabel } from "../lib/library";
@@ -389,7 +389,7 @@ export function PaperReaderApp({
   const paperScrollRef = useRef<HTMLDivElement>(null);
   const reportScrollRef = useRef<HTMLDivElement>(null);
   const libraryPaper = useMemo(
-    () => libraryPapers.find((paper) => paper.slug === paperMeta.slug),
+    () => publishedPapers.find((paper) => paper.slug === paperMeta.slug),
     [paperMeta.slug],
   );
   const publication = libraryPaper?.publication;
@@ -661,7 +661,7 @@ export function PaperReaderApp({
           <span className="brand__mark">←</span>
           <span className="brand__copy">
             <strong>全部论文</strong>
-            <small>{paperMeta.readerLabel}</small>
+            <small>{paperMeta.readerLabel}{libraryPaper?.archived ? " · 历史报告（已移出精读库）" : ""}</small>
           </span>
         </a>
 

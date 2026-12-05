@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { libraryPapers } from "../data/library";
+import { libraryPapers, publishedPapers } from "../data/library";
 import { paperCollections } from "../data/collections";
 import {
   papersForCollection,
@@ -7,10 +7,18 @@ import {
 } from "./collections";
 
 describe("paper collections", () => {
+  it("keeps historical reports reachable but outside the formal catalogue", () => {
+    const archived = publishedPapers.filter(p => p.archived);
+    expect(archived.map(p => p.slug).sort()).toEqual(["gems", "leanwam", "reset", "skillplumber"]);
+    for (const paper of archived) {
+      expect(paper.href).toBe(`/papers/${paper.slug}`);
+      expect(libraryPapers.some(p => p.slug === paper.slug)).toBe(false);
+    }
+  });
   it("places all current papers in World Models", () => {
     const papers = papersForCollection(libraryPapers, "world-models");
 
-    expect(papers).toHaveLength(36);
+    expect(papers).toHaveLength(32);
     expect(
       papers.every((paper) => paper.collection === "world-models"),
     ).toBe(true);
@@ -45,7 +53,7 @@ describe("paper collections", () => {
     });
     expect(papersForCollection(libraryPapers, "latent-reasoning")).toEqual([]);
     expect(summaries[0]).toMatchObject({
-      paperCount: 36,
+      paperCount: 32,
       latestUpdate: "2026-12-03",
       href: "/collections/world-models",
     });

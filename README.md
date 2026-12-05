@@ -21,7 +21,7 @@ configuration, user accounts, API keys, or build/dependency caches.
 
 中文：这是可开源维护的论文精读库，不再只是 Skill。先读
 [在线精读库](https://sk-yan.github.io/paper-reader/)，也可以查看
-[36 篇报告的 Markdown](readings/README.md) 或 [web 源码说明](web/README.md)。
+[32 篇在库、4 篇归档的 Markdown](readings/README.md) 或 [web 源码说明](web/README.md)。
 
 ## Run the reader
 
@@ -52,7 +52,7 @@ still requires an agent/model and source-extraction tools.
 
 ## Paper content is not all MIT
 
-The current collection has **36 original reading reports**. Fourteen source versions
+The repository retains **36 original reading reports**: 32 in the active catalogue and four archived. Fourteen source versions
 permit redistribution under their recorded licenses, so their bilingual full text
 and figures are included. For the other twenty-two, the public reader contains the
 report and official source link, but no copied full text, full translation, PDF,
