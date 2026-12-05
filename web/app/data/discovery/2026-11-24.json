@@ -101,7 +101,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "比较不同模型与控制外壳时，先固定工具、权限与动作预算。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.30287",
@@ -128,7 +133,12 @@
         "agent-memory",
         "rsi"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "跨任务整合多模态经验须拆开训练和记忆预热，不宜把两者都算检索收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.30188",
@@ -150,7 +160,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "慢系统按置信度接管、再把知识蒸馏回快系统；分开测接管收益与后续训练收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.30101",
@@ -175,7 +190,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk / ls · 优先读",
+        "note": "从 §3 的控制权交还往回读：发现失败、完成修复、让原策略继续，是三个不同的成功条件。ls 先看接管后有没有真正完成剩余任务；ysk 再查系统改进的是跨回合的接管规则还是动作本身。表 1 的整机优势不能独立归因于记忆。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.30047",
@@ -199,7 +219,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "先看表 3 同任务的暂停与实时两列，再看表 4 可见孪生对照。若等待推理期间物体已移动，读出正确的旧位置仍会做错；这不同于没记住。评价恢复触发器时值得借用同延迟、同可见条件的对照。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.30024",
@@ -224,7 +249,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "灵活分配视觉计算的底座，不直接检验恢复规则。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.30011",
@@ -247,7 +277,12 @@
         "agent-memory",
         "rsi"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "根据重复失败优化流式记忆设计；设计器的改进和固定系统的积累要区别。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.29807",
@@ -264,7 +299,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "会修但不知道何时需要修，测的是发现失败的缺口；应与事后给定失败的条件分开。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.29609",
@@ -284,7 +324,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "用保形校准筛查预测风险；核对校准分布改变后能否保持覆盖。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.29501",
@@ -309,7 +354,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "不同主体联合预测和操作，以多机器人协作为主，不是部署中个体复用历史。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.29377",
@@ -332,7 +382,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "接触状态怎样切换可执行技能？多模态反馈可作恢复门控参照。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.29125",
@@ -352,7 +407,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "从遮蔽位置读潜表示来规划，重点是不用生成像素的效率。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.28943",
@@ -381,7 +441,12 @@
         "agent-memory",
         "world-action-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "把两个问题分开：循环记忆保存了多长的证据，异步执行减少了多少等待？看表 3 的记忆能力项，以及表 4 clean 示范训练、随机场景测试的设置。Clean2Random 不提供同一回合内扰动前后恢复的证据。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.28732",
@@ -405,7 +470,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "单段人类视频被作为上下文，重点区分外部示范与机器人自己积累的经验。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.28666",
@@ -430,7 +500,12 @@
         "world-models",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "重建旧场景后能否跨短回合保持实体一致？这支持持久预测，不等价于控制改善。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.28350",
@@ -452,7 +527,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "同状态分叉动作给出反事实比较，适合检验局部功劳排序；论文对象是 JEPA 动力学。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.28244",
@@ -477,7 +557,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "逐次记录与滚动摘要的差别，可迁移为同一批过去尝试的记忆形态对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -504,7 +589,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "先读任务如何指定历史对象，再对看 SR 与 C-SR：Agent 恰好到达终点和确实访问过指定的历史锚点不是一回事。可借它把“完成任务”和“用过对的历史”拆成两个指标；导航中验证了这一点，不意味着操作中已做到。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.25595",
@@ -523,7 +613,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "共享块反复执行以压缩权重；这里的循环发生在一次推理内部。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27689",
@@ -546,7 +641,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-24"
+      "announcementDate": "2026-11-24",
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "先把回合内反思和跨回合规则画成两列，再读 §4 中共享底座和相同工具条件的比较。一次失败后的策略说明若真的能复用，下一回合应在相似局面做出不同选择。不能拿整个系统与另一种动作接口的总分差当规则库的独立贡献。",
+        "basis": "精读报告复核"
+      }
     }
   ]
 }

@@ -7,6 +7,15 @@ import { DiscoveryReadingGuide, ReadingGuideBadge } from "../components/Discover
 import { readingPriorityLabel, type DiscoveryPriority } from "./discovery";
 
 describe("recommendation reading guidance", () => {
+  it("keeps the original shortlist and shows both retrospective tracks", () => {
+    const digest = discoveryDigests.find(item => item.date === "2026-12-04")!;
+    const html = renderToStaticMarkup(<DailyDiscoveryApp digest={digest} dates={[digest.date]} />);
+    expect(html).toContain("ysk · 优先读");
+    expect(html).toContain("ls · 优先读");
+    expect(html).toContain("Introspective Features for Failure Prediction");
+    expect(html).toContain("原期推荐（历史记录）");
+    expect(digest.priorities.map(p => p.label)).toContain("LoopEngine");
+  });
   for (const digest of discoveryDigests) {
     it(`${digest.date}: every recommendation explains why, what to read and its limits`, () => {
       for (const pick of digest.priorities) {

@@ -17,6 +17,14 @@ const topicName = (slug: string) => researchFocus.find((topic) => topic.slug ===
 // Match the exact reviewed version, not merely a title or a newer arXiv revision.
 const readingFor = (paper: DiscoveryPaper) => libraryPapers.find((entry) => entry.publication.url === paper.url && entry.href);
 
+function Reassessment({paper}: {paper: DiscoveryPaper}) {
+  const review = paper.reassessment;
+  if (!review) return null;
+  return <aside className="discovery-candidate-guide">
+    <strong>{review.label}</strong><p>{review.note}</p><small>{review.basis} · 研究相关性，不是论文质量评级</small>
+  </aside>;
+}
+
 function DiscoveryList({ papers, priorities = [], updates = false }: { papers: DiscoveryPaper[]; priorities?: DiscoveryPriority[]; updates?: boolean }) {
   return <ol className="index-list discovery-list">{papers.map((paper, i) => { const reading = readingFor(paper); const pick = priorities.find((item) => item.id === paper.id); return <li key={paper.id}>
     <span className="index-number" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
@@ -24,6 +32,7 @@ function DiscoveryList({ papers, priorities = [], updates = false }: { papers: D
       <div className="index-paper-meta"><span>{reading?.status === "completed" ? "精读已入库" : reading ? "精读制作中" : updates ? "旧稿更新" : "新论文候选 · 未完成精读"}</span><span>{paper.topics.map(topicName).join(" / ")}</span></div>
       <h2><a href={paper.url} target="_blank" rel="noreferrer">{paper.title}</a></h2>
       <p className="index-title-zh">{paper.authors.slice(0, 3).join(" · ")}{paper.authors.length > 3 ? " 等" : ""}</p>
+      <Reassessment paper={paper} />
       {pick ? <aside className="discovery-candidate-guide" aria-label={`${pick.label} 推荐导读`}>
         <ReadingGuideBadge pick={pick} />
         <p><strong>推荐理由：</strong>{pick.reason || "推荐理由待补充。"}</p>
@@ -56,6 +65,7 @@ export function DailyDiscoveryApp({ digest, dates }: { digest: DiscoveryDigest; 
   const papers = useMemo(() => filterDiscoveryPapers(digest.candidates, query, topic), [digest.candidates, query, topic]);
   const essentialCount = digest.priorities.filter((pick) => pick.readingGuide?.essential).length;
   const recommendations = essentialOnly ? digest.priorities.filter((pick) => pick.readingGuide?.essential) : digest.priorities;
+  const reviewed = [...new Map([...digest.candidates, ...digest.updates].filter(p => p.reassessment).map(p => [p.id,p])).values()];
 
   return <main className="paper-index discovery-page">
     <a className="index-skip" href="#discovery-content">跳到每日内容</a>
@@ -76,9 +86,18 @@ export function DailyDiscoveryApp({ digest, dates }: { digest: DiscoveryDigest; 
         {([ ["brief", "今日简报"], ["candidates", `完整候选 · ${digest.candidates.length}`], ["screening", "筛选依据"] ] as const).map(([key, label]) => <button key={key} type="button" aria-pressed={view === key} onClick={() => chooseView(key)}>{label}</button>)}
       </div>
       <section id="discovery-content" tabIndex={-1}>
+        {view === "brief" && reviewed.length > 0 && <section aria-label="研究线复审" className="discovery-guide-intro">
+          <div><p className="index-eyebrow">READING UPDATE · 2026-12-04</p>
+            <h2>研究线复审</h2><p>下列顺序反映本次复审；原期推荐和发布日期保留。每个候选的判断可在完整列表查看。</p>
+            {(["ysk","ls"] as const).map(track => {
+              const picks = reviewed.filter(p => p.reassessment?.label.includes(track) && p.reassessment.label.endsWith("优先读"));
+              return <div key={track}><h3>{track} · 优先读</h3>{picks.length ? <ul>{picks.map(p=><li key={p.id}><a href={readingFor(p)?.href ? withBasePath(readingFor(p)!.href!) : p.url}>{p.title}</a> — {p.reassessment!.note}</li>)}</ul> : <p>本期没有需要优先精读的新增建议。</p>}</div>;
+            })}
+            <button type="button" className="index-account-link" onClick={()=>chooseView("candidates")}>查看全部候选的复审理由 →</button>
+          </div></section>}
         {view === "brief" && digest.priorities.length > 0 ? <section aria-labelledby="reading-guide-title">
           <header className="discovery-guide-intro">
-            <div><h2 id="reading-guide-title">为什么推荐，重点读哪里</h2><p>按「冻结策略 · 跨回合记忆 · 机器人」研究主线给出阅读建议；评测参考不等于方法基线，优先级不代表论文质量。</p></div>
+            <div><h2 id="reading-guide-title">为什么推荐，重点读哪里</h2><p>{reviewed.length ? "原期推荐（历史记录）。当前阅读顺序以上方研究线复审为准。" : "评测参考不等于方法基线，优先级不代表论文质量。"}</p></div>
             <div className="discovery-guide-filters" role="group" aria-label="阅读优先级">
               <button type="button" aria-pressed={!essentialOnly} onClick={() => setEssentialOnly(false)}>全部推荐 · {digest.priorities.length}</button>
               <button type="button" aria-pressed={essentialOnly} onClick={() => setEssentialOnly(true)}>只看优先读 · {essentialCount}</button>

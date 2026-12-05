@@ -101,7 +101,12 @@
       "url": "https://arxiv.org/abs/2612.04158v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "先看表 1：训练示范里可达到的子目标，不一定是这台执行器接到命令后的实际落点。再在表 2 同一行内比示范拟合与自采拟合，不跨任务拼涨点。ysk 可借它区分经验来源；ls 可借它区分控制器够不到与规划器选错了，而非把落点误差直接当恢复信号。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2612.03543",
@@ -120,7 +125,12 @@
       "url": "https://arxiv.org/abs/2612.03543v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "比较干预前后有多少预测变差，平均误差下降可能掩盖负迁移。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.04174",
@@ -150,7 +160,12 @@
         "world-models",
         "agent-memory",
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "实时编码速度不代表异常证据没丢；检查压缩预算相等时短事件的保真。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.04116",
@@ -167,7 +182,12 @@
       "url": "https://arxiv.org/abs/2612.04116v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "组内相对判断监督的是预测质量；检查它与逐步动作功劳的监督对象是否相同。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03276",
@@ -191,7 +211,12 @@
         "robotics",
         "agent-memory",
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "读图 7 的取刀与切土豆，再看表 2 的固定动作预算：两条正确经验只有在前一步的结果满足后一步前提时才能接起来。要问的是经验图提供了可执行的连接，还是只多检索了几条相似文本。这是高层技能组合，不是连续控制器学会了复制轨迹。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2612.03472",
@@ -216,7 +241,12 @@
       "topics": [
         "robotics",
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "重写当前视觉观察以降低外观偏移，输入规范化不等于利用旧经验。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.02664",
@@ -240,7 +270,12 @@
       "url": "https://arxiv.org/abs/2612.02664v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "把报警器与报警后的动作拆开：比较相同时刻仍在运行的回合，再测干预净收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.02930",
@@ -254,7 +289,12 @@
       "url": "https://arxiv.org/abs/2612.02930v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "成功统计是否掩盖代码策略的权限、预算差异？适合检查部署评测可比性。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03740",
@@ -273,7 +313,12 @@
       "url": "https://arxiv.org/abs/2612.03740v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "事实改变后查派生记忆是否同步失效，可借来设计过期经验的压力测试。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03541",
@@ -293,7 +338,12 @@
       "url": "https://arxiv.org/abs/2612.03541v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "长对话知识架构偏陈述性事实，缺少机器人行为接口。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03411",
@@ -313,7 +363,12 @@
       "url": "https://arxiv.org/abs/2612.03411v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "仿真对象的生成工具链，与当前要区分的干预效果关系较远。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.02741",
@@ -327,7 +382,12 @@
       "url": "https://arxiv.org/abs/2612.02741v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "协作语言模型的协调者选择专家答案；不直接研究多步动作的价值归属。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03897",
@@ -345,7 +405,12 @@
       "url": "https://arxiv.org/abs/2612.03897v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "部署期 VLA 技术综述用于查术语和文献，不能代替原始对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03426",
@@ -368,7 +433,12 @@
       "url": "https://arxiv.org/abs/2612.03426v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "显存效率与多尺度监督，不能把低显存或长上下文当作策略会用历史。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03768",
@@ -389,7 +459,12 @@
       "url": "https://arxiv.org/abs/2612.03768v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "按指令和区域旋转视觉特征，先查动作是否随干预而变，而非只看注意图。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.03011",
@@ -408,7 +483,12 @@
       "url": "https://arxiv.org/abs/2612.03011v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "同一历史可采多条想象，再分别采动作；比较想象之间与同一想象内部的成功差异，区分两级功劳。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.04358",
@@ -434,7 +514,12 @@
       "url": "https://arxiv.org/abs/2612.04358v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "本体执行信息能否揭示视觉上看不出的动作偏差，适合作信号来源参考。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -459,7 +544,12 @@
       "topics": [
         "agent-memory",
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "在哪次修订丢掉原有增益？看同一批任务的回归，而非只看末轮均分。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.39595",
@@ -475,7 +565,12 @@
       "topics": [
         "robotics",
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "改进器优化目标时是否制造未检查的接触风险？不能只看原成功指标。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.33467",
@@ -493,7 +588,12 @@
       "url": "https://arxiv.org/abs/2611.33467v3",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "三维高斯用于实时环境预测，优势在表示与推理成本。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ]
 }

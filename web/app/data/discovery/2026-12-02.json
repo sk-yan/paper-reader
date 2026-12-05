@@ -90,7 +90,12 @@
       "url": "https://arxiv.org/abs/2612.01530v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "观察相同上下文能否适应不同动力学；要区分模型预测变准与控制真的变好。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.38780",
@@ -111,7 +116,12 @@
       "topics": [
         "world-models",
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "把当前环境中执行过的转移送回预测器，看环境重置时旧记忆是否保留。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.01237",
@@ -126,7 +136,12 @@
       "url": "https://arxiv.org/abs/2612.01237v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "按状态触发回合内动力学切换，先读未切换对照，再查适应耗时。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.00711",
@@ -143,7 +158,12 @@
       "url": "https://arxiv.org/abs/2612.00711v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "轻量残差什么时候能修正预训练动力学？纠正预测不等于纠正动作。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.00814",
@@ -157,7 +177,12 @@
       "url": "https://arxiv.org/abs/2612.00814v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "相同总搜索预算下替换保留方案；可借来排除“额外算力”假增益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.39434",
@@ -178,7 +203,12 @@
       "url": "https://arxiv.org/abs/2611.39434v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "部署经验变成后续可用的预测知识；先看测试集是否与经验收集分离。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.41027",
@@ -195,7 +225,12 @@
       "url": "https://arxiv.org/abs/2611.41027v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "不确定分数要和实际失败配对；看均值代价是否掩盖高风险样本。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.00519",
@@ -212,7 +247,12 @@
       "topics": [
         "robotics",
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "记住操作者当时给的方向，再在近邻状态引导采样；这是有人纠正的对照，不是自主试错。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.02446",
@@ -232,7 +272,12 @@
       "topics": [
         "robotics",
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "改写想象的未来来引导动作；选错修改时机与生成不靠谱要分别统计。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.39179",
@@ -252,7 +297,12 @@
       "topics": [
         "robotics",
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "任务进度改变后跳回自己的历史，先读错阶段检索与顺序回放的区别。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.38435",
@@ -277,7 +327,12 @@
       "topics": [
         "robotics",
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "验证记忆后再给规划器使用；关键对照是同一候选未经验证时会不会误导。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.41672",
@@ -299,7 +354,12 @@
       "url": "https://arxiv.org/abs/2611.41672v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "成功轨迹中分开场景专属路径与夹爪相对物体的几何关系，最值得与原样回放并读。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.01109",
@@ -321,7 +381,12 @@
       "topics": [
         "robotics",
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "触觉经验是否跨试次保留，和本次抓取的实时触觉反馈分开看。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.01416",
@@ -340,7 +405,12 @@
       "url": "https://arxiv.org/abs/2612.01416v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "对象身份如何把旧事件绑定到下一步动作；换同类对象能检验是否取错记忆。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.01467",
@@ -355,7 +425,12 @@
       "url": "https://arxiv.org/abs/2612.01467v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "持续适配时推断不同专家，和只用已有策略加历史上下文不是同一预算。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.01503",
@@ -375,7 +450,12 @@
       "url": "https://arxiv.org/abs/2612.01503v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "轨迹对只改动决定后续选择的证据，适合检验记忆是否真的改变决策。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.39847",
@@ -398,7 +478,12 @@
       "topics": [
         "agent-memory",
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "在哪次修订丢掉原有增益？看同一批任务的回归，而非只看末轮均分。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.01258",
@@ -413,7 +498,12 @@
       "topics": [
         "agent-memory",
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "记忆规则成熟与最终被使用不同；同一记忆库配不同部署方式才有辨别力。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.41417",
@@ -434,7 +524,12 @@
       "url": "https://arxiv.org/abs/2611.41417v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "保持多任务会话不重置，比较有无持久状态；训练所得改善需与现场适应分开。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.00733",
@@ -449,7 +544,12 @@
       "url": "https://arxiv.org/abs/2612.00733v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "信念与候选解共同进化，偏科学搜索，不是机器人失败反馈。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.39595",
@@ -464,7 +564,12 @@
       "url": "https://arxiv.org/abs/2611.39595v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "改进器优化目标时是否制造未检查的接触风险？不能只看原成功指标。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.41181",
@@ -482,7 +587,12 @@
       "url": "https://arxiv.org/abs/2611.41181v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "序贯验收能节约评测但须保持误判控制；适合阅读重复挑版本的代价。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.01870",
@@ -498,7 +608,12 @@
       "url": "https://arxiv.org/abs/2612.01870v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "回到过去一个决策点改写后续，重点问同前缀比较是否控制了后来动作的影响。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.02376",
@@ -518,7 +633,12 @@
       "url": "https://arxiv.org/abs/2612.02376v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "根据不确定性与意图区分有害改写，先看回退率与保住多少旧能力。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.02077",
@@ -539,7 +659,12 @@
       "url": "https://arxiv.org/abs/2612.02077v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "稀疏深度路由节省训练；与另一篇同名 LeanWAM 不是同一方法。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.40433",
@@ -566,7 +691,12 @@
       "url": "https://arxiv.org/abs/2611.40433v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "流式压缩是否保得住短暂证据，适合与按固定帧率采样比较。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.41489",
@@ -586,7 +716,12 @@
       "url": "https://arxiv.org/abs/2611.41489v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "从视觉特征空间学习紧凑 WAM，属于模型选型参考。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2612.02020",
@@ -604,7 +739,12 @@
       "url": "https://arxiv.org/abs/2612.02020v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "动作标签不全时做模仿学习，监督缺失与跨回合复用不是同一个问题。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -628,7 +768,12 @@
       "topics": [
         "robotics",
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "看部署时更新的是外挂记忆参数还是策略；冻结底座不等于完全无梯度。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2608.07712",
@@ -651,7 +796,12 @@
       "url": "https://arxiv.org/abs/2608.07712v2",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "冻结参数但改变紧凑状态，先问改动能否跨重置保留下来。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2609.11308",
@@ -670,7 +820,12 @@
       "topics": [
         "robotics",
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "让智能体选择记忆并引导动作，先看任务是否需要同回合早先的证据。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ]
 }

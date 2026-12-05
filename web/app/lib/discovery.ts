@@ -7,6 +7,11 @@ export type DiscoveryPaper = {
   version: string;
   url: string;
   topics: string[];
+  reassessment?: {
+    label: string;
+    note: string;
+    basis: string;
+  };
 };
 
 export type DiscoveryReadingGuide = {

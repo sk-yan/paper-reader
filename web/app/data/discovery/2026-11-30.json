@@ -97,7 +97,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "世界模型预测误差是否真的影响下游学习？可借鉴用策略结果筛选诊断指标。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36926",
@@ -123,7 +128,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "通过物理动力学对齐后训练世界模型；不是在线回合记忆。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36784",
@@ -148,7 +158,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "科学仪器资产与仿真工具集，对当前阅读问题不是必要先修。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36088",
@@ -176,7 +191,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "长时推演能否保持世界一致；持续时长不是异常发现速度。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.37003",
@@ -195,7 +215,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "通用世界表示的统一接口，优先级低于带具体行为对照的论文。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36670",
@@ -221,7 +246,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "看隐藏故障被发现后有无定向修复，分开计数发现、尝试和成功，排除重复试运气。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.37041",
@@ -246,7 +276,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "后面的操作依赖早先回合获得的信息，适合检验记忆是否为任务所必需。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.37676",
@@ -269,7 +304,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "交替设置挑战和解决挑战；实验难度变化本身会影响成功曲线。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36868",
@@ -304,7 +344,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "门控决定是否更改训练程序，不能把训练所得收益解释为冻结策略的经验收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.37173",
@@ -320,7 +365,12 @@
         "robotics",
         "world-action-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "在双臂任务中分别打乱视觉与动作历史，检查究竟哪一路造成阶段误判。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.35684",
@@ -335,7 +385,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "动作块边界失稳与整段误差缓慢积累是两类失效，读分边界的比较。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.35793",
@@ -357,7 +412,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "看部署时更新的是外挂记忆参数还是策略；冻结底座不等于完全无梯度。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.35707",
@@ -376,7 +436,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "内部化经验改变临时参数；比较时应给外部记忆相同的交互预算。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36706",
@@ -411,7 +476,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "记忆管理器与运行外壳协同演化；查看冻结其中一方的结果。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.35690",
@@ -438,7 +508,12 @@
         "agent-memory",
         "world-action-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "内源预测与外部观测各写入什么？两类证据冲突时更值得检查。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36802",
@@ -463,7 +538,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "保存可回归验证的技能行为，注意契约只覆盖能被断言的输入。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36808",
@@ -483,7 +563,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "先写可预测的环境程序再写策略；看模型预测对了是否带来实际决策收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.37168",
@@ -512,7 +597,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "分类综述适合澄清术语；不能替代检验某机制的原始实验。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36798",
@@ -532,7 +622,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "单步动作生成器怎样选择历史写入，优先看丢弃了哪些状态。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36361",
@@ -553,7 +648,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "用环境反馈验证正在生成的动作；和基于事后失败标签的介入区别开。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.37870",
@@ -571,7 +671,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "小规模物理表征模型主要比较预训练配方。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.36219",
@@ -593,7 +698,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "权重共享减少参数，仍是模型压缩；按论文编号与另一篇相似名称区分。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -621,7 +731,12 @@
         "world-action-models",
         "robotics"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "在动作推进前预测风险；有无提前量与干预是否有效需分别读。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.31901",
@@ -643,7 +758,12 @@
         "world-action-models",
         "robotics"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "未来状态监督作用在哪层，属于底座训练选择。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.33797",
@@ -664,7 +784,12 @@
         "world-action-models",
         "robotics"
       ],
-      "announcementDate": "2026-11-30"
+      "announcementDate": "2026-11-30",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "动作感知蒸馏用于减少推理步数，部署成本参考。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ]
 }

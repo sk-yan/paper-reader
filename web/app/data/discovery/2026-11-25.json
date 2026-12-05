@@ -95,7 +95,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "表 4 的价值是一个正例和反例同时出现：随机化能缓解某种质量偏差，对重抽屉却没奏效。读可检验世界的构造和真机迁移边界。它检验练习场是否教对技能，不是清空模型执行历史的 reset 方法。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.31868",
@@ -110,7 +115,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "同一指令比较无扰动、开始就变、执行中才变，能拆开任务难度与旧历史误导。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.31765",
@@ -131,7 +141,12 @@
         "world-models",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "先读 §3 写入和检索的区别：问题未出现时，意外程度决定留什么；问题出现后，才判断哪段证据有用。ls 可以借它构造短暂异常被记住或漏掉的案例；表 1 的流式问答成绩既不是时间定位精度，也没有证明“意外”等于“异常”。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.33141",
@@ -150,7 +165,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "从视频生成中间层预测动作，偏轻量推理，不是在线失败干预。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.31803",
@@ -173,7 +193,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "互动视频世界能否记住离开视野的场景；这与当前策略是否该重置是两层问题。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.32357",
@@ -196,7 +221,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "固定候选动作，改变由谁评估，才能区分提案质量与 critic 排序能力。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.32245",
@@ -213,7 +243,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "看冻结技能的几何前置条件何时失效、修完后如何回到可执行区域；与盲重试比。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.31901",
@@ -234,7 +269,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "未来状态监督作用在哪层，属于底座训练选择。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.32951",
@@ -255,7 +295,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "通用多模态工具外壳相互演化；不宜直接当机器人跨回合证据。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.33005",
@@ -271,7 +316,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "记忆条目效用能否反映后续任务收益，而非仅与当前提问相似？",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.32508",
@@ -294,7 +344,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "递归科学研究基准按研究轮次迭代，暂作背景。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.32564",
@@ -320,7 +375,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "从自己的交互检索示例时，重点看检索库何时建立、是否含测试目标信息。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.31740",
@@ -338,7 +398,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "重点只读图 2 和表 2：视频教师提供未来表示，部署时运行小策略；LIBERO-Plus 是扰动测试，不是机器人遭遇失败后积累经验的曲线。只有在选择省算力的底座时才值得细读训练配方。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.32152",
@@ -357,7 +422,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "以物理可行性审查生成片段，区分视频缺陷与机器人真实失败。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.32119",
@@ -376,7 +446,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "记忆预算固定时覆盖整个视频还是只留高分片段？长尾事件尤其容易被删。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -402,7 +477,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-25"
+      "announcementDate": "2026-11-25",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "执行前提出、思考和修正动作，尚未直接检验执行后的反馈记忆。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ]
 }

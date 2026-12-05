@@ -95,7 +95,12 @@
       "url": "https://arxiv.org/abs/2611.23803v2",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "计划潜变量连接语言与动作；先分辨计划错和执行错，再谈哪步应得奖励。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25980",
@@ -111,7 +116,12 @@
       "url": "https://arxiv.org/abs/2611.25980v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "同一观察下扰动动作，预测是否跟着动作变？可借来排除只拟合背景的世界模型。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25855",
@@ -131,7 +141,12 @@
       "url": "https://arxiv.org/abs/2611.25855v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "随偏好变化更新用户信念，评价对象是个性化请求，不是机器人执行经验。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25614",
@@ -150,7 +165,12 @@
       "url": "https://arxiv.org/abs/2611.25614v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "量化保护未来表征，适合作部署压缩参考；不会告诉我们何时该遗忘。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25461",
@@ -172,7 +192,12 @@
       "url": "https://arxiv.org/abs/2611.25461v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "看目标线索消失后动作是否仍跟随历史；保留旧线索与清理失效线索是两种测验。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25400",
@@ -199,7 +224,12 @@
       "url": "https://arxiv.org/abs/2611.25400v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "历史误差用于零阶优化，先核对一次更新要几次评估，再和只查库的预算比较。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25243",
@@ -214,7 +244,12 @@
       "url": "https://arxiv.org/abs/2611.25243v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "验证器能否剔除物理上不可行、语义上却合理的计划？这是执行前筛查而不是接管。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25123",
@@ -230,7 +265,12 @@
       "url": "https://arxiv.org/abs/2611.25123v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "追加日志和文本搜索保住原始信息，成本指标不能换算为动作成功率。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25105",
@@ -256,7 +296,12 @@
       "url": "https://arxiv.org/abs/2611.25105v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "多机器人共同生成动作与视图，重点是协调，不是同一机器人多回合学习。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.24651",
@@ -286,7 +331,12 @@
       "url": "https://arxiv.org/abs/2611.24651v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "模型和训练数据一起变；若只看新旧模型的差，不能分离数据选择收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.24778",
@@ -302,7 +352,12 @@
       "url": "https://arxiv.org/abs/2611.24778v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "对同一场景想象不同动作后果，适合检验动作排序；不等于估到真实环境因果效应。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26366",
@@ -320,7 +375,12 @@
       "url": "https://arxiv.org/abs/2611.26366v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "关注视觉证据与熟悉先验冲突时模型听谁的；读规则迁移实验而非整体生成质量。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26361",
@@ -342,7 +402,12 @@
       "url": "https://arxiv.org/abs/2611.26361v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "重点看评测器和基线故障如何制造虚假的记忆收益；长对话部署是证据边界。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26341",
@@ -366,7 +431,12 @@
       "url": "https://arxiv.org/abs/2611.26341v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "按需调用慢推理时同时看干预次数和时延；多算一步本身就可能改变成功率。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25413",
@@ -382,7 +452,12 @@
       "url": "https://arxiv.org/abs/2611.25413v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "推测推理加速的是去噪过程，不把计算缓存算成可复用的实践经验。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25583",
@@ -407,7 +482,12 @@
       "url": "https://arxiv.org/abs/2611.25583v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "区分离线因果监督和在线漂移估计；语言记忆漂移不是机器人失手告警。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.23067",
@@ -423,7 +503,12 @@
       "url": "https://arxiv.org/abs/2611.23067v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "自改进代码智能体的价值约束与产物偏好，不是多轮动作功劳分配。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25529",
@@ -442,7 +527,12 @@
       "topics": [
         "robotics",
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "图 3–4 的关键不是“加教练更强”，而是回到同一个停滞状态，用匹配种子分别给正确下一步、改写原指令或错误步骤。这能区分缺阶段信息和不会做动作。部署时撤掉教练后的改善来自训练过的学生，不能作为冻结策略自行恢复的结果。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.26438",
@@ -459,7 +549,12 @@
       "url": "https://arxiv.org/abs/2611.26438v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "检索该在何时被拒绝？重点比较有无风险门控时的收益与伤害，而不仅是平均成功率。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25946",
@@ -480,7 +575,12 @@
       "url": "https://arxiv.org/abs/2611.25946v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "跟踪物体点是否预测对运动方向；点误差有助诊断失效，但不能替代恢复成功。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.24836",
@@ -500,7 +600,12 @@
       "url": "https://arxiv.org/abs/2611.24836v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "从人和机器人的 play 训练世界模型与策略，主要解决离线动作信息不足。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.24578",
@@ -524,7 +629,12 @@
       "url": "https://arxiv.org/abs/2611.24578v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "外部执行规则何时被写进权重？适合区分持续训练和非参数记忆。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.24077",
@@ -544,7 +654,12 @@
       "url": "https://arxiv.org/abs/2611.24077v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "导航失败反哺后续轮次；迁移到操作前要拆开重复路线和新布局。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25721",
@@ -559,7 +674,12 @@
       "url": "https://arxiv.org/abs/2611.25721v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "修订的是记忆问答的输出；回答更完整不等于机器人能执行修复。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25671",
@@ -576,7 +696,12 @@
       "url": "https://arxiv.org/abs/2611.25671v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "选择性读取依赖候选动作，适合分析同一段历史为何对一个动作有用、对另一个无用。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25619",
@@ -597,7 +722,12 @@
       "url": "https://arxiv.org/abs/2611.25619v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "无线网络控制的反馈循环；通信指标不能直接解释具身策略失效。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.24940",
@@ -625,7 +755,12 @@
       "url": "https://arxiv.org/abs/2611.24940v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "统一潜在动力学与动作生成，偏底座设计；未把部署经验作为待检验变量。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25407",
@@ -640,7 +775,12 @@
       "url": "https://arxiv.org/abs/2611.25407v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "按时间建立合成人物档案，适用于个人偏好更新，不是操作域记忆。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.23476",
@@ -660,7 +800,12 @@
       "url": "https://arxiv.org/abs/2611.23476v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "后悔信号如何影响环境生成与规则蒸馏？可借鉴验证指标，不视作动作价值监督。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.24938",
@@ -693,7 +838,12 @@
         "world-models",
         "robotics",
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "学习场景结构供预测，适合作场景编码参考；不是跨局经验干预。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26007",
@@ -711,7 +861,12 @@
       "url": "https://arxiv.org/abs/2611.26007v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "把多次有指导的练习转为快速反应；先看指导撤掉后的表现。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25927",
@@ -731,7 +886,12 @@
       "url": "https://arxiv.org/abs/2611.25927v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "优化规划搜索速度，决策预算改变时要先对齐时延再比较结果。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25134",
@@ -748,7 +908,12 @@
       "topics": [
         "world-models",
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "先读 Push-T 消融，再看表 1：生成器回答“下一步想去哪”，经验库回答“这个目标在过去见过吗”。检索到一个真实状态不保证当前执行器能到那里。应把使用离线状态库与部署中不断写入成功轨迹区分开。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.26132",
@@ -771,7 +936,12 @@
       "url": "https://arxiv.org/abs/2611.26132v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "目标不动，只改变观察和采样方式；区分更多证据与更强策略。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25705",
@@ -788,7 +958,12 @@
       "url": "https://arxiv.org/abs/2611.25705v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "个性化事件关系图回答行为偏好，不直接评估动作或视频异常。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25179",
@@ -807,7 +982,12 @@
       "url": "https://arxiv.org/abs/2611.25179v1",
       "topics": [
         "robotics"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk / ls · 优先读",
+        "note": "先核对成功检查器会把哪些失败判成成功。检查器有偏，救回率与误伤率都会错。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25429",
@@ -826,7 +1006,12 @@
       "url": "https://arxiv.org/abs/2611.25429v1",
       "topics": [
         "rsi"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "按 §3–4 逐条检查：技能没写对、写对但没执行、或这一局根本没遇到适用场景，会产生相同的最终失败标签。其价值是给经验更新加“本次是否检验过”的条件。主表统计的是软件任务，适合作日志诊断而非机器人基线。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.23974",
@@ -852,7 +1037,12 @@
       "url": "https://arxiv.org/abs/2611.23974v1",
       "topics": [
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "控制导向的时空表示是架构变量，不是已验证的在线记忆收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26516",
@@ -871,7 +1061,12 @@
       "url": "https://arxiv.org/abs/2611.26516v1",
       "topics": [
         "world-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "可规划的四维生成世界；几何一致的未来不等于动作有正确后果。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26427",
@@ -893,7 +1088,12 @@
       "url": "https://arxiv.org/abs/2611.26427v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "折叠记录可缩短上下文，未单独衡量决策上关键但罕见的信息。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25925",
@@ -909,7 +1109,12 @@
       "url": "https://arxiv.org/abs/2611.25925v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "量化空间工具经验如何组织，适合对照存原始观测还是存已提取的关系。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25889",
@@ -928,7 +1133,12 @@
       "url": "https://arxiv.org/abs/2611.25889v1",
       "topics": [
         "agent-memory"
-      ]
+      ],
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "看时间感知检索会不会错过短暂事件；长视频问答成绩不能替代异常定位。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25595",
@@ -947,7 +1157,12 @@
       "topics": [
         "robotics",
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "共享块反复执行以压缩权重；这里的循环发生在一次推理内部。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25251",
@@ -967,7 +1182,12 @@
       "topics": [
         "robotics",
         "world-action-models"
-      ]
+      ],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "在视频世界里后训练全身控制策略；训练系统而非冻结部署对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -983,7 +1203,12 @@
       "updated": "2026-11-19T03:16:23Z",
       "version": "2611.22432v3",
       "url": "https://arxiv.org/abs/2611.22432v3",
-      "topics": []
+      "topics": [],
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "把昂贵推理压成决策支持；保留固定指导器对照才能分开节省调用和行为改善。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.21885",
@@ -1005,7 +1230,12 @@
       "updated": "2026-11-18T08:57:59Z",
       "version": "2611.21885v2",
       "url": "https://arxiv.org/abs/2611.21885v2",
-      "topics": []
+      "topics": [],
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "语言模型自己改权重，与外置只读底座的实验问题不同。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ]
 }

@@ -98,7 +98,12 @@
         "world-models",
         "world-action-models"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "在动作推进前预测风险；有无提前量与干预是否有效需分别读。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.34400",
@@ -124,7 +129,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "任务流相互依赖时，后续变难与能力变化会纠缠；看是否有顺序对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.33794",
@@ -143,7 +153,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ysk / ls · 优先读",
+        "note": "先看表 2–3 中循环内评价与封闭验收的分歧。ysk 可借同条件配对查保留更新到底救了哪些局；ls 可借独立验收检查恢复策略是否损害正常局。回滚说明证据未达到保留条件，不自动证明候选比旧策略差。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.34675",
@@ -170,7 +185,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "同时演化策略与外壳，需看分别固定其中一端的对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.33915",
@@ -201,7 +221,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "先看表 2 的「无跨尝试继承」：这行仍允许当前回合适应，所以它是区分跨局继承和现场试错的好参照。再拆开 PAEB 存下的动作后果与 SEPP 可执行程序；后续成功不能单凭技能库变大来解释。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.33739",
@@ -225,7 +250,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "哪些单步记录能晋升为技能？检查保存条件而非只数技能数。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.33710",
@@ -248,7 +278,12 @@
         "agent-memory",
         "world-action-models"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "读 Eq. 2 和表 4 时区分“策略曾打算做的整块动作”与“实际执行了的前缀”。二者在控制器被打断时尤其不同。视觉和动作历史分流提供诊断思路；任务平均成功率不能回答哪种历史在一次失手后该清掉。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.33797",
@@ -268,7 +303,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "动作感知蒸馏用于减少推理步数，部署成本参考。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.33925",
@@ -292,7 +332,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "失败模拟训练是否改善对坏结局的预测？能预测失败还不是能恢复。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.34130",
@@ -311,7 +356,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "细粒度评估力学合理性，可把视频看似自然与物理正确拆开。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.34914",
@@ -328,7 +378,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "用所持物体的三维路径引导冻结策略；比较之前先区分学来的先验与在线成功历史。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.34624",
@@ -351,7 +406,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "面向助手的记忆系统外壳搜索，偏通用系统优化。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -377,7 +437,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-26"
+      "announcementDate": "2026-11-26",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "单段人类视频被作为上下文，重点区分外部示范与机器人自己积累的经验。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ]
 }

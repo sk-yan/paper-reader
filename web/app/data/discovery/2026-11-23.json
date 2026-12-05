@@ -97,7 +97,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "导航把历史写进临时参数；重点查更新何时清空，而不是把 TTT 当成无训练。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27173",
@@ -121,7 +126,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "执行过的动作是否让下一帧更好预测？加入错误动作历史是有用的反向检查。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27166",
@@ -146,7 +156,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "先读任务如何指定历史对象，再对看 SR 与 C-SR：Agent 恰好到达终点和确实访问过指定的历史锚点不是一回事。可借它把“完成任务”和“用过对的历史”拆成两个指标；导航中验证了这一点，不意味着操作中已做到。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.27499",
@@ -168,7 +183,12 @@
         "agent-memory",
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "固定语言模型、调整导航执行规则；适合比较环境反馈写到哪里。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26910",
@@ -185,7 +205,12 @@
         "agent-memory",
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "同一条轨迹分别测记住事实、能否举证、能否完成；可分开三种“进步”。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26853",
@@ -201,7 +226,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "读 §3 时盯住两次重置之间发生了什么：动作后用新观察更新视频 LoRA，新回合再清空。表 1 应在同样历史长度下比较成功率与延迟。可作回合内参数适应的对照，不能支持跨回合经验增长。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.26744",
@@ -222,7 +252,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "把触觉代理量与执行后果配对；能测到接触不代表能区分抓空与滑落。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27689",
@@ -246,7 +281,12 @@
         "agent-memory",
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk · 优先读",
+        "note": "先把回合内反思和跨回合规则画成两列，再读 §4 中共享底座和相同工具条件的比较。一次失败后的策略说明若真的能复用，下一回合应在相似局面做出不同选择。不能拿整个系统与另一种动作接口的总分差当规则库的独立贡献。",
+        "basis": "精读报告复核"
+      }
     },
     {
       "id": "2611.27116",
@@ -265,7 +305,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "评价研究智能体能否协同改模型与执行框架，实验单位是研发轮而非机器人回合。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27110",
@@ -291,7 +336,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "遥感工作流工具的演化；当前两条线不需要其地球观测工具链。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26912",
@@ -316,7 +366,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "EDA 脚本执行经验可复用，但任务产物与机器人动作相距较远。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26745",
@@ -344,7 +399,12 @@
         "robotics",
         "agent-memory"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "挑记忆关键时刻是否只对目标遮挡有效？应把空间线索与动作依赖分开看。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27381",
@@ -363,7 +423,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "关注能否定位证据片段，而非只生成正确视频回答；后者不能充当异常标签。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27372",
@@ -385,7 +450,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "复用计算前缀是压缩推理，注意与影响决策的经验缓存区分。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27285",
@@ -406,7 +476,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "图像修复的技能库服务于重建质量，与弱监督异常定位不是一项任务。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26706",
@@ -424,7 +499,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "序贯蒙特卡洛解决规划搜索；暂不作记忆或恢复的首要对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27797",
@@ -443,7 +523,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "冻结参数后反思如何改变下次工具选择；核对是否存在未见任务而非重试收益。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27164",
@@ -462,7 +547,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "力相关的生成与控制；只有力变化能定位具体失败时才适合用作触发信号。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27011",
@@ -481,7 +571,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "先读抓空后仍进入搬运阶段的例子，再读按力反馈分阶段训练；它不是原策略零训练重置。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26969",
@@ -499,7 +594,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "动力学变化场景可用来区分视觉不变、物理条件变了的失败。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26825",
@@ -517,7 +617,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "学习规划器专用的动作空间，未把旧轨迹复用作为主要变量。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27182",
@@ -538,7 +643,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 优先读",
+        "note": "事件驱动的中断器何时抢占执行？优先看正常动作被错误打断的代价。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27042",
@@ -587,7 +697,12 @@
         "robotics",
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk / ls · 按需参考",
+        "note": "评测平台同时改仿真和策略时，用固定物理设置的结果区分改了哪一端。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26983",
@@ -604,7 +719,12 @@
       "topics": [
         "agent-memory"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "研究持久记忆中的隐私传递；是数据治理参考，而非学习收益对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26981",
@@ -625,7 +745,12 @@
         "world-models",
         "world-action-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "摄像机配置变化会改变画面却未必改变动作后果；适合作视觉干扰对照。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27418",
@@ -649,7 +774,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "导航的未来走廊状态用于航点选择，与手部失效恢复不直接对应。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27344",
@@ -666,7 +796,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "用受动作影响的区域做监督；自然运动区域不一定就是失败位置。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27963",
@@ -685,7 +820,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "穿透障碍揭示生成世界物理失真；不能据此直接推出真实策略会碰撞。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27939",
@@ -701,7 +841,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "损伤后比较固定惩罚和结果预测；改变风险阈值时应重新检查误拒正常动作。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27780",
@@ -719,7 +864,12 @@
       "topics": [
         "rsi"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "搜索型智能体自造训练世界，不直接对应控制中的记忆或干预。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27639",
@@ -737,7 +887,12 @@
       "topics": [
         "world-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "压缩规划 rollout 主要节省搜索预算；先不作为持续改进基线。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.26971",
@@ -760,7 +915,12 @@
       "topics": [
         "robotics"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ls · 按需参考",
+        "note": "障碍与扰动操作适合测试失败触发器，注意有扰动的场景不必然需要接管。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27513",
@@ -782,7 +942,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "从第一人称视频学几何运动单元，偏表征预训练。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.27401",
@@ -806,7 +971,12 @@
       "topics": [
         "world-action-models"
       ],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "ysk · 按需参考",
+        "note": "表示中能解码目标，不等于控制器用了目标；看干预后的行为差别。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ],
   "updates": [
@@ -838,7 +1008,12 @@
       "version": "2611.24938v2",
       "url": "https://arxiv.org/abs/2611.24938v2",
       "topics": [],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "学习场景结构供预测，适合作场景编码参考；不是跨局经验干预。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25105",
@@ -863,7 +1038,12 @@
       "version": "2611.25105v2",
       "url": "https://arxiv.org/abs/2611.25105v2",
       "topics": [],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "多机器人共同生成动作与视图，重点是协调，不是同一机器人多回合学习。",
+        "basis": "摘要与原期材料初筛"
+      }
     },
     {
       "id": "2611.25705",
@@ -879,7 +1059,12 @@
       "version": "2611.25705v2",
       "url": "https://arxiv.org/abs/2611.25705v2",
       "topics": [],
-      "announcementDate": "2026-11-23"
+      "announcementDate": "2026-11-23",
+      "reassessment": {
+        "label": "背景 · 暂缓",
+        "note": "个性化事件关系图回答行为偏好，不直接评估动作或视频异常。",
+        "basis": "摘要与原期材料初筛"
+      }
     }
   ]
 }
