@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-07",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.06903",
+        "label": "PAIRS",
+        "reason": "把可复位的同一决策点当作对照：执行不同动作序列，再看哪个真的完成目标。最值得借鉴的是用相同的执行数据打乱动作和结果的配对，单独检验监督信号，而不是从总胜率倒推机制。",
+        "section": "§5.4、表 3：交换偏好标签",
+        "question": "动作、采样池和预算都不变，只把偏好配给另一条分支，学到的校正是否还有效？再回表 1 看平均提高时是否也有单任务退步。",
+        "sectionUrl": "https://arxiv.org/html/2612.06903v1"
+      },
+      {
+        "id": "2612.07980",
+        "label": "AOPSI",
+        "reason": "相同首轮失败、相同尝试次数，是区分“多试几次”和“有效干预”的直接对照。它还把采集阶段的仿真帮助和最终无帮助评测分开，适合作参数训练型自改进参照。",
+        "section": "§6.2、表 4：等尝试预算",
+        "question": "在最初失败的 724 个子任务中，同样最多尝试三次，为什么有仿真帮助能救回 166 个，而纯重试只有 91 个？这个比较还没测什么？",
+        "sectionUrl": "https://arxiv.org/html/2612.07980v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.06941",
+        "label": "TRACE · VLA 失败检测",
+        "reason": "如果机器人抓空后还在继续搬运动作，策略内部可能在任务结束前就出现进度停滞。TRACE 读动作块内部的注意力，再看相邻动作块如何变化，可与外部视觉报警器在同一批轨迹比较。",
+        "section": "§5.2–5.3、表 1–2：报警性能与时机",
+        "question": "先分开无阈值的 AUC、部署阈值下的平衡准确率与报警及时性，再看同策略的 200 条配对轨迹；哪项能证明报警后做对了恢复动作？",
+        "sectionUrl": "https://arxiv.org/html/2612.06941v1"
+      },
+      {
+        "id": "2612.06597",
+        "label": "Context-Aware Failure Recovery",
+        "reason": "报警只说明出了问题，并不告诉机器人下一步该修、重规划还是停止。这篇把三选一、纠正动作及其参数分别评估，适合接在失败检测论文之后读。",
+        "section": "表 I、§IV–V：恢复决策与真机执行",
+        "question": "87% 的分母是 100 个恢复样例，不是 100 次真机任务。把 repair、replan、terminate 三类拆开看：何时必须选对参数才算全对？",
+        "sectionUrl": "https://arxiv.org/html/2612.06597v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-03T22:35:25Z",
+  "windowEnd": "2026-12-07T16:05:00Z",
+  "summary": "本期 10 篇候选。ysk 读配对动作归因和等预算重试；ls 分开读失败报警与恢复决策。",
+  "priorities": [
+    {
+      "id": "2612.06903",
+      "label": "PAIRS",
+      "reason": "把可复位的同一决策点当作对照：执行不同动作序列，再看哪个真的完成目标。最值得借鉴的是用相同的执行数据打乱动作和结果的配对，单独检验监督信号，而不是从总胜率倒推机制。",
+      "readingGuide": {
+        "essential": true,
+        "role": "配对执行与动作归因",
+        "focus": [
+          {
+            "section": "§5.4、表 3：交换偏好标签",
+            "question": "动作、采样池和预算都不变，只把偏好配给另一条分支，学到的校正是否还有效？再回表 1 看平均提高时是否也有单任务退步。",
+            "url": "https://arxiv.org/html/2612.06903v1"
+          },
+          {
+            "section": "表 1 与附录表 S2：动力学变化与正常条件",
+            "question": "同一策略的八任务等权均值，是否掩盖正常条件或单任务上的代价？",
+            "url": "https://arxiv.org/html/2612.06903v1"
+          }
+        ],
+        "caution": "要复位环境并实际执行备选动作，还训练适配器；并非单次真实轨迹就能观测反事实，也不是零梯度记忆。"
+      }
+    },
+    {
+      "id": "2612.07980",
+      "label": "AOPSI",
+      "reason": "相同首轮失败、相同尝试次数，是区分“多试几次”和“有效干预”的直接对照。它还把采集阶段的仿真帮助和最终无帮助评测分开，适合作参数训练型自改进参照。",
+      "readingGuide": {
+        "essential": true,
+        "role": "重采样与训练对照",
+        "focus": [
+          {
+            "section": "§6.2、表 4：等尝试预算",
+            "question": "在最初失败的 724 个子任务中，同样最多尝试三次，为什么有仿真帮助能救回 166 个，而纯重试只有 91 个？这个比较还没测什么？",
+            "url": "https://arxiv.org/html/2612.07980v1"
+          },
+          {
+            "section": "图 1–2 与 §6.1：成功轨迹的来源",
+            "question": "哪些轨迹得到过帮助，哪些进入后续训练？评测时还有没有这个助手？",
+            "url": "https://arxiv.org/html/2612.07980v1"
+          }
+        ],
+        "caution": "收益包含仿真状态访问和后续 WAM 训练；不是部署时的冻结策略自主恢复，也未用这张表估计健康回合误伤。"
+      }
+    },
+    {
+      "id": "2612.06941",
+      "label": "TRACE · VLA 失败检测",
+      "reason": "如果机器人抓空后还在继续搬运动作，策略内部可能在任务结束前就出现进度停滞。TRACE 读动作块内部的注意力，再看相邻动作块如何变化，可与外部视觉报警器在同一批轨迹比较。",
+      "readingGuide": {
+        "essential": true,
+        "role": "回合内报警",
+        "focus": [
+          {
+            "section": "§5.2–5.3、表 1–2：报警性能与时机",
+            "question": "先分开无阈值的 AUC、部署阈值下的平衡准确率与报警及时性，再看同策略的 200 条配对轨迹；哪项能证明报警后做对了恢复动作？",
+            "url": "https://arxiv.org/html/2612.06941v1"
+          },
+          {
+            "section": "§5.6：块内、跨块与进度信息的消融",
+            "question": "如果去掉时间演化或辅助进度信息，哪些指标变化？能否排除只学到了回合时长？",
+            "url": "https://arxiv.org/html/2612.06941v1"
+          }
+        ],
+        "caution": "它训练检测器、读取 VLA 内部特征；预判整局失败不等于定位具体失手时刻，也不证明触发干预后的净收益。"
+      }
+    },
+    {
+      "id": "2612.06597",
+      "label": "Context-Aware Failure Recovery",
+      "reason": "报警只说明出了问题，并不告诉机器人下一步该修、重规划还是停止。这篇把三选一、纠正动作及其参数分别评估，适合接在失败检测论文之后读。",
+      "readingGuide": {
+        "essential": true,
+        "role": "干预策略与参数选择",
+        "focus": [
+          {
+            "section": "表 I、§IV–V：恢复决策与真机执行",
+            "question": "87% 的分母是 100 个恢复样例，不是 100 次真机任务。把 repair、replan、terminate 三类拆开看：何时必须选对参数才算全对？",
+            "url": "https://arxiv.org/html/2612.06597v1"
+          },
+          {
+            "section": "§III：失败上下文与参数候选",
+            "question": "同一失败类型遇到不同现场对象时，动作类别相同为何仍可能修错？",
+            "url": "https://arxiv.org/html/2612.06597v1"
+          }
+        ],
+        "caution": "使用带标签的恢复样例训练 LoRA 和预测模块；三项真机任务展示系统可运行，但离线整体准确率不能当作在线救回率。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 7 日｜从同一个失败出发，究竟哪一步改变了结局？\n\n今天最值得读的是两种配对实验：把结果标签打乱，检查动作归因是否有用；把尝试次数对齐，检查干预是否只是多给了一次机会。另两篇分别回答机器人何时报警、报警后怎样选择修复，不能用同一个“准确率”比较。\n\n## ysk｜先测配对有没有信息，再测多给一次机会有没有用\n\n**首读：[PAIRS](https://arxiv.org/html/2612.06903v1)，表 1、表 3 和 §5.4。** 当一次推物体失败，把同一决策点复位，让机器人实际执行另一段动作，比只从失败轨迹猜原因多了一个可观察结局。PAIRS 用这些结果训练小型策略适配器，不更新原世界模型和基础控制器。八项仿真任务在动力学改变后，末步成功率平均从 42.6% 升到 55.8%；有一项反降 1.3 个百分点。决定性对照在表 3：保留执行样本，改动排序标签与动作的对应。正确配对 55.8%，无上下文配对 54.2%，打乱标签 45.5%。这三个数要分开：动作与结果不能乱配，但保留同一决策点配对相对无配对只多 1.6 个百分点（据表中均值计算）。冻结到适配的全部 13.2 点不能都算给配对。需要环境复位和梯度更新，不能当作冻结策略仅靠记忆就能自进化的证据。[作者代码](https://github.com/Pegasus1012/PAIRS)。\n\n**对照读：[AOPSI](https://arxiv.org/html/2612.07980v1)，表 4 和图 1–2。** 在 RoboCasa 仿真里，预训练策略首轮没完成的 724 个第一阶段子任务，若最多试三次，纯重试救回 91 个；首试失败后由模拟器帮助，再让策略继续，救回 166 个。这里固定了尝试预算，却没有固定机器人能获得的信息：助手知道场景状态，也能改变夹爪位置。后续会用成功轨迹重新训练 WAM，正式评测再撤去助手。这是检验“是否仅靠多试”的好对照，不是线上零梯度恢复；论文称将发布代码、数据和检查点，本次未确认可用入口。\n\n## ls｜先分别评价报警和修复，再谈闭环\n\n**首读：[TRACE（VLA 失败检测）](https://arxiv.org/html/2612.06941v1)，§5.2–5.3 和表 2。** 作者从动作专家取出同一动作块内的注意力关系，再用因果时序模型跟踪块间变化，训练失败与进度两个预测头。在同一 π₀.₅ 的 LIBERO-10 协议中，已见、未见任务的 AUC 分别比所比最强基线高 3.6、6.7 个百分点；表 2 另用同一策略的 200 条配对轨迹与外部视觉判断器对照。另有真机抓取评估。读表时区分排序、阈值下报警是否正确、报警够不够早；任一项都不能代替“报警后成功救回多少局”。\n\n**接着读：[Context-Aware Failure Recovery](https://arxiv.org/html/2612.06597v1)，表 I 和 §IV–V。** 给定失败上下文，训练过的模型先选局部修复、重规划或终止，必要时再给出纠正动作及参数。表 I 的 87% 是在 100 个留出样例上整套恢复决定是否正确；89% 是策略类别准确率。两种统计不是对同一现场任务的成功率。论文另用移动操作机器人展示三个任务，但不能把样例分类的 87% 移植成真机闭环救回率。TRACE 与本篇的检测器、平台和评测分母都不同，两项结果也不能直接相乘。\n\n四篇重点阅读均按 arXiv 预印本列出。除文中明确列出的作者入口外，本次不补猜代码链接。这里是候选导读，不是完整复现或正式入库。[完整候选](#candidates) · [筛选依据](#screening)。\n\n**English.** PAIRS tests whether keeping actions matched to executed outcomes matters. AOPSI controls the number of retries when collecting training data. TRACE evaluates alarms; Context-Aware Failure Recovery evaluates the choice made after a failure is known. None of those metrics alone measures end-to-end rescue.",
+  "appendixMarkdown": "## 日期与覆盖\n- 发现日为洛杉矶 12 月 7 日。常规交叠自 12 月 4 日 23:57 UTC（上次成功广义 API 检查前 48 小时）起；另按 **12 月 7 日新公告及本次首次可见版本** 回捞较早首投。为如实展示这批新稿，页面窗口包含最早保留稿的 12 月 3 日 22:35 UTC。10 个候选均为 v1，首次提交 12 月 3–4 日，不能称为 12 月 7 日首投。\n- 官方 RSS 返回条目：[cs.RO](https://rss.arxiv.org/rss/cs.RO) 110、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 339、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 141、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 371、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 326。跨分类重复，不能相加当作论文数；基础词筛后按论文号合并有 167 条供初筛。广义 API 最近更新取 100 条；信用分配、视频异常、机器人恢复与跨回合经验定向查询各取最近 50 条。查询有上限，不是全网统计。将旧稿 v2+ 与新稿区分；未核实实质性版本变化，不列为更新推荐。\n- 入选候选 10 篇；按页面标签计，世界模型 2，机器人 7，Agent Memory 2，RSI 1，WAM 1；另有 Agent RL 1、时序定位 1（标签重叠）。未发现值得优先列出的弱监督视频异常新方法；EpiSelect 是片段定位参考，不是弱监督异常检测基线。\n## 从候选到推荐\n**ysk 候选池 4 → 短名单 3 → 首读 PAIRS。** PAIRS 看动作和结果的配对；AOPSI 看等预算重试；PaRe 看多轮训练时从哪些快照追加采样（仅摘要初筛，效果与成本未充分核验，不评数值分）。另保留具身 RSI 综述用来辨别“策略进步”和“改进办法进步”，不拿综述作直接基线。\n**ls 候选池 6 → 短名单 3 → 首读 TRACE。** 第二篇选 Context-Aware Failure Recovery，把报警和接下来采取的动作分开。第三篇 [Detection Is Free, Diagnosis Is Not](https://arxiv.org/html/2612.07580v1) 用可控外观/动力学偏移和模块干预测试潜在世界模型哪里出了错；诊断价值高，但它不直接处理在线操作恢复。DrillMem 研究按需读取粗细不同的单回合记忆，AP-SysID 研究外观相同的物体如何通过交互识别隐藏物理状态，EpiSelect 研究长视频片段选择，各留作参考。\n**初筛分，不是论文质量认证。** 顺序为创新/方法完整/实验/写作/当前相关性，权重 30/25/25/10/10%。PAIRS 4/4/4/4/5＝4.10；AOPSI 4/4/4/4/4＝4.00；TRACE 4/4/4/4/5＝4.10；Context-Aware Recovery 3/4/3/4/5＝3.55；Detection Is Free 4/4/3/4/4＝3.75。第二篇选修复模型是为了补足报警之后的决策，不把总分当唯一排名。",
+  "candidates": [
+    {
+      "id": "2612.06903",
+      "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+      "authors": [
+        "Hanrui Xu",
+        "Zongji Yu",
+        "Bo Peng",
+        "Yingjun Shang",
+        "Run Liu",
+        "Chen Gong",
+        "Chaochao Lu"
+      ],
+      "published": "2026-12-04T05:41:43Z",
+      "updated": "2026-12-04T05:41:43Z",
+      "version": "2612.06903v1",
+      "url": "https://arxiv.org/abs/2612.06903v1",
+      "topics": [
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.07980",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "authors": [
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
+      ],
+      "published": "2026-12-04T18:59:39Z",
+      "updated": "2026-12-04T18:59:39Z",
+      "version": "2612.07980v1",
+      "url": "https://arxiv.org/abs/2612.07980v1",
+      "topics": [
+        "world-action-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.06941",
+      "title": "TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection",
+      "authors": [
+        "Mingxiang Shen",
+        "Tianhao Lyu",
+        "Yutong Fu",
+        "Yuting Chen",
+        "Qingchen Li",
+        "Guanglei Ding",
+        "Jiajia Chen",
+        "Yijia Zhang",
+        "Guanghui He",
+        "Ningyi Xu"
+      ],
+      "published": "2026-12-04T06:27:24Z",
+      "updated": "2026-12-04T06:27:24Z",
+      "version": "2612.06941v1",
+      "url": "https://arxiv.org/abs/2612.06941v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.06597",
+      "title": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "authors": [
+        "Gyuree Kang",
+        "David Hyunchul Shim"
+      ],
+      "published": "2026-12-03T22:35:25Z",
+      "updated": "2026-12-03T22:35:25Z",
+      "version": "2612.06597v1",
+      "url": "https://arxiv.org/abs/2612.06597v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.07580",
+      "title": "Detection Is Free, Diagnosis Is Not: Externally Validated Failure Characterization for Latent World Models",
+      "authors": [
+        "Pablo Wasinger",
+        "Belén Götz",
+        "Gastón Castro"
+      ],
+      "published": "2026-12-04T14:46:50Z",
+      "updated": "2026-12-04T14:46:50Z",
+      "version": "2612.07580v1",
+      "url": "https://arxiv.org/abs/2612.07580v1",
+      "topics": [
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.06747",
+      "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+      "authors": [
+        "Haoyue Zhang",
+        "Xuanzhi Feng",
+        "Hanyong Wang",
+        "Ruolan Jiao",
+        "Weiheng Gao",
+        "Yongjiang Liu",
+        "Xiaoyi Pang",
+        "Jingcai Guo",
+        "Jie Zhang",
+        "Song Guo"
+      ],
+      "published": "2026-12-04T02:53:02Z",
+      "updated": "2026-12-04T02:53:02Z",
+      "version": "2612.06747v1",
+      "url": "https://arxiv.org/abs/2612.06747v1",
+      "topics": [
+        "agent-memory",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.07122",
+      "title": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+      "authors": [
+        "Weixing Chen",
+        "Yue Chen",
+        "Tianhao Cai",
+        "Tao Pu",
+        "Yang Liu",
+        "Liang Lin"
+      ],
+      "published": "2026-12-04T09:15:16Z",
+      "updated": "2026-12-04T09:15:16Z",
+      "version": "2612.07122v1",
+      "url": "https://arxiv.org/abs/2612.07122v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.07066",
+      "title": "PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL",
+      "authors": [
+        "Xi Chen",
+        "Shuai Yang",
+        "Renxi Liu",
+        "Chen Tang",
+        "Zhaomou Song",
+        "Xian Wang",
+        "Xing Li",
+        "Xiaoguang Li",
+        "Weizhe Lin",
+        "Yaoyuan Wang"
+      ],
+      "published": "2026-12-04T08:28:32Z",
+      "updated": "2026-12-04T08:28:32Z",
+      "version": "2612.07066v1",
+      "url": "https://arxiv.org/abs/2612.07066v1",
+      "topics": [
+        "Agent RL"
+      ]
+    },
+    {
+      "id": "2612.07317",
+      "title": "EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization",
+      "authors": [
+        "Yisen Feng",
+        "Haoyu Zhang",
+        "Meng Liu",
+        "Qiaohui Chu",
+        "Weili Guan",
+        "Liqiang Nie"
+      ],
+      "published": "2026-12-04T11:23:49Z",
+      "updated": "2026-12-04T11:23:49Z",
+      "version": "2612.07317v1",
+      "url": "https://arxiv.org/abs/2612.07317v1",
+      "topics": [
+        "时序定位",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.06775",
+      "title": "Recursive Self-Improvement in Embodied Agents: What the Robot Experiments Show",
+      "authors": [
+        "Zhaoqing He",
+        "Hang Li",
+        "Xian Pu",
+        "Li Wang"
+      ],
+      "published": "2026-12-04T03:17:19Z",
+      "updated": "2026-12-04T03:17:19Z",
+      "version": "2612.06775v1",
+      "url": "https://arxiv.org/abs/2612.06775v1",
+      "topics": [
+        "rsi",
+        "robotics"
+      ]
+    }
+  ],
+  "updates": []
+}

@@ -14,10 +14,11 @@ import december3 from "./2026-12-03.json";
 import december4 from "./2026-12-04.json";
 import december5 from "./2026-12-05.json";
 import december6 from "./2026-12-06.json";
+import december7 from "./2026-12-07.json";
 import type { DiscoveryDigest } from "../../lib/discovery";
 
 // Add future daily JSON imports here. New dates are statically exported.
-export const discoveryDigests: DiscoveryDigest[] = [firstDigest, november21, november22, november23, november24, november25, november26, november27, november28, november29, november30, december2, december3, december4, december5, december6]
+export const discoveryDigests: DiscoveryDigest[] = [firstDigest, november21, november22, november23, november24, november25, november26, november27, november28, november29, november30, december2, december3, december4, december5, december6, december7]
   .sort((a, b) => b.date.localeCompare(a.date));
 
 // Pass only this small teaser to the library's client component, not all reports.
