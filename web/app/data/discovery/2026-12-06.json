@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-06",
+  "trackPicks": {
+    "ysk": [],
+    "ls": []
+  },
+  "windowStart": "2026-12-03T16:02:02Z",
+  "windowEnd": "2026-12-06T23:58:00Z",
+  "summary": "两条研究线本期均无新推荐或重要修订。五类 arXiv RSS 公告为空，定向检索未发现窗口内的新版本。",
+  "priorities": [],
+  "reportMarkdown": "# 12 月 6 日｜本期没有新推荐\n\n**ysk：0 篇。** 本期未找到能补充跨回合操作经验评测或多轮信用分配对照的新版本。继续阅读可回看[昨日 ysk 栏](https://sk-yan.github.io/paper-reader/discovery/2026-12-05/#ysk)，不重复计数。\n\n**ls：0 篇。** 抓取恢复、失败检测和视频异常方向均未筛出新的阅读项。关于视觉伪线索干预的比较仍见[昨日 ls 栏](https://sk-yan.github.io/paper-reader/discovery/2026-12-05/#ls)。\n\n这里的零是指本次限定来源与窗口内，没有值得新列的候选或重要修订，并非全网零投稿。[来源与覆盖范围](#screening)。\n\n**English.** No new reading picks or material revisions were identified for either track in this bounded scan.",
+  "appendixMarkdown": "## 检索范围与结果\n\n- 窗口从 12 月 3 日 16:02:02 UTC 开始，包含上次成功查询前 48 小时；本期基础元数据检查截止于 12 月 6 日 23:58 UTC。\n- [cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 五个官方 RSS 均返回有效空公告。世界模型、机器人、Agent Memory、RSI 和 WAM 的联合 API 查询按更新时间取最近 100 个版本，均已见；未新增候选或重要更新。\n- 分别对多轮信用分配 / 组相对优化、视频异常 / 异常事件、机器人抓取恢复 / 失败检测 / 跨回合研究做定向补查。按更新时间读取每组最近 50 条，各组最新时间分别为 12 月 3 日 14:10、12 月 3 日 08:54、12 月 2 日 15:53 UTC，均早于本次交叠起点。两个查询初次连接超时或解析主机失败，重试后取得有效记录；零新增不是用报错推断的。\n- 两栏新增候选池、短名单与最终推荐均为 0；不对空集合评分。arXiv 公告与首投时间不同，关键词与限量检索不能排除其他来源有相关工作。",
+  "candidates": [],
+  "updates": []
+}
