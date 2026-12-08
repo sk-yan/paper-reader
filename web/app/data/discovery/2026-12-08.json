@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-08",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.09361",
+        "label": "LHCA",
+        "reason": "一条轨迹最终成功，原地兜圈的动作也会分到奖励。LHCA 用已实现的未来反推当时动作的可能性，与原策略概率相除，再校正 GRPO 的更新。它与同状态比较是不同信号，值得看两者能否互补。",
+        "section": "算法 1、表 1：GiGPO 与 LHCA 的组合",
+        "question": "固定模型规模和环境，把普通 GRPO、同状态分组、学得的事后信号及组合放在一列比较；哪些组合真的优于其中任意一项？",
+        "sectionUrl": "https://arxiv.org/html/2612.09361v1"
+      },
+      {
+        "id": "2612.10501",
+        "label": "e2RUA",
+        "reason": "固定执行器、模拟器、预算与评分器，只在回合之间修订外部控制程序。适合区分：原模型权重没变，究竟是控制规则改进了，还是机器人在当前回合多获得了一条提示？",
+        "section": "表 5：修订任务与五个留出任务",
+        "question": "先读每个版本的父版本和改动，再单独读冻结最终版本的留出评测。为什么 H₀ 到 H₅ 的差不能全算作跨回合记忆？",
+        "sectionUrl": "https://arxiv.org/html/2612.10501v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.10533",
+        "label": "ToaSt",
+        "reason": "夹爪接触时，若每次都等大模型读完新图再行动，物理过程可能已经过去。ToaSt 将触觉图像变成程序能直接判断的接触状态，使控制原语可以在满足条件时停下来。",
+        "section": "算法 2、§5.2 表 5：仿真不停表时的两项任务",
+        "question": "先找触觉由谁读取、动作由谁中断，再看每项 20 次的成功数。差异来自触觉信息、控制频率，还是两者同时改变？",
+        "sectionUrl": "https://arxiv.org/html/2612.10533v1"
+      },
+      {
+        "id": "2612.09472",
+        "label": "DeCoVAD",
+        "reason": "要判断一秒内有没有异常，前后文可能必不可少；但若邻近片段也一起贡献分数，模型可能只看出“这段视频有事”，却说不准是哪一秒。它在同一冻结 VLM 内拆开注意力键和值的时间范围。",
+        "section": "图 2、§4.4：键和值怎样使用上下文",
+        "question": "键看全局、值区分目标窗口与周围片段时，哪种改动改善同视频内的排序，而不是仅分开异常视频和正常视频？",
+        "sectionUrl": "https://arxiv.org/html/2612.09472v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-05T16:00:47Z",
+  "windowEnd": "2026-12-08T16:12:00Z",
+  "summary": "9 篇新候选。ysk 看事后信用估计和固定执行器下的程序迭代；ls 看触觉触发的实时性和异常分数的时间定位。旧稿未计作新增。",
+  "priorities": [
+    {
+      "id": "2612.09361",
+      "label": "LHCA",
+      "reason": "一条轨迹最终成功，原地兜圈的动作也会分到奖励。LHCA 用已实现的未来反推当时动作的可能性，与原策略概率相除，再校正 GRPO 的更新。它与同状态比较是不同信号，值得看两者能否互补。",
+      "readingGuide": {
+        "essential": true,
+        "role": "步级信用分配近邻",
+        "focus": [
+          {
+            "section": "算法 1、表 1：GiGPO 与 LHCA 的组合",
+            "question": "固定模型规模和环境，把普通 GRPO、同状态分组、学得的事后信号及组合放在一列比较；哪些组合真的优于其中任意一项？",
+            "url": "https://arxiv.org/html/2612.09361v1"
+          },
+          {
+            "section": "§3.2 与图 2：按训练种子比较",
+            "question": "“胜过 80% 的成对种子比较”与“成功率提高 80 个百分点”究竟差在哪里？",
+            "url": "https://arxiv.org/html/2612.09361v1"
+          }
+        ],
+        "caution": "这是带 LoRA 估计器的策略训练，不是部署期冻结权重，也不是有了终局信息就得到了反事实因果效应。"
+      }
+    },
+    {
+      "id": "2612.10501",
+      "label": "e2RUA",
+      "reason": "固定执行器、模拟器、预算与评分器，只在回合之间修订外部控制程序。适合区分：原模型权重没变，究竟是控制规则改进了，还是机器人在当前回合多获得了一条提示？",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结执行器与跨轮规则修订",
+        "focus": [
+          {
+            "section": "表 5：修订任务与五个留出任务",
+            "question": "先读每个版本的父版本和改动，再单独读冻结最终版本的留出评测。为什么 H₀ 到 H₅ 的差不能全算作跨回合记忆？",
+            "url": "https://arxiv.org/html/2612.10501v1"
+          },
+          {
+            "section": "图 4：答对诊断题但任务仍失败",
+            "question": "在感知、任务理解和规划探针都答对的样例里，末端执行是否一定成功？",
+            "url": "https://arxiv.org/html/2612.10501v1"
+          }
+        ],
+        "caution": "离线诊断能查看模拟器真值；部署规则不读其他回合。它不是测试时在线检索经验的单因素消融。"
+      }
+    },
+    {
+      "id": "2612.10533",
+      "label": "ToaSt",
+      "reason": "夹爪接触时，若每次都等大模型读完新图再行动，物理过程可能已经过去。ToaSt 将触觉图像变成程序能直接判断的接触状态，使控制原语可以在满足条件时停下来。",
+      "readingGuide": {
+        "essential": true,
+        "role": "接触触发与控制延迟",
+        "focus": [
+          {
+            "section": "算法 2、§5.2 表 5：仿真不停表时的两项任务",
+            "question": "先找触觉由谁读取、动作由谁中断，再看每项 20 次的成功数。差异来自触觉信息、控制频率，还是两者同时改变？",
+            "url": "https://arxiv.org/html/2612.10533v1"
+          },
+          {
+            "section": "表 2–3：单一物理量与解释器训练数据",
+            "question": "若只留下一个接触量，哪些任务仍能完成？训练解释器的样本分布又怎样影响结果？",
+            "url": "https://arxiv.org/html/2612.10533v1"
+          }
+        ],
+        "caution": "触觉解释器的预测头要训练，主结果来自仿真；不是无需传感器的失败检测，也没有证明对任意掉落都能恢复。"
+      }
+    },
+    {
+      "id": "2612.09472",
+      "label": "DeCoVAD",
+      "reason": "要判断一秒内有没有异常，前后文可能必不可少；但若邻近片段也一起贡献分数，模型可能只看出“这段视频有事”，却说不准是哪一秒。它在同一冻结 VLM 内拆开注意力键和值的时间范围。",
+      "readingGuide": {
+        "essential": true,
+        "role": "视频异常的上下文对照",
+        "focus": [
+          {
+            "section": "图 2、§4.4：键和值怎样使用上下文",
+            "question": "键看全局、值区分目标窗口与周围片段时，哪种改动改善同视频内的排序，而不是仅分开异常视频和正常视频？",
+            "url": "https://arxiv.org/html/2612.09472v1"
+          },
+          {
+            "section": "表 1 与表 3：全局帧级指标和同视频排序",
+            "question": "在 UCF-Crime 与 XD-Violence 分别读 AUROC 和 AP；跨数据集的列能否当成同一种提升？",
+            "url": "https://arxiv.org/html/2612.09472v1"
+          }
+        ],
+        "caution": "这是无 VAD 参数更新的离线视频评分，可以用到目标片段之后的帧；不是严格在线报警，也不是弱监督训练结果。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 8 日｜结果能告诉我们哪一步做对了吗？\n\n本期把两类问题分开：一是终局结果能否帮助分辨中间动作的贡献，二是过去的视觉或触觉证据究竟应在什么时候影响当前决策。九篇候选均为 12 月 6–7 日首次提交的 v1，12 月 8 日收录；不把它们写成今天首次投稿。\n\n## ysk｜先看学出来的归因，再看冻结执行器的外部改进\n\n**[LHCA](https://arxiv.org/html/2612.09361v1)｜首读算法 1、表 1。** 通常 GRPO 给一次交互中的多步动作共享终局反馈。这里另训一个 LoRA 估计器：已知当时的状态和后来实际发生的事，过去选中那个动作有多可能？用它和原策略对同一动作的概率之比修正训练信号。表 1 最有意思的不是最高分，而是同一列的四行：3B 模型在 ALFWorld 未见任务上，GRPO 为 73.1%，GiGPO 为 86.9%，只看终局观察的 LHCA 为 84.3%，GiGPO 加同一 LHCA 信号为 91.8%（五个训练种子的均值）。单独用 LHCA 没赢过 GiGPO，但组合更高。作者也报置信区间，不能把每个均值差都称为显著。方法更新训练参数，既不是冻结部署，也没有真的从同一状态执行替代动作；事后相关性不等于因果贡献。\n\n**[e2RUA](https://arxiv.org/html/2612.10501v1)｜先读表 5 的下半张。** 冻结执行器、预算和评分规则，让外部评估器利用过去的执行记录修改控制程序。五个未参与修订的任务上，每个执行器 25 个案例；把原始程序换成冻结的最终程序，GPT-6.1 Sol 的成功率从 32% 到 44%，即 8/25 到 11/25。这个小分母比一句“提升 12 点”更有用。再回上半张：H₄ 出现回退，H₅ 从 H₃ 分支，不是连续五轮每轮都进步。开发期可用模拟器真值诊断，运行时没有前几回合的隐藏信息；表格支持外部程序可改进，不隔离跨回合检索的贡献。[作者代码](https://github.com/roboquiz/roboquiz)。\n\n## ls｜接触信号怎样来得及生效，视觉上下文又如何避免串进目标片段\n\n**[ToaSt](https://arxiv.org/html/2612.10533v1)｜首读算法 2、表 5。** 它把触觉图转成接触、滑动等可被程序查询的状态。控制原语可以在执行中检查条件，不必等视觉语言模型看完下一张图。Occluded Handover 中，直接给原始触觉图为 0/20，给结构化触觉为 17/20；视觉输入基线反而有 9/20。仿真在模型思考时仍前进，“多一个传感器”并不自动更好。配合表 2 的单一物理量消融，区分读到了什么和来不来得及反应。触觉预测头要训练；这不是纯视觉故障定位，也不是 85% 的真机掉落救回率。\n\n**[DeCoVAD](https://arxiv.org/html/2612.09472v1)｜先读图 2，再对表 1 和表 3。** 目标片段看不清某人是否跌落，前后画面能帮忙；但若把后面的异常也算进当前片段，就可能报对视频却报错时间。作者在冻结 Qwen3-VL-8B 中让注意力的键利用较广上下文，而分别构造目标窗和周围片段的值，不用异常检测数据更新参数。表 1 的 UCF-Crime 帧级 AUROC 为 88.30%；在 XD-Violence 上 AP 为 75.64%，低于该表复算的 PRISM 76.18%。表 3 转而检查同一视频内部的排序。这是分析时序证据污染的无训练对照，不是弱监督训练算法；可读后续帧，也不能直接拿来报在线提前量。\n\n四篇均按 arXiv 预印本列示。没有核实的录用或代码入口不补猜。此处是选读，不计入正式精读。[完整候选](#candidates) · [筛选依据](#screening)。\n\n**English.** LHCA separates learned hindsight from state matching; e2RUA tests a frozen harness on held-out tasks. ToaSt distinguishes sensing from timely control, while DeCoVAD tests how temporal context changes frame-level anomaly scores.",
+  "appendixMarkdown": "## 检索与时间口径\n12 月 8 日（洛杉矶）发现。以 12 月 7 日最近一次成功的综合 API 查询向前交叠 48 小时，另查当日公告，按 arXiv ID、版本与标题核对正式库、历史候选和推荐。本期 9 篇的首次提交为 12 月 6–7 日，均为 v1；没有将未核实变动的替换稿列作重要更新。\n\n官方 RSS 成功返回：[cs.RO](https://rss.arxiv.org/rss/cs.RO) 335 条、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 901 条、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 375 条、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 781 条；跨类不可相加。四个成功源经基础主题词初筛、按 ID 合并得 441 条。cs.LG RSS 在 TLS 读取时失败，改用[当日官方分类页](https://arxiv.org/list/cs.LG/new)定向找稿；该页显示 927 条，不代表逐篇核读。综合 Atom API 及信用分配查询返回 429，异常、恢复两个定向 API 查询超时，未把这些失败计作零命中。最终入选的标题、作者和首投时间以固定版本页为准；覆盖不是全网穷举。\n\n## 哪些文章进入了两栏\n- **ysk：5 篇初筛，3 篇短名单，2 篇重点，首读 LHCA。** LHCA 给出同状态分组、事后估计和两者组合；e2RUA 固定执行器，把开发任务和留出任务分开。第三篇 ARG 对语法正确但含错误信息的失败回答重分配 token 惩罚，适合比较归因粒度，不等于跨步动作归因（仅摘要初筛，暂不评分）。CleanGuide 是冻结扩散策略在干净动作空间被引导的参照，不检验跨回合经验；STEMFly 的导航情景记忆是邻域参考。后两篇仅摘要初筛，不给实验质量打分。\n- **ls：4 篇初筛，3 篇短名单，首读 ToaSt。** ToaSt 对照原始触觉图、视觉与程序内触觉；DeCoVAD 对照注意力键值的上下文范围。第三篇 [FAM-VAD](https://arxiv.org/html/2612.09485v1) 与 DeCoVAD 同作者、不同方法，把不同候选时间区间的概率按帧求和，不是另一篇独立复现。留作同协议对照；ContactForge 主要复用学习到的接触动力学，作为底座参考（仅摘要初筛）。\n- **保留条目标签数**（一篇可多标签）：机器人 5、世界模型 1、Agent Memory 1、RSI 1、WAM 0；另有Agent RL 2、视频异常 2。WAM 为 0 指没有以该标签入选，并非当日没有相关投稿。\n- **初筛分**（创新/方法完整/实验/写作/相关，权重 30/25/25/10/10%）：LHCA 4/4/4/4/5＝4.10；e2RUA 4/4/4/4/4＝4.00；ToaSt 4/4/4/4/5＝4.10；DeCoVAD 4/4/4/4/4＝4.00；FAM-VAD 4/4/4/4/3＝3.90。分数是本期阅读取舍，不是引用量、录用评级或独立复现。",
+  "candidates": [
+    {
+      "id": "2612.09361",
+      "version": "2612.09361v1",
+      "title": "Learned Hindsight Credit Assignment for Long-Horizon LLM Agents",
+      "authors": [
+        "Varun Yerram",
+        "Gaurav Gupta",
+        "Jerry Kong",
+        "Abhijeet Awasthi",
+        "Luke Huan",
+        "Narayanan Sadagopan"
+      ],
+      "published": "2026-12-06T03:46:37Z",
+      "updated": "2026-12-06T03:46:37Z",
+      "url": "https://arxiv.org/abs/2612.09361v1",
+      "topics": [
+        "Agent RL"
+      ]
+    },
+    {
+      "id": "2612.10501",
+      "version": "2612.10501v1",
+      "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+      "authors": [
+        "Bohua Zhang",
+        "Weimin Ouyang",
+        "Yi Zhang",
+        "Xiaobao Wei",
+        "Jiajun Cao",
+        "Kai Tang",
+        "Jixian Wu",
+        "Jing Xie",
+        "Ziyi Wang",
+        "Zhimo Song",
+        "Tinghao Wang",
+        "Zhiyuan Qin",
+        "Yong Dai",
+        "Jingming Zhang",
+        "Shiji Zhou",
+        "Fangyuan Zhao",
+        "Xiaozhu Ju",
+        "Jian Tang",
+        "Shanghang Zhang"
+      ],
+      "published": "2026-12-07T07:27:15Z",
+      "updated": "2026-12-07T07:27:15Z",
+      "url": "https://arxiv.org/abs/2612.10501v1",
+      "topics": [
+        "robotics",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.10533",
+      "version": "2612.10533v1",
+      "title": "ToaSt: Touch as a State for Agentic Robot Manipulation",
+      "authors": [
+        "Jaewon Youm",
+        "Jimin Lee",
+        "Jinwoo Shin"
+      ],
+      "published": "2026-12-07T07:45:15Z",
+      "updated": "2026-12-07T07:45:15Z",
+      "url": "https://arxiv.org/abs/2612.10533v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.09472",
+      "version": "2612.09472v1",
+      "title": "Seeing Together, Reasoning Apart: Decoupled Key-Value Construction for Training-Free Video Anomaly Detection",
+      "authors": [
+        "Inpyo Song",
+        "Jangwon Lee"
+      ],
+      "published": "2026-12-06T07:25:34Z",
+      "updated": "2026-12-06T07:25:34Z",
+      "url": "https://arxiv.org/abs/2612.09472v1",
+      "topics": [
+        "视频异常检测"
+      ]
+    },
+    {
+      "id": "2612.09485",
+      "version": "2612.09485v1",
+      "title": "Marginalizing Temporal Answers for Training-Free Video Anomaly Detection",
+      "authors": [
+        "Inpyo Song",
+        "Jangwon Lee"
+      ],
+      "published": "2026-12-06T07:48:21Z",
+      "updated": "2026-12-06T07:48:21Z",
+      "url": "https://arxiv.org/abs/2612.09485v1",
+      "topics": [
+        "视频异常检测"
+      ]
+    },
+    {
+      "id": "2612.10453",
+      "version": "2612.10453v1",
+      "title": "CleanGuide: Clean-Action-Aligned Guidance for Deployment-Time Adaptation of Diffusion Policies",
+      "authors": [
+        "Seunghun Oh",
+        "Chong Han",
+        "Chen Tang"
+      ],
+      "published": "2026-12-07T06:51:01Z",
+      "updated": "2026-12-07T06:51:01Z",
+      "url": "https://arxiv.org/abs/2612.10453v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.11705",
+      "version": "2612.11705v1",
+      "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "authors": [
+        "Lifang Liang",
+        "Leiyao Cui",
+        "Lecheng Ruan",
+        "Zihang Zhao"
+      ],
+      "published": "2026-12-07T18:58:35Z",
+      "updated": "2026-12-07T18:58:35Z",
+      "url": "https://arxiv.org/abs/2612.11705v1",
+      "topics": [
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.11683",
+      "version": "2612.11683v1",
+      "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
+      "authors": [
+        "Guangdao Zhu",
+        "Xu Chen",
+        "Shuhong Hou",
+        "Weili Guan",
+        "Bin Chen",
+        "Yaowei Wang",
+        "Xiang Deng"
+      ],
+      "published": "2026-12-07T18:52:54Z",
+      "updated": "2026-12-07T18:52:54Z",
+      "url": "https://arxiv.org/abs/2612.11683v1",
+      "topics": [
+        "agent-memory",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.11646",
+      "version": "2612.11646v1",
+      "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+      "authors": [
+        "Jinyuan Zhang"
+      ],
+      "published": "2026-12-07T18:37:06Z",
+      "updated": "2026-12-07T18:37:06Z",
+      "url": "https://arxiv.org/abs/2612.11646v1",
+      "topics": [
+        "Agent RL"
+      ]
+    }
+  ],
+  "updates": []
+}
