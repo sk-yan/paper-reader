@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-09",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.13474",
+        "label": "CoEvoDAgger",
+        "reason": "四种教师共用固定的大模型与每回合 token 上限，却分别不用库、只读旧库、从零写库或带旧库继续写。适合判断改变的是知识起点，还是后续确实学到了新规则。",
+        "section": "表 IV、图 2：四种教师的跨任务对照",
+        "question": "先比较 Warm-Start Frozen 和 Warm-Start Continual，再比较两种 Continual。持续更新的收益与已有经验的收益有多大差别？",
+        "sectionUrl": "https://arxiv.org/html/2612.13474v1"
+      },
+      {
+        "id": "2612.12668",
+        "label": "RAEM",
+        "reason": "先前写入的一帧，直到后来被检索才可能有用。RAEM 把成功段的一部分奖励追溯给原写入动作，可以和仅奖励当前段完成的方案直接对照。",
+        "section": "图 2、式 (2) 与表 1：段奖励和记忆奖励",
+        "question": "一段成功前读了多帧，回溯奖励如何分摊？对比 RL_Seg 和 RL_Seg+Mem 两行，而不是只和无记忆底座比。",
+        "sectionUrl": "https://arxiv.org/html/2612.12668v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.12156",
+        "label": "Online Anomaly Recovery",
+        "reason": "这篇把基线本来会失败的运行单独列出来，并追踪哪些被救回；也检查原本能到达终点的运行有没有被干预打断。它让故障监测与恢复收益有不同的分母。",
+        "section": "§IV-B/C、图 3：检测与救回",
+        "question": "基线失败 174 次，报警发现 166 次，最后救回 79 次。剩下的故障是没检测到、没找到可行修复，还是修复没有奏效？",
+        "sectionUrl": "https://arxiv.org/html/2612.12156v1"
+      },
+      {
+        "id": "2612.13474",
+        "label": "CoEvoDAgger",
+        "reason": "局部故障修好以后，原策略是否真的能继续？教师先试着交还，若学生停滞或撤销了修复，就回到快照另试。删除交还的消融能区分修复本身与正确切换控制权的价值。",
+        "section": "§III-B、表 III(a)：何时介入、何时交还",
+        "question": "同一轮里先读纠错成功率，再读训练后学生的目标任务成功率。去掉 handback 后两列下降是否一样大？",
+        "sectionUrl": "https://arxiv.org/html/2612.13474v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-06T16:12:00Z",
+  "windowEnd": "2026-12-09T16:11:17Z",
+  "summary": "10 篇候选，3 篇重点论文。两栏从跨任务经验迁移和接管后交还控制两个角度共读 CoEvoDAgger。",
+  "priorities": [
+    {
+      "id": "2612.13474",
+      "label": "CoEvoDAgger",
+      "reason": "四种教师共用固定的大模型与每回合 token 上限，却分别不用库、只读旧库、从零写库或带旧库继续写。适合判断改变的是知识起点，还是后续确实学到了新规则。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨任务经验复用",
+        "focus": [
+          {
+            "section": "表 IV、图 2：四种教师的跨任务对照",
+            "question": "先比较 Warm-Start Frozen 和 Warm-Start Continual，再比较两种 Continual。持续更新的收益与已有经验的收益有多大差别？",
+            "url": "https://arxiv.org/html/2612.13474v1"
+          },
+          {
+            "section": "表 II：撤掉教师的独立学生",
+            "question": "教师的每次纠错成本与学生在留出厨房的成功率，为什么不能直接相减？",
+            "url": "https://arxiv.org/html/2612.13474v1"
+          }
+        ],
+        "caution": "教师权重冻结，规则库会改写；学生要微调。纠错依赖可回滚的模拟器，不能当作冻结学生自然跨局学习。"
+      }
+    },
+    {
+      "id": "2612.12668",
+      "label": "RAEM",
+      "reason": "先前写入的一帧，直到后来被检索才可能有用。RAEM 把成功段的一部分奖励追溯给原写入动作，可以和仅奖励当前段完成的方案直接对照。",
+      "readingGuide": {
+        "essential": true,
+        "role": "给记忆写入分配信用",
+        "focus": [
+          {
+            "section": "图 2、式 (2) 与表 1：段奖励和记忆奖励",
+            "question": "一段成功前读了多帧，回溯奖励如何分摊？对比 RL_Seg 和 RL_Seg+Mem 两行，而不是只和无记忆底座比。",
+            "url": "https://arxiv.org/html/2612.12668v1"
+          },
+          {
+            "section": "表 1：去掉文本索引与去掉记忆",
+            "question": "索引让已有帧更容易被取出，训练让系统学会何时写入；两个效应分别该看哪些行？",
+            "url": "https://arxiv.org/html/2612.12668v1"
+          }
+        ],
+        "caution": "被检索不证明该帧是成功的必要原因；这是回合内跨段归因，高层经过训练，不是部署时无梯度的跨回合积累。"
+      }
+    },
+    {
+      "id": "2612.12156",
+      "label": "Online Anomaly Recovery",
+      "reason": "这篇把基线本来会失败的运行单独列出来，并追踪哪些被救回；也检查原本能到达终点的运行有没有被干预打断。它让故障监测与恢复收益有不同的分母。",
+      "readingGuide": {
+        "essential": true,
+        "role": "报警、救回与代价分开计",
+        "focus": [
+          {
+            "section": "§IV-B/C、图 3：检测与救回",
+            "question": "基线失败 174 次，报警发现 166 次，最后救回 79 次。剩下的故障是没检测到、没找到可行修复，还是修复没有奏效？",
+            "url": "https://arxiv.org/html/2612.12156v1"
+          },
+          {
+            "section": "§IV-D/E：固定故障窗口和新增检索键",
+            "question": "“第一次检索就对”只在哪些窗口成立？固定修复库，替换检索顺序或从空键开始，分别检验了什么？",
+            "url": "https://arxiv.org/html/2612.12156v1"
+          }
+        ],
+        "caution": "仿真 MPC 可以拟合模型、在线调参和验证候选行为；不能把结果当作冻结 WAM 或真机操作已被验证。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 9 日｜学会了修复，还是只学会了更早停下？\n\n## ysk｜经验库是否真的越用越好？\n\n**首读 [CoEvoDAgger，表 IV、图 2](https://arxiv.org/html/2612.13474v1)。** 教师从同一仿真快照尝试不同修复，把通过验证的经验写成规则和代码。四项未见迁移任务、每项 30 回合：无库教师纠错成功率为 75.8%，带旧库但不再更新为 76.3%，从空库持续更新为 78.9%，带旧库继续更新为 79.2%。比较 79.2 和 76.3，比比较完整系统和无库更能回答“继续写经验是否有用”；79.2 和 78.9 则只差 0.3 个百分点，不宜断言热启动优势稳定。教师权重冻结，学生 π₀.₅ 另行微调。表 II 才是撤去教师后的学生成功率，另有数字孪生训练后的真机评测，不能与仿真纠错率混算。\n\n**再读 [RAEM，图 2、式 (2)、表 1](https://arxiv.org/html/2612.12668v1)。** 先存一张物体位置的关键帧，几段操作后再检索它。如果后来的段成功，作者把部分奖励分回当初的写入动作；存帧也有代价。RoboMemArena 的整体任务成功率依次为：RAEM 39.6%，只加段奖励训练 42.7%，再加记忆奖励 50.0%（四个种子均值；每种子 26 个任务、每任务 10 回合）。看后两行的 **7.3 个百分点**，而非把整机相对无记忆底座的全部增益都归给回溯奖励。高层经过训练，低层动作策略冻结。被检索的帧未必是成功的必要条件，仍值得用替换证据来检验；这是同一回合内跨段归因，不是跨回合增长曲线。\n\n## ls｜报警正确，不等于干预有益\n\n**首读 [Efficient Online Anomaly Recovery from Memory for Robotic Systems，§IV-B/C/G](https://arxiv.org/html/2612.12156v1)。** 这是模型预测控制（MPC）仿真实验。系统判断定位、参考路径或响应模型的哪项假设失效，再检索以往奏效的控制器改法，验证后尝试。在 870 次运行中，基线有 174 次未到终点；报警发现其中 166 次，整套系统救回 79 次，整模型重拟合仅救回 22 次。但默认安全策略也叫停了 **176 次基线原本能完成的运行**，总到达数反从 696 降到 598。真实异常并不意味着不干预就会失败，所以论文的无误报警告与该停机代价并不矛盾。改为缓慢继续，到达数回升到 716，不安全运行则从 67 增至 90。可迁移的是评测口径；尚无硬件结果，不能把它当冻结 WAM 的真机恢复率。\n\n**对照读 [CoEvoDAgger，§III-B、表 III(a)](https://arxiv.org/html/2612.13474v1)。** 教师修复后先交还控制；若学生停滞或撤销修复，才回到模拟器快照另试。首轮三项任务的消融中，带交还和去掉交还的纠错成功率分别为 81.8% 和 48.6%；相应的学生目标任务成功率却是 65.67% 和 64.33%。前一列问教师接手后修得怎样，后一列问吃过这批数据的学生学会多少。不能用 33.2 点的纠错差宣称最终策略也涨了这么多，更不能把模拟器回滚等同于只清空模型历史。\n\n**延伸。** [TouchCompass 表 3–4](https://arxiv.org/html/2612.13532v1) 把当前动作的快速纠偏与下一动作块的状态更新拆开。启用同一快速校正模块时，固定与持续更新交互状态的四任务平均真机**分数**分别为 37.25 和 70.50，不是两组成功率。[作者项目页](https://bl9cksheep.github.io/touch-in-the-loop/)。\n\n本期按固定 arXiv 版本列示。RAEM 的作者备注报告 AAAI-27 录用，未独立核对到会议官方记录，不标作已确认主会。MPC 文为投稿中的扩展摘要。重点论文若未核实作者代码仓库，不补猜入口。[完整候选](#candidates) · [筛选依据](#screening)。\n\n**English.** CoEvoDAgger separates teacher correction from downstream student performance. RAEM assigns delayed utility to keyframe writes. The MPC study pairs rescues with stops on runs the baseline would have finished: a correct alarm does not establish that intervention helps.",
+  "appendixMarkdown": "## 覆盖与时间口径\n洛杉矶 12 月 9 日发现。主窗口自上期窗口结束前 48 小时（12 月 6 日 16:12 UTC）起；综合 API 还与该来源最近一次成功查询及历史已见版本比对。本期 10 篇的首投为 12 月 7–8 日，均为 v1。没有核实足以单列的重要旧稿修订，不将替换公告冒充新工作。\n\n[cs.RO](https://rss.arxiv.org/rss/cs.RO) 165 条、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 474 条、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 188 条、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 458 条、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 339 条；分类间有重复。基础主题词筛后按编号合并得到 225 条供初筛。综合 API 检查最近更新 100 项，视频异常定向查询取最近 50 项。信用分配定向 API 超时、机器人恢复定向 API 返回 429，另查[机器学习](https://arxiv.org/list/cs.LG/new)及[机器人](https://arxiv.org/list/cs.RO/new)当日公告并以原文核验。仅报告本次覆盖，不宣称全网穷举。\n\n## 分栏筛选\n- **ysk：4 篇入池 → 3 篇短名单 → 首读 CoEvoDAgger。** 次读 RAEM。SPARK 对比原生动作读出与从想象未来解码动作，适合区分知识丢失与接口漂移，但研究持续训练而非现场积累经验。ProcessLID 研究数学推理步骤正确性，不是多轮动作因果贡献（仅摘要初筛）。\n- **ls：7 篇入池 → 3 篇短名单 → 首读 MPC 在线恢复。** 次读 CoEvoDAgger，第三篇 TouchCompass 用持续接触反馈作真机对照。GraphGit 比较场景的变化历史与当前状态；LeapBot-CE 研究陈旧云端规划状态；CIVI 研究力觉条件；高分辨率异常定位论文审计空间裁切、标注覆盖与记忆库拟合，只是时序异常评测的类比。昨日两篇视频异常方法不重复推荐。\n- 两栏交集是 CoEvoDAgger。**10 篇去重候选、3 篇不同重点论文、4 个推荐位。** 主题计数允许重叠：机器人 8，Agent Memory 4，世界模型 1，WAM 3，RSI 1；另含 Agent RL、过程奖励与异常定位评测。\n- 五维初筛（创新/完整性/实验/写作/相关，权重 30/25/25/10/10%）：CoEvoDAgger 4/4/4/4/5＝4.10；RAEM 4/4/4/4/5＝4.10；MPC 在线恢复 4/4/3/4/5＝3.85（仿真扩展摘要，成败翻转对照直接）；TouchCompass 4/4/4/4/4＝4.00。首读按研究问题，而非机械按分排序。SPARK 及其余仅检查摘要或局部证据的参考项不评完整实验分。",
+  "candidates": [
+    {
+      "id": "2612.12668",
+      "version": "2612.12668v1",
+      "title": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
+      "authors": [
+        "Deshu Chen",
+        "Yuchen Liu",
+        "Xigui Li",
+        "Chao Qu",
+        "Yuan Qi"
+      ],
+      "published": "2026-12-08T07:52:36Z",
+      "updated": "2026-12-08T07:52:36Z",
+      "url": "https://arxiv.org/abs/2612.12668v1",
+      "topics": [
+        "agent-memory",
+        "robotics",
+        "Agent RL"
+      ]
+    },
+    {
+      "id": "2612.13474",
+      "version": "2612.13474v1",
+      "title": "CoEvoDAgger: A Self-Improving Agentic DAgger Framework for Robot Manipulation",
+      "authors": [
+        "Hangtian Hu",
+        "Zhekai Wang",
+        "Hongcheng Wang",
+        "Yan Shen",
+        "Shutian Zheng",
+        "Jiafeng Xu",
+        "Xiaoqi Li",
+        "Nuowei Han",
+        "Shui Jie",
+        "Ruihai Wu",
+        "Hao Dong"
+      ],
+      "published": "2026-12-08T16:33:14Z",
+      "updated": "2026-12-08T16:33:14Z",
+      "url": "https://arxiv.org/abs/2612.13474v1",
+      "topics": [
+        "agent-memory",
+        "robotics",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.13532",
+      "version": "2612.13532v1",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "authors": [
+        "Moyang Liu",
+        "Chen Gao",
+        "Yuhang Zheng",
+        "Yujie Zang",
+        "Qingda Hu",
+        "Yupeng Zheng",
+        "Yizhou Hong",
+        "Zhiwei Yang",
+        "Shuicheng Yan",
+        "Si Liu",
+        "Wenchao Ding"
+      ],
+      "published": "2026-12-08T17:13:06Z",
+      "updated": "2026-12-08T17:13:06Z",
+      "url": "https://arxiv.org/abs/2612.13532v1",
+      "topics": [
+        "robotics",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.13192",
+      "version": "2612.13192v1",
+      "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+      "authors": [
+        "Xin Long",
+        "Yue Cao",
+        "Ziyue Zhang",
+        "Guanqiu Guo",
+        "Chuan Yan",
+        "Haojia Gao",
+        "Zhuo Zou",
+        "Xueqian Wang",
+        "Bokui Chen"
+      ],
+      "published": "2026-12-08T13:46:56Z",
+      "updated": "2026-12-08T13:46:56Z",
+      "url": "https://arxiv.org/abs/2612.13192v1",
+      "topics": [
+        "agent-memory",
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.13298",
+      "version": "2612.13298v1",
+      "title": "What Do Continual World Action Models Actually Forget?",
+      "authors": [
+        "Vishal Thengane",
+        "Bin Zhu",
+        "Xilu Wang",
+        "Yunpeng Li",
+        "Son Lam Phung",
+        "Abdesselam Bouzerdoum",
+        "Xiatian Zhu",
+        "Shengfeng He"
+      ],
+      "published": "2026-12-08T14:42:34Z",
+      "updated": "2026-12-08T14:42:34Z",
+      "url": "https://arxiv.org/abs/2612.13298v1",
+      "topics": [
+        "world-action-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.13438",
+      "version": "2612.13438v1",
+      "title": "LeapBot-CE: Learning Cloud-Edge Interfaces for Asynchronous World Action Models",
+      "authors": [
+        "Daojie Peng",
+        "Pei Liu",
+        "Nan Zheng",
+        "Zheng Li",
+        "Lang Zhang",
+        "Mingyue Feng",
+        "Yaonong Wang",
+        "Jun Ma"
+      ],
+      "published": "2026-12-08T16:09:47Z",
+      "updated": "2026-12-08T16:09:47Z",
+      "url": "https://arxiv.org/abs/2612.13438v1",
+      "topics": [
+        "world-action-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.13510",
+      "version": "2612.13510v1",
+      "title": "Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation",
+      "authors": [
+        "Chenxi Liu",
+        "Haorun Jia",
+        "Guoshai Yang",
+        "Feng Wang",
+        "Chenyu Liu"
+      ],
+      "published": "2026-12-08T17:02:33Z",
+      "updated": "2026-12-08T17:02:33Z",
+      "url": "https://arxiv.org/abs/2612.13510v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.13523",
+      "version": "2612.13523v1",
+      "title": "Hidden evaluation choices in high-resolution anomaly localization",
+      "authors": [
+        "Tinon Turja Majumder",
+        "Mohammad Forhad Hossain",
+        "Mohammad Nurul Huda"
+      ],
+      "published": "2026-12-08T17:09:40Z",
+      "updated": "2026-12-08T17:09:40Z",
+      "url": "https://arxiv.org/abs/2612.13523v1",
+      "topics": [
+        "异常定位评测"
+      ]
+    },
+    {
+      "id": "2612.12665",
+      "version": "2612.12665v1",
+      "title": "ProcessLID: Step-wise Internal Reward in LLM Reasoning via Local Intrinsic Dimension",
+      "authors": [
+        "Langxing Bai",
+        "Fan Yin",
+        "Jiao Sun",
+        "Kai-Wei Chang"
+      ],
+      "published": "2026-12-08T07:52:08Z",
+      "updated": "2026-12-08T07:52:08Z",
+      "url": "https://arxiv.org/abs/2612.12665v1",
+      "topics": [
+        "过程奖励"
+      ]
+    },
+    {
+      "id": "2612.12156",
+      "version": "2612.12156v1",
+      "title": "Efficient Online Anomaly Recovery from Memory for Robotic Systems",
+      "authors": [
+        "Marla Eisman",
+        "Shengfan Cao",
+        "Francesco Borrelli"
+      ],
+      "published": "2026-12-07T22:18:35Z",
+      "updated": "2026-12-07T22:18:35Z",
+      "url": "https://arxiv.org/abs/2612.12156v1",
+      "topics": [
+        "agent-memory",
+        "robotics"
+      ]
+    }
+  ],
+  "updates": []
+}
