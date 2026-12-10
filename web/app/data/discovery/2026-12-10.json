@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-10",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.15199",
+        "label": "DejaWorld",
+        "reason": "同一套控制命令在不同设置里会造成不同运动。作者不在测试时改权重，而让模型检索“这里执行过什么动作、之后看到了什么”。候选库可以变大，每次读入的片段数却不变。",
+        "section": "§4.3 表 2：扩大经验库，不扩大上下文",
+        "question": "从没有其他回合到加入 64 个回合，哪些条件始终相同？这条曲线测的是视频预测还是机器人成功率？",
+        "sectionUrl": "https://arxiv.org/html/2612.15199v1"
+      },
+      {
+        "id": "2612.15352",
+        "label": "Robot Daily Exam",
+        "reason": "十天表现上升可能只是反复做同一批任务。这里可以对比同一种控制接口下，是让笔记和程序过夜，还是每晚清空，去检验保留外部经验的贡献。",
+        "section": "§3.4 与 §6.1：过夜保留什么、消融清掉什么",
+        "question": "先分别圈出物理场景、对话历史、工作文件和模拟用户记忆。清空工作区后，哪些历史依然没有被清除？",
+        "sectionUrl": "https://arxiv.org/html/2612.15352v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.15228",
+        "label": "RoboExam",
+        "reason": "先排除两种解释：是不是视频预测错了？是不是这个状态根本无解？作者既给模拟器生成的真实未来，也搜索验证当下确有可执行修复，再观察智能体是否做得出来。",
+        "section": "§5.4 表 2、附录 E.2：恢复同一状态的决策回放",
+        "question": "先看 200 个决策点，再单看原计划失败的 63 个点。真实未来相比不给视频，多完成了多少个局部目标？",
+        "sectionUrl": "https://arxiv.org/html/2612.15228v1"
+      },
+      {
+        "id": "2612.14388",
+        "label": "RoboMemo",
+        "reason": "“预料物体快放好了”与“看见物体真的放好了”是两条证据。RoboMemo 用状态头决定何时收集观察，让冻结的写入模型根据证据修改记忆，再用子目标和关键帧指导下一步。",
+        "section": "§3.2–3.4：预测、收集证据、更新记忆",
+        "question": "如果夹爪动作发出但物体并未移动，哪一环应阻止系统把“已放好”记成事实？这与故障报警有何不同？",
+        "sectionUrl": "https://arxiv.org/html/2612.14388v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-07T16:11:17Z",
+  "windowEnd": "2026-12-10T16:07:35Z",
+  "summary": "9 篇候选。ysk 区分经验增加带来的预测与控制收益；ls 看真实未来能否帮助修复，以及何时应写入任务状态。",
+  "priorities": [
+    {
+      "id": "2612.15199",
+      "label": "DejaWorld",
+      "reason": "同一套控制命令在不同设置里会造成不同运动。作者不在测试时改权重，而让模型检索“这里执行过什么动作、之后看到了什么”。候选库可以变大，每次读入的片段数却不变。",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结世界模型的跨回合证据",
+        "focus": [
+          {
+            "section": "§4.3 表 2：扩大经验库，不扩大上下文",
+            "question": "从没有其他回合到加入 64 个回合，哪些条件始终相同？这条曲线测的是视频预测还是机器人成功率？",
+            "url": "https://arxiv.org/html/2612.15199v1"
+          },
+          {
+            "section": "§4.4–4.5 表 3：预测质量与执行分开",
+            "question": "学习的检索器预测得更准，是否也比固定权重的检索排序更会帮助策略选动作？请对照 70 回合整组和 25 回合子集。",
+            "url": "https://arxiv.org/html/2612.15199v1"
+          }
+        ],
+        "caution": "经验来自同一设置，N=0 仍有本回合前缀；不是任意跨布局迁移，也没有把每个 N 的预测改善都验证为闭环收益。"
+      }
+    },
+    {
+      "id": "2612.15352",
+      "label": "Robot Daily Exam",
+      "reason": "十天表现上升可能只是反复做同一批任务。这里可以对比同一种控制接口下，是让笔记和程序过夜，还是每晚清空，去检验保留外部经验的贡献。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨日记忆的重置对照",
+        "focus": [
+          {
+            "section": "§3.4 与 §6.1：过夜保留什么、消融清掉什么",
+            "question": "先分别圈出物理场景、对话历史、工作文件和模拟用户记忆。清空工作区后，哪些历史依然没有被清除？",
+            "url": "https://arxiv.org/html/2612.15352v1"
+          },
+          {
+            "section": "图 5、§4：两种模型与两个工作场所",
+            "question": "记忆消融在哪些场地、哪种控制接口上做？为什么这个结果不能代替全部六个场地的效应？",
+            "url": "https://arxiv.org/html/2612.15352v1"
+          }
+        ],
+        "caution": "仿真工作日反复执行同一场所的任务，工作区混合笔记和可执行代码；不是独立未见任务泛化，也没有分解两类文件各自的效果。"
+      }
+    },
+    {
+      "id": "2612.15228",
+      "label": "RoboExam",
+      "reason": "先排除两种解释：是不是视频预测错了？是不是这个状态根本无解？作者既给模拟器生成的真实未来，也搜索验证当下确有可执行修复，再观察智能体是否做得出来。",
+      "readingGuide": {
+        "essential": true,
+        "role": "真实未来与可执行修复的配对回放",
+        "focus": [
+          {
+            "section": "§5.4 表 2、附录 E.2：恢复同一状态的决策回放",
+            "question": "先看 200 个决策点，再单看原计划失败的 63 个点。真实未来相比不给视频，多完成了多少个局部目标？",
+            "url": "https://arxiv.org/html/2612.15228v1"
+          },
+          {
+            "section": "§5.5 图 7：视频里有风险，模型如何解读",
+            "question": "把预测中出现风险、模型看懂风险、最后改对动作分开统计，究竟是哪一步仍在掉分？",
+            "url": "https://arxiv.org/html/2612.15228v1"
+          }
+        ],
+        "caution": "真实未来只展示原候选计划的结果，并不提供修复轨迹。回放测局部目标，不能读成整机救回率。"
+      }
+    },
+    {
+      "id": "2612.14388",
+      "label": "RoboMemo",
+      "reason": "“预料物体快放好了”与“看见物体真的放好了”是两条证据。RoboMemo 用状态头决定何时收集观察，让冻结的写入模型根据证据修改记忆，再用子目标和关键帧指导下一步。",
+      "readingGuide": {
+        "essential": true,
+        "role": "回合内写入和读出的干预",
+        "focus": [
+          {
+            "section": "§3.2–3.4：预测、收集证据、更新记忆",
+            "question": "如果夹爪动作发出但物体并未移动，哪一环应阻止系统把“已放好”记成事实？这与故障报警有何不同？",
+            "url": "https://arxiv.org/html/2612.14388v1"
+          },
+          {
+            "section": "§4.5 图 4(a)、表 4–7：固定策略与重新训练的对照",
+            "question": "同一策略关闭记忆和另训一种输入配置，是不是同一个实验？检查周期更新行的评测子集后再比较成功率。",
+            "url": "https://arxiv.org/html/2612.14388v1"
+          }
+        ],
+        "caution": "写入器冻结不等于整体无需训练；实验支持回合内记忆辅助，不证明在线失败检测或恢复策略有效。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 10 日｜更多经历能改善预测，但能不能多救回一局？\n\n## ysk｜固定能读多少，再改变有多少经历可选\n\n**首读 [DejaWorld，§4.3 表 2、§4.5 表 3](https://arxiv.org/html/2612.15199v1)。** 同一个数值动作换一套相机或控制约定，画面里可能出现完全不同的运动。DejaWorld 在训练阶段学会选择相关的视频–动作片段，部署时冻结选择器和世界模型。表 2 每次只读 8 个片段，把同一设置里可供检索的其他回合从 0 逐步加到 64；0 仍保留当前回合已经观察到的前缀。各档使用嵌套经验库和固定的加入次序，测的是同一批查询的视频预测质量。表 3 才把预测接到策略上：70 个 LIBERO 仿真回合，不给预览、用最近 8 个片段、用学习式检索和给模拟器真实预览，任务成功率分别为 **43%、44%、51%、84%**。固定打分权重的检索在全组也有 50%，在 25 回合子集甚至为 56%，高于学习式的 48%。因此不能用预测曲线代替控制曲线，也不能把“同设置经验更多”说成“跨布局经验总能正迁移”。\n\n**再读 [Robot Daily Exam，§3.4、§6.1](https://arxiv.org/html/2612.15352v1)。** 六种仿真工作场所各运行十天，同一场所每天安排相同的十个子任务。每天早晨物理场景重置、机器人开启新对话；默认延续的是工作区笔记、控制脚本和模拟用户对过往交互的记忆。最值得看的是餐厅、超市的 nav 模式消融：同一模型保留工作文件或每晚清掉。两种模型都受益，论文报告 GPT-6.2 Astra 与 DeepSeek V4.1 Flash 的平均改善分别为 +2.7% 和 +13.2%。这比拿第十天减第一天更接近所要的记忆对照，但无法区分是笔记还是已调好的程序起效；也不是冻结 WAM 在独立未见任务上的提升。[作者代码](https://github.com/tapeo-ai/robot-daily-exam)。\n\n## ls｜区分看见风险、理解风险与执行修复\n\n**首读 [RoboExam，§5.4 表 2、附录 E.2](https://arxiv.org/html/2612.15228v1)。** 回放时恢复同一仿真状态，固定观察历史、原候选计划和局部物理目标，只换智能体看到的未来视频。在 200 个决策点，不给视频完成 130 个局部目标，给模拟器的真实未来完成 136 个。更有区分力的是难例：六种条件均未成功的 52 个点里，研究者用特权几何搜索，在 21 个点找到可以执行的修复。随后每点独立再试三次，不给视频是 **0/63**，给真实未来是 **1/63**。这说明在这些已知有解的点上，换对视频没有解决行动选择；并不说明预览在所有状态上无用。基准另设真机轨道，不能把这个局部仿真结果叫作真机救回率；它也没有训练新的恢复策略。\n\n**再读 [RoboMemo，§3.2–3.4、§4.5](https://arxiv.org/html/2612.14388v1)。** 状态头预判何时值得收集证据，冻结的多模态写入器随后才判断物体或阶段是否真的改变。把一次“打算放下”直接写成“已经放下”，会让下一步在错误前提上行动；这就是为什么要区分预判与核实。图 4(a) 用同一训练策略关闭或开启记忆，RoboMME 整体成功率从 37.00% 到 60.13%；分项并非均匀改善。表 7 另报周期更新和语义更新平均每回合调用写入器 16.66 次与 4.19 次。要注意，周期更新等部分对照只在 32 个回合子集上测，不能直接把两行成功率当作同样本配对效应。论文还评估四项真机任务；写入器冻结不代表策略或状态头无训练，更不等于证明了故障修复收益。[作者代码](https://github.com/microsoft/robomemo)。\n\n本期按 arXiv 预印本列示；未核实的正式录用和代码仓库不补猜。这里是阅读建议，不是独立复现。[完整候选](#candidates) · [筛选依据](#screening)。\n\n**English.** DejaWorld holds the context budget fixed while expanding the retrieval pool; Robot Daily Exam compares keeping and clearing the workspace. RoboExam separates seeing a failed plan from executing a repair, while RoboMemo tests when evidence should be written to memory.",
+  "appendixMarkdown": "## 检索范围\n洛杉矶 12 月 10 日发现，常规窗口自上期成功运行覆盖截止前 48 小时（12 月 7 日 16:11 UTC）起，并按当日公告补查。入选的 9 篇都是 12 月 8–9 日首次提交的 v1，不是 10 日首投。没有核实足以另列的重要修订，不把旧稿换版计作新增。\n\n[cs.RO](https://rss.arxiv.org/rss/cs.RO) 149 条、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 406 条、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 155 条、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 388 条。四个成功 RSS 的基础主题词命中按论文编号合并为 188 条；分类计数不能相加当作论文数。cs.CV RSS 读取超时，补查[官方视觉分类页](https://arxiv.org/list/cs.CV/new)及固定版本页；不把它算作空公告。综合 API 取最近更新 100 项，信用分配、异常检测、机器人恢复定向查询分别取最近 50 项。以上是限量检索，不代表全网覆盖。\n\n## 筛选记录\n**ysk：4 → 3 → 首读 DejaWorld。** 第二篇 Robot Daily Exam 提供工作区逐日重置消融。第三篇 PRUDENT-Nav 的双库分开存已确认停靠点和验证发现，但实验是终身导航，不当作操作域跨局正迁移基线。Double Take 研究多轮 GRPO 的视觉自我修订，保留作奖励设计参考（仅摘要初筛）。\n**ls：5 → 3 → 首读 RoboExam。** 第二篇 RoboMemo 把证据窗口、写入与动作调节分开。第三篇 ViewLA 用移动相机校正冻结策略看到的几何条件，表 1 的目标对照用真值几何，是区分视角偏移与策略失效的参考，并非一般失手恢复。GPS-VLA 对照感知与符号记忆；SAM 2.1 编码器层级分析是工业图像异常定位，仅作层选择评测类比，不是弱监督视频异常基线。后两篇仅摘要初筛。\n**主题分布**：机器人 7，Agent Memory 5，世界模型 2，RSI 1，WAM 0，另有 Agent RL 1、异常定位评测 1。标签可重叠，0 指本次未以该类入选，不指没有相关投稿。\n**初筛分**按创新/方法/实验/写作/相关性，权重 30/25/25/10/10%。DejaWorld 4/4/4/4/5＝4.10；Robot Daily Exam 4/4/4/4/4＝4.00；RoboExam 4/4/4/4/5＝4.10；RoboMemo 4/4/3/4/5＝3.85。方法分析优先借鉴可判别的对照，非按总成功率排序。其余仅核读摘要或局部证据的候选不评完整实验分。",
+  "candidates": [
+    {
+      "id": "2612.15199",
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "authors": [
+        "Zheng Cao",
+        "Yuncong Yang",
+        "Jiaben Chen",
+        "Kushaan Naskar",
+        "Haoyu Zhen",
+        "Chuang Gan"
+      ],
+      "published": "2026-12-09T15:55:27Z",
+      "updated": "2026-12-09T15:55:27Z",
+      "version": "2612.15199v1",
+      "url": "https://arxiv.org/abs/2612.15199v1",
+      "topics": [
+        "world-models",
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.15352",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "authors": [
+        "Jiaji Deng",
+        "Hao Chen",
+        "Yue Wu",
+        "Zhaoyang Liu",
+        "Bolin Ding"
+      ],
+      "published": "2026-12-09T17:36:59Z",
+      "updated": "2026-12-09T17:36:59Z",
+      "version": "2612.15352v1",
+      "url": "https://arxiv.org/abs/2612.15352v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.15228",
+      "title": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+      "authors": [
+        "Weimin Ouyang",
+        "Jixian Wu",
+        "Ziyi Wang",
+        "Yi Zhang",
+        "Xiaobao Wei",
+        "Hao Jiang",
+        "Bohua Zhang",
+        "Yichen Guo",
+        "Sixiang Chen",
+        "Zhimo Song",
+        "Shilong Zou",
+        "Haoran Li",
+        "Yang Ding",
+        "Meihao Fan",
+        "Tinghao Wang",
+        "Zhiyuan Qin",
+        "Xiaozhu Ju",
+        "Jian Tang",
+        "Shanghang Zhang"
+      ],
+      "published": "2026-12-09T16:17:02Z",
+      "updated": "2026-12-09T16:17:02Z",
+      "version": "2612.15228v1",
+      "url": "https://arxiv.org/abs/2612.15228v1",
+      "topics": [
+        "robotics",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.14388",
+      "title": "RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies",
+      "authors": [
+        "Shulin Tian",
+        "Shoukang Hu",
+        "Heecheol Kim",
+        "Seongheon Park",
+        "Yukang Cao",
+        "Namiko Saito",
+        "Hongyuan Zhu",
+        "Yasuyuki Matsushita",
+        "Ziwei Liu"
+      ],
+      "published": "2026-12-09T05:47:24Z",
+      "updated": "2026-12-09T05:47:24Z",
+      "version": "2612.14388v1",
+      "url": "https://arxiv.org/abs/2612.14388v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.14496",
+      "title": "PRUDENT-Nav: A Deliberative Harness for Reliable Lifelong Embodied Navigation",
+      "authors": [
+        "Mingjie Han",
+        "Tongyun Li",
+        "Mingyang Yin",
+        "Hanzhe Yao",
+        "Jiaao Yu",
+        "Yang Gao",
+        "Yang Li"
+      ],
+      "published": "2026-12-09T07:35:59Z",
+      "updated": "2026-12-09T07:35:59Z",
+      "version": "2612.14496v1",
+      "url": "https://arxiv.org/abs/2612.14496v1",
+      "topics": [
+        "agent-memory",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.14078",
+      "title": "GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models",
+      "authors": [
+        "Kumar Manas",
+        "Sanjay Haresh",
+        "Pankhuri Vanjani",
+        "Zhuoyue Li",
+        "Rudolf Lioutikov",
+        "Georgia Chalvatzaki"
+      ],
+      "published": "2026-12-08T23:15:47Z",
+      "updated": "2026-12-08T23:15:47Z",
+      "version": "2612.14078v1",
+      "url": "https://arxiv.org/abs/2612.14078v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.14444",
+      "title": "Double Take: Verifiable Perception Data and Multi-Turn GRPO for Visual Self-Reflection",
+      "authors": [
+        "Kuntal Kokate"
+      ],
+      "published": "2026-12-09T06:46:50Z",
+      "updated": "2026-12-09T06:46:50Z",
+      "version": "2612.14444v1",
+      "url": "https://arxiv.org/abs/2612.14444v1",
+      "topics": [
+        "Agent RL"
+      ]
+    },
+    {
+      "id": "2612.14147",
+      "title": "Layer-Wise Analysis of SAM 2.1 Hiera-B+ Visual Encoder Representations for Flow-Based Anomaly Localization",
+      "authors": [
+        "Yingyi Chou",
+        "Shin-Jye Lee",
+        "Michał Woźniak"
+      ],
+      "published": "2026-12-09T01:17:17Z",
+      "updated": "2026-12-09T01:17:17Z",
+      "version": "2612.14147v1",
+      "url": "https://arxiv.org/abs/2612.14147v1",
+      "topics": [
+        "异常定位评测"
+      ]
+    },
+    {
+      "id": "2612.14488",
+      "title": "ViewLA: Recovering Frozen VLA Performance through Active Camera Control",
+      "authors": [
+        "Woojin Jang",
+        "Seojin Ji",
+        "Junseo Park",
+        "Seungchan Kim",
+        "Hyung-Sin Kim"
+      ],
+      "published": "2026-12-09T07:23:49Z",
+      "updated": "2026-12-09T07:23:49Z",
+      "version": "2612.14488v1",
+      "url": "https://arxiv.org/abs/2612.14488v1",
+      "topics": [
+        "robotics"
+      ]
+    }
+  ],
+  "updates": []
+}
