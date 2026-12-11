@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-11",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.16674",
+        "label": "ErrorBook-RSI",
+        "reason": "更新后总分变好，可能掩盖原本能做的题被改坏。把“新解决”与“新破坏”逐项配对，并估计不改系统时的随机波动，才能判断一次经验更新是否值得保留。",
+        "section": "§4、§5.2 表 2：双账本、修复与同起点对照",
+        "question": "一次修改新增的成功，是否抵得过它造成的退步？8 胜 2 平的统计单位是题目还是完整演化轨迹？",
+        "sectionUrl": "https://arxiv.org/html/2612.16674v1"
+      },
+      {
+        "id": "2612.16642",
+        "label": "LoopROS",
+        "reason": "机器人这次搬积木滑落，下次保存的应是“慢一点搬、先确认抓稳”及其适用条件，而非照抄一串坐标。重点看失败中得到的纠正如何成为下一回合的规则与工具。",
+        "section": "§3.3、§4.2 图 4：跨回合保留什么",
+        "question": "下一回合究竟改了模型权重，还是规则、运动参数和工具？十轮上升曲线是否有同预算清空经验的对照？",
+        "sectionUrl": "https://arxiv.org/html/2612.16642v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.16278",
+        "label": "SAVER",
+        "reason": "夹爪朝向错了，不一定要把已经放好的物体重新搬一遍。它先判断异常落在哪个物理因素，再从成功轨迹找可继续执行的目标，尽量保住仍然正确的部分。",
+        "section": "§3.3–3.4、§4.2 表 1：诊断接到局部修复",
+        "question": "检测得准是否真的多完成任务？对照原策略、回退方法与局部修复的成功率和耗时，不能只看 ROC-AUC。",
+        "sectionUrl": "https://arxiv.org/html/2612.16278v1"
+      },
+      {
+        "id": "2612.16481",
+        "label": "ResWAM",
+        "reason": "某个内部表示改好了，不代表机器人最终能做完任务。这篇同时测动作误差和闭环成功，适合检查所谓“恢复有效”究竟停留在哪一层。",
+        "section": "§4.1–4.3、表 3–4：动作修正与闭环结果",
+        "question": "LightWAM 在长任务中保留几乎全部动作误差改善，为什么仍只成功 1/30？干净参照在每次重规划时从哪里来？",
+        "sectionUrl": "https://arxiv.org/html/2612.16481v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-08T16:07:35Z",
+  "windowEnd": "2026-12-11T16:07:57Z",
+  "summary": "8 篇候选；ysk 看更新的收益与误伤、跨回合规则复用，ls 看异常归因与闭环恢复。WAM 跨任务泛化暂无核实合格的新主推。",
+  "priorities": [
+    {
+      "id": "2612.16674",
+      "label": "ErrorBook-RSI",
+      "reason": "更新后总分变好，可能掩盖原本能做的题被改坏。把“新解决”与“新破坏”逐项配对，并估计不改系统时的随机波动，才能判断一次经验更新是否值得保留。",
+      "readingGuide": {
+        "essential": true,
+        "role": "收益与误伤的评测设计",
+        "focus": [
+          {
+            "section": "§4、§5.2 表 2：双账本、修复与同起点对照",
+            "question": "一次修改新增的成功，是否抵得过它造成的退步？8 胜 2 平的统计单位是题目还是完整演化轨迹？",
+            "url": "https://arxiv.org/html/2612.16674v1"
+          },
+          {
+            "section": "§3.1 与 §5.3：自噪声和修复对照",
+            "question": "父系统原样重跑也会出错；怎样把这种随机性与修改引入的损害分开？",
+            "url": "https://arxiv.org/html/2612.16674v1"
+          }
+        ],
+        "caution": "数学评分与论文评审任务上的代码级 RSI，不是机器人实验，也没有训练动作策略的价值头。"
+      }
+    },
+    {
+      "id": "2612.16642",
+      "label": "LoopROS",
+      "reason": "机器人这次搬积木滑落，下次保存的应是“慢一点搬、先确认抓稳”及其适用条件，而非照抄一串坐标。重点看失败中得到的纠正如何成为下一回合的规则与工具。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨回合复用的机器人近邻",
+        "focus": [
+          {
+            "section": "§3.3、§4.2 图 4：跨回合保留什么",
+            "question": "下一回合究竟改了模型权重，还是规则、运动参数和工具？十轮上升曲线是否有同预算清空经验的对照？",
+            "url": "https://arxiv.org/html/2612.16642v1"
+          },
+          {
+            "section": "§4.3 表 2：十任务组件消融",
+            "question": "去掉逻辑约束与去掉分段轨迹调节分别损失多少？这张表能否单独证明记忆积累的效果？",
+            "url": "https://arxiv.org/html/2612.16642v1"
+          }
+        ],
+        "caution": "冻结的是基础模型；外部控制程序和参数会变。组件消融不等同于纵向记忆对照，换物体也不自动构成未见任务迁移。"
+      }
+    },
+    {
+      "id": "2612.16278",
+      "label": "SAVER",
+      "reason": "夹爪朝向错了，不一定要把已经放好的物体重新搬一遍。它先判断异常落在哪个物理因素，再从成功轨迹找可继续执行的目标，尽量保住仍然正确的部分。",
+      "readingGuide": {
+        "essential": true,
+        "role": "回合内异常归因与恢复",
+        "focus": [
+          {
+            "section": "§3.3–3.4、§4.2 表 1：诊断接到局部修复",
+            "question": "检测得准是否真的多完成任务？对照原策略、回退方法与局部修复的成功率和耗时，不能只看 ROC-AUC。",
+            "url": "https://arxiv.org/html/2612.16278v1"
+          },
+          {
+            "section": "§4.1、§4.4：数据划分和恢复对照",
+            "question": "训练、校准与在线恢复评测是否用同一批轨迹？不提供因素诊断时，检索到的恢复目标还能否起效？",
+            "url": "https://arxiv.org/html/2612.16278v1"
+          }
+        ],
+        "caution": "底层 VLA 不重训，但一致性模型和恢复目标头需要训练；不是完全 training-free，也不是 WAM 专属结果。"
+      }
+    },
+    {
+      "id": "2612.16481",
+      "label": "ResWAM",
+      "reason": "某个内部表示改好了，不代表机器人最终能做完任务。这篇同时测动作误差和闭环成功，适合检查所谓“恢复有效”究竟停留在哪一层。",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结 WAM 的机制干预对照",
+        "focus": [
+          {
+            "section": "§4.1–4.3、表 3–4：动作修正与闭环结果",
+            "question": "LightWAM 在长任务中保留几乎全部动作误差改善，为什么仍只成功 1/30？干净参照在每次重规划时从哪里来？",
+            "url": "https://arxiv.org/html/2612.16481v1"
+          },
+          {
+            "section": "§3.2–3.3、§4.4：定位、移除与反向注入",
+            "question": "移除真实残差和随机方向的对照匹配了什么？投影秩相同是否就意味着干预强度相同？",
+            "url": "https://arxiv.org/html/2612.16481v1"
+          }
+        ],
+        "caution": "依赖同一物理状态的干净内部参照，属于带特权信息的诊断；不能直接作为未知故障的在线恢复器。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 11 日｜别只问“涨了几分”，还要问改坏了什么、真的救回了什么\n\n本期 8 篇新候选，均为 12 月 10 日首投、11 日发现的 v1；ysk 与 ls 各选 2 篇。以下是核读方法和关键对照后的阅读建议，不是复现结果。\n\n## ysk｜先读收益与误伤，再看跨回合规则复用\n\n**首读 [ErrorBook-RSI，§4、§5.2 表 2](https://arxiv.org/html/2612.16674v1)。** 它把改动前后的结果拆成“原来不会、现在会”与“原来会、现在不会”，交给一次定向修补，再用考虑随机波动的门槛决定是否接受。盲测 IMO-Reserve 有 156 题；在 10 条同起点配对演化轨迹上，相比 Greedy 为 **8 胜、2 平、0 负，平均 +3.6 个百分点**。这里的 10 不是题目数。借鉴点是评测和接受规则：总分上升不能替代退步清单。实验通过 API 模型改代码，不做权重训练，也不是机器人验证。[代码仓库](https://github.com/zampttt/rsi-recursion-audit)只公开主要脚本，不包含完整数据与运行产物。\n\n**再读 [LoopROS，§3.3、§4.2 图 4、§4.3 表 2](https://arxiv.org/html/2612.16642v1)。** 它把已验证的纠正存成规则、运动设置和可执行工具；下一回合先检查适用条件，再调节示范轨迹的局部片段。基础模型权重不更新。42 个 RoboDojo 任务中，第 1 到第 10 回合成功率为 **61.90%→78.57%**；但表 2 是另一组十任务的组件消融，完整系统、去掉逻辑约束、去掉分段调节分别为 83%、56%、37%。这不能当成“固定其他因素，只改变跨回合记忆”的证明。另有真机展示，但换物体与未见任务是两回事。核心使用 GPT-6 Astra；项目页本次访问失败，代码和配套权重的发布情况未核实。\n\n## ls｜先看怎么局部修，再看指标好转是否等于救回\n\n**首读 [SAVER，§3.3–3.4、§4.2 表 1](https://arxiv.org/html/2612.16278v1)。** 从成功轨迹构造不一致样本，学会报警并区分位置轨迹、朝向、夹爪等因素；检索可接续的成功状态后，用受约束的局部规划修正，再交回原策略。LIBERO-10 中，原 π0、Rewind-IL 与 SAVER 的平均成功率分别为 **85.46%、86.67%、92.24%**；原策略到 SAVER 的平均耗时则从 **30.26 增至 33.44 秒**。检测 ROC-AUC 是另一项评测，不能解释成救回率。底层 VLA 冻结，但检测与恢复目标头都需训练。论文还做了 SimplerEnv 与真机测试；代码和权重本期未核实公开。\n\n**再读 [ResWAM，§4.1–4.3、表 3–4](https://arxiv.org/html/2612.16481v1)。** 对受攻击与干净观测的内部状态作差，定位关键位置，再移除相关残差方向。LightWAM 长任务的残差移除保留了 **99.96%** 的关键状态恢复所带来的动作误差改善，闭环却只成功 **1/30**。这是不同指标，不应互相代替。更重要的是，每次重规划都需要当前物理状态下的干净参照；三种 WAM 权重冻结，但这是带特权信息的仿真干预，不是部署时自动识别未知故障。[作者代码](https://github.com/Mhich/ResWAM)可访问；配套权重完整性未核实。\n\n本期另单独检索了 **WAM 跨任务泛化**，暂未核实符合新增主推条件的新论文。[GeoAlign-WAM 的 §4–5](https://arxiv.org/html/2612.16256v1)用 LIBERO 示范训练，在 LIBERO-Plus／Occ 改变视觉和场景条件；未见任务零样本与目标任务少样本划分未获确认。它在训练中联合学习未来几何与动作，部署移除未来生成支路，不能据此声称部署时显式预测动作条件未来。这里保留为鲁棒性参考，不另设推荐名额。\n\n以上按预印本列示，未确认正式录用；所有候选的**单 A800 可评估性均未实测，写作未知**。完整标题、作者、版本时间见[候选表](#candidates)，其他候选与评分见[筛选依据](#screening)。未自动加入正式精读库。\n\n**English.** ErrorBook-RSI separates gains from collateral regressions; LoopROS reuses verified execution rules. SAVER connects anomaly diagnosis to local correction, while ResWAM shows why improved action-error metrics need not imply task recovery. No new paper was verified as satisfying the stricter unseen-task WAM recommendation criteria.",
+  "appendixMarkdown": "## 范围与去重\n\n洛杉矶日期 2026-12-11。常规窗口从上期覆盖截止前 48 小时（12 月 8 日 16:07 UTC）至本期核验时；8 篇入选候选均为 12 月 10 日首次提交。按无版本 arXiv ID 与已登记标题检查正式库、历期推荐和筛选记录，同版本不重复。旧稿换版若未核出重要变化，不计新增；本期 updates 为空。\n\n[cs.RO RSS](https://rss.arxiv.org/rss/cs.RO) 150 条、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 403 条、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 155 条、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 308 条；基础主题词命中去重后 194 条。交叉分类不能相加当论文总数。cs.LG RSS 超时，补看[官方分类页](https://arxiv.org/list/cs.LG/new)，仍保留该 RSS 覆盖缺口。综合 API 最近更新 100 项；信用分配、视频异常、机器人恢复、WAM 迁移四个定向 API 各取最近 50 项，并补公开网页查询。限量检索不是全网穷尽；只更新成功来源时间。\n\n## 两条线如何筛选\n\n**ysk：4 篇候选 → 3 篇短名单 → 首读 ErrorBook-RSI，其次 LoopROS。** 第三篇 PhAIL 关注跨任务与场次的不均匀采样怎样影响策略排名；目前仅摘要初筛，尚不能把它的校准排名视为因果对照。Diagnose Before You Distill 留作推理成本参考，不挤占更直接的经验复用与更新评价问题。\n\n**ls：5 篇候选 → 3 篇短名单 → 首读 SAVER，其次 ResWAM。** 第三篇 TouchMeter 用接触事件而非单纯动作经过时间监督进度，适合进一步检验“看起来在动”与“确实完成接触”的区别，但本期不以摘要中的分数替代恢复证据。另保留 GeoAlign-WAM 的视角／遮挡对照和 Diagnose Before You Distill 的少步误差诊断。同一候选可服务两条线，元数据只存一次。\n\n**本次入选主题数**：机器人 7，世界模型 3，WAM 3，Agent Memory 1，RSI 2；标签允许重叠。多轮 Agent RL 信用分配和弱监督视频异常检测本期没有核实值得新增主推的论文；不把代码级 RSI 混称为 Agent RL。以上是本次检索入选数，不是全网新增数。\n\n## 其余四篇的读法与证据等级\n\n- [Diagnose Before You Distill](https://arxiv.org/html/2612.17052v1)：少步推理前先诊断视频到动作的条件错配等问题，参数不训练。摘要与方法线索已核；可作为 WAM 推理预算参考，完整实验配置仍待深核，不据此承诺单卡速度或未见任务迁移。代码、权重状态未知。\n- [GeoAlign-WAM](https://arxiv.org/html/2612.16256v1)：核读架构与评测划分。把 RGB 与几何点图一起学习，并对齐未来表征和动作；需要训练。LIBERO-Plus／Occ 是已训练任务上的扰动评测，未核实留出任务身份的零样本／少样本测试。配套代码、权重未知。\n- [TouchMeter](https://arxiv.org/abs/2612.17163v1)：仅摘要初筛。训练接触感知编码器与进度模型，不能因为某阶段编码器冻结就叫全程免训练；摘要为将发布模型、代码和数据的承诺，不记为已经开源。闭环恢复与健康状态误触发效果尚待核读。\n- [PhAIL](https://arxiv.org/abs/2612.16633v1)：仅摘要初筛。真实机器人评测用共享场景、参照策略及统计模型校正任务和场次差异；不是新的 WAM。未逐一核实被测模型是否见过目标任务，不能把“新加入评测的任务”自动等同于“模型未见任务”。代码、配套权重未知。\n\n## WAM 跨任务筛选边界\n\n独立检索 cross-task / task generalization、unseen tasks、zero-shot transfer、few-shot adaptation 与 world-action / action-conditioned world model 的组合。主推要求原文交代未来建模如何影响动作，并能核实训练／测试任务身份、目标任务示范或微调、基线和关键表格。本次未获得满足全部条件的新主推；纯 VLA、代码控制器、视频生成与仅场景／物体变化不占此名额。上述 GeoAlign-WAM 和少步推理工作只以原有研究线的参考身份保留；没有新增第三栏或强行补配额。\n\n## 初筛判断，不是质量认证\n\n五维为创新／方法／实验／写作／相关性，权重 30／25／25／10／10%，满分 5。依据已核读的方法和关键实验：ErrorBook-RSI 4/4/4/4/5＝4.10；LoopROS 3/3/3/3/5＝3.20（组件对照不能单独回答纵向记忆贡献）；SAVER 3/4/3/4/5＝3.55（机制贴近，仍需检查健康状态误触发与训练代价）；ResWAM 4/4/3/4/5＝3.85（有机制干预，特权参照与小规模闭环限制部署结论）。不按分数机械决定研究优先级；仅摘要或局部核读的其余候选不评完整实验分。",
+  "candidates": [
+    {
+      "id": "2612.16674",
+      "title": "Better at Tasks, Better at Self-Improvement? Controlling Collateral Regressions in Recursive Self-Improvement via Error Books",
+      "authors": [
+        "Yizhuo Li",
+        "Hongliang Sun",
+        "Bolin Zhang",
+        "Yao Zhu",
+        "Qingbin Liu",
+        "Dianhui Chu",
+        "Zhiying Tu",
+        "Dianbo Sui"
+      ],
+      "published": "2026-12-10T12:46:28Z",
+      "updated": "2026-12-10T12:46:28Z",
+      "version": "2612.16674v1",
+      "url": "https://arxiv.org/abs/2612.16674v1",
+      "topics": [
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.16642",
+      "title": "LoopROS: A Deployable Embodied Recursive Self-Improvement Framework Based on Logical and Physical Constraints",
+      "authors": [
+        "Meilin Suo",
+        "Jun Xie",
+        "Junliang Zhang",
+        "Huanxu Lin",
+        "Yangguang Sun",
+        "Zechen Bai",
+        "XiaoGuang Ma"
+      ],
+      "published": "2026-12-10T12:23:54Z",
+      "updated": "2026-12-10T12:23:54Z",
+      "version": "2612.16642v1",
+      "url": "https://arxiv.org/abs/2612.16642v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.16278",
+      "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+      "authors": [
+        "Boxiang Wang",
+        "Huizhi Chen",
+        "Zhiquan Wang",
+        "Zhaolin Yuan",
+        "Chao Yao"
+      ],
+      "published": "2026-12-10T07:42:23Z",
+      "updated": "2026-12-10T07:42:23Z",
+      "version": "2612.16278v1",
+      "url": "https://arxiv.org/abs/2612.16278v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.16481",
+      "title": "ResWAM: Causal Tracing and Restoring of Action Errors in Adversarial World Action Models",
+      "authors": [
+        "Siyi Tang",
+        "Lei Zhang"
+      ],
+      "published": "2026-12-10T10:10:22Z",
+      "updated": "2026-12-10T10:10:22Z",
+      "version": "2612.16481v1",
+      "url": "https://arxiv.org/abs/2612.16481v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.17052",
+      "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
+      "authors": [
+        "Zihan Su"
+      ],
+      "published": "2026-12-10T16:32:26Z",
+      "updated": "2026-12-10T16:32:26Z",
+      "version": "2612.17052v1",
+      "url": "https://arxiv.org/abs/2612.17052v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.16256",
+      "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
+      "authors": [
+        "Zirui Li",
+        "Yujie Yan",
+        "Zhi Hou",
+        "Runjia Tan",
+        "Lei Yang",
+        "Yangang Ren",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "published": "2026-12-10T07:25:13Z",
+      "updated": "2026-12-10T07:25:13Z",
+      "version": "2612.16256v1",
+      "url": "https://arxiv.org/abs/2612.16256v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.17163",
+      "title": "TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events",
+      "authors": [
+        "Zijian Wu",
+        "Mazeyu Ji",
+        "Yuelei Li",
+        "Xinglei Yu",
+        "Qiming Qiu",
+        "Zhongyuan Bao",
+        "Shengzhe Gan",
+        "Haowen Gong",
+        "Xun Cao",
+        "Hao Zhu",
+        "Fangneng Zhan"
+      ],
+      "published": "2026-12-10T17:31:21Z",
+      "updated": "2026-12-10T17:31:21Z",
+      "version": "2612.17163v1",
+      "url": "https://arxiv.org/abs/2612.17163v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.16633",
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "authors": [
+        "Sergey Arkhangelskiy",
+        "Dmitry Matov",
+        "Vladimir Yakunin",
+        "Alexander Sobol"
+      ],
+      "published": "2026-12-10T12:16:22Z",
+      "updated": "2026-12-10T12:16:22Z",
+      "version": "2612.16633v1",
+      "url": "https://arxiv.org/abs/2612.16633v1",
+      "topics": [
+        "robotics"
+      ]
+    }
+  ],
+  "updates": []
+}
