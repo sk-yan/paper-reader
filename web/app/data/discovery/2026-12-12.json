@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-12",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.16328",
+        "label": "HarnessWeaver",
+        "reason": "同一批题反复试五轮后成功率更高，不代表经验能迁移。作者先让未更新的系统跑过所有批次，再用每批第一次执行的结果衡量迁移，把后四轮的进步另算。",
+        "section": "§3.5 式（9）、图 2：哪一次才算第一次见？",
+        "question": "为什么第一批的迁移增益按定义为零？如果只看第五轮，会把哪两种收益加在一起？",
+        "sectionUrl": "https://arxiv.org/html/2612.16328v1"
+      },
+      {
+        "id": "2612.15277",
+        "label": "Steer-S1",
+        "reason": "如果看过一遍人类分拣，再把物品打乱，机器人还能按原来的配对放好吗？把学过的抓放动作、现场看到的新规则和上层模型的指引拆开，才知道迁移的是哪一部分。",
+        "section": "§4.2 表 4、附录 C.2：50 段通用示范和测试时的一次示范",
+        "question": "通用训练集里没有两条放置规则，但测试时是谁看了示范？独立基线有没有同样的上层模型？",
+        "sectionUrl": "https://arxiv.org/html/2612.15277v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.17132",
+        "label": "WM4VLA",
+        "reason": "传送带上的物体还在移动。策略看到的是拍照时的位置，动作落下时目标已经移走。固定策略和执行时序，只替换它看到的画面，可以估计旧观测究竟拖累了多少。",
+        "section": "§5.3：旧画面、预测画面与真实未来三组对照",
+        "question": "47.56%、55.91%、60.53% 的差值各代表什么？如果直接比较两种不同调度器，又会混入什么变量？",
+        "sectionUrl": "https://arxiv.org/html/2612.17132v1"
+      },
+      {
+        "id": "2612.16738",
+        "label": "When Good Plans Rank Low",
+        "reason": "明明有一条能绕过去的路，规划器却选了撞墙的路。先锁住起点和候选动作，再比较模拟器回放、模型预测与原评分，才能区分没有好方案和有好方案却排错。",
+        "section": "§3 表 1：从候选覆盖到可读出的排序错误",
+        "question": "132 个模型与起点组合中，为什么先筛出 108 个，再只把 21 个当作有直接证据的例子？",
+        "sectionUrl": "https://arxiv.org/html/2612.16738v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-09T16:07:57Z",
+  "windowEnd": "2026-12-12T16:00:15Z",
+  "summary": "窗口补读 6 篇，非今日首投。ysk 看首次迁移与示范规则，ls 区分过期观测和候选排序失误。",
+  "priorities": [
+    {
+      "id": "2612.16328",
+      "label": "HarnessWeaver",
+      "reason": "同一批题反复试五轮后成功率更高，不代表经验能迁移。作者先让未更新的系统跑过所有批次，再用每批第一次执行的结果衡量迁移，把后四轮的进步另算。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨批次迁移的评测对照",
+        "focus": [
+          {
+            "section": "§3.5 式（9）、图 2：哪一次才算第一次见？",
+            "question": "为什么第一批的迁移增益按定义为零？如果只看第五轮，会把哪两种收益加在一起？",
+            "url": "https://arxiv.org/html/2612.16328v1"
+          },
+          {
+            "section": "§4.2 表 2：单看 ALFWorld，再看两任务平均",
+            "question": "在 ALFWorld 首次执行这一列，ACE 和完整方法谁更高？为什么平均排名会反过来？",
+            "url": "https://arxiv.org/html/2612.16328v1"
+          }
+        ],
+        "caution": "这里会改工具和执行模型的选择，不只是加记忆；历史交互预算也没有全部对齐。不是冻结机器人策略的迁移实验证据。"
+      }
+    },
+    {
+      "id": "2612.15277",
+      "label": "Steer-S1",
+      "reason": "如果看过一遍人类分拣，再把物品打乱，机器人还能按原来的配对放好吗？把学过的抓放动作、现场看到的新规则和上层模型的指引拆开，才知道迁移的是哪一部分。",
+      "readingGuide": {
+        "essential": false,
+        "role": "WAM 有示范的规则迁移",
+        "focus": [
+          {
+            "section": "§4.2 表 4、附录 C.2：50 段通用示范和测试时的一次示范",
+            "question": "通用训练集里没有两条放置规则，但测试时是谁看了示范？独立基线有没有同样的上层模型？",
+            "url": "https://arxiv.org/html/2612.15277v1"
+          },
+          {
+            "section": "§3.2 图 5、§4.1 表 1：动作与未来如何一起学",
+            "question": "框和轨迹如何进入未来监督？为什么从干净场景转到随机场景的提升不能算作新任务零样本？",
+            "url": "https://arxiv.org/html/2612.15277v1"
+          }
+        ],
+        "caution": "底层经过多任务微调，测试有一次规则示范，基线没有同样的视觉语言模型辅助。不能把系统成绩全算给 WAM，也不是零样本。"
+      }
+    },
+    {
+      "id": "2612.17132",
+      "label": "WM4VLA",
+      "reason": "传送带上的物体还在移动。策略看到的是拍照时的位置，动作落下时目标已经移走。固定策略和执行时序，只替换它看到的画面，可以估计旧观测究竟拖累了多少。",
+      "readingGuide": {
+        "essential": true,
+        "role": "观察过期的因果对照",
+        "focus": [
+          {
+            "section": "§5.3：旧画面、预测画面与真实未来三组对照",
+            "question": "47.56%、55.91%、60.53% 的差值各代表什么？如果直接比较两种不同调度器，又会混入什么变量？",
+            "url": "https://arxiv.org/html/2612.17132v1"
+          },
+          {
+            "section": "§5.1–5.2 表 1–3：冻结、再训练与真机",
+            "question": "哪组冻结策略，哪组重新适配？真机的完成时间是否把失败试次也算进去了？",
+            "url": "https://arxiv.org/html/2612.17132v1"
+          }
+        ],
+        "caution": "世界模型经过训练和蒸馏。实验针对推理时延，不能证明可在线识别全部失效历史或避免健康状态误触发。"
+      }
+    },
+    {
+      "id": "2612.16738",
+      "label": "When Good Plans Rank Low",
+      "reason": "明明有一条能绕过去的路，规划器却选了撞墙的路。先锁住起点和候选动作，再比较模拟器回放、模型预测与原评分，才能区分没有好方案和有好方案却排错。",
+      "readingGuide": {
+        "essential": false,
+        "role": "冻结世界模型的动作排序诊断",
+        "focus": [
+          {
+            "section": "§3 表 1：从候选覆盖到可读出的排序错误",
+            "question": "132 个模型与起点组合中，为什么先筛出 108 个，再只把 21 个当作有直接证据的例子？",
+            "url": "https://arxiv.org/html/2612.16738v1"
+          },
+          {
+            "section": "§5 表 2、留出布局对照：何时不需要世界模型？",
+            "question": "两组都成功的试次有多少？纯几何控制器在额外布局上做得如何，这会改变你对主表的归因吗？",
+            "url": "https://arxiv.org/html/2612.16738v1"
+          }
+        ],
+        "caution": "使用带位置标注的校准图和可提取的几何结构。只验证了仿真导航，不能外推为真机操作恢复或未见任务迁移。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 12 日｜第一次就能做对，还是多试几次才会？\n\n本期是**重叠窗口补读**。综合检索未找到此前未见的版本；从 12 月 9–10 日首次提交、尚未推荐的论文里补选 6 篇，今天首次列入简报，非今天首投。两条线各推荐 2 篇，另 2 篇作对照。没有核实到值得单列的重要修订。\n\n## ysk｜把迁移和重试分开算\n\n**首读 [HarnessWeaver，图 2、式（9）、表 2](https://arxiv.org/html/2612.16328v1)。** 想象系统做完第一批任务，留下了工具、执行规则和选模型的经验。第二批第一次上手时，应该和谁比？作者在系统还没更新时，先让它跑过第二批，留作同一批任务的起点。第一批直接复用起点轨迹，所以第一批的迁移增益必定为零。从第二批起，才看上批经验是否帮到下批。\n\n在文本交互环境 ALFWorld，初始系统成功率 **50.0%**，持续更新后的各批首次执行合计 **58.6%**，各批最后一轮 **81.4%**。把 81.4% 减去 50.0% 全算成迁移，会把同批重试也算进去。还有一个容易漏掉的反例：首次执行时 ACE 为 **67.1%**，反而高于完整方法。系统没有训练模型权重，但能更换执行模型和工具，外部方法的累计交互预算也没完全匹配。最值得借用的是分开计分的协议，不能据此断言只靠记忆就能让机器人泛化。\n\n**再读 [Steer-S1，§3.2、表 4 与附录 C.2](https://arxiv.org/html/2612.15277v1)。** 上层视觉语言模型看人类示范，给出目标框和粗略路径；底层世界动作模型联合预测动作和未来画面，未来画面里的路径随进度缩短。真机微调用到了 50 段通用入盒示范组成的数据集，未展示两种测试规则；但每次测试都有人示范一次规则。打乱布局后复原配对、按类别匹配，两项都要求三次放置全对，分别成功 **20/20、18/20**。独立运行的 OpenWAM-α 为 20%、0%，没有同样的上层模型辅助。\n\n所以这里支持的是**有示范的新规则迁移**，不是未见任务零样本，也不能把提升单独归给底层模型。表 1 的 RoboTwin 随机场景 55.6%→69.4% 则是同任务换场景。[作者仓库](https://github.com/hanyangyu1021/Steer-S1)已公开代码并列出预训练、RoboTwin 和 RoboDojo 权重；未核实真机实验权重。\n\n## ls｜先查画面是否过期，再查好动作有没有被排错\n\n**首读 [WM4VLA，§5.3 与表 3](https://arxiv.org/html/2612.17132v1)。** 机械臂在执行上一段动作，下一段还没算完。这时物体已经移动，重用旧画面可能让策略抓空。世界模型拿已经确定要执行的动作和延迟长度，预测下一段动作开始时的画面。作者固定策略、调度和执行长度，给策略看旧画面、预测画面或真实未来。Meta-World 四档延迟平均成功率分别为 **47.56%、55.91%、60.53%**。预测补回了理想改善空间的约 64%，并不表示救回了 64% 的失败回合。\n\n真机传送带上，每种方法 50 次，朴素异步、RTC 和 WM4VLA 分别成功 **20、26、31 次**。这是延迟补偿实验，不是通用故障报警；没有给出正常状态误触发率。表 1 冻结动作策略，表 2 另做策略适配，世界模型本身需要训练和加速蒸馏。[代码与 MT50 权重说明](https://github.com/ky-ji/WM4VLA)已公开。\n\n**再读 [When Good Plans Rank Low，§3 表 1、§5 表 2](https://arxiv.org/html/2612.16738v1)。** 模拟器回放同一批动作，先问有没有能越过障碍的方案。132 个模型与起点组合里，108 个有这样的候选；其中 21 个还能从预测表征里读出正确区别，原评分却严格偏爱失败方案。只有走完这几步，才能把这些局部错误具体归到排序。\n\n改用几何引导后，仿真导航的配对到达数从 **704/1,152 到 1,152/1,152**。但额外两个 PointMaze 布局上，纯几何控制也达到 **96/96**。世界模型冻结，位置读出却需要标注校准，绕行还用到了场景几何。最值得学的是排查顺序，不能把全部改进都算成世界模型的贡献。\n\n本期没有核实到新的 WAM 未见任务零样本主推。各篇均按预印本列示，单 A800 可评估性未知。完整作者、版本与原文见[候选表](#candidates)，其他对照及筛选过程见[筛选依据](#screening)。\n\n**English.** Six previously unfeatured preprints were selected from the overlap window. Separate first encounters from retries and demonstration-guided rule transfer from zero-shot control. For recovery, isolate stale observations and candidate misranking before attributing gains to a world model.",
+  "appendixMarkdown": "## 检索和去重\n\n洛杉矶 12 月 12 日核验。从 12 月 9 日 16:07 UTC 起回看，包含上期截止前 48 小时。五个官方 RSS 都成功返回：[cs.RO](https://rss.arxiv.org/rss/cs.RO) 0、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 403、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 0、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 0、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 0。按基础主题筛出的 72 条均与上期已见版本重合。cs.LG 今日空公告不能补证昨日超时期间的完整覆盖。\n\n综合 API 最近更新 100 条未见新版本。跨任务 WAM、逐步信用分配、视频异常和机器人恢复定向查询分别返回 31、50、50、50 条，再按窗口、正式库、历史简报、去版本编号和规范化标题筛查。检索范围有限，不代表全网零新增。以下 6 篇是此前未入选的窗口补读，均为 v1；未把前期已列的候选换名重推。\n\n## 候选池与短名单\n\n**ysk：3 篇 → 3 篇 → 首读 HarnessWeaver，第二篇 Steer-S1。** 前者有每个新批次自己的未更新参照，能防止把重复练习算进迁移；后者用真机把通用动作示范与测试规则示范分开。OpenSauce 留作同一任务跨平台迁移对照。\n\n**ls：3 篇 → 3 篇 → 首读 WM4VLA，第二篇 When Good Plans Rank Low。** 前者通过三组输入直接测量旧画面的代价，后者把候选里根本没有可行方案的情况剔除后再诊断排序。MIRAI 留作固定采样预算的动作选择对照。\n\n**五维初筛**：创新／方法／实验／写作／相关性，分别占 30%／25%／25%／10%／10%，每项满分 5。分数是对已核读内容的初筛判断，不是作者报告的指标。相同分数按关键对照与当下问题的贴合度排序。\n\n| 论文 | 五维分 | 加权 | 主要限制 |\n| --- | --- | --- | --- |\n| HarnessWeaver | 4/4/4/4/5 | 4.10 | 允许切换模型，不能只归因于经验库 |\n| Steer-S1 | 4/4/4/4/4 | 4.00 | 有示范，基线的上层指导不同 |\n| OpenSauce | 3/4/4/4/4 | 3.70 | 目标平台允许试错和改程序 |\n| WM4VLA | 4/4/4/4/5 | 4.10 | 针对已知延迟，不检验任意失效触发 |\n| When Good Plans Rank Low | 4/4/4/4/4 | 4.00 | 局部几何可见，读出需位置标签 |\n| MIRAI | 4/4/3/4/4 | 3.75 | 多采样有代价，未检验在线异常触发 |\n\n## 两篇备选与迁移边界\n\n[OpenSauce，§4、表 2](https://arxiv.org/html/2612.17072v1)：把源机器人上的调试经验写成技能，目标端比较同样接口和预算下有无这份技能。目标端允许执行、修改程序，首次成功才冻结，再用独立试次计分。真机到真机四组任务平均成功率从 30.0% 到 94.4%。没有训练模型参数，也没有目标端示范，但不是无交互零样本，更不是换任务。项目页本次未能读取，代码和权重未核实。\n\n[MIRAI，§3.4、表 5 与图 5](https://arxiv.org/html/2612.16972v1)：对每个动作段想象多个未来，再选与其余潜在动作整体距离最小的一个。CALVIN 从环境 ABC 转到 D，固定同一检查点和 10 个未来，随机选择与该规则平均连续完成 3.46、4.34 项。这里换的是环境。LIBERO 小数据实验最低每任务 5 条专家轨迹，仍然微调了目标任务；没有证据把它称作未见任务零样本。另有真机实验，代码与权重未核实。\n\n**WAM 专项**：单独查询 cross-task / task generalization、unseen tasks、zero-shot transfer、few-shot adaptation，检查未来建模是否参与动作决策。Steer-S1 是有示范的规则迁移；MIRAI 的少数据微调和跨环境测试分别记录。WM4VLA 预测已承诺动作执行后的画面，再交给策略；MT50 为多任务评测，未核实留出任务身份。几何规划论文的留出对象是布局。四者均不计为新的未见任务零样本证据。\n\n**补读主题计数**：机器人 5、世界模型 4、WAM 2、Agent Memory 2、RSI 1，标签重叠。多轮 Agent RL 信用分配、弱监督视频异常检测均为 0 篇入选。HarnessWeaver 与几何规划论文的代码、配套权重未核实；Steer-S1 与 WM4VLA 的权重按作者仓库清单记录，未下载验证。作者、完整题名和时间见[候选表](#candidates)。",
+  "candidates": [
+    {
+      "id": "2612.15277",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "authors": [
+        "Hanyang Yu",
+        "Haitao Lin",
+        "Qijin She",
+        "Wun Lam Yeung",
+        "Yu Liu",
+        "Yutong Wang",
+        "Jingbo Zhang",
+        "Zeyu Huang",
+        "He Zhang",
+        "Zeming Li",
+        "Ping Tan"
+      ],
+      "published": "2026-12-09T16:40:52Z",
+      "updated": "2026-12-09T16:40:52Z",
+      "version": "2612.15277v1",
+      "url": "https://arxiv.org/abs/2612.15277v1",
+      "topics": [
+        "world-action-models",
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.16328",
+      "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+      "authors": [
+        "Xiaoqian Zhang",
+        "Jiacheng Yao",
+        "Pujun Zheng",
+        "Chenyang Gu",
+        "Yufeng Duan",
+        "Guoxiu He"
+      ],
+      "published": "2026-12-10T08:21:01Z",
+      "updated": "2026-12-10T08:21:01Z",
+      "version": "2612.16328v1",
+      "url": "https://arxiv.org/abs/2612.16328v1",
+      "topics": [
+        "rsi",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.16738",
+      "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
+      "authors": [
+        "Dongquan Zheng",
+        "Haowen Shi",
+        "Tengfei Shao"
+      ],
+      "published": "2026-12-10T13:16:46Z",
+      "updated": "2026-12-10T13:16:46Z",
+      "version": "2612.16738v1",
+      "url": "https://arxiv.org/abs/2612.16738v1",
+      "topics": [
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.16972",
+      "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+      "authors": [
+        "Jiayi Zhou",
+        "Zuntao Liu",
+        "Xiuying Wang",
+        "Sifeng Shang",
+        "Chenyu Lin",
+        "Kaiyang Zhou"
+      ],
+      "published": "2026-12-10T15:52:16Z",
+      "updated": "2026-12-10T15:52:16Z",
+      "version": "2612.16972v1",
+      "url": "https://arxiv.org/abs/2612.16972v1",
+      "topics": [
+        "world-action-models",
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "authors": [
+        "Peiyan Li",
+        "Tianyi Xia",
+        "Yunfan Lou",
+        "Yutao Wang",
+        "Xiyu Zhu",
+        "Tianle Jin",
+        "Chengdong Xu",
+        "Zihan Wang",
+        "Zeding Li",
+        "Junjian Chi",
+        "Qisen Ma",
+        "Wenke Xia",
+        "Zhi Wang",
+        "Wen Ye",
+        "Yixiang Chen",
+        "Jiabing Yang",
+        "Yuan Xu",
+        "Yuze Zhu",
+        "Yide Guan",
+        "Wenxuan Song",
+        "Qiwei Li",
+        "Jun Guo",
+        "Pinxin Liu",
+        "Yingdong Hu",
+        "Dong An",
+        "Keji He",
+        "Chenyang Si",
+        "Shiyu Huang",
+        "Zhibo Pang",
+        "Sizhe An",
+        "Xiao Ma",
+        "Hanwu Liu",
+        "Yan Huang",
+        "Liang Wang",
+        "Tao Kong",
+        "Baoqiu Cui",
+        "Tieniu Tan"
+      ],
+      "published": "2026-12-10T16:48:52Z",
+      "updated": "2026-12-10T16:48:52Z",
+      "version": "2612.17072v1",
+      "url": "https://arxiv.org/abs/2612.17072v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui",
+        "Liuyang Song",
+        "Chenglei Wu",
+        "Hongbo Zhang",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "published": "2026-12-10T17:13:33Z",
+      "updated": "2026-12-10T17:13:33Z",
+      "version": "2612.17132v1",
+      "url": "https://arxiv.org/abs/2612.17132v1",
+      "topics": [
+        "world-models",
+        "robotics"
+      ]
+    }
+  ],
+  "updates": []
+}
