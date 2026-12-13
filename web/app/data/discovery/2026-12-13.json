@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-13",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.17324",
+        "label": "PhysHow",
+        "reason": "练习过的物体和操作流程都换了，经验还能不能用？这篇把一次失败改写成可以现场检查的规则，再让另一个执行实例换场景验证。最值得看的是哪些规则被允许进入经验库。",
+        "section": "§4.3 表 3、附录 E 算法 A2：练习与测试如何隔开",
+        "question": "新场景验证的是单条规则还是整项任务？测试时经验库是否还在更新，12 个新任务中有多少原本成功的反而失败？",
+        "sectionUrl": "https://arxiv.org/html/2612.17324v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.17284",
+        "label": "Arrow of Time",
+        "reason": "如果把同一段视频换个编码方向，模型的判断就翻转，那么它可能在读压缩痕迹。这里有两组容易复用的对照，适合排查视频时序实验中的捷径。",
+        "section": "§5、§6.1 图 8：固定内容，改变编码方向",
+        "question": "98% 和 2% 对应的是哪一种输入和探针？如果只看正向编码的分数，会把哪一种线索误认成时序理解？",
+        "sectionUrl": "https://arxiv.org/html/2612.17284v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-10T15:57:13Z",
+  "windowEnd": "2026-12-13T16:07:12Z",
+  "summary": "窗口补读 2 篇、旧稿更新 1 篇。ysk 看经验如何迁移到新任务，ls 看视频压缩如何影响时序判断。",
+  "priorities": [
+    {
+      "id": "2612.17324",
+      "label": "PhysHow",
+      "reason": "练习过的物体和操作流程都换了，经验还能不能用？这篇把一次失败改写成可以现场检查的规则，再让另一个执行实例换场景验证。最值得看的是哪些规则被允许进入经验库。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨任务经验复用对照",
+        "focus": [
+          {
+            "section": "§4.3 表 3、附录 E 算法 A2：练习与测试如何隔开",
+            "question": "新场景验证的是单条规则还是整项任务？测试时经验库是否还在更新，12 个新任务中有多少原本成功的反而失败？",
+            "url": "https://arxiv.org/html/2612.17324v1"
+          },
+          {
+            "section": "§4.5 与图 A5：从规则到真机",
+            "question": "重新定位、夹取成功和整项任务完成分别测了什么？每组五次真机尝试能支持多强的结论？",
+            "url": "https://arxiv.org/html/2612.17324v1"
+          }
+        ],
+        "caution": "迁移的是文字经验；训练机器人策略是独立实验。总成功率没有揭示哪些原本成功的案例退步。"
+      }
+    },
+    {
+      "id": "2612.17284",
+      "label": "Arrow of Time",
+      "reason": "如果把同一段视频换个编码方向，模型的判断就翻转，那么它可能在读压缩痕迹。这里有两组容易复用的对照，适合排查视频时序实验中的捷径。",
+      "readingGuide": {
+        "essential": false,
+        "role": "视频时序评测的控制实验",
+        "focus": [
+          {
+            "section": "§5、§6.1 图 8：固定内容，改变编码方向",
+            "question": "98% 和 2% 对应的是哪一种输入和探针？如果只看正向编码的分数，会把哪一种线索误认成时序理解？",
+            "url": "https://arxiv.org/html/2612.17284v1"
+          },
+          {
+            "section": "§6.2 图 9：用预测误差代替分类器",
+            "question": "不用额外分类器，模型对正放和倒放的预测误差还会受编码方向影响吗？",
+            "url": "https://arxiv.org/html/2612.17284v1"
+          }
+        ],
+        "caution": "时间方向分类不是异常检测。文中没有弱监督异常定位结果，也没有机器人恢复实验。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 13 日｜经验能否换任务复用？视频模型又在看什么？\n\n五个 arXiv 分类公告今天均返回空列表。回查上期截止前 48 小时，补选两篇 **12 月 10 日首投、今天首次推荐** 的论文，另核实一篇旧稿修订。没有把旧推荐算作新增。\n\n## ysk｜PhysHow：能带走的是判断方法，还是一组坐标？\n\n机器人在桌上拿起电池时，单个视角很难判断夹爪离物体还有多远。它在练习中学到一个办法：换一个腕部视角，匹配两幅图里的特征，再判断接触深度。后来给控制器对接时，第一次放偏了，同一办法还能帮助重新定位。这是[附录 E 图 A5](https://arxiv.org/html/2612.17324v1)里的跨任务例子。\n\n算法 A2 规定，执行者看过失败记录后，提出一条经验和相应的局部检查。另一个新启动的执行实例拿着已有经验和这条新建议，换场景验证。通过局部检查才把建议写入库。**局部检查通过，不代表整项任务必然成功。**\n\n[§4.3 表 3](https://arxiv.org/html/2612.17324v1)更值得读：两个模型各练习 12 个环境，另测 12 个流程和物体均不重叠的任务。测试时固定经验库，只改变系统提示里有没有它。6-Astra 的仿真成功率从 **33.3% 到 41.7%**，4-Hydrogen 从 **16.7% 到 33.3%**。表里给的是总成功率，无法据此数出分别救回和误伤了多少例。§4.5 另有真机试验，每种条件只有 5 次。这里迁移的是智能体的文字经验，不是冻结 WAM 的跨任务结果；§4.4 微调机器人策略是另一组实验。\n\n## ls｜Arrow of Time：内容没变，判断为什么会翻转？\n\n[§5 与图 8](https://arxiv.org/html/2612.17284v1)把两个容易混在一起的线索拆开。第一组让物体做方向难辨的随机运动，保留压缩线索。人类判断时间方向的准确率为 **50.6%**。在 H.264 的一档设置下，直接读像素的分类器面对正向和反向编码版本，准确率分别为 **98% 和 2%**。这两个数不是 V-JEPA 2 的成绩。\n\n第二组用逐张拍摄的图像保留真实时间方向，去掉帧间压缩线索。人类能全部答对，而在 SSv2 上训练后固定的分类器，读 V-JEPA 2 和 Qwen3-VL 特征时分别只有 **58% 和 57%**。§6.2 还检查了不用额外分类器、直接看预测误差的办法，结果也受编码方向影响。\n\n**可迁移的实验建议（推断）**：固定事件内容和时间标签，只改变编码过程，比较同一模型对正常片段的误报和异常片段的定位变化。论文测的是时间方向，并未证明弱监督异常检测已经存在同样的问题。[作者代码](https://github.com/gmum/aot-cheat)。\n\n## 版本更新｜DUET-DINO：新版换了评测，别直接减分数\n\n[9 月 9 日的 v1](https://arxiv.org/html/2609.10506v1)表 IV 已有 3 项任务、30 次真机斜向到达试验。[12 月 10 日的 v2](https://arxiv.org/html/2609.10506v2)表 IV 则报告 6 项任务、60 次真机试验，分开统计到达、抓取和提起。相同 DINOv3 编码器下，独立双视角预测与联合双视角预测的提起成功率为 **56.7% 和 70.0%**。不同阶段独立判定，不能把三项成功率相乘。\n\n它冻结视觉编码器，训练动作条件预测器，用预测结果选动作；训练数据来自 DROID 和 RoboArena。没有核实任务身份与训练数据严格隔离，不能当作未见任务零样本证据。[代码](https://github.com/nisarganc/DUET-DINO)和[预测器权重入口](https://utn-air.github.io/DUET-DINO/)已列出。\n\n本期未核实符合条件的 WAM 跨任务泛化新主推。三篇均按预印本记录，单 A800 评估可行性未知。[完整题录](#candidates) · [筛选依据](#screening)。\n\n**English.** PhysHow tests a frozen text library on disjoint procedures and objects. Arrow of Time isolates compression cues from temporal content. DUET-DINO v2 expands the hardware evaluation; its results are not directly comparable to the earlier protocol.",
+  "appendixMarkdown": "## 覆盖范围\n\n洛杉矶 12 月 13 日发现。从上次成功检索向前回看 48 小时，窗口起点为 12 月 10 日 15:57 UTC。官方 [cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG)、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 均返回有效空公告。综合 API 最近更新的 100 条均与上期版本一致，其中 34 条落在回查窗口。按去版本编号与规范化题名核对正式库、历史简报及筛选记录，保留 2 篇尚未推荐的 v1 和 1 篇有实质变化的旧稿。今天没有将此前已推荐的版本重复计数。\n\nWAM 迁移、逐步信用分配、视频异常、机器人恢复四组定向 API 分别返回 31、50、50、50 条，窗口内仅机器人恢复命中一篇，已在 [12 月 11 日简报](https://sk-yan.github.io/paper-reader/discovery/2026-12-11/#candidates)中列为候选。以上是有上限的检索，不是全网统计。今日空公告也不能补全 12 月 11 日 cs.LG 的历史抓取缺口。\n\n## 候选与排序\n\n- **ysk：1 篇候选 → 1 篇短名单 → PhysHow。** 附录 E 给出练习与测试的隔离条件，表 3 直接比较有无固定经验库。测试样本小，缺少逐例成败切换表，因此优先读协议，不把平均提升当作无误伤的证据。项目页本次读取失败，未确认代码及模型权重公开。\n- **ls：1 篇候选 → 1 篇短名单 → Arrow of Time。** 两组互补控制分别拆出编码线索与语义时间方向。优先借鉴同内容重编码实验，不把时间方向准确率当作异常检测基线。代码公开，未核实完整实验权重。\n- **旧稿更新单列**：DUET-DINO 两版的真机任务、样本量和阶段指标不同。v2 给出了公开复现入口；本期未下载权重或运行实验。\n\n五维初筛判断按创新、方法、实验、写作、相关性，权重为 30%、25%、25%、10%、10%，各项满分 5。PhysHow 为 4/4/3/4/5，加权 **3.85**；Arrow of Time 为 4/4/4/4/3，加权 **3.90**。按研究问题独立选读，不跨栏用总分排名。\n\n## 方向边界\n\n两篇补读按标签计：机器人 1、Agent Memory 1、世界模型 1、视频时序评测 1，标签可重叠；WAM、RSI、Agent RL 逐步信用分配、弱监督视频异常检测直接基线均为 0。旧稿不计入这些数字。\n\n单独检索 cross-task / task generalization、unseen tasks、zero-shot transfer 和 few-shot adaptation。PhysHow 的测试任务与练习分离，但经验库并不通过动作条件未来预测来选动作；DUET-DINO 用动作条件预测做规划，却未核实严格留出的任务身份及目标任务示范边界。前者不是 WAM，后者只作版本参考。换相机、物体、布局或同任务重试都不计作跨任务迁移。",
+  "candidates": [
+    {
+      "id": "2612.17324",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "published": "2026-12-10T18:58:45Z",
+      "updated": "2026-12-10T18:58:45Z",
+      "version": "2612.17324v1",
+      "url": "https://arxiv.org/abs/2612.17324v1",
+      "authors": [
+        "Jieneng Chen",
+        "Ruihong Shen",
+        "Chengxin Qian",
+        "Evans Han",
+        "Haowen Zhou",
+        "Sean Wu",
+        "Joshua B. Tenenbaum",
+        "Zhanpeng He",
+        "James Zou",
+        "Jiajun Wu"
+      ],
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "published": "2026-12-10T18:46:25Z",
+      "updated": "2026-12-10T18:46:25Z",
+      "version": "2612.17284v1",
+      "url": "https://arxiv.org/abs/2612.17284v1",
+      "authors": [
+        "Jessica Bader",
+        "Mateusz Pach",
+        "Serge Belongie",
+        "Bartosz Zieliński",
+        "Dawid Rymarczyk"
+      ],
+      "topics": [
+        "world-models",
+        "视频时序评测"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2609.10506",
+      "title": "DUET-DINO: Simultaneous Cross-View World Modeling for Latent Planning in Robot Manipulation",
+      "published": "2026-09-09T17:41:38Z",
+      "updated": "2026-12-10T17:45:05Z",
+      "version": "2609.10506v2",
+      "url": "https://arxiv.org/abs/2609.10506v2",
+      "authors": [
+        "Nisarga Nilavadi",
+        "Ralf Römer",
+        "Moritz Reuss",
+        "Michael Krawez",
+        "Tobias Jülg",
+        "Angela P. Schoellig",
+        "Rudolf Lioutikov",
+        "Wolfram Burgard"
+      ],
+      "topics": [
+        "robotics",
+        "world-models"
+      ]
+    }
+  ]
+}
