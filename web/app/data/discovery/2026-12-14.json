@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-14",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.18043",
+        "label": "RePract",
+        "reason": "同一个装配程序越练越好，可能因为修复程序更强，也可能因为后来练到了真正会失败的场景。作者让新智能体从头学，只换练习样本的来源，尽量拆开这两种解释。",
+        "section": "附录 B.3 表 5：换一批新学习者，固定练习预算",
+        "question": "每组五个候选的均值、仿真验证选中的程序和测试集最优程序分别是多少？实际部署时能提前知道哪一个最好吗？",
+        "sectionUrl": "https://arxiv.org/html/2612.18043v1"
+      },
+      {
+        "id": "2612.18128",
+        "label": "VEL",
+        "reason": "如果一条经验让下一次尝试从完成两步变成四步，即使最后仍失败，也可以得到正反馈。关键是把这份奖励给写经验的部分，再和处在同一轮次的其他经验比较。",
+        "section": "§4.2–4.3 式（7）、（10）：经验奖励和分组",
+        "question": "为什么第一轮写的经验不与第二轮混在一起归一化？处于同一次数的尝试，是否真的处于相同环境状态？",
+        "sectionUrl": "https://arxiv.org/html/2612.18128v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.18403",
+        "label": "WorldMemory",
+        "reason": "机器人掀开红盖以后，剩下两个盖子看起来一样。保持当前画面和动作噪声不变，只交换它们先前记住的颜色位置，能直接检查某次选择是否由历史决定。",
+        "section": "§4.4 图 4、表 5：只换一次记忆，或每步持续替换",
+        "question": "交换后，机器人是否准确地做出了另一局才正确的动作？表 5 的相对降幅能否直接当作成功率下降的百分点？",
+        "sectionUrl": "https://arxiv.org/html/2612.18403v1"
+      },
+      {
+        "id": "2612.19034",
+        "label": "PLAMI",
+        "reason": "夹爪先抓住又滑落，最后一帧只能看到物体还在桌上。把事件和关键帧拼起来，智能体才能判断是继续执行、再试一次，还是直接接管。",
+        "section": "§3.3–3.4、表 1：多给重试机会还是允许接管",
+        "question": "同样 15 个任务中，只重试、禁止直接控制和完整系统各有多少成功？能把全部差值算成监测器贡献吗？",
+        "sectionUrl": "https://arxiv.org/html/2612.19034v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-11T00:00:00Z",
+  "windowEnd": "2026-12-14T16:08:10Z",
+  "summary": "新稿 7 篇、修订 2 篇。ysk 看练习样本和经验奖励，ls 看错误记忆与单回合接管。",
+  "priorities": [
+    {
+      "id": "2612.18043",
+      "label": "RePract",
+      "reason": "同一个装配程序越练越好，可能因为修复程序更强，也可能因为后来练到了真正会失败的场景。作者让新智能体从头学，只换练习样本的来源，尽量拆开这两种解释。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨轮经验如何改变练习分布",
+        "focus": [
+          {
+            "section": "附录 B.3 表 5：换一批新学习者，固定练习预算",
+            "question": "每组五个候选的均值、仿真验证选中的程序和测试集最优程序分别是多少？实际部署时能提前知道哪一个最好吗？",
+            "url": "https://arxiv.org/html/2612.18043v1"
+          },
+          {
+            "section": "§4.3 图 4、附录 B.2 表 3–4：哪些失败被练到",
+            "question": "固定生成器只改类别配额，为什么仍然造不出需要学习的困难状态？主实验和附录用的是同一批任务吗？",
+            "url": "https://arxiv.org/html/2612.18043v1"
+          }
+        ],
+        "caution": "冻结的是初始装配程序，恢复代码和练习生成器都会变。更新生成器的受控实验只覆盖齿轮任务，不能直接外推到六个任务或冻结 WAM。"
+      }
+    },
+    {
+      "id": "2612.18128",
+      "label": "VEL",
+      "reason": "如果一条经验让下一次尝试从完成两步变成四步，即使最后仍失败，也可以得到正反馈。关键是把这份奖励给写经验的部分，再和处在同一轮次的其他经验比较。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨回合经验的信用分配",
+        "focus": [
+          {
+            "section": "§4.2–4.3 式（7）、（10）：经验奖励和分组",
+            "question": "为什么第一轮写的经验不与第二轮混在一起归一化？处于同一次数的尝试，是否真的处于相同环境状态？",
+            "url": "https://arxiv.org/html/2612.18128v1"
+          },
+          {
+            "section": "§6.1 表 3、§5.1：三次以内成功与消融",
+            "question": "把进度差换成下一局的绝对进度，或把各轮一起归一化，哪项影响更大？p@3 为什么不是第三次单独的成功率？",
+            "url": "https://arxiv.org/html/2612.18128v1"
+          }
+        ],
+        "caution": "训练会更新共享策略。奖励落在经验生成这一步，不是对回合内每个动作做同状态反事实比较。四个主基准均为文本环境。"
+      }
+    },
+    {
+      "id": "2612.18403",
+      "label": "WorldMemory",
+      "reason": "机器人掀开红盖以后，剩下两个盖子看起来一样。保持当前画面和动作噪声不变，只交换它们先前记住的颜色位置，能直接检查某次选择是否由历史决定。",
+      "readingGuide": {
+        "essential": true,
+        "role": "回合内历史失效的干预对照",
+        "focus": [
+          {
+            "section": "§4.4 图 4、表 5：只换一次记忆，或每步持续替换",
+            "question": "交换后，机器人是否准确地做出了另一局才正确的动作？表 5 的相对降幅能否直接当作成功率下降的百分点？",
+            "url": "https://arxiv.org/html/2612.18403v1"
+          },
+          {
+            "section": "§4.3 表 3、§4.4 图 5：历史重建和遗忘",
+            "question": "比较同样隔了 16 次决策的组，模型选对的是什么？为什么这个指标不能当成整项任务的恢复率？",
+            "url": "https://arxiv.org/html/2612.18403v1"
+          }
+        ],
+        "caution": "需要预训练和任务示范。跨任务交换记忆是人为破坏输入，不是跨任务迁移，也没有给出在线识别错误记忆的触发器。"
+      }
+    },
+    {
+      "id": "2612.19034",
+      "label": "PLAMI",
+      "reason": "夹爪先抓住又滑落，最后一帧只能看到物体还在桌上。把事件和关键帧拼起来，智能体才能判断是继续执行、再试一次，还是直接接管。",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结策略的单回合恢复",
+        "focus": [
+          {
+            "section": "§3.3–3.4、表 1：多给重试机会还是允许接管",
+            "question": "同样 15 个任务中，只重试、禁止直接控制和完整系统各有多少成功？能把全部差值算成监测器贡献吗？",
+            "url": "https://arxiv.org/html/2612.19034v1"
+          },
+          {
+            "section": "§4.2–4.3 表 1 与表 3：终止信号和评测范围",
+            "question": "如果直接提供模拟器成功信号，结果如何变化？15 个消融任务和 50 个完整任务的总分为什么不能混用？",
+            "url": "https://arxiv.org/html/2612.19034v1"
+          }
+        ],
+        "caution": "执行报告主要在一次策略调用之后供智能体回看。直接控制还能代做子任务，不等于连续故障检测，也没有单独测出健康状态误干预率。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 14 日｜怎么证明经验真的改变了下一次决策？\n\n今天从 arXiv 新公告中选出 **7 篇新稿，另列 2 篇修订**。新稿均为 12 月 11 日首投、14 日发现。两条研究线各推荐两篇，其他三篇作为实验对照。没有核实到同时满足本期严格定义与任务划分要求的跨任务 WAM 主推。\n\n## ysk｜把练习材料和学习方法分开看\n\n**首读 [RePract，§4.3 图 4、附录 B.3 表 5](https://arxiv.org/html/2612.18043v1)。** 齿轮平放时已经会装，碰到齿尖卡住却不会。如果模拟器只能造出平放的齿轮，再多练也碰不到这个问题。RePract 根据部署时的失败记录调整模拟器和练习样本，再让编程智能体改写恢复程序。初始装配程序不变，恢复代码与练习分布都在变。六项仿真任务共 300 个留出布局，成功率从第 0 轮的 45.0% 到第 3 轮的 71.7%。这个趋势本身还分不清谁起作用。\n\n最有用的是只看齿轮的另一个实验。两组各换五个新智能体，从头写恢复程序，给相同的 20 次练习预算。用第一轮或第三轮生成器供题，测试均值为 **37.4/50 和 40.6/50**。若按仿真验证选择最终程序，则是 **37/50 和 39/50**，后者救回原本失败的 13 例中的 2 例。测试集最好成绩 43/50 不能当成部署前能选出的成绩。真机实验另见表 2，两项任务各 10 次。这里改变的是程序和训练案例，不是给冻结 WAM 加一个记忆库。\n\n**再读 [VEL，式（7）、（10）和表 3](https://arxiv.org/html/2612.18128v1)。** 假设某局的可验证进度为 0.3，读过经验后下一局升到 0.6，写经验的部分获得 +0.3；执行动作的部分仍按是否完成任务得分。作者把第一次到第二次、第二次到第三次的经验分组比较，避免拿早期的大幅进步和后期的小幅改进直接竞争。这是对公式的举例，不是论文中的观测值。\n\n以 Qwen3-4B 在扫雷任务上的实验为例，三次以内至少成功一次的比例，完整方法为 **88.3%**，用下一局绝对进度代替进度差为 **72.7%**，跨轮混合归一化为 **53.9%**。这是累计成功率，不是第三局的胜率。作者训练共享策略，四个主基准都是文本环境。相同轮次也不等于相同状态，因而不能证明某个具体动作造成了下一局的提升。\n\n## ls｜先证明历史会左右动作，再看谁能救回失败\n\n**首读 [WorldMemory，§4.4 图 4、表 5、图 5](https://arxiv.org/html/2612.18403v1)。** 两局里绿色积木分别藏在中间和右边。机器人揭开红色以后，研究者固定各自画面、指令、机器人状态、近期动作和去噪噪声，只交换记忆。两次都揭出了蓝色，而且选择恰好在另一局才正确。这个错法比单纯掉分更有说服力：动作跟着被换进去的历史走了。\n\n另一组实验每次决策都换入别的任务的记忆。Cover Blocks 成功率相对正常执行下降 **88.89%**，清零则下降 **84.85%**。这些是相对降幅。图 5 又把问题缩小到第一次揭盖：相隔 16 次决策，有历史重建训练时选对 **30/30**，无此训练为 **1/30**。模型训练时既回忆过去又预测未来，推理时动作模块读取记忆和未来特征；测试时无需重建过去。它证明错误历史能带偏决策，没有证明在线系统能识别何时该清空记忆。\n\n**再读 [PLAMI，§3.3–3.4 和表 1](https://arxiv.org/html/2612.19034v1)。** 冻结的视觉语言动作策略执行一段后，智能体根据夹爪事件、状态和关键帧判断进度。失败后最多再试两次，仍然不行才可直接控制。RoboCasa365 的同一组 15 个任务各测 10 次：单独策略 **41.3%**，允许共三次尝试 **53.3%**，保留智能体但禁用直接控制 **52.0%**，完整系统 **80.0%**。\n\n直接接管可以恢复现场，也可能直接做完子任务。因此 80% 与 52% 的差距不能全部归给检测器。再看去掉视觉核查的 **74.7%**，以及给模拟器成功信号的 **93.3%**，能看出“能否判断完成”也会影响分数。表 3 的全套 50 任务为 71.4%，另有 UR5 真机实验；这里不是对冻结 WAM 的直接测试。\n\n两篇旧稿值得回看：[PAIRS v2](https://arxiv.org/html/2612.06903v2)换了结果和基线数字，[RAEM v2](https://arxiv.org/html/2612.12668v2)修订了随机种子说明。具体差异、另外三篇候选及资源核验见[筛选依据](#screening)；作者、题名和版本时间见[完整候选](#candidates)。\n\n**English.** RePract separates the practice generator from the learner, and VEL assigns credit to experience writing. WorldMemory tests whether swapped histories change decisions; PLAMI separates retries from direct intervention. PAIRS and RAEM are revisions, not new submissions.",
+  "appendixMarkdown": "## 检索范围与去重\n\n洛杉矶 12 月 14 日发现。常规增量从上次成功检索前 48 小时（12 月 11 日 16:04 UTC）开始；另覆盖 14 日整批公告，避免周末公告延迟漏掉较早提交的稿件。日期字段下界扩到 11 日 00:00 UTC 以容纳这批稿件。7 篇 v1 均为 11 日首投；另两篇是 11 日修订的旧稿。未把公告日期当作投稿日期。\n\n[cs.RO](https://rss.arxiv.org/rss/cs.RO) 147、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 381、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 149、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 360、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 261 条。五个来源均返回有效公告，按基础关键词合并编号后为 185 条，含旧稿。综合 API 取最近更新 100 条；跨任务 WAM、逐步信用分配、视频异常和机器人恢复定向 API 分别返回 31、50、50、50 条，另核对公告标题、论文方法与实验。各来源重叠，不能相加。按无版本编号和规范化标题核对正式库、历史简报和前期记录。限量检索不代表全网覆盖。\n\n## 两条线的完整候选和初筛\n\n**ysk：4 → 3 → 首读 RePract。** 它将练习数据生成器和恢复程序分开检验。第二篇 VEL 直接对经验写入分配奖励；VTA 有真机任务留出，适合借评测，机制不属于严格的动作条件预测。RAS-WAM 保留为训练监督对照。\n\n**ls：4 → 3 → 首读 WorldMemory。** 固定当前输入换历史，是定位错误信息来源最直接的实验；第二篇 PLAMI 进一步分离重试和接管。SLEEVE 有触发、退出的明确规则，但介入发生在训练期；RAS-WAM 是两栏共用的鲁棒性参考，题录只存一次。\n\n初筛判断按创新／方法／实验／写作／相关性打分，权重为 30%／25%／25%／10%／10%，各项满分 5。分数不是作者指标，按栏内研究问题选读。\n\n| 栏目 | 候选 | 五维 | 加权 | 主要限制 |\n| --- | --- | --- | --- | --- |\n| ysk | RePract | 4/4/4/4/5 | 4.10 | 新学习者对照只做齿轮任务 |\n| ysk | VEL | 4/4/4/4/5 | 4.10 | 同轮次不能替代同状态比较 |\n| ysk | VTA | 4/4/4/4/3 | 3.90 | 真机基线试验次数不同 |\n| ls | WorldMemory | 4/4/4/4/5 | 4.10 | 人工替换记忆不等于自然失效 |\n| ls | PLAMI | 3/4/4/4/5 | 3.80 | 接管还可能直接完成子任务 |\n| ls | SLEEVE | 3/4/3/4/4 | 3.45 | 真机曲线为单种子 |\n| 共用 | RAS-WAM | 3/4/3/4/3 | 3.35 | 测场景扰动，不是未见任务 |\n\n新稿标签可重叠：机器人 6、世界模型 3、世界动作模型 2、Agent Memory 2、RSI 1、Agent RL 1。没有入选的弱监督视频异常检测直接基线。VEL 归 Agent RL，不把其同任务反复尝试当作 WAM 跨任务结果。\n\n## 三篇对照和 WAM 专项\n\n- [VTA，式（2）–（3）、表 III](https://arxiv.org/html/2612.19032v1)：先按当前画面和指令生成视频计划，再由逆动力学模块编译为动作相关记忆，执行策略根据新观测反馈控制。约 20 小时目标机器人示范用于适配，五项真机测试任务从适配集排除，无对应任务微调；未核实预训练全程无重叠。VTA、π0.5、Fast-WAM 平均成功率为 81%、14%、4%，各任务各 20 次；Astra 直接控制为 84%，每任务仅 5 次。这个留出协议很有参考价值，但式（2）并未以候选动作作为视频预测条件，式（3）再反推动作，不按严格联合预测 WAM 主推。RoboTwin Clean2Random 的 83.8% 是场景迁移，不能替代这张表。\n- [SLEEVE，图 1](https://arxiv.org/html/2612.18798v1)：用已有价值网络估计的动作价值趋势决定何时请求人工接管，斜率不为正时触发。触发器免另训，但策略和价值网络仍在线微调。真机 USB 插入比人工决定接管少用 31% 专家步数，防水接头反而多用 10%；发生滑脱后，等价值恢复到历史峰值会拖延交还控制。不能把训练期专家用量解释成部署期的误报率。\n- [RAS-WAM，表 1–3](https://arxiv.org/html/2612.18449v1)：训练时提高任务区域的视频损失权重，部署不增加分支。LIBERO-Plus 按回合汇总从 Fast-WAM 的 50.25% 到 58.67%；RoboTwin 五项任务每项给 500 条训练示范，均值从 82.2% 到 86.6%。新指令、不同光照和相机位置都不是留出任务身份。\n\n单独检索 cross-task / task generalization、unseen tasks、zero-shot transfer、few-shot adaptation。WorldMemory 在 RMBench 的 9 个任务上联合训练，每任务 50 条示范；RoboMemArena 的 26 个任务每项 100 条。动作模块读取未来和记忆，但换错记忆是干预，不是新任务迁移。PLAMI 使用冻结 VLA；真机策略已在 4 项任务上各用 50 条示范微调。以上没有核实到兼具严格 WAM 机制和明确跨任务证据的新主推。\n\n## 版本更新：只修正读法，不重复推荐\n\n- PAIRS：对照 [v1 表 1](https://arxiv.org/html/2612.06903v1) 与 [v2 表 1](https://arxiv.org/html/2612.06903v2)。八任务动力学变化下，旧版冻结基线与方法为 42.6% / 55.8%，新版为 43.5% / 69.6%。两版基线不同，应在版内读作 +13.2 和 +26.1 个百分点，不能把两版差额当作同协议算法增益。它从还原到同一起点的多条实测动作结果学偏好，冻结世界模型和基础控制器，但训练小型动作适配器。动力学扰动不是新任务。[代码及 24 个适配器检查点](https://github.com/OpenCausaLab/PAIRS)。\n- RAEM：对照 [v1](https://arxiv.org/html/2612.12668v1) 与 [v2](https://arxiv.org/html/2612.12668v2) 附录 Inference 的 RoboMME 段。原文从 3 个随机种子 × 3 个检查点改为 4 × 3，每次覆盖 16 项任务、800 个回合。12 次评估不是 12 个独立种子。作者也声明修订了 RoboMME 表格；这里不推断改动缘由或新增训练次数。\n\n## 可复现性\n\n[WorldMemory 仓库](https://github.com/liujiahao2077/WorldMemory)提供代码和两套仿真基准的检查点说明；[PLAMI 仓库](https://github.com/sarapieri/plami)有实现，未核实完整策略权重。RePract 使用编程智能体和仿真练习，PLAMI 的主实验调用外部智能体。其余未列明的代码或权重均未核实，不等于未开源。所有工作均按 arXiv 预印本记录，没有用作者自述替代正式录用证据。单 A800 评估可行性未知。",
+  "candidates": [
+    {
+      "id": "2612.18043",
+      "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+      "authors": [
+        "Zhiling Chen",
+        "Jingzhan Ge",
+        "Guanxiang Jing",
+        "Ruimin Chen",
+        "Mohsen Imani",
+        "Farhad Imani"
+      ],
+      "published": "2026-12-11T06:42:45Z",
+      "updated": "2026-12-11T06:42:45Z",
+      "version": "2612.18043v1",
+      "url": "https://arxiv.org/abs/2612.18043v1",
+      "topics": [
+        "robotics",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.18128",
+      "title": "VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents",
+      "authors": [
+        "Zhengzhou Cai",
+        "Yuxin Chen",
+        "Siyue Hao",
+        "Ziang Ye",
+        "Zihan Wang",
+        "Zhiyuan Yao",
+        "Fan Wu",
+        "Qi Gu",
+        "Xiang Wang",
+        "An Zhang"
+      ],
+      "published": "2026-12-11T08:11:54Z",
+      "updated": "2026-12-11T08:11:54Z",
+      "version": "2612.18128v1",
+      "url": "https://arxiv.org/abs/2612.18128v1",
+      "topics": [
+        "agent-memory",
+        "Agent RL"
+      ]
+    },
+    {
+      "id": "2612.18403",
+      "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
+      "authors": [
+        "Jiahao Liu",
+        "Yupeng Zheng",
+        "Chaoyue Li",
+        "Yuhang Zheng",
+        "Zhongpu Xia",
+        "Haoran Li",
+        "Dongbin Zhao"
+      ],
+      "published": "2026-12-11T12:06:19Z",
+      "updated": "2026-12-11T12:06:19Z",
+      "version": "2612.18403v1",
+      "url": "https://arxiv.org/abs/2612.18403v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "world-action-models",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.19034",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "published": "2026-12-11T18:59:41Z",
+      "updated": "2026-12-11T18:59:41Z",
+      "version": "2612.19034v1",
+      "url": "https://arxiv.org/abs/2612.19034v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.19032",
+      "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+      "authors": [
+        "Juncheng Mu",
+        "Chengyu Bai",
+        "Longfei Li",
+        "Chenxiao Zhang",
+        "Youliang Zhang",
+        "Shaoting Qiao",
+        "Heyuan Yao",
+        "Hao Luo",
+        "Zhilong Zhang",
+        "Guanghao Li",
+        "Shanghang Zhang",
+        "Boyi Li",
+        "Huazhe Xu",
+        "Qian Wang"
+      ],
+      "published": "2026-12-11T18:59:17Z",
+      "updated": "2026-12-11T18:59:17Z",
+      "version": "2612.19032v1",
+      "url": "https://arxiv.org/abs/2612.19032v1",
+      "topics": [
+        "robotics",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.18798",
+      "title": "SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning",
+      "authors": [
+        "Karyna Volokhatiuk",
+        "Miguel Angel Rogel Garcia",
+        "Nicholas A. Rhinehart",
+        "Jonathan Kelly"
+      ],
+      "published": "2026-12-11T16:35:06Z",
+      "updated": "2026-12-11T16:35:06Z",
+      "version": "2612.18798v1",
+      "url": "https://arxiv.org/abs/2612.18798v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.18449",
+      "title": "Fast Inference, Better Generalization: Region-Aware Supervision for World Action Models",
+      "authors": [
+        "Xiaoyang Liu",
+        "Xi Ye",
+        "Mengfei Xia",
+        "Jun Zhu"
+      ],
+      "published": "2026-12-11T12:49:03Z",
+      "updated": "2026-12-11T12:49:03Z",
+      "version": "2612.18449v1",
+      "url": "https://arxiv.org/abs/2612.18449v1",
+      "topics": [
+        "robotics",
+        "world-action-models",
+        "world-models"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2612.06903",
+      "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+      "authors": [
+        "Hanrui Xu",
+        "Zongji Yu",
+        "Bo Peng",
+        "Yingjun Shang",
+        "Run Liu",
+        "Chen Gong",
+        "Chaochao Lu"
+      ],
+      "published": "2026-12-04T05:41:43Z",
+      "updated": "2026-12-11T10:27:58Z",
+      "version": "2612.06903v2",
+      "url": "https://arxiv.org/abs/2612.06903v2",
+      "topics": [
+        "robotics",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.12668",
+      "title": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
+      "authors": [
+        "Deshu Chen",
+        "Yuchen Liu",
+        "Xigui Li",
+        "Chao Qu",
+        "Yuan Qi"
+      ],
+      "published": "2026-12-08T07:52:36Z",
+      "updated": "2026-12-11T03:47:28Z",
+      "version": "2612.12668v2",
+      "url": "https://arxiv.org/abs/2612.12668v2",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    }
+  ]
+}
