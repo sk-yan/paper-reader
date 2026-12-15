@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-15",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.22378",
+        "label": "MRAS-WM",
+        "reason": "机器人只试了一条推法，怎样让这次误差帮助下一轮比较其他推法？作者保留一个跨回合更新的小型校正器。最值得看的是：排序变准之后，实际推得一定更好吗？",
+        "section": "表 I、图 5：在线校正和离线标定",
+        "question": "相同的 27 个参数，一个持续更新、一个提前标定。哪一个更会挑动作？哪一个曾经把物体推得更接近目标？",
+        "sectionUrl": "https://arxiv.org/html/2612.22378v1"
+      },
+      {
+        "id": "2612.21000",
+        "label": "I-WAM",
+        "reason": "只看一段人类视频，机器人如何知道要拿哪个物体，而不是机械复刻手走过的路线？把交互对象、抓放状态和相对位置分开监督，再看换任务时还能保留多少收益。",
+        "section": "§4.1–4.2 表 3：43 项适配，7 项留出",
+        "question": "测试时各方法得到的是文字还是人类视频？为什么同样看视频的 HOST 和去掉交互监督的版本比文字基线更有解释力？",
+        "sectionUrl": "https://arxiv.org/html/2612.21000v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.19947",
+        "label": "Knowing When to Stop",
+        "reason": "有的机器人已经摆好物体，却在下一步又碰掉了它。作者让同一初始状态下的一局照常运行、另一局允许提前停，直接数出哪些原本会失败的被保住了，哪些原本会成功的被停坏了。",
+        "section": "§3.3 式（4）–（5）、§4.1 表 3",
+        "question": "基线本来也会失败的回合，在哪种风险定义下算误停？换定义以后，为什么救回和误伤会同时上升？",
+        "sectionUrl": "https://arxiv.org/html/2612.19947v1"
+      },
+      {
+        "id": "2612.19737",
+        "label": "Free the Normal",
+        "reason": "异常视频里大部分时间也可能正常。如果训练把整段视频都当成反对正常类的证据，模型容易把异常边界向外拖。文章把异常类别判断和正常片段学习拆开，可直接检查哪一项起作用。",
+        "section": "表 2–3：选对正常片段和最终定位",
+        "question": "仅加正常监督为什么几乎不涨分？正常片段命中率翻倍时，异常片段命中率也同步上升了吗？",
+        "sectionUrl": "https://arxiv.org/html/2612.19737v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-12T00:00:00Z",
+  "windowEnd": "2026-12-15T16:10:16Z",
+  "summary": "9 篇新稿。ysk 看冻结世界模型的在线校正和未见任务的单视频示范；ls 看停止误伤与异常视频中的正常片段。",
+  "priorities": [
+    {
+      "id": "2612.22378",
+      "label": "MRAS-WM",
+      "reason": "机器人只试了一条推法，怎样让这次误差帮助下一轮比较其他推法？作者保留一个跨回合更新的小型校正器。最值得看的是：排序变准之后，实际推得一定更好吗？",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结世界模型的跨回合校正",
+        "focus": [
+          {
+            "section": "表 I、图 5：在线校正和离线标定",
+            "question": "相同的 27 个参数，一个持续更新、一个提前标定。哪一个更会挑动作？哪一个曾经把物体推得更接近目标？",
+            "url": "https://arxiv.org/html/2612.22378v1"
+          },
+          {
+            "section": "§V-E、§VI-G 表 III：用什么真值评估",
+            "question": "模拟器分支里未执行的动作结果何时才可见？真机比较配对了哪些条件，校正器是否跨条件保留？",
+            "url": "https://arxiv.org/html/2612.22378v1"
+          }
+        ],
+        "caution": "校正器数值会更新，并非纯检索。任务始终是推同一种物体；改变摩擦和重心属于动力学变化，不是新任务。"
+      }
+    },
+    {
+      "id": "2612.21000",
+      "label": "I-WAM",
+      "reason": "只看一段人类视频，机器人如何知道要拿哪个物体，而不是机械复刻手走过的路线？把交互对象、抓放状态和相对位置分开监督，再看换任务时还能保留多少收益。",
+      "readingGuide": {
+        "essential": true,
+        "role": "未见任务的一段视频示范",
+        "focus": [
+          {
+            "section": "§4.1–4.2 表 3：43 项适配，7 项留出",
+            "question": "测试时各方法得到的是文字还是人类视频？为什么同样看视频的 HOST 和去掉交互监督的版本比文字基线更有解释力？",
+            "url": "https://arxiv.org/html/2612.21000v1"
+          },
+          {
+            "section": "§3.4–3.5 式（9）–（10）、表 6",
+            "question": "训练时的未来预测如何影响动作头？表 6 去掉世界模型特征后的结果，能直接从 RoboTwin 表 3 的分数里相减吗？",
+            "url": "https://arxiv.org/html/2612.21000v1"
+          }
+        ],
+        "caution": "测试不更新参数，但目标任务有人类视频示范；训练使用配对数据和平台适配，不能称为无示范零样本。"
+      }
+    },
+    {
+      "id": "2612.19947",
+      "label": "Knowing When to Stop",
+      "reason": "有的机器人已经摆好物体，却在下一步又碰掉了它。作者让同一初始状态下的一局照常运行、另一局允许提前停，直接数出哪些原本会失败的被保住了，哪些原本会成功的被停坏了。",
+      "readingGuide": {
+        "essential": true,
+        "role": "在线触发与配对误伤",
+        "focus": [
+          {
+            "section": "§3.3 式（4）–（5）、§4.1 表 3",
+            "question": "基线本来也会失败的回合，在哪种风险定义下算误停？换定义以后，为什么救回和误伤会同时上升？",
+            "url": "https://arxiv.org/html/2612.19947v1"
+          },
+          {
+            "section": "§2.2、表 2：成功后再保持 30 步",
+            "question": "首次满足条件、到时仍然满足、停止后仍然满足，分别对应哪一列？哪一个更接近交还控制时的状态？",
+            "url": "https://arxiv.org/html/2612.19947v1"
+          }
+        ],
+        "caution": "停止头需要训练和校准，主要实验是仿真 VLA。避免做坏已完成的任务，与从失败状态主动恢复不是同一能力。"
+      }
+    },
+    {
+      "id": "2612.19737",
+      "label": "Free the Normal",
+      "reason": "异常视频里大部分时间也可能正常。如果训练把整段视频都当成反对正常类的证据，模型容易把异常边界向外拖。文章把异常类别判断和正常片段学习拆开，可直接检查哪一项起作用。",
+      "readingGuide": {
+        "essential": true,
+        "role": "弱监督视频异常检测的训练对照",
+        "focus": [
+          {
+            "section": "表 2–3：选对正常片段和最终定位",
+            "question": "仅加正常监督为什么几乎不涨分？正常片段命中率翻倍时，异常片段命中率也同步上升了吗？",
+            "url": "https://arxiv.org/html/2612.19737v1"
+          },
+          {
+            "section": "表 1、图 4：分阈值读定位结果",
+            "question": "在 UCF-Crime 上比较宽松和严格重叠阈值。均值提高，能否推出起止时刻也同样准确？",
+            "url": "https://arxiv.org/html/2612.19737v1"
+          }
+        ],
+        "caution": "指标是细粒度时间定位的平均 mAP，不是帧级 AUC，也不是部署时的误报率。冻结 CLIP 特征并不代表整个检测器免训练。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 15 日｜换了任务，哪些经验还能用？\n\n本期从 arXiv 公告和定向检索中选出 **9 篇新稿**，首投日期为 12 月 12–14 日。ysk 和 ls 各推荐两篇。跨任务方向最值得区分的是：**测试时看一段示范**，和**拿目标示范再训练**，回答的是不同问题。\n\n## ysk｜先读跨回合校正，再读跨任务示范\n\n**[MRAS-WM｜表 I、图 5](https://arxiv.org/html/2612.22378v1)**\n\n想象机器人推一个 T 形块。物体重心偏了，向左推和向右推的误差并不一样。作者冻结策略与世界模型，每轮从 30 条候选里选一条执行，再用实际落点和预测落点之差更新一个 27 参数的线性校正器。不同候选的接触位置、方向和力臂不同，同一组参数就能给它们不同的修正。部署时只看实际执行的结果；把其他候选也在模拟器里跑一遍，只用于评估。\n\n在 30 种物理条件、每种 160 回合的配对仿真里，选中动作比候选中真实最优动作多付出的代价从 **0.612 降到 0.377**。但用同样 27 个参数提前标定，代价已降到 **0.409**，最大目标覆盖率甚至略高于在线方法（0.773 对 0.763）。因此不能把全部改善都归于在线积累。图 5 还显示在线方法第一局落后，第二局才追上。真机表 III 的 80 对试验中，最大覆盖率从 0.696 到 0.811；这是面积重叠，不是任务成功率。估计值在同一物理条件内跨回合保留，并不证明跨任务迁移。\n\n**[I-WAM｜§3.4–3.5、表 3](https://arxiv.org/html/2612.21000v1)**\n\n人第一次从左边拿杯子，第二次杯子在右边。照搬手的路径会拿错，复用“拿起哪个物体、何时闭手、把它放到哪里”才有用。论文用交互区域、手部状态和相对关系三组表示编码示范。训练时同时预测未来画面和动作；执行时动作头读取世界模型的中间特征、示范信息和机器人状态，不必把未来视频渲染出来。\n\n作者在 RoboTwin 2.0 的 43 项任务上做平台适配，留下 7 项测试。每个测试任务给一段人类视频，不再更新权重。每项 5 个种子、每种子 100 回合，I-WAM 为 **51.69%**，同预算复现的 HOST 为 **43.09%**，去掉交互监督及对应预训练的版本为 **33.29%**。但三块积木堆叠只有 **14%**。这属于未见任务的单视频示范迁移，不是无示范零样本。想看另一种做法，可对照[下方筛选依据](#screening)中的 R²-WAM：每项用 3 条目标示范训练适配器。\n\n## ls｜谁被提前停坏了？哪些正常片段被错当成异常？\n\n**[Knowing When to Stop｜式（4）–（5）、表 3](https://arxiv.org/html/2612.19947v1)**\n\n机械臂把物体放稳后又碰掉，自动在首次成功时结束的评测会漏掉这种失败。作者让冻结的视觉语言动作策略继续运行，另训小型预测头，判断现在停下、保持夹爪指令并让物理仿真继续 30 步后，目标还能否成立。\n\n对同一批 1,000 个 Meta-World 初始场景和匹配种子，原策略保持后成功 **265 次**。保守规则把所有停下后仍失败的回合都算风险，救回 92 次、误伤 1 次，最终 **356 次**。另一条规则只处罚“不停本会成功、停了反而失败”，救回 154 次、误伤 21 次，最终 **398 次**。第二条多保住了 42 局，但也多伤了 20 局。净收益和误伤数要一起读；论文中的 5% 风险预算不能理解为每次触发都至少有 95% 成功率。该实验测的是仿真中何时停，不是失败后如何重新抓取。\n\n**[Free the Normal｜表 1–3](https://arxiv.org/html/2612.19737v1)**\n\n一段视频只标注“发生过异常”，并不等于每一秒都有异常。SD-MIL 让异常类别之间先做区分，再单独挑出正常得分比异常得分高的片段，用软标签教模型认正常。这样，异常视频里的普通片段不必为整段标签承担相反的学习信号。\n\n先看 XD-Violence 的消融：原方法平均 mAP 为 **35.56**，直接加正常监督只有 **35.58**；拆开异常分类并按相对分数选片段达到 **36.04**，两项配合才到 **37.04**。表 3 里的正常片段选择命中率从 32.19% 到 72.91%，异常片段命中率却从 69.68% 到 68.21%。因此不能笼统地说“两类片段都选得更准”。在 UCF-Crime 上，平均 mAP 从 13.94 到 16.11，但最严格的 0.5 重叠阈值下只从 6.12 到 6.26。若关心边界定位，应该单看这一列。\n\n[完整候选与原文](#candidates) · [筛选、资源和覆盖缺口](#screening)\n\n**English.** MRAS-WM improves action ranking with a persistent online corrector. I-WAM tests unseen tasks with one human demonstration and no test-time weight update. The stopping study counts rescues and harms separately, while SD-MIL isolates the role of normal snippets in weakly supervised anomaly localization.",
+  "appendixMarkdown": "## 日期、来源及覆盖缺口\n\n洛杉矶 12 月 15 日发现。常规窗口从上次成功查询前 48 小时（12 月 12 日 16:03 UTC）起，并补查当天整批公告。为保留较早提交、今天才公告的稿件，日期字段下界扩到 12 日 00:00 UTC。9 篇均为 v1，无重复推荐。昨日 WorldMemory 出现 v2，核对[初版](https://arxiv.org/abs/2612.18403v1)和[修订版](https://arxiv.org/abs/2612.18403v2)后发现项目入口变化，摘要主要结果相同；未确认有实质实验更新，故不单列，不代表两版全文完全一致。\n\n[cs.RO](https://rss.arxiv.org/rss/cs.RO) 273、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 751、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 339、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 836、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 610 条。五源基础主题命中去重后 394 条，包含修订。综合 API 首次超时，重试成功返回最近更新 100 条。信用分配定向 API 返回 50 条；WAM 迁移与机器人恢复定向 API 遇到 429 限流，视频异常定向 API 超时。补查公开检索和 arXiv 固定版本页，仍可能漏检。去重依据为去版本编号、规范化标题、正式库和历期候选记录，数量不是全网统计。\n\n## 筛选顺序\n\n**ysk：5 篇 → 3 篇 → 首读 MRAS-WM。** 它提供持续校正和固定参数标定的同维度比较；第二篇 I-WAM 的优势是测试时不更新权重且有明确留出任务。R²-WAM 是第三篇，适合做有目标示范、允许训练的对照。另外保留 HomeWiki 和 Spotlight-WAM。\n\n**ls：4 篇 → 3 篇 → 首读 Knowing When to Stop。** 这项工作的误伤定义能直接约束干预决策。Free the Normal 为视频异常方向提供同骨干训练消融；DuplexWAM 用不同方式破坏历史输入，适合借鉴诊断。WAMU 用来区分表征里存在信息和控制器真正使用信息。\n\n五维依次为创新、方法、实验、写作、相关性，权重 30%、25%、25%、10%、10%，单项满分 5。以下仅是根据已读方法和实验作出的初筛判断，不是论文的质量认证。\n\n| 栏目 | 候选 | 五维 | 加权 | 决定排序的证据或限制 |\n| --- | --- | --- | --- | --- |\n| ysk | MRAS-WM | 4/4/4/4/5 | 4.10 | 同参数量校正器，按物理条件配对；仅推块 |\n| ysk | I-WAM | 4/4/4/4/5 | 4.10 | 43/7 明确划分，目标任务有人类视频 |\n| ysk | R²-WAM | 4/4/4/4/4 | 4.00 | 历史选择对照明确，需训练新残差 |\n| ysk | HomeWiki | 3/4/4/4/4 | 3.70 | 固定执行器，文本环境换房间 |\n| ysk | Spotlight-WAM | 3/4/4/4/3 | 3.60 | 目标任务已给示范，重点是换场景 |\n| ls | Knowing When to Stop | 4/4/4/4/5 | 4.10 | 同场景实跑并分计误伤；标签需分支仿真 |\n| ls | Free the Normal | 3/4/4/4/5 | 3.80 | 分离挑片段和定位，严格阈值改善小 |\n| ls | DuplexWAM | 3/4/4/4/4 | 3.70 | 记忆材料匹配，无在线触发评测 |\n| ls | WAMU | 4/3/3/4/3 | 3.40 | 多骨干诊断，不能仅凭探针分数定位错误 |\n\n按重叠标签计：机器人 7、世界模型 6、WAM 5、Agent Memory 2、弱监督视频异常 1。RSI 与多轮 Agent RL 逐步信用分配均无合适新稿入选；没有把机器人的物理候选排序当作 Agent RL 逐步归因。\n\n## 另外五篇怎么读\n\n**[R²-WAM，§2.1、§5.1–5.3 表 1](https://arxiv.org/html/2612.20948v1)**：35 个 LIBERO 目标任务与初始训练、历史库、开发集分离，每个目标提供 3 条示范、评估 50 回合。冻结 FastWAM 基座和 15 个历史适配器，分别按视频、上下文、动作三条路径估计旧模块能否降低目标损失，学习组合后再训练新残差。新适配器为 **57.9%**，从训练好的库随机选为 **65.7%**，按目标损失选为 **72.2%**。严格说，选择策略贡献的对应差值是 6.5 个百分点，14.3 个百分点还包含有无历史等差异。只组合历史、不学新残差仅 0.9%。真机另有 NERO 单项贴胶带实验。属于跨任务少样本训练；下游只优化动作，未来视频到动作的信息流被阻断，不可当作在线显式推演未来的证据。\n\n**[HomeWiki，§V–VI 表 I](https://arxiv.org/html/2612.21549v1)**：固定文本智能体，分别用 500 项任务建库，冻结后在 ALFWorld 的 134 项未见房间任务上测试。无记忆 11.4%、知识图谱 49.5%、Wiki 50.5%。两种记忆相差 1 个百分点，区间为 −6.5 到 +8.5，不能断言 Wiki 更强。测试对象是文本环境，物体与用具类型见过，不是机器人闭环跨任务验证。\n\n**[Spotlight-WAM，§3.3、表 5](https://arxiv.org/html/2612.22905v1)**：标明当前要操作哪个物体，联合训练未来目标图和动作。免训练的是目标定位器。RoboTwin 的 47 项任务各给 1 或 5 条示范，留出场景上相对 Flex-π† 分别为 **41.4% 对 36.5%**、**79.3% 对 74.5%**。真机另测新物体。目标任务已经做过少样本训练，不能把换布局和指令改写算成未见任务。\n\n**[DuplexWAM，表 2–5](https://arxiv.org/html/2612.20826v1)**：全分辨率首帧保存初始位置，压缩关键帧和文字记录中间进度，独立记忆模块每次重规划只编码一次。相同的 1,264 个历史词元，直接拼入视频模块与单独处理在 RMBench 上分别为 **43.0% 和 72.6%**；推理时去首帧降到 26.2%。三个模块共同微调，9 项任务各 50 条示范，每回合清空历史。真机两项各用 21 条示范微调，共成功 34/40。它支持回合内记忆分工，不验证跨局复用。\n\n**[WAMU，表 1–2](https://arxiv.org/html/2612.21654v1)**：对三套自注意力模型，探针读出接触的准确率为 0.968、0.976、0.974，随机场景成功率却为 14.1%、23.0%、26.0%。看动作分支如何读取视频信息，比只看能否解码出接触更有用。这是不同预训练与耦合方式的分析，包含真机实验；RoboTwin Clean2Rand 是同任务分布变化，不是目标任务留出。\n\n## WAM 专项和资源核验\n\n按 cross-task / task generalization、unseen tasks、zero-shot transfer、few-shot adaptation 分别核对。I-WAM 式（9）联合训练未来视频和动作，式（10）用世界模型特征闭环控制。主训练约 4,400 对人机视频，再做平台适配；测试只看一段示范、不调权重。它与 R²-WAM 的三示范训练不应放进同一零样本排名。没有核实到适合主推的无目标示范零样本工作。\n\n[MRAS-WM 项目页](https://mras-wm.github.io/)和 [DuplexWAM 项目页](https://duplex-wam.github.io/)可访问，不等于完整代码和权重已开放。Free the Normal 论文所列代码地址本次返回 404，未核实可用仓库。其余未列出代码或权重的条目均为公开情况未知。按预印本列示，不用作者自述替代正式录用证据。\n\nI-WAM 附录列出第 4 阶段使用 8 张 H800；DuplexWAM 报告 8 卡微调。Free the Normal 冻结 CLIP 特征，检测模型在单张 RTX A6000 上训练 10 轮。MRAS-WM 的 1.5 毫秒是 CPU 上校正步骤的耗时，不是全系统时延。单 A800 能否完成各项评估均未核实。",
+  "candidates": [
+    {
+      "id": "2612.22378",
+      "title": "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
+      "authors": [
+        "Taiyo Shimada",
+        "Takahiro Nozaki"
+      ],
+      "published": "2026-12-14T14:46:03Z",
+      "updated": "2026-12-14T14:46:03Z",
+      "version": "2612.22378v1",
+      "url": "https://arxiv.org/abs/2612.22378v1",
+      "topics": [
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.21000",
+      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "authors": [
+        "Wenzhen Li",
+        "Haojian Huang",
+        "Chenxu Zhang",
+        "Xiaofang Wu",
+        "Pingrui Zhang",
+        "Yanrui Liu",
+        "Li Zhang",
+        "Dongfu Yin"
+      ],
+      "published": "2026-12-13T17:48:03Z",
+      "updated": "2026-12-13T17:48:03Z",
+      "version": "2612.21000v1",
+      "url": "https://arxiv.org/abs/2612.21000v1",
+      "topics": [
+        "world-action-models",
+        "world-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.19947",
+      "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+      "authors": [
+        "Zerui Yang",
+        "Quan Xue",
+        "Weikang Guo",
+        "Haolin Ruan",
+        "Chaorui Zhang",
+        "Xiyuan Wang",
+        "Xueyan Niu",
+        "Guangcheng Song",
+        "Weixi Zhang",
+        "Wei Han",
+        "Bo Bai"
+      ],
+      "published": "2026-12-12T13:13:41Z",
+      "updated": "2026-12-12T13:13:41Z",
+      "version": "2612.19947v1",
+      "url": "https://arxiv.org/abs/2612.19947v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.19737",
+      "title": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+      "authors": [
+        "Zhanjie Wu",
+        "Mingpi Tan",
+        "Haowei Liu",
+        "Mengjingcheng Mo",
+        "Changjiang Kuang",
+        "Shuang Li",
+        "Jiaxu Leng",
+        "Xinbo Gao"
+      ],
+      "published": "2026-12-12T07:50:46Z",
+      "updated": "2026-12-12T07:50:46Z",
+      "version": "2612.19737v1",
+      "url": "https://arxiv.org/abs/2612.19737v1",
+      "topics": [
+        "弱监督视频异常检测"
+      ]
+    },
+    {
+      "id": "2612.20948",
+      "title": "R²-WAM: Functional Reuse and Refinement of Historical Adaptations for WAMs",
+      "authors": [
+        "Siting Wang",
+        "Huawei Ji",
+        "Cheng Deng",
+        "Minnan Pei",
+        "Xinyu Cui",
+        "Lei Ren",
+        "Kun Zhan",
+        "Yan Xie",
+        "Yuhui Wan",
+        "Haifeng Zhang",
+        "Jun Wang"
+      ],
+      "published": "2026-12-13T16:38:28Z",
+      "updated": "2026-12-13T16:38:28Z",
+      "version": "2612.20948v1",
+      "url": "https://arxiv.org/abs/2612.20948v1",
+      "topics": [
+        "world-action-models",
+        "robotics",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.21549",
+      "title": "A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning",
+      "authors": [
+        "Raphael Schwalb",
+        "Duleesha Gunaratne",
+        "Lucas Cooper",
+        "Jeremia Yovinus",
+        "Leimin Tian",
+        "Dana Kulić",
+        "Madhawa Perera",
+        "Brandon Matthews",
+        "Kavindie Katuwandeniya"
+      ],
+      "published": "2026-12-14T06:06:01Z",
+      "updated": "2026-12-14T06:06:01Z",
+      "version": "2612.21549v1",
+      "url": "https://arxiv.org/abs/2612.21549v1",
+      "topics": [
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.22905",
+      "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+      "authors": [
+        "Shin-Fang Chng",
+        "Hanwen Yang",
+        "Zirui Wang",
+        "Huangying Zhan",
+        "Yi Xu"
+      ],
+      "published": "2026-12-14T18:49:33Z",
+      "updated": "2026-12-14T18:49:33Z",
+      "version": "2612.22905v1",
+      "url": "https://arxiv.org/abs/2612.22905v1",
+      "topics": [
+        "world-models",
+        "world-action-models",
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.20826",
+      "title": "DuplexWAM: Memory Deserves Its Own Expert in World Action Models",
+      "authors": [
+        "Xinyu Wang",
+        "Yuzhuo Chen",
+        "Huafeng Shi",
+        "Yucheng Wang",
+        "Ruicheng Zhang",
+        "Zexuan Yan",
+        "Yinhan Zhang",
+        "Jiahang Tu",
+        "Yikun Miao",
+        "Songlin Tang",
+        "Yulong Xu",
+        "Teng Xi",
+        "Guoxin Zhang",
+        "Pengfei Wan",
+        "Yue Ma"
+      ],
+      "published": "2026-12-13T14:43:35Z",
+      "updated": "2026-12-13T14:43:35Z",
+      "version": "2612.20826v1",
+      "url": "https://arxiv.org/abs/2612.20826v1",
+      "topics": [
+        "world-models",
+        "world-action-models",
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.21654",
+      "title": "WAMU: Understanding How World Action Models Use Video Representations to Generalize",
+      "authors": [
+        "Lishan Yang",
+        "Ruibiao Zhu",
+        "King Hang Wong",
+        "Chang Dong",
+        "Xiulin Cui",
+        "Lingqiao Liu",
+        "Feras Dayoub"
+      ],
+      "published": "2026-12-14T07:26:35Z",
+      "updated": "2026-12-14T07:26:35Z",
+      "version": "2612.21654v1",
+      "url": "https://arxiv.org/abs/2612.21654v1",
+      "topics": [
+        "world-models",
+        "world-action-models",
+        "robotics"
+      ]
+    }
+  ],
+  "updates": []
+}
