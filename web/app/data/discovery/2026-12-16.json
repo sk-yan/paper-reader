@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-16",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.24235",
+        "label": "ARISE",
+        "reason": "同一条抓取规则可能帮到一个任务，却让另一项任务退步。ARISE 在执行前检查轨迹，事后再修改共享规则。读它时先看作者怎样决定一条修订可以留下，再看换掉动作策略还能不能用。",
+        "section": "§IV-C、§V-B：修订验收与跨策略复用",
+        "question": "哪些任务必须改进，哪些任务只需不退步？把同一棵技能树换到 LingBot-VLA2 上，换的是动作来源还是任务本身？",
+        "sectionUrl": "https://arxiv.org/html/2612.24235v1"
+      },
+      {
+        "id": "2612.25122",
+        "label": "RoboRSIBench",
+        "reason": "练习时有一次做到满分，可能只靠某次恰好的布局。这里把可继承的经验锁定，让每个新场景只能尝试一次，再分别比较没练过、练过目标和只练过前置任务。",
+        "section": "表 6、表 9：同一目标，不同练习历史",
+        "question": "两个智能体的平均成功率都多了 5.3 个百分点，收益来自同一批任务吗？找一项两者都退步的任务。",
+        "sectionUrl": "https://arxiv.org/html/2612.25122v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.24820",
+        "label": "ReSET",
+        "reason": "一次动作抖动未必需要接管，持续偏离才值得警惕。论文从首次报警的同一个模拟器状态分出两条轨迹，能直接看到接管救回多少失败，又破坏了多少原本会成功的回合。",
+        "section": "§4.3 表 3：同一报警状态，接管还是继续",
+        "question": "DeepSeek 分支救回 20 次、误伤 8 次，分母是全部回合还是已报警回合？为什么关微波炉门的结果恰好相反？",
+        "sectionUrl": "https://arxiv.org/html/2612.24820v1"
+      },
+      {
+        "id": "2612.24268",
+        "label": "WM-Horizon",
+        "reason": "机器人一次预测一串动作，不必把整串全部执行完。作者保持生成结果不变，只决定何时重新观察。关键对照是随机策略也用相似的执行长度，唯独不知道当前动作块的情况。",
+        "section": "表 4：保持长度分布，打乱与当前动作块的对应",
+        "question": "同样先用固定步数热身，随机抽取长度和根据当前注意力选长度相差多少？这张表用了几个种子？",
+        "sectionUrl": "https://arxiv.org/html/2612.24268v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-12T16:03:10Z",
+  "windowEnd": "2026-12-16T16:05:18Z",
+  "summary": "10 篇首次入选、1 篇修订。ysk 看跨策略经验复用与负迁移，ls 看报警接管的误伤和冻结 WAM 的重观察时机。",
+  "priorities": [
+    {
+      "id": "2612.24235",
+      "label": "ARISE",
+      "reason": "同一条抓取规则可能帮到一个任务，却让另一项任务退步。ARISE 在执行前检查轨迹，事后再修改共享规则。读它时先看作者怎样决定一条修订可以留下，再看换掉动作策略还能不能用。",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结策略外的经验复用",
+        "focus": [
+          {
+            "section": "§IV-C、§V-B：修订验收与跨策略复用",
+            "question": "哪些任务必须改进，哪些任务只需不退步？把同一棵技能树换到 LingBot-VLA2 上，换的是动作来源还是任务本身？",
+            "url": "https://arxiv.org/html/2612.24235v1"
+          },
+          {
+            "section": "图 2、表 I–II：拆开迭代与执行前检查",
+            "question": "为什么完整系统相对原始策略的 17.4 个百分点，不能全算作三轮经验积累的贡献？",
+            "url": "https://arxiv.org/html/2612.24235v1"
+          }
+        ],
+        "caution": "外部规则离线演化，执行时还有视觉语言模型和三维工具。测试种子留出不等于目标任务未见，跨策略复用也不是跨任务零样本。"
+      }
+    },
+    {
+      "id": "2612.25122",
+      "label": "RoboRSIBench",
+      "reason": "练习时有一次做到满分，可能只靠某次恰好的布局。这里把可继承的经验锁定，让每个新场景只能尝试一次，再分别比较没练过、练过目标和只练过前置任务。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨任务迁移与负迁移评测",
+        "focus": [
+          {
+            "section": "表 6、表 9：同一目标，不同练习历史",
+            "question": "两个智能体的平均成功率都多了 5.3 个百分点，收益来自同一批任务吗？找一项两者都退步的任务。",
+            "url": "https://arxiv.org/html/2612.25122v1"
+          },
+          {
+            "section": "表 7–8：练习峰值、最后一次与独立考试",
+            "question": "练习最高分和最后一次的进度分，为什么都不能直接和考试成功率相减？直接练习覆盖了多少个下游任务？",
+            "url": "https://arxiv.org/html/2612.25122v1"
+          }
+        ],
+        "caution": "每个目标只考 5 个种子；前置任务的练习总预算可能更多。未见仅指未练习该目标，不保证基础模型预训练没见过它。"
+      }
+    },
+    {
+      "id": "2612.24820",
+      "label": "ReSET",
+      "reason": "一次动作抖动未必需要接管，持续偏离才值得警惕。论文从首次报警的同一个模拟器状态分出两条轨迹，能直接看到接管救回多少失败，又破坏了多少原本会成功的回合。",
+      "readingGuide": {
+        "essential": true,
+        "role": "在线报警与配对干预",
+        "focus": [
+          {
+            "section": "§4.3 表 3：同一报警状态，接管还是继续",
+            "question": "DeepSeek 分支救回 20 次、误伤 8 次，分母是全部回合还是已报警回合？为什么关微波炉门的结果恰好相反？",
+            "url": "https://arxiv.org/html/2612.24820v1"
+          },
+          {
+            "section": "式（3）–（5）、表 1：暂时异常如何消退",
+            "question": "当前动作块与开局、上一块的差别如何进入判断？为什么检测器的误报率不能拿来替代接管的误伤率？",
+            "url": "https://arxiv.org/html/2612.24820v1"
+          }
+        ],
+        "caution": "动作策略冻结，监测器要另训。端到端接管只在 LIBERO-10 的四个任务和已报警状态验证，不能外推成全体任务的成功率增益。"
+      }
+    },
+    {
+      "id": "2612.24268",
+      "label": "WM-Horizon",
+      "reason": "机器人一次预测一串动作，不必把整串全部执行完。作者保持生成结果不变，只决定何时重新观察。关键对照是随机策略也用相似的执行长度，唯独不知道当前动作块的情况。",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结 WAM 的重观察时机",
+        "focus": [
+          {
+            "section": "表 4：保持长度分布，打乱与当前动作块的对应",
+            "question": "同样先用固定步数热身，随机抽取长度和根据当前注意力选长度相差多少？这张表用了几个种子？",
+            "url": "https://arxiv.org/html/2612.24268v1"
+          },
+          {
+            "section": "表 1、补充表 10、表 6：换评测范围",
+            "question": "15 项与全部 50 项的提升幅度差多少？真机 60 次试验里，固定 16 步与动态执行各完成多少次？",
+            "url": "https://arxiv.org/html/2612.24268v1"
+          }
+        ],
+        "caution": "没有训练新权重，但需要校准阈值。重新观察不等于检测到故障；场景随机化与换骨干也不证明未见任务迁移。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 16 日｜旧经验什么时候有用，机器人什么时候该停下来再看？\n\n本期 10 篇首次入选，另核对 1 篇修订。9 篇新稿于 12 月 15 日首投，另 1 篇是补查视频异常方向时发现的 12 月 12 日稿件。以下数字来自原文，不是独立复现。\n\n## ysk｜把经验的贡献从整套系统里拆出来\n\n**[ARISE：换掉动作策略，旧规则还能用吗？](https://arxiv.org/html/2612.24235v1)**\n\n机械臂把杯子挂歪了，可能是抓取就偏了，也可能是到挂钩前没有对准。ARISE 先把任务拆成阶段，每段写清“检查什么、怎样改、何时算完成”。执行前，视觉语言模型对照图像和三维位置检查策略提出的轨迹。执行后，再从失败记录里修改规则。如果改的是多个任务共用的规则，触发修改的任务要变好，抽查的其他使用者也不能退步，才接受修订（§IV-C）。\n\n表 I 中，RoboTwin Hard 的冻结 π0.5 从 **76.8% 到 94.2%**。但这 17.4 个百分点包括了执行前检查和工具的作用。图 2 更接近经验积累问题：第一版规则到第三版只增加 **7.0 个百分点**。同一棵树不修改就换给 LingBot-VLA2，成功率从 92.8% 到 96.0%。这是跨策略复用；每个任务仍有 5 个开发种子和 10 个独立测试种子。RoboDojo 用冻结的 InternW0-Δ，24.0% 到 58.1%，但扩展了规则树。两组都不能当作完全没见过目标任务。\n\n**[RoboRSIBench：同样的平均增益，发生在不同任务上](https://arxiv.org/html/2612.25122v1)**\n\n先看表 7。EmbodiedEvo 在 15 个基础任务上的平均练习峰值为 **88.0 分**，最后一次只有 **59.3 分**。作者把可继承的代码或经验固定下来，每个留出场景只给一次考试机会，避免把反复重试中最好的一次当成稳定能力。\n\n表 9 才看迁移。对 15 个下游任务各用 5 个相同的留出种子，比较完全没练与只练前置任务。EmbodiedEvo 的成功率从 10.7% 到 16.0%，RPent 从 18.7% 到 24.0%。两者都涨 5.3 个百分点，但 RPent 在厨房 B1 的提升恰好被 B2、B3 的退步抵消。厨房 B3 上，两者都从 20% 降到 0%。每项只有 5 次，20 个百分点就是一个成功样本的差距。直接练目标的对照只覆盖 5 个超市任务，且前置任务越多，累计练习预算可能越大。这个协议适合检查负迁移，不能把均值解释成等预算下的普遍收益。\n\n## ls｜先问接管是否有益，再问能否只提前观察\n\n**[ReSET：报警之后，同一局让谁继续？](https://arxiv.org/html/2612.24820v1)**\n\n监测器看当前动作块、它与开局的差异、它与上一块的差异。连续的异常会积累，后续正常证据又能压低之前的怀疑，避免一次抖动永久拉高警报。动作策略冻结，但约 106 万参数的监测器要用整局成败标签训练。表 1 的七组评测覆盖 20,500 条轨迹，汇总误报率为 **12.7%**。这只回答了什么时候响警报。\n\n表 3 的问题不同。在 LIBERO-10 四项任务中，从首次报警的相同状态出发，一边让 π0.5 继续，一边让智能体有限接管，再把剩余时间交回。DeepSeek 这一组的 66 对已报警轨迹中，原策略成功 14 次；接管救回 20 次、误伤 8 次，最终 **14 + 20 − 8 = 26 次**。其中关微波炉门这项，18 对里救回 0 次、误伤 6 次。换 MiniMax-M4 后，50 个核验通过的配对里救回 19 次、误伤 6 次。两组分母不同，不能据此排模型名次。更不能把报警子集的收益当作所有回合的收益。\n\n**[WM-Horizon：干预可以只是少走几步](https://arxiv.org/html/2612.24268v1)**\n\n当动作逐渐更依赖想象的未来而非眼前画面，作者用两类视觉信息的相对注意力决定动作串执行到哪里。模型与生成的动作都不变，只调整重新拍照、重新规划的时刻。表 4 的随机对照保留初始化方式和每项任务的长度分布，却让执行长度与当前动作块脱钩。动态选择成功率 **90.0%**，匹配随机为 **87.6%**；这个对照只用了一个种子。\n\n表 1 的 15 项 RoboTwin 任务上，三种子平均从固定 16 步的 80.53% 到 89.22%。但扩到 50 项后，论文报告相对固定 16 步只高 **1.20 个百分点**。另在三项真机任务上，固定 16 步成功 37/60，动态执行为 51/60。它证明观察时机值得单独控制，不证明注意力比值就是通用故障概率。\n\n[题录与版本](#candidates) · [其余六篇、跨任务核验及评分](#screening)\n\n**English.** ARISE and RoboRSIBench distinguish reusable skills from gains on practiced tasks. ReSET measures both rescues and regressions after alarms. WM-Horizon tests whether observation timing helps beyond matching the distribution of execution lengths.",
+  "appendixMarkdown": "## 覆盖与筛选\n\n洛杉矶 12 月 16 日发现。综合查询从上次成功检索前 48 小时（12 月 13 日 16:06 UTC）回看；上期受限的三个方向沿用各自上次成功时间，补查至 12 月 12 日 16:03 UTC。日期字段使用较早的起点。五个 arXiv 公告均正常返回：[cs.RO](https://rss.arxiv.org/rss/cs.RO) 149、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 453、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 197、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 389、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 333 条。基础主题关键词命中去重后 199 条，其中 v1 有 142 条。综合 API 取最近更新 100 条；跨任务 WAM、信用分配、视频异常和机器人恢复定向查询分别返回 31、50、50、50 条。各来源有重叠，按无版本编号和规范化题名对照正式库、往期简报及历史筛选记录。限量检索不代表全网覆盖。\n\n**ysk：4 篇候选 → 3 篇短名单 → 首读 ARISE。** 它最直接地比较同一套经验如何跨动作策略复用；RoboRSIBench 补充前置任务与负迁移对照；CA-VAL 给出如何验证逐步信用信号的独立标尺。HWM-0 只保留为训练划分参考。\n\n**ls：6 篇候选 → 3 篇短名单 → 首读 ReSET。** 它把报警后继续执行与接管放在同一状态下比较。WM-Horizon 提供不改权重的重观察基线，AMiND 提供改变记忆内容的干预实验。PHASE、Glancer 和 SceneVAU-Bench 分别补足跨骨干、健康回合误报与视频异常评价。\n\n五维依次是创新、方法、实验、写作、相关性，权重为 30%、25%、25%、10%、10%，单项满分 5。这是针对已核读证据的初筛判断。排序优先看是否有能区分竞争解释的对照。\n\n| 栏目 | 候选 | 五维 | 加权 | 最重要的限制 |\n| --- | --- | --- | --- | --- |\n| ysk | ARISE | 4/4/4/4/5 | 4.10 | 跨策略复用不是未见任务 |\n| ysk | RoboRSIBench | 4/4/4/4/5 | 4.10 | 每任务 5 个考试种子，累计预算不等 |\n| ysk | CA-VAL | 4/4/4/4/4 | 4.00 | 数学推理上的离线估计 |\n| ysk | HWM-0 | 证据不足 | — | 未核实训练任务全量交集，不评完整实验分 |\n| ls | ReSET | 4/4/4/4/5 | 4.10 | 接管只测已报警子集 |\n| ls | WM-Horizon | 4/4/4/4/5 | 4.10 | 关键匹配随机对照仅一个种子 |\n| ls | AMiND | 4/4/3/4/5 | 3.85 | 需要按任务微调动作专家 |\n| ls | PHASE | 3/4/4/4/4 | 3.70 | 跨任务实验用的是 VLA |\n| ls | Glancer | 3/4/4/4/4 | 3.70 | 真机误报与仿真恢复是不同试验 |\n| ls | SceneVAU-Bench | 3/4/3/4/4 | 3.45 | 语义判断依赖评审模型 |\n\n新稿按重叠标签计：机器人 8、世界模型 4、WAM 4、Agent Memory 4、RSI 2、逐步信用分配 1、视频异常理解 1。修订不计入；CA-VAL 不是机器人 RSI，SceneVAU-Bench 不是新的弱监督训练基线。\n\n## 另六篇的关键读法\n\n**[CA-VAL，式（1）–（3）、表 3–4](https://arxiv.org/html/2612.23691v1)**：固定数学推理前缀，比较强制走某步后继续采样的答对概率和从原前缀自由续写的答对概率。两者之差才是该步相对当前策略的优势。OLMo-3-7B-Instruct 上，Ans-LogP 区分正确和错误步骤的配对准确率为 65.8%，按优势排序却只有 48.4%；后者最好的是 CPO-Traj，57.1%。两张表使用不同的可比样本集合。它评估冻结模型的信号，不证明拿该信号训练价值头会提高多轮智能体性能。\n\n**[HWM-0，训练阶段 3 与表 2](https://arxiv.org/html/2612.24933v1)**：联合训练视频和动作生成，用同一检查点跑多个基准，不等于没有见过这些任务。训练混合物明确含部分机器人基准的训练划分。RoboDojo 42 项任务三种子总成功率 40.89%，记忆类 66.78%；后者比次优高 9.89 个百分点。报告另含真机实验，未核实逐项训练重叠和目标示范排除情况，只作多任务参考。[官方仓库](https://github.com/HorizonRobotics/HWM)当前可见说明和素材，未核实可运行实现及权重。\n\n**[AMiND，PDF 第 8–11 页、图 4–6](https://arxiv.org/pdf/2612.24836v1)**：进度文字、历史关键帧和当前目标区域分别写入动作模块读取的注意力缓存。把目标帧替换成另一局，机器人往往照着另一局的方向放置。图 4 是删组件后重新训练，图 6 是执行时改写记忆，不能混为同一实验。RMBench 平均 95.8%；真机两任务各 20 次，成功率 100% 和 90%，当前帧 Fast-WAM 为 0% 和 10%。视频专家冻结，动作专家按任务训练，每项 50 条示范中用 45 条训练，另有脚本轨迹。不是跨局免训练方案。[项目页](https://artificer-ai-lab.github.io/AMiND/)标注代码即将发布。\n\n**[PHASE，表 1、表 3](https://arxiv.org/html/2612.24579v1)**：将过去编码为缓存，让当前视觉特征主动读取。RMBench 九个训练任务各用 50 条示范，同配方 OpenWAM 从 26.0% 到 61.6%。另一项 LIBERO-Object 实验训练 7 项、留出 3 项，测试给一段 RGB 示范；先看执行历史再读示范为 66.9%，只读示范为 50.2%，只给指令为 15.3%。这组用的是 X-VLA，不能把它写成 OpenWAM 的跨任务结果。另有 xArm7 真机实验。[仓库](https://github.com/PHASE-Policy/PHASE)目前以说明为主，未确认完整实现和权重。\n\n**[Glancer，图 4、表 6–7](https://arxiv.org/html/2612.24607v1)**：在真机录像上固定严重故障检出数为 24/27，Glancer 在 126 条无故障轨迹里误报 3 条，JEV-27B-VL 误报 49 条。另在仿真里让智能体收到报警后重写程序，Stack 从 75/100 到 86/100，Restack 从 0/100 到 22/100。前者看报警可靠性，后者还受重规划能力影响。监测模型经过微调，不能由这两组数字推出真机救回率。\n\n**[SceneVAU-Bench，表 3、§5.2](https://arxiv.org/html/2612.20127v1)**：这是补查得到的 12 月 12 日稿件。对 4 个数据集的 504 个事件分别核对时间、对象和描述。StreetScene 上 LAVAD 帧级 AUROC 为 0.592，评审判定说中同一异常事件的比例仅 3.4%；QVAD 两项为 0.568 和 26.3%。检测排序与事件解释给出不同结论。它提供评测，不是训练新检测器，也不能用评审一致率替代人工标注的定位指标。\n\n## 版本更新与跨任务核验\n\n**JEPA-TTT**：对比[初版摘要](https://arxiv.org/abs/2610.00722v1)和[修订版图 5 与实验指标定义](https://arxiv.org/html/2610.00722v2)。v2 更明确地把 153% 定义为相对冻结基线的最佳留出规划分提升：每 50 回合评一次，先取三次运行的均值，再从 10 个评测点中取最大值。覆盖 0–500 回合的归一化曲线面积则相对提高 113%。这不是新增 153 个百分点，也不能当成第 500 回合的最终值。它冻结编码器和奖励头，持续训练动力学预测器；测试的是物理变化，不是未见任务。首次提交 9 月 30 日，12 月 15 日修订。\n\n单独查询 cross-task / task generalization、unseen tasks、zero-shot transfer、few-shot adaptation。本期未核实到同时满足未来建模参与控制、任务身份明确留出、目标示范和适配边界清楚的新增 WAM 主推。WM-Horizon 是冻结 WAM 的重观察方法，不是跨任务结果；ReSET 留出的是监测器的测试任务，不等于动作策略从未训练过它。ARISE 主要编辑外部技能树，另用视觉语言模型复核和调整动作。RoboRSIBench 是仿真智能体评测，不能代替 WAM 的迁移证据。\n\nAMiND 网页正文不可用，已用官方 PDF 核对；HWM-0 的 PDF 入口读取失败，已核对官方 HTML 可读部分。除上述资源外，未核实其他候选的完整作者代码及对应权重。所有条目按预印本列示，未将作者自述视为正式录用。ReSET 仅报告监测模块在单张 A800 上的吞吐，不是接管全链路；AMiND 的动作专家训练用 4 张 80GB A100。各方法完整评估能否在单张 A800 上运行仍未知。",
+  "candidates": [
+    {
+      "id": "2612.24235",
+      "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+      "authors": [
+        "Mu Huang",
+        "Yubin Hu",
+        "Liangjun Xing",
+        "Kerui Ren",
+        "Tao Lu",
+        "Bo Dai",
+        "Yinghao Xu"
+      ],
+      "published": "2026-12-15T11:04:56Z",
+      "updated": "2026-12-15T11:04:56Z",
+      "version": "2612.24235v1",
+      "url": "https://arxiv.org/abs/2612.24235v1",
+      "topics": [
+        "robotics",
+        "rsi",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.25122",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "authors": [
+        "Weiye Hu",
+        "Baijun Chen",
+        "Zhangzheng Tu",
+        "Chen Jing",
+        "Zeming Yang",
+        "Zihuan Peng",
+        "Zanxin Chen",
+        "Yuhao Wang",
+        "Shengfang Zhai",
+        "Zihan Yang",
+        "Jiaheng Zhang",
+        "Mingyu Ding",
+        "Weinan Zhang",
+        "Xiaokang Yang",
+        "Yao Mu"
+      ],
+      "published": "2026-12-15T18:54:04Z",
+      "updated": "2026-12-15T18:54:04Z",
+      "version": "2612.25122v1",
+      "url": "https://arxiv.org/abs/2612.25122v1",
+      "topics": [
+        "robotics",
+        "rsi",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.24820",
+      "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+      "authors": [
+        "Guiyi Wu",
+        "Zhuzi Cheng",
+        "Siyuan Xu"
+      ],
+      "published": "2026-12-15T16:32:40Z",
+      "updated": "2026-12-15T16:32:40Z",
+      "version": "2612.24820v1",
+      "url": "https://arxiv.org/abs/2612.24820v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.24268",
+      "title": "When to Observe Again: Adaptive Execution Horizons for World Action Models",
+      "authors": [
+        "Xinyu Shao",
+        "Xiu Li"
+      ],
+      "published": "2026-12-15T11:28:50Z",
+      "updated": "2026-12-15T11:28:50Z",
+      "version": "2612.24268v1",
+      "url": "https://arxiv.org/abs/2612.24268v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.23691",
+      "title": "CA-VAL: Can Language Models Themselves Provide Reliable Step-Level Credit Assignment Signals?",
+      "authors": [
+        "Yingguo Gao",
+        "Zhitong Dong",
+        "Jicai Pan",
+        "Jingting Ding",
+        "Jinjie Gu"
+      ],
+      "published": "2026-12-15T04:08:12Z",
+      "updated": "2026-12-15T04:08:12Z",
+      "version": "2612.23691v1",
+      "url": "https://arxiv.org/abs/2612.23691v1",
+      "topics": [
+        "逐步信用分配"
+      ]
+    },
+    {
+      "id": "2612.24933",
+      "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+      "authors": [
+        "Xinjiang Wang",
+        "Xia Chen",
+        "Zhihao Sun",
+        "Taojun Ding",
+        "Wenhao Hu",
+        "Tingyang Xiao",
+        "Wei Feng",
+        "Yuhan Guo",
+        "Haoyi Jiang",
+        "Yu Zhong",
+        "Wenkang Hu",
+        "Jiawei Li",
+        "Yiwei Jin",
+        "Sicheng Yu",
+        "Mengao Zhao",
+        "Ziang Li",
+        "Chaodong Huang",
+        "Hongyu Xie",
+        "Xinjie Wang",
+        "Sen Wang",
+        "Mengchen Ma",
+        "Zihao Chen",
+        "Zhengmao Sun",
+        "Kun Wu",
+        "Haoran Wang",
+        "Jinchuan Zhang",
+        "Wei Xu",
+        "Ruigang Yang",
+        "Liu Liu",
+        "Zhizhong Su"
+      ],
+      "published": "2026-12-15T17:26:43Z",
+      "updated": "2026-12-15T17:26:43Z",
+      "version": "2612.24933v1",
+      "url": "https://arxiv.org/abs/2612.24933v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.24836",
+      "title": "Mind the Cache: Agentic KV Memory Control for World Action Models",
+      "authors": [
+        "Junyan Wang",
+        "Zheyuan Liu",
+        "Bo Miao",
+        "Kangyi Ji",
+        "Qi Chen",
+        "Yang Bai",
+        "Bingzhang Hu",
+        "Xinyu Zhang",
+        "Feng Zheng",
+        "Anton van den Hengel",
+        "Dong Gong"
+      ],
+      "published": "2026-12-15T16:38:47Z",
+      "updated": "2026-12-15T16:38:47Z",
+      "version": "2612.24836v1",
+      "url": "https://arxiv.org/abs/2612.24836v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.24579",
+      "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+      "authors": [
+        "Zhiwei Yang",
+        "Qingda Hu",
+        "Wanruo Zhang",
+        "Bingqian Wu",
+        "Shanshuai Yuan",
+        "Hanwen Huang",
+        "Bobin Niu",
+        "Zihan Li",
+        "Moyang Liu",
+        "Ziwei He",
+        "Jieru Zhao",
+        "Wenchao Ding"
+      ],
+      "published": "2026-12-15T14:41:05Z",
+      "updated": "2026-12-15T14:41:05Z",
+      "version": "2612.24579v1",
+      "url": "https://arxiv.org/abs/2612.24579v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.24607",
+      "title": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
+      "authors": [
+        "Xudong Li",
+        "Wenqi Guo",
+        "Yingxiang Xu",
+        "Xueyuan Wei",
+        "Kaiwen Song",
+        "Xijie Yang",
+        "Junting Dong",
+        "Haoyu Guo",
+        "Chunhua Shen",
+        "Mulin Yu",
+        "Tao Lu"
+      ],
+      "published": "2026-12-15T14:55:10Z",
+      "updated": "2026-12-15T14:55:10Z",
+      "version": "2612.24607v1",
+      "url": "https://arxiv.org/abs/2612.24607v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.20127",
+      "title": "SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding",
+      "authors": [
+        "Furkan Mumcu",
+        "Lokman Bekit",
+        "Nghia T. Nguyen",
+        "Michael J. Jones",
+        "Anoop Cherian",
+        "Yasin Yilmaz"
+      ],
+      "published": "2026-12-12T17:14:49Z",
+      "updated": "2026-12-12T17:14:49Z",
+      "version": "2612.20127v1",
+      "url": "https://arxiv.org/abs/2612.20127v1",
+      "topics": [
+        "视频异常理解"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2610.00722",
+      "title": "JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts",
+      "authors": [
+        "Zheyuan Zhang",
+        "Suyu Ye",
+        "Nakul Agarwal",
+        "Hossein Nourkhiz Mahjoub",
+        "Ehsan Moradi Pari",
+        "Daniel Khashabi",
+        "Tianmin Shu",
+        "Vaishnav Tadiparthi"
+      ],
+      "published": "2026-09-30T21:13:59Z",
+      "updated": "2026-12-15T16:44:45Z",
+      "version": "2610.00722v2",
+      "url": "https://arxiv.org/abs/2610.00722v2",
+      "topics": [
+        "world-models",
+        "测试时训练"
+      ]
+    }
+  ]
+}
