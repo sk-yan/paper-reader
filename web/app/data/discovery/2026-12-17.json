@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-17",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.26742",
+        "label": "Astra × RoboMME",
+        "reason": "冻结动作策略后，上一局的失败可以改变下一局什么时候停下来复查。论文给出了经验被改写、被引用的完整例子；再看它的配对实验，能分清哪些收益已有对照，哪些还没有。",
+        "section": "§3.4、图 4：一条监督规则怎样被改写",
+        "question": "按钮任务里，为什么机械臂一直没完成，静止监测器却不响？把复查预算从 90 步改成 60 步，究竟改了谁的行为？",
+        "sectionUrl": "https://arxiv.org/html/2612.26742v1"
+      },
+      {
+        "id": "2612.25417",
+        "label": "SkillGEM",
+        "reason": "拉衣角时意外露出一截衣袖，这次动作即使没完成原目标，也可能解决下一次卡住的问题。作者先找反复失败的状态，再据此筛选值得保存的意外效果。",
+        "section": "图 3、图 9：从动作结果提取技能",
+        "question": "两次都让布料发生了变化，为什么其中一次会写成技能、另一次会被丢掉？技能里哪些条件能换到新衣服上？",
+        "sectionUrl": "https://arxiv.org/html/2612.25417v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.27226",
+        "label": "MOSAIC",
+        "reason": "机器人先看完一串事件，之后才收到指令。相同起始状态下，换一条指令就得找另一段历史。它能分开检查检索漏掉了证据，还是策略拿到证据也不会用。",
+        "section": "§5.4 表 3：冻结策略，只替换检索片段",
+        "question": "换成标注证据后，哪项成功率提高了 36 个百分点，哪项反而降低了 16 个百分点？两种结果各排除了什么解释？",
+        "sectionUrl": "https://arxiv.org/html/2612.27226v1"
+      },
+      {
+        "id": "2612.26062",
+        "label": "CORE-VAD",
+        "reason": "拳击馆和街头可能出现相似动作，异常标签却不同。仅按模型当前分数挑训练片段，会让起初被误判为正常的异常一直得不到监督。论文提出了一条不依赖异常分数的补选办法。",
+        "section": "图 1、式（4）–（6）：低分异常如何重新得到监督",
+        "question": "如果异常头一开始就把目标片段打成低分，第二条候选路径依据什么把它找回来？这种偏离一定是异常吗？",
+        "sectionUrl": "https://arxiv.org/html/2612.26062v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-14T15:58:32Z",
+  "windowEnd": "2026-12-17T16:06:12Z",
+  "summary": "9 篇首次入选、1 篇修订。ysk 看跨回合经验和真机技能复用，ls 看历史证据替换与场景变化下的异常误报。",
+  "priorities": [
+    {
+      "id": "2612.26742",
+      "label": "Astra × RoboMME",
+      "reason": "冻结动作策略后，上一局的失败可以改变下一局什么时候停下来复查。论文给出了经验被改写、被引用的完整例子；再看它的配对实验，能分清哪些收益已有对照，哪些还没有。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨回合监督经验",
+        "focus": [
+          {
+            "section": "§3.4、图 4：一条监督规则怎样被改写",
+            "question": "按钮任务里，为什么机械臂一直没完成，静止监测器却不响？把复查预算从 90 步改成 60 步，究竟改了谁的行为？",
+            "url": "https://arxiv.org/html/2612.26742v1"
+          },
+          {
+            "section": "表 1–3、附录 A：冻结的是哪一层",
+            "question": "StopCube 的两组共用同一版经验，而且禁止写入。这个实验能否证明持续积累经验提高了总体成功率？",
+            "url": "https://arxiv.org/html/2612.26742v1"
+          }
+        ],
+        "caution": "97.1% 属于完整系统。任务内经验按回合更新，不能把该数字归给单独记忆模块，也不能当成冻结 WAM 的跨任务结果。"
+      }
+    },
+    {
+      "id": "2612.25417",
+      "label": "SkillGEM",
+      "reason": "拉衣角时意外露出一截衣袖，这次动作即使没完成原目标，也可能解决下一次卡住的问题。作者先找反复失败的状态，再据此筛选值得保存的意外效果。",
+      "readingGuide": {
+        "essential": true,
+        "role": "真实机器人上的技能库迁移",
+        "focus": [
+          {
+            "section": "图 3、图 9：从动作结果提取技能",
+            "question": "两次都让布料发生了变化，为什么其中一次会写成技能、另一次会被丢掉？技能里哪些条件能换到新衣服上？",
+            "url": "https://arxiv.org/html/2612.25417v1"
+          },
+          {
+            "section": "图 8、表 1：跨衣物测试与小样本消融",
+            "question": "固定技能库后的 105 次测试和每组 5 次的消融分别支持什么？手工制造复杂褶皱后，基线怎样变化？",
+            "url": "https://arxiv.org/html/2612.25417v1"
+          }
+        ],
+        "caution": "换了衣物和起始褶皱，目标仍然是展开 T 恤。两组总成功数之差不能直接当作逐局配对救回数。"
+      }
+    },
+    {
+      "id": "2612.27226",
+      "label": "MOSAIC",
+      "reason": "机器人先看完一串事件，之后才收到指令。相同起始状态下，换一条指令就得找另一段历史。它能分开检查检索漏掉了证据，还是策略拿到证据也不会用。",
+      "readingGuide": {
+        "essential": true,
+        "role": "历史检索与动作利用的对照",
+        "focus": [
+          {
+            "section": "§5.4 表 3：冻结策略，只替换检索片段",
+            "question": "换成标注证据后，哪项成功率提高了 36 个百分点，哪项反而降低了 16 个百分点？两种结果各排除了什么解释？",
+            "url": "https://arxiv.org/html/2612.27226v1"
+          },
+          {
+            "section": "式（1）、表 2、表 5：命中、找全、做对",
+            "question": "选三段历史时，命中一段为什么还不够？真机选对了目标，又有多少次没完成动作？",
+            "url": "https://arxiv.org/html/2612.27226v1"
+          }
+        ],
+        "caution": "表 3 是另做的 50 个场景种子试验。表 1 的 Oracle 连训练时也用标注证据，不是同一个模型只换输入。"
+      }
+    },
+    {
+      "id": "2612.26062",
+      "label": "CORE-VAD",
+      "reason": "拳击馆和街头可能出现相似动作，异常标签却不同。仅按模型当前分数挑训练片段，会让起初被误判为正常的异常一直得不到监督。论文提出了一条不依赖异常分数的补选办法。",
+      "readingGuide": {
+        "essential": true,
+        "role": "弱监督视频异常的场景对照",
+        "focus": [
+          {
+            "section": "图 1、式（4）–（6）：低分异常如何重新得到监督",
+            "question": "如果异常头一开始就把目标片段打成低分，第二条候选路径依据什么把它找回来？这种偏离一定是异常吗？",
+            "url": "https://arxiv.org/html/2612.26062v1"
+          },
+          {
+            "section": "表 1、3、5：固定特征骨干再换损失",
+            "question": "先对照同一模型有无 CA-MIL，再看其他模型加同一损失。为什么在正常化测试上要看误报率而非只看 AUC？",
+            "url": "https://arxiv.org/html/2612.26062v1"
+          }
+        ],
+        "caution": "这里的标签变化指事件在不同情境下的正常性变化。跨数据集使用了特定事件子集，不能作为标准全量榜单比较。"
+      }
+    }
+  ],
+  "reportMarkdown": "# 12 月 17 日｜经验写进去了，怎么证明机器人用对了？\n\n本期首次推荐 9 篇，另列 SEEK 的版本更新。四篇重点阅读分别回答：何时改写经验、什么经验能复用、检索正确是否足够，以及模型一开始就漏掉的片段怎样重新得到监督。\n\n## ysk｜先看经验改变了什么，再看新条件下是否有效\n\n**[Astra × RoboMME，§3.4、图 4、表 3](https://arxiv.org/html/2612.26742v1)**\n\n机械臂在按钮上方来回晃，迟迟没有按下。第一版经验建议加一个静止监测器。第二局仍没报警：规则要求 32 步内位置变化范围不超过 2 毫米，实际最小也有 26.9 毫米。机械臂一直在动，任务却没有进展。于是下一版经验把首次复查从 90 步提前到 60 步。第三局按新规则停下复查，再放行 13 步完成。这里改的是监督时机，底层 GroundSG 动作策略的权重没变。\n\n16 项仿真任务各 50 局，前 5 局成败都可触发更新，后 45 局只在失败后更新，全部计分。37 局之后发生过写入，共 43 个条目，其中 7 次修订。整体 **777/800 成功**。这个数有多大比例归功于跨局积累？表 3 回答不了：它固定经验、关闭写入，比较每个动作块都复查和给策略一段自主执行时间。10 对种子中两组分别成功 10 次和 9 次；只看共同成功的 9 对，平均耗时从 513.2 秒降至 285.6 秒。它能支持复查成本的比较，不能替代保留、清空和打乱经验三组对照。\n\n**[SkillGEM，图 3、图 8、表 1](https://arxiv.org/html/2612.25417v1)**\n\n一次拉扯没把衣角拉直，却意外翻出了被压住的衣袖。作者把动作前后的变化与原意对照，再问这个副作用能不能解决反复出现的困难。只有能对应到困难的效果才会被合并成技能，写明何时使用、怎样操作和何时停止。\n\n技能只在一件 T 恤上获取，之后锁定技能库，换七件没用过的衣服做真机测试。每种方法各 105 局，基础智能体成功 **55 次**，加入技能后 **98 次**。单看手工制造复杂褶皱的 35 局，是 10 次对 30 次。表 1 的困难消融却在原衣物上做，每组只有 5 局。它提示“意外效果”和“失败筛选”都值得检查，但不足以精确估计两者各自贡献。这是同任务跨物体，不是换任务。\n\n## ls｜历史找错了，还是找对了却用不好？\n\n**[MOSAIC，式（1）、表 2–3](https://arxiv.org/html/2612.27226v1)**\n\n机器人先看一段历史，等指令来了才知道该记哪一幕。比如，先看人依次拿起四个外观相同的物块并放回，再要求机器人拿走其中第几个。实验让不同指令共享同一段历史和执行起点，减少靠当前画面猜答案的机会。\n\n表 2 的关系组合任务 CRR 中，检索三段历史，至少命中一条证据的比例为 **64%**，找全所需证据的比例却只有 **12%**。表 3 进一步冻结同一个 ReWAM-Sup，在相同的 50 个场景种子上只换检索结果。CRR 的默认、标注、随机三组成功率分别为 **16%、52%、8%**；包裹检索 SRP 却是 **42%、26%、44%**。作者推测，后者训练时经常只拿到残缺证据，测试时突然换成完整证据反而不适应。这是一种解释，还没有单独证明。表 1 中从训练起就给标注证据的模型不能当作表 3 的直接替代。\n\n**[CORE-VAD，图 1、表 1、表 3](https://arxiv.org/html/2612.26062v1)**\n\n同样是两个人挥拳，在拳击馆里可能正常，在街头却可能异常。训练只给整段视频一个标签；如果模型早已把挥拳判成正常，街头那段的异常分数也会很低，按高分挑片段时它就会被跳过。作者冻结 InternVL3-1B，再看每个片段的特征经过各层时，变化方向偏离整段视频典型方向多少。除了异常头打分最高的片段，偏离较大的片段也得到训练机会。\n\nCueBench 中同一事件在训练集里同时有正常和异常场景时，加入这项损失后，帧级 AUC 从 **73.94% 到 80.15%**。若训练时异常、测试时变正常，阈值 0.5 下的误报率从 **8.33% 降到 6.68%**。表 3 把同一损失接到 DSANet 上，AUC 从 67.09% 到 70.17%。效果方向一致，幅度不同；不能把换骨干带来的全部提升都算给损失函数。[作者代码与检查点说明](https://github.com/PerceptualAI-Lab/CORE-VAD)。\n\n[完整题录](#candidates) · [另外五篇、版本修订与筛选依据](#screening)\n\n**English.** The RoboMME harness changes supervision across episodes; SkillGEM freezes learned skills before testing new garments. MOSAIC separates evidence retrieval from evidence use, while CORE-VAD tests whether the same event is judged differently in different contexts.",
+  "appendixMarkdown": "## 覆盖与筛选\n\n洛杉矶 12 月 17 日发现。自上次成功检索前 48 小时，即 12 月 14 日 15:58 UTC 起回查，并核对当日公告。9 篇首次入选中，SkillGEM 于 15 日首投，另外 8 篇于 16 日首投。另 1 篇是旧稿修订，不计作新稿。\n\n[cs.RO](https://rss.arxiv.org/rss/cs.RO) 140、[cs.AI](https://rss.arxiv.org/rss/cs.AI) 359、[cs.CL](https://rss.arxiv.org/rss/cs.CL) 166、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 394、[cs.CV](https://rss.arxiv.org/rss/cs.CV) 305 条。五个公告源均正常，基础主题词命中去重后 170 条，其中 v1 有 120 条。综合 API 最近更新 100 条；WAM 迁移、信用分配、视频异常和机器人恢复定向检索分别返回 31、50、50、50 条，再查固定版本原文。按无版本编号和规范化题名对照正式库、历史简报及筛选记录。各来源互有重叠，数量不代表全网总数。\n\n**ysk：5 篇 → 3 篇 → 首读 Astra × RoboMME。** 它直接展示跨局写入经验如何改变下一局决策。SkillGEM 用冻结技能库检验迁移，第三篇 PinPatch 提供同预算的信用分配对照。另留 WAIM 检查跨机器人划分，TwinTrial 检查逐例一致性。\n\n**ls：5 篇 → 3 篇 → 首读 MOSAIC。** 它只替换历史就能比较同一策略如何响应。CORE-VAD 是视频异常方向的直接训练对照。第三篇 TrustIntervene 另测错误接管的代价；Knowing Is Not Acting 与 TwinTrial 用于诊断离线和闭环指标不一致。TwinTrial 只登记一次。\n\n五维是创新、方法、实验、写作、相关性，权重 30%、25%、25%、10%、10%，单项满分 5。以下为已核读证据的初筛判断，同分按研究问题排优先级。\n\n| 栏目 | 论文 | 五维 | 加权 | 关键边界 |\n| --- | --- | --- | --- | --- |\n| ysk | Astra × RoboMME | 4/4/3/4/5 | 3.85 | 复查对照固定了经验 |\n| ysk | SkillGEM | 4/4/3/4/5 | 3.85 | 同一任务跨衣物，小样本消融 |\n| ysk | PinPatch | 3/4/4/4/4 | 3.70 | 修复搜索效率不等于动作因果贡献 |\n| ysk | WAIM | 3/4/4/4/3 | 3.60 | 其他机器人见过目标任务 |\n| ls | MOSAIC | 4/4/4/4/5 | 4.10 | 仅干预实验固定策略，不是全流程免训练 |\n| ls | CORE-VAD | 4/4/4/4/5 | 4.10 | 跨数据集使用指定事件子集 |\n| ls | TrustIntervene | 4/4/3/4/4 | 3.75 | 事后拒绝率不是真实配对救回率 |\n| ls | Knowing Is Not Acting | 3/4/4/4/4 | 3.70 | 同一模型的特定扰动子集 |\n| 共用 | TwinTrial | 3/4/4/4/3 | 3.60 | 评估器一致性，不是闭环修复 |\n\n新稿按重叠标签计：机器人 7、世界模型 4、WAM 2、Agent Memory 4、RSI 1、弱监督视频异常 1、机器人 Agent RL 1、逐步信用分配 1。PinPatch 属于程序修复归因，不能当作多轮在线策略梯度的直接证据。\n\n## 另外五篇怎么读\n\n**[PinPatch，式（2）–（3）、图 4、表 5](https://arxiv.org/html/2612.25716v1)**：冻结策略，用整局失败标签训练逐步打分器，决定先试哪处程序修改，再重放验证。ScienceWorld 的 60 个已知可修复失败里，平均首次修好需要 3.57 次尝试，随机排序需 4.37 次。但只给 199 次总重放预算时，两种排序形成的库在 293 个留出任务上都成功 121 次。排序更省尝试，未必总能提高最终成绩。不是同状态下的机器人动作价值估计。[代码仓库](https://github.com/BaiCubed/PinPatch)。\n\n**[WAIM，§4.2 表 4](https://arxiv.org/html/2612.26898v1)**：将末端位姿和夹爪状态画成动作图，与未来 RGB 联合预测，再由对应机器人的解码器输出数值动作。五项 RoboTwin 任务各测 100 局，目标机械臂没有这五项的示范，其他机械臂却提供过同任务示范。无动作图基线为 26.2%，加入动作图为 60.8%。这是训练过的跨机器人模型，另有真机实验。不能把“目标手臂没练过”改写成“整个系统没见过任务”。\n\n**[TrustIntervene，式（10）、表 5–6](https://arxiv.org/html/2612.26920v1)**：RoleWorld 先预测一次纠正会怎样影响进度和物体相对关系，两项都不改善就拒绝。六项真机任务每项收集 30 条示范。插入任务里，有无这道检查的最终成功率都是 100%，但训练中由人执行的步数占比从 20.8% 降到 11.9%。表 6 回看未经检查就执行的片段，拒绝了 85% 的有害片段，也误拒 11% 的无害片段。免训练的是干预规则，世界模型和机器人策略仍需训练。\n\n**[Knowing Is Not Acting，表 I、§V-B](https://arxiv.org/html/2612.26909v1)**：给 π0.5 做低秩微调，加入稠密几何监督后，手臂状态读出指标 R² 从 0.6983 到 0.7265；同一批 372 个受扰起点上，成功率从 72.04% 降到 62.37%。只看结果不同的 90 对，新增成功 27 次、损失 63 次。夹爪读出同时退步，因此不能仅凭手臂指标认定整体表征更好。实验是仿真起点扰动，不是跨任务。\n\n**[TwinTrial，表 3、§4.2](https://arxiv.org/html/2612.26425v1)**：以 419 次真实机器人试验的初始画面为参照，比较世界模型生成结果与真实结果。给出真实动作做开环回放时，Ego-100k 把三种策略排对了，逐局判断却只一致 53.9%；同一评审器直接看真机视频为 97.1%。评估器需要训练，不能因整体名次正确就把它当成逐回合的可靠奖励。\n\n## 版本更新和迁移边界\n\n**SEEK**：[v1 表 2、图 3](https://arxiv.org/html/2611.33915v1)中 GPT-6.2 Astra 只比较 34 项非 Open 任务，直接执行与保留五次尝试经验的平均任务分为 49.6 和 80.1。[v2 表 2、图 3](https://arxiv.org/html/2611.33915v2)把这组比较扩到 42 项，分数为 **52.3 和 80.8**，对应成功率为 **44.6% 和 76.2%**。不是同一测试集上提升 0.7 分。模型固定，跨次保留的是程序和动作效果记录，评测换布局但仍为相同任务。11 月 25 日首投，12 月 16 日修订，正式库 v1 保持不变。[RoboMemArena v2](https://arxiv.org/abs/2605.10921v2)作者说明仅变更作者名单，未列为实验更新。\n\n单独检索 cross-task / task generalization、unseen tasks、zero-shot transfer 与 few-shot adaptation。本期未核实到符合严格未见任务零样本或少样本迁移条件的新 WAM 主推。MOSAIC 的 ReWAM 在七项仿真任务上按任务训练，每项 50 个训练回合；表 3 仅测试时固定权重。真机表 5 的隐藏颜色任务中，监督检索与智能体检索都选对了 87.5% 的目标，任务成功率却分别是 50% 和 75%，每组仅 16 次。Astra 的自动更新按任务分开，训练示范还提供了最初的时长建议，不能当作跨任务无示范方案。\n\n## 资源与可复现性\n\nAstra 的配对实验使用一张 80GB A100 跑 VLA，另需远程 Astra；SkillGEM 用 GPT-6 Astra 做决策与离线整理。MOSAIC 的延迟测试使用单张 RTX 6000 Ada，智能体检索另用外部模型；CORE-VAD 冻结 InternVL3-1B、训练异常头，其[官方实现](https://github.com/PerceptualAI-Lab/CORE-VAD)列有预训练检查点下载说明。未下载验证权重。其余未列出的代码或权重公开状态不确定。单 A800 完整评估均未核实。录用未获官方渠道独立确认，统一按 arXiv 预印本列示。",
+  "candidates": [
+    {
+      "id": "2612.26742",
+      "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+      "authors": [
+        "Xingping Chen",
+        "Zihao Mo",
+        "Yimin Chen",
+        "Yu Lu",
+        "Zhanghui Kuang",
+        "Guanbin Li"
+      ],
+      "published": "2026-12-16T15:09:25Z",
+      "updated": "2026-12-16T15:09:25Z",
+      "version": "2612.26742v1",
+      "url": "https://arxiv.org/abs/2612.26742v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.25417",
+      "title": "SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation",
+      "authors": [
+        "Jieao Shi",
+        "Yudi Lin",
+        "Chongkai Gao",
+        "Yoonchang Sung",
+        "Lin Shao"
+      ],
+      "published": "2026-12-15T19:59:06Z",
+      "updated": "2026-12-15T19:59:06Z",
+      "version": "2612.25417v1",
+      "url": "https://arxiv.org/abs/2612.25417v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.27226",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "authors": [
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu",
+        "Hao Dong",
+        "Maulik Bhatt",
+        "Thang Vu",
+        "Charles Ochoa",
+        "Rowan McAllister",
+        "Igor Vasiljevic",
+        "Vitor Guizilini",
+        "Junjie Ye",
+        "Yue Wang"
+      ],
+      "published": "2026-12-16T18:59:31Z",
+      "updated": "2026-12-16T18:59:31Z",
+      "version": "2612.27226v1",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "world-action-models",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.26062",
+      "title": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
+      "authors": [
+        "Juhyun Park",
+        "Giyeol Kim",
+        "Chanho Eom"
+      ],
+      "published": "2026-12-16T07:31:52Z",
+      "updated": "2026-12-16T07:31:52Z",
+      "version": "2612.26062v1",
+      "url": "https://arxiv.org/abs/2612.26062v1",
+      "topics": [
+        "弱监督视频异常检测"
+      ]
+    },
+    {
+      "id": "2612.25716",
+      "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+      "authors": [
+        "Jiaxing Zhao",
+        "Hanwen Wang",
+        "Qian Zha",
+        "Yuzhen Lei",
+        "Shuangxue Liu",
+        "Hongbin Xie",
+        "Shaoteng Liu",
+        "Xuan Song"
+      ],
+      "published": "2026-12-16T01:21:59Z",
+      "updated": "2026-12-16T01:21:59Z",
+      "version": "2612.25716v1",
+      "url": "https://arxiv.org/abs/2612.25716v1",
+      "topics": [
+        "agent-memory",
+        "逐步信用分配"
+      ]
+    },
+    {
+      "id": "2612.26898",
+      "title": "WAIM: Scaling Cross-Embodiment Manipulation with World Action Image Models",
+      "authors": [
+        "Xuan Lv",
+        "Yuhang Huang",
+        "Junyan Xu",
+        "Yijie Tang",
+        "Zhiyuan Yu",
+        "Zhinan Yu",
+        "Shilong Zou",
+        "Jiazhao Zhang",
+        "Xinwang Liu",
+        "Wei Chen",
+        "Renjiao Yi",
+        "Chenyang Zhu",
+        "Ruizhen Hu",
+        "Kai Xu"
+      ],
+      "published": "2026-12-16T16:26:41Z",
+      "updated": "2026-12-16T16:26:41Z",
+      "version": "2612.26898v1",
+      "url": "https://arxiv.org/abs/2612.26898v1",
+      "topics": [
+        "robotics",
+        "world-action-models",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.26920",
+      "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+      "authors": [
+        "Zeyi Liu",
+        "Kexian Li",
+        "Yicong Ye",
+        "Yudong Lin",
+        "Haoyuan Deng",
+        "Hongye Cao",
+        "Chunhua Yang",
+        "Weihua Gui",
+        "Keke Huang",
+        "Ziwei Wang"
+      ],
+      "published": "2026-12-16T16:40:32Z",
+      "updated": "2026-12-16T16:40:32Z",
+      "version": "2612.26920v1",
+      "url": "https://arxiv.org/abs/2612.26920v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "Agent RL"
+      ]
+    },
+    {
+      "id": "2612.26909",
+      "title": "Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control",
+      "authors": [
+        "Qihang Chen",
+        "Tengjie Li",
+        "Hongwei Lu",
+        "Shikui Tu"
+      ],
+      "published": "2026-12-16T16:32:43Z",
+      "updated": "2026-12-16T16:32:43Z",
+      "version": "2612.26909v1",
+      "url": "https://arxiv.org/abs/2612.26909v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.26425",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "authors": [
+        "Qin Zhao",
+        "Haobo Li",
+        "Yanhong Zeng",
+        "Xinyang Wang",
+        "Zeyu Lou",
+        "Yujun Shen",
+        "Bo Dai"
+      ],
+      "published": "2026-12-16T11:52:18Z",
+      "updated": "2026-12-16T11:52:18Z",
+      "version": "2612.26425v1",
+      "url": "https://arxiv.org/abs/2612.26425v1",
+      "topics": [
+        "robotics",
+        "world-models"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2611.33915",
+      "title": "SEEK: Self-Evolution through Execution Knowledge for Robot-Use Agents",
+      "authors": [
+        "Zeyang Guan",
+        "Qihao Zhao",
+        "Rui Gong",
+        "Zhang Haitian",
+        "Yalun Dai",
+        "Yangyu Huang",
+        "Lingao Xiao",
+        "Haozhe Du",
+        "Xuehui Yu",
+        "Ye Lu",
+        "Jianjun Gao",
+        "Ruoyu Wang",
+        "Haowen Bai",
+        "Hao Li",
+        "Scarlett Li",
+        "Kim-Hui Yap"
+      ],
+      "published": "2026-11-25T07:37:06Z",
+      "updated": "2026-12-16T11:27:24Z",
+      "version": "2611.33915v2",
+      "url": "https://arxiv.org/abs/2611.33915v2",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "rsi"
+      ]
+    }
+  ]
+}
