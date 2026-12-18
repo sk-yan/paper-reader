@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-18",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.27860",
+        "label": "Lessons, Not Gradients",
+        "reason": "同一批机器人任务做五遍，模型权重不变，每轮复盘只改下一轮能读到的经验。先看不提供视频时曲线还升不升，再问换个种子后是哪一条经验帮了忙。",
+        "section": "§4.5 图 5、式 9：五轮复盘",
+        "question": "第五轮开始前写入了几轮经验？每轮都换种子，如何区分经验收益和任务实例难度？",
+        "sectionUrl": "https://arxiv.org/html/2612.27860v1"
+      },
+      {
+        "id": "2612.28717",
+        "label": "FOLIA",
+        "reason": "如果一次搜索让下一句话完全变了，却把人带错方向，能算有功吗？对照局部影响、终局纠偏和两者组合，正好能检查早期动作的信用从哪里来。",
+        "section": "表 3：WebShop 的 GiGPO 同配置消融",
+        "question": "为什么单加终局纠偏从 57.3% 降至 56.3%，两个信号一起用却达到 64.8%？",
+        "sectionUrl": "https://arxiv.org/html/2612.28717v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.29141",
+        "label": "Spec-WAM",
+        "reason": "机器人执行上一段动作时就能预想下一段。等真实图像回来，怎样判断旧预测已经不可信？作者把视频检查与动作检查拆开，可以单看第一道检查的贡献。",
+        "section": "图 4：放行所有视频 vs. 先核验视频",
+        "question": "两组都检查动作，为什么多查视频对 OpenWAM 和 Next Forcing 的收益差这么多？",
+        "sectionUrl": "https://arxiv.org/html/2612.29141v1"
+      },
+      {
+        "id": "2612.29375",
+        "label": "WAMology",
+        "reason": "模型能生成视频，不代表动作真的用到视频。把同一个模型的未来输入换成噪声，再与从训练起就不读未来的模型比较，可以分开看临时失真和长期依赖。",
+        "section": "§5.1 图 3、附录图 24：未来信息干预",
+        "question": "38.4%、26.3%、13.9% 中哪两行复用同一套权重？哪一行给了策略重新适应的机会？",
+        "sectionUrl": "https://arxiv.org/html/2612.29375v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-15T16:01:24Z",
+  "windowEnd": "2026-12-18T16:12:44Z",
+  "summary": "同一组任务做五轮，经验能留下多少？未来预测已经失真时，动作还会跟着错吗？两组对照拆开看跨回合积累与单回合核验。",
+  "priorities": [
+    {
+      "id": "2612.27860",
+      "label": "Lessons, Not Gradients",
+      "reason": "同一批机器人任务做五遍，模型权重不变，每轮复盘只改下一轮能读到的经验。先看不提供视频时曲线还升不升，再问换个种子后是哪一条经验帮了忙。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨回合经验积累的直接对照",
+        "focus": [
+          {
+            "section": "§4.5 图 5、式 9：五轮复盘",
+            "question": "第五轮开始前写入了几轮经验？每轮都换种子，如何区分经验收益和任务实例难度？",
+            "url": "https://arxiv.org/html/2612.27860v1"
+          },
+          {
+            "section": "§3.3–3.4、表 1：策略条目与快照",
+            "question": "一条操作经验怎样写明适用边界？关掉写入后测成功率，和允许逐轮改写时测得分有何区别？",
+            "url": "https://arxiv.org/html/2612.27860v1"
+          }
+        ],
+        "caution": "重复的是同一组仿真任务。65.40 是任务得分，既不是成功率，也不是新任务迁移成绩。"
+      }
+    },
+    {
+      "id": "2612.28717",
+      "label": "FOLIA",
+      "reason": "如果一次搜索让下一句话完全变了，却把人带错方向，能算有功吗？对照局部影响、终局纠偏和两者组合，正好能检查早期动作的信用从哪里来。",
+      "readingGuide": {
+        "essential": true,
+        "role": "早期动作信用分配",
+        "focus": [
+          {
+            "section": "表 3：WebShop 的 GiGPO 同配置消融",
+            "question": "为什么单加终局纠偏从 57.3% 降至 56.3%，两个信号一起用却达到 64.8%？",
+            "url": "https://arxiv.org/html/2612.28717v1"
+          },
+          {
+            "section": "§4.1–4.3、图 5：固定下一轮回复",
+            "question": "删掉工具返回值再算同一段回复的概率，和在同一状态真正换一个动作有什么不同？",
+            "url": "https://arxiv.org/html/2612.28717v1"
+          }
+        ],
+        "caution": "省的是重新分支采样的成本，策略仍要训练。局部影响不是动作价值，也没有直接验证连续控制。"
+      }
+    },
+    {
+      "id": "2612.29141",
+      "label": "Spec-WAM",
+      "reason": "机器人执行上一段动作时就能预想下一段。等真实图像回来，怎样判断旧预测已经不可信？作者把视频检查与动作检查拆开，可以单看第一道检查的贡献。",
+      "readingGuide": {
+        "essential": true,
+        "role": "冻结模型的在线预测核验",
+        "focus": [
+          {
+            "section": "图 4：放行所有视频 vs. 先核验视频",
+            "question": "两组都检查动作，为什么多查视频对 OpenWAM 和 Next Forcing 的收益差这么多？",
+            "url": "https://arxiv.org/html/2612.29141v1"
+          },
+          {
+            "section": "表 4、表 5：拆分延时收益",
+            "question": "固定四步求解器和单卡后，还能省多少时间？哪些提速原本来自减少去噪步数？",
+            "url": "https://arxiv.org/html/2612.29141v1"
+          }
+        ],
+        "caution": "整段任务成功率没有给出正常状态下误拒多少次，也不能把换指令措辞当成未见任务。"
+      }
+    },
+    {
+      "id": "2612.29375",
+      "label": "WAMology",
+      "reason": "模型能生成视频，不代表动作真的用到视频。把同一个模型的未来输入换成噪声，再与从训练起就不读未来的模型比较，可以分开看临时失真和长期依赖。",
+      "readingGuide": {
+        "essential": true,
+        "role": "预测依赖与跨任务迁移",
+        "focus": [
+          {
+            "section": "§5.1 图 3、附录图 24：未来信息干预",
+            "question": "38.4%、26.3%、13.9% 中哪两行复用同一套权重？哪一行给了策略重新适应的机会？",
+            "url": "https://arxiv.org/html/2612.29375v1"
+          },
+          {
+            "section": "§4.2–4.5：训练集与目标任务",
+            "question": "DROID 到 RoboLab-120、RoboDojo 无示范子集和相机扰动分别测了什么？",
+            "url": "https://arxiv.org/html/2612.29375v1"
+          }
+        ],
+        "caution": "真机数据到仿真还同时改变了场景和域。不能把全部差距归给任务变化，也不能由噪声干预直接推出恢复能力。"
+      }
+    }
+  ],
+  "reportMarkdown": "## 12 月 18 日｜经验值得保留吗？预测还值得信吗？\n\n洛杉矶时间 12 月 15 日 08:01 起，含 48 小时交叠。核查 arXiv 五类公告、综合检索和四组专项查询，再回到原文。入选 9 篇均为 12 月 17 日首次提交的 v1，本期未单列实质修订。仅计本次筛选所得，主题可重叠：机器人 6、世界模型 5、世界动作模型（WAM）3、Agent Memory 3、Agent RL 1；RSI 和弱监督视频异常检测未找到值得新增的直接工作。\n\n## ysk｜先读积累曲线，再读早期动作归因\n\n**1 · [Lessons, Not Gradients](https://arxiv.org/html/2612.27860v1)｜机器人下次重试前能带走什么？** 冻结视觉语言模型，把成败轨迹复盘成带条件的操作策略。举例说，记录“抓取前先检查夹爪是否对齐，偏了就重定位”，比保存上次夹爪的绝对坐标更可能适用于新布局。这是机制示例，不是原文实验。\n\n图 5 里，同一批 54 个 RoboDojo 任务各跑五轮，每任务每轮一个新种子。第一轮约 31.60 分，读过四轮复盘的第五轮，仅靠交互得 55.25 分，有视频示范得 65.40 分。**先看没有示范的线**：它说明积累不完全依赖外部示范。表 1 则固定策略库、停止更新，测的是按类别平衡的成功率，57.82% 对 PyRUA-Lean 的 50.35%。两张表不能接成一条曲线。建议再做同种子保留、打乱和关闭经验三组，逐例统计救回与误伤；图 5 本身没有给出这个因果对照。\n\n**2 · [FOLIA](https://arxiv.org/html/2612.28717v1)｜改变下一步不等于帮了下一步。** 固定实际写出的下一轮回复，用冻结的行为策略分别在有、无工具结果时计算这段回复的概率。概率变得多，说明这条结果影响大；再用终局信息纠偏，用有界正倍率调整原优势的大小，不翻转符号。免去额外分支交互，仍用强化学习更新策略。\n\n表 3 固定 WebShop、Qwen2.5-3B 和 GiGPO：原始 57.3%，只看局部 58.2%，只用终局纠偏 56.3%，合用 64.8%。表 2 的 ALFWorld 验证集总体 85.50% → 88.80%，但 Clean 反降 89.23% → 87.07%。图 5 再看前两步与多次采样参考的偏差。这里比较的是同一回复对证据的依赖，没直接比较同状态两种动作的回报。\n\n## ls｜先检查旧预测，再问动作是否依赖它\n\n**1 · [Spec-WAM](https://arxiv.org/html/2612.29141v1)｜预想夹爪已经抓稳，实际却滑了怎么办？** 冻结模型，在执行中提前生成视频和动作草稿。新观测到来后，抽查去噪过程：若新的更新方向与原来差得太多，就重算视频；动作还要另行检查，只执行通过的前缀。图 4 在动作检查不变时打开视频检查，已见指令下 OpenWAM 提升 2.33 个百分点至 94.92%，Next Forcing 只提高 0.25 个百分点至 93.58%。这才是检查本身的增益，不能拿总加速倍数代替。\n\n表 5 单卡、同四步求解条件下，Next Forcing 延迟从 328.08 降到 157.85 毫秒。§5.5 的真机只有六组配对试验，OpenWAM 已用 64 条示范微调。表 2 的未见指令是换说法，不是换任务。还缺两项直接统计：错误预测有多少被拦住，正确预测又有多少被误拒。\n\n**2 · [WAMology](https://arxiv.org/html/2612.29375v1)｜把预测拿走，动作还有多准？** 联合预测视频与动作，动作模块通过注意力读取未来。作者用 DROID 真机示范训练，直接在 RoboLab-120 仿真评测，未用目标基准示范微调。图 3 与附录图 24 中，完整模型成功率 38.4%；同一模型仅测试时把预测换成噪声，剩 26.3%；保留视频训练目标、从训练起就不让动作读未来，得到 13.9%。前一个差值检验即时依赖，后一个比较换了训练条件。再去掉视频损失得到 2.6%，不能把总差距全部算给未来输入。\n\n这是今天最值得读的**跨任务零样本迁移**证据，但真实到仿真也改变了域与场景，不能保证所有预训练技能都没见过。RoboDojo 训练覆盖 35 项、评测 42 项，不能把整个套件都算成未见任务；LIBERO-PRO 换相机时，不读未来的变体反而领先完整模型 18.7 个百分点。预测值得信任的条件，比平均成功率更值得追问。\n\n[完整候选与作者](#candidates) · [筛选依据与复现边界](#screening)\n\n**English brief.** Repeated-task gains are not unseen-task transfer. Compare memory snapshots across matched trials, then distinguish how much a prediction influences an action from whether that prediction is still trustworthy.",
+  "appendixMarkdown": "## 入选范围与排序\n\n检索截至 12 月 18 日上午（洛杉矶）。arXiv 的 cs.RO、cs.AI、cs.CL、cs.LG、cs.CV 五类 RSS 中，视觉源首次传输中断，重取成功。合并筛得 215 个主题匹配记录，其中 152 个为 v1。综合 API 返回 100 条，跨任务、信用分配、异常检测、反馈与恢复查询分别返回 31、50、50、50 条，结果有交叉且有上限。按无版本编号和规范化标题核对历史推荐与精读库。没有把重复出现或仅署名变动的旧文计入新增。\n\n以下是阅读相关性的初筛判断，不是作者报告的指标。依次按创新 30%、方法 25%、实验 25%、表达 10%、相关性 10% 加权，每项 5 分。两栏各从 5 篇中选 3 篇细比，首选和第二个不同问题的补充读物分别列出。WAMology 两边只算一篇。\n\n### ysk\n\n1. Lessons, Not Gradients · 4/4/4/4/5 → 4.10。首选。真实记录了逐轮读写，但还需要相同实例下的无记忆对照。\n2. FOLIA · 4/4/4/4/5 → 4.10。补充。把局部影响和最终方向拆开，适合检查多轮决策前几步的信用。\n3. [VERGE-Mem](https://arxiv.org/html/2612.27839v1) · 4/4/3/4/4 → 3.75。§4.3、表 3：冻结 Qwen2.5-7B 先提议行动，训练小网络决定保留、提醒、重想或试探。WebShop 去掉试探后成功率从 79.2% 降至 63.9%。图 4 对原本会成功的例子单算退化，值得借鉴，但文本购物不能替代机器人闭环。\n\n另两篇：[ST-ICL](https://arxiv.org/html/2612.28200v1) 表 II 的 RoboCasa-ICL 将 10 个训练任务和 20 个未见任务分开；测试给一条目标示范，不微调，成功率 28.9%，ContextFlow 为 15.2%。有真机验证，是示范迁移的参照，不属零样本或显式建模未来的 WAM。WAMology 能区分动作是否利用预测，但没测跨回合经验写入。\n\n### ls\n\n1. Spec-WAM · 4/4/4/4/5 → 4.10。首选。动作检查不变时单独开关视频检查，比只报告加速倍数更贴近错误触发问题。\n2. WAMology · 4/4/4/4/5 → 4.10。补充。对比训练时切断未来和测试时替换未来，给出预测依赖的独立证据。\n3. [SwiftWAM](https://arxiv.org/html/2612.29342v1) · 4/4/3/4/4 → 3.75。§4.4 表 3 固定单种子、仅重训逆动力学头，在五项隐藏线索任务上，全历史加远期预测 59.7%，去远期 36.5%，只留最近八步 25.8%。训练过的模型能回看同一回合，不能说明它会主动丢掉错误历史，也不能据此判定未见任务迁移。\n\n另两篇：[MEO-WM](https://arxiv.org/html/2612.29441v1) 表 1 用 DROID 训练的动作条件模型搜索动作，200 个随机抓取场景中多视角方案 61.5%，单视角 V-JEPA-AC 13%。给了目标视图，闭爪与抬升按脚本执行；另有真机实验，但随机场景并不证明任务未见。[LotusTea-Bench](https://arxiv.org/html/2612.28941v1) §3.4 与表 2 先查物体可见性与交互合理性再判状态记忆；15 种生成设置最高记忆分 54.79。可借鉴分层判错，不能当作闭环控制或异常检测基线。\n\n### 复现边界\n\n以上均按预印本列示。已核对 [SwiftWAM 代码和权重获取说明](https://github.com/DAGroup-PKU/SwiftWAM) 与 [FOLIA 项目页](https://xuyuan0204.github.io/FOLIA/)，后者不等于确认开放训练代码和权重。其余工作未确认代码或权重公开情况。Spec-WAM 有单卡实验，SwiftWAM 有 RTX 4090 真机推理记录；九篇在单 A800 上能否完整评估均未知。",
+  "candidates": [
+    {
+      "id": "2612.27860",
+      "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+      "authors": [
+        "Yuen Fui Lau",
+        "Nga Teng Chan",
+        "Yichen Luo",
+        "Mohamed Sobhy Morsi",
+        "Zile Kang",
+        "Qifeng Chen"
+      ],
+      "published": "2026-12-17T03:59:05Z",
+      "updated": "2026-12-17T03:59:05Z",
+      "version": "2612.27860v1",
+      "url": "https://arxiv.org/abs/2612.27860v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.28717",
+      "title": "Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution",
+      "authors": [
+        "Xuyuan Liu",
+        "Yeon Seonwoo",
+        "Limeng Cui",
+        "Tianyu Cao",
+        "Duanshun Li",
+        "Zhenyu Liao",
+        "Sheikh Muhammad Sarwar",
+        "Haiyang Zhang",
+        "Yujun Yan"
+      ],
+      "published": "2026-12-17T13:59:19Z",
+      "updated": "2026-12-17T13:59:19Z",
+      "version": "2612.28717v1",
+      "url": "https://arxiv.org/abs/2612.28717v1",
+      "topics": [
+        "Agent RL",
+        "逐步信用分配"
+      ]
+    },
+    {
+      "id": "2612.29141",
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "authors": [
+        "Siyuan Yang",
+        "Ping He",
+        "Soheil Kolouri",
+        "Zhengzhong Tu"
+      ],
+      "published": "2026-12-17T17:01:13Z",
+      "updated": "2026-12-17T17:01:13Z",
+      "version": "2612.29141v1",
+      "url": "https://arxiv.org/abs/2612.29141v1",
+      "topics": [
+        "robotics",
+        "world-action-models",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.29375",
+      "title": "WAMology: What Matters in World Action Modeling",
+      "authors": [
+        "Elie Aljalbout",
+        "Moritz Reuss",
+        "Alperen Degirmenci",
+        "Jenai Xuning Yang",
+        "Yashraj Narang",
+        "Fabio Ramos"
+      ],
+      "published": "2026-12-17T18:47:30Z",
+      "updated": "2026-12-17T18:47:30Z",
+      "version": "2612.29375v1",
+      "url": "https://arxiv.org/abs/2612.29375v1",
+      "topics": [
+        "robotics",
+        "world-action-models",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "authors": [
+        "Hao Chen",
+        "Guodong Lv",
+        "Kewei Zhang",
+        "Wenbo Huang",
+        "Yintianrun Zhang",
+        "Daquan Zhou"
+      ],
+      "published": "2026-12-17T18:34:37Z",
+      "updated": "2026-12-17T18:34:37Z",
+      "version": "2612.29342v1",
+      "url": "https://arxiv.org/abs/2612.29342v1",
+      "topics": [
+        "robotics",
+        "world-action-models",
+        "world-models",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.27839",
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "authors": [
+        "Wenzhe Huang",
+        "Jiabao Dou",
+        "Canran Xiao"
+      ],
+      "published": "2026-12-17T03:41:24Z",
+      "updated": "2026-12-17T03:41:24Z",
+      "version": "2612.27839v1",
+      "url": "https://arxiv.org/abs/2612.27839v1",
+      "topics": [
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.29441",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "authors": [
+        "Yiwei Lyu",
+        "Stefano Ambrogio",
+        "Ziyun Li",
+        "Anxhelo Diko",
+        "Honglak Lee",
+        "Todd C. Hollon",
+        "Chiao Liu",
+        "Barbara De Salvo",
+        "Jieyu Lin"
+      ],
+      "published": "2026-12-17T18:59:45Z",
+      "updated": "2026-12-17T18:59:45Z",
+      "version": "2612.29441v1",
+      "url": "https://arxiv.org/abs/2612.29441v1",
+      "topics": [
+        "robotics",
+        "world-models"
+      ]
+    },
+    {
+      "id": "2612.28200",
+      "title": "ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation",
+      "authors": [
+        "Yiding Tian",
+        "Yixiang Chen",
+        "Shixiong Xu",
+        "Changyuan Wen",
+        "Hongyuan Yu",
+        "Yan Huang"
+      ],
+      "published": "2026-12-17T08:49:56Z",
+      "updated": "2026-12-17T08:49:56Z",
+      "version": "2612.28200v1",
+      "url": "https://arxiv.org/abs/2612.28200v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.28941",
+      "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+      "authors": [
+        "Meihao Fan",
+        "Yuanlong Larry Di",
+        "Hongyang Cheng",
+        "Sicheng Hu",
+        "Weimin Ouyang",
+        "YuTong Chen",
+        "Hao Jiang",
+        "Gyeryung Oh",
+        "Yijie Xu",
+        "Peterson Co",
+        "Shaolei Zhang",
+        "Yuan Zhang",
+        "Shiji Zhou",
+        "Fangyuan Zhao",
+        "Rui Ma",
+        "Ju Fan",
+        "Zhongxia Zhao",
+        "Huajie Tan",
+        "Shanghang Zhang"
+      ],
+      "published": "2026-12-17T15:34:41Z",
+      "updated": "2026-12-17T15:34:41Z",
+      "version": "2612.28941v1",
+      "url": "https://arxiv.org/abs/2612.28941v1",
+      "topics": [
+        "world-models",
+        "视频状态记忆"
+      ]
+    }
+  ],
+  "updates": []
+}
