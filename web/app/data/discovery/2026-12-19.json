@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-19",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.27471",
+        "label": "COHERE",
+        "reason": "把用过机器人的智能体全部换掉，只给新智能体不同版本的技能和工具库。这个对照能检验经验究竟留在对话里，还是能交给下一位执行者。",
+        "section": "§IV-B、§V：同十项任务，两份冻结快照",
+        "question": "从完成 2 项到完成 10 项，排除了哪些对话历史的影响？为什么仍分不开工具和文字经验的贡献？",
+        "sectionUrl": "https://arxiv.org/html/2612.27471v1"
+      },
+      {
+        "id": "2612.28344",
+        "label": "GrimoDex",
+        "reason": "把两种策略放回同一初始场景，分别数谁救回了谁、谁让本能成功的回合失败。图 4 的统计方法可以直接借来检验经验复用是否有净收益。",
+        "section": "§5 图 4、式 1：按初始场景配对",
+        "question": "完整系统成功 63 次，删掉物理知识后成功 27 次。为什么差值 36 仍不能告诉你准确的救回次数？",
+        "sectionUrl": "https://arxiv.org/html/2612.28344v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.28804",
+        "label": "SpikeWAM",
+        "reason": "相机画面晚了十步。两组都重新规划，一组直接拿旧画面，一组先把期间执行过的动作补进模型。对照把状态过期和规划频率分开了。",
+        "section": "表 2(a)、图 5(b)：延迟十步",
+        "question": "同样可以重新规划，为什么拿旧状态的 PushT 只有 42.4%，推算到当前后达到 92.8%？",
+        "sectionUrl": "https://arxiv.org/html/2612.28804v1"
+      },
+      {
+        "id": "2612.29099",
+        "label": "WorldRUA",
+        "reason": "夹爪收到闭合命令，不代表东西还在手里。它用腕部画面检查真实开度，发现滑落后让旧状态失效，适合研究何时应该中断动作。",
+        "section": "§4.2、表 3：腕部检查与动作中止",
+        "question": "为什么消融应从 71.74% 而非 74.44% 开始比较？连续两次判空能否说明误停率低？",
+        "sectionUrl": "https://arxiv.org/html/2612.29099v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-16T16:04:58Z",
+  "windowEnd": "2026-12-19T16:08:26Z",
+  "summary": "今日公告无新增，回查补录 6 篇。用新智能体检验经验能否交接，用同一反馈循环区分旧画面该推算还是重测。",
+  "priorities": [
+    {
+      "id": "2612.27471",
+      "label": "COHERE",
+      "reason": "把用过机器人的智能体全部换掉，只给新智能体不同版本的技能和工具库。这个对照能检验经验究竟留在对话里，还是能交给下一位执行者。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨回合经验的真机对照",
+        "focus": [
+          {
+            "section": "§IV-B、§V：同十项任务，两份冻结快照",
+            "question": "从完成 2 项到完成 10 项，排除了哪些对话历史的影响？为什么仍分不开工具和文字经验的贡献？",
+            "url": "https://arxiv.org/html/2612.27471v1"
+          },
+          {
+            "section": "§IV-C、§IV-D：失败复盘与迁移",
+            "question": "一次没完成的场景复位留下了什么？打蝴蝶结与搭桥分别给了什么目标任务信息？",
+            "url": "https://arxiv.org/html/2612.27471v1"
+          }
+        ],
+        "caution": "这是十项任务的完成数，不是 311 回合的成功率。新智能体不等于任务从未见过。"
+      }
+    },
+    {
+      "id": "2612.28344",
+      "label": "GrimoDex",
+      "reason": "把两种策略放回同一初始场景，分别数谁救回了谁、谁让本能成功的回合失败。图 4 的统计方法可以直接借来检验经验复用是否有净收益。",
+      "readingGuide": {
+        "essential": true,
+        "role": "配对检验与技能复用",
+        "focus": [
+          {
+            "section": "§5 图 4、式 1：按初始场景配对",
+            "question": "完整系统成功 63 次，删掉物理知识后成功 27 次。为什么差值 36 仍不能告诉你准确的救回次数？",
+            "url": "https://arxiv.org/html/2612.28344v1"
+          },
+          {
+            "section": "§5 图 5、§4.1：跨手型复用",
+            "question": "换一只手后，哪些接触判断仍然好用？哪些抓取姿势必须重新找？",
+            "url": "https://arxiv.org/html/2612.28344v1"
+          }
+        ],
+        "caution": "消融改的是物理知识或操作策略，并非在线记忆开关；开发集的配对结果也不能代替独立测试。"
+      }
+    },
+    {
+      "id": "2612.28804",
+      "label": "SpikeWAM",
+      "reason": "相机画面晚了十步。两组都重新规划，一组直接拿旧画面，一组先把期间执行过的动作补进模型。对照把状态过期和规划频率分开了。",
+      "readingGuide": {
+        "essential": true,
+        "role": "过期观测的闭环修正",
+        "focus": [
+          {
+            "section": "表 2(a)、图 5(b)：延迟十步",
+            "question": "同样可以重新规划，为什么拿旧状态的 PushT 只有 42.4%，推算到当前后达到 92.8%？",
+            "url": "https://arxiv.org/html/2612.28804v1"
+          },
+          {
+            "section": "§3.3、表 2(a) 最后一行：更换预测器",
+            "question": "同一个循环里换成 LeWM 预测器还能保住多少收益？该把功劳归给脉冲网络还是补偿机制？",
+            "url": "https://arxiv.org/html/2612.28804v1"
+          }
+        ],
+        "caution": "这是已知延迟下的仿真开发集，不能证明模型能自行识别突发滑落或未见任务。"
+      }
+    },
+    {
+      "id": "2612.29099",
+      "label": "WorldRUA",
+      "reason": "夹爪收到闭合命令，不代表东西还在手里。它用腕部画面检查真实开度，发现滑落后让旧状态失效，适合研究何时应该中断动作。",
+      "readingGuide": {
+        "essential": true,
+        "role": "回合内纠错与触发条件",
+        "focus": [
+          {
+            "section": "§4.2、表 3：腕部检查与动作中止",
+            "question": "为什么消融应从 71.74% 而非 74.44% 开始比较？连续两次判空能否说明误停率低？",
+            "url": "https://arxiv.org/html/2612.29099v1"
+          },
+          {
+            "section": "表 2、§5.2：迁移到 RoboVoLo",
+            "question": "换成单臂机器人时保留了什么、替换了什么？为什么 126 项新任务不等于学得的 WAM 跨任务泛化？",
+            "url": "https://arxiv.org/html/2612.29099v1"
+          }
+        ],
+        "caution": "几何检查和腕部反射不等于学习未来观测的 WAM。总成功率也没有单独测量健康状态下的误触发。"
+      }
+    }
+  ],
+  "reportMarkdown": "## 12 月 19 日｜换掉智能体，经验还在吗？画面过期了，动作还能接上吗？\n\n今天五类 arXiv 公告均正常返回 0 条，综合检索也没有此前未出现的版本。**本期新增收录 6 篇，全部是 48 小时交叠窗口内的补录**，首次提交在 12 月 16–17 日（UTC），没有把它们算成今天首发。未另列实质修订。\n\n## ysk｜把经验的去向和收益分开测\n\n**1 · [COHERE](https://arxiv.org/html/2612.27471v1)｜先清掉对话，再换库。** 一台机械臂为了在深色背包上看清拉链，反复增强腕部图像，复位超时，任务还没开始。系统却从失败里提炼出一个增强对比度的工具。后来别的机器人用它看桌面水滴、检查拼图方向。可以移交的是一段可调用的操作，不是某个背包的坐标。\n\n§IV-A 至 C：五个双臂工位共运行 200.6 小时、311 回合。基础模型不训练，后台根据轨迹修改文字技能和程序，审核后更新共享库。作者让新智能体做同样十项真机任务：冻结初始库完成 **2 项**，冻结演化库完成 **10 项**。这比仅展示库变大更有说服力，但一次替换了工具和文字技能。下一步可把两者交叉替换，再问收益来自哪一部分。§IV-D 的打蝴蝶结未给目标示范，搭桥另有参考视频，两者不能合并成零样本结果。\n\n**2 · [GrimoDex](https://arxiv.org/html/2612.28344v1)｜净多赢 36 次，一共救回了几次？** 开发时智能体在仿真里反复试验、改程序，测试时冻结程序，不再调用大模型。测量手指接触后停止运动的规则可以跨手型复用，具体抓姿却没有同样的复用证据。§4.1、表 1 覆盖 26 项任务和 12 种臂手组合，平均成功率为 80.3%。\n\n重点看 §5 图 4 和式 1。四类条件各取 16 个种子，两种策略逐个配对。柑橘摆盘有手部物理知识成功 **63/64**，去掉后 **27/64**。只看这两个总数，既可能是救回 36、误伤 0，也可能是救回 37、误伤 1。这是按边际数推算的两种可能，不是作者披露的逐例结果。作者用精确 McNemar 检验比较结果相反的配对，并校正六次比较。可以复用的是统计方法，不是把物理知识的增益解释成记忆增益。\n\n## ls｜区分画面迟到和物体滑落\n\n**1 · [SpikeWAM](https://arxiv.org/html/2612.28804v1)｜画面没错，只是晚了十步。** 假设画面拍下时机械臂还在方块左侧，等画面送达，它已经推了一段。直接重规划仍会从过期位置出发。作者把这段时间已经执行的动作依次输入前向模型，推算到现在，再比较候选动作会把物体带到哪里。视觉编码器冻结，正向预测与逆向动作提议模块要训练。\n\n表 2(a) 的 Dev-500 仿真对照中，延迟十步、同样重新规划，直接用旧状态与补偿后在 PushT 上分别为 **42.4% 和 92.8%**，Reacher 为 **58.0% 和 93.6%**。保持补偿循环，换成 LeWM 预测器仍有 90.4% 和 93.8%。这说明不能把收益都归给脉冲网络。开发集也用于选择配置；留出了测试状态，不是留出了整项任务。\n\n**2 · [WorldRUA](https://arxiv.org/html/2612.29099v1)｜抓取状态已经错了，就得重新测。** 冻结视觉语言模型，回合内记录场景几何和手中物体。§4.2 中，腕部相机通过手指轮廓测开度；运输中连续两次判空就停车，废弃失效记录并重新观测。与 SpikeWAM 不同，如果东西已经滑走，按原动作继续推算可能延续错误。\n\n表 3 的 RoboDojo 仿真消融应固定“不加提示”：完整系统 **71.74%**，去掉腕部感知与反射降至 **63.68%**，去掉执行前检查为 67.31%。74.44% 那行多了提示，不是这组基线。作者没有据此单独报出正常搬运时误停多少次。表 2 在 126 项未见 RoboVoLo 任务上达到 89.7%，VoLoAgent 完整版为 41.8%；这里是更换机器人配置、关闭任务层的程序化控制，不是学习式 WAM 迁移成绩。\n\n[候选题名、作者与版本](#candidates) · [评分、开源状态与筛选范围](#screening)\n\n**English brief.** Frozen library snapshots test what survives an agent restart. Matched trials separate gains from regressions. With delayed feedback, compare state propagation against replanning from stale inputs; after a slip, the robot may need a fresh observation instead.",
+  "appendixMarkdown": "## 覆盖与补录\n\n以 12 月 18 日上次成功查询为基准，向前交叠 48 小时，从洛杉矶时间 12 月 16 日 08:04 回查至 19 日上午。cs.RO、cs.AI、cs.CL、cs.LG、cs.CV 五个 RSS 均有效但无条目；综合 API 最近 100 条无未见版本。WAM 跨任务、信用分配、视频异常、机器人恢复、经验记忆查询分别返回 31、50、50、50、50 条，含窗口外或重复结果，不是全网新增数。按不带版本的编号和规范化标题排除旧推荐与正式库记录。\n\n本期补录按标签计：机器人 5、世界模型 2、世界动作模型 2、Agent Memory 2、递归自改进 2、分段信用分配参考 1，主题重叠。没有新增直接的多轮 Agent RL 或弱监督视频异常检测推荐。六篇均按预印本处理。\n\n## 独立短名单\n\n每栏 3 篇相关候选均进入短名单。以下依次为创新、方法、实验、表达、相关性，满分 5，权重 30%、25%、25%、10%、10%。分数是基于本次阅读的初筛判断。\n\n### ysk\n\n1. COHERE · 4/4/4/4/5 → 4.10。首选。更换智能体后对照两份库，最直接回答经验能否交接。十项任务不足以刻画各次更新的稳定贡献。\n2. GrimoDex · 4/4/4/4/5 → 4.10。同分，作为检验方法补充。配对场景能区分救回与误伤，但消融并非跨回合写入开关。\n3. [VDRA](https://arxiv.org/html/2612.28305v1) · 4/4/4/4/3 → 3.90。§3.4 先少量试采，估计不同续写的分歧，再决定在哪一段追加采样。表 2 第 150 步代理与采样参考的秩相关为 0.571。表 1 同更新次数下 1.5B 模型五项数学评测平均 43.4%，SPO 为 41.1%。训练策略参数，不能把数学续写当成机器人同状态动作比较，也不能由此断言总算力相等。\n\n### ls\n\n1. SpikeWAM · 4/4/4/4/5 → 4.10。首选。同一反馈循环里保留旧状态或补偿过去动作，再更换预测器，能分开检验两种解释。\n2. WorldRUA · 4/4/3/4/5 → 3.85。补充。能定位何时废弃手中物体记录，但腕部感知和反射一起关闭，不是单独的触发器消融。\n3. [GAF-WAM](https://arxiv.org/html/2612.28387v1) · 3/4/3/4/4 → 3.45。冻结几何编码器，先训练适配器，再联合训练视频和动作模块。表 2 在约 20% RoboTwin 训练数据上，仅读当前几何为 89.17%，再读初始化过的未来几何为 91.08%，跳过初始化为 87.04%。每行单次训练，另有三项真机任务，不能推出在线恢复效果。\n\n## 跨任务与复现\n\n本期没有满足跨任务泛化主推标准的 WAM 新文。SpikeWAM 用动作预测未来再选动作，评测留出状态；GAF-WAM 读未来几何生成动作，在基准示范上训练，含普通与随机化场景。两者均不足以证明未见任务零样本迁移。WorldRUA 有未见任务，但靠几何可行性检查与在线反射。COHERE 的无示范案例也不是 WAM 实验。\n\n[COHERE 仓库](https://github.com/PhysicalRSI/COHERE) 有运行框架和演化流程，不含论文任务集、演化库或硬件驱动。[SpikeWAM 仓库](https://github.com/EmPACTLab/SpikeWAM) 当前主分支只核到展示页；[GrimoDex 项目页](https://oscarhuangwind.github.io/GrimoDex/) 展示案例。WorldRUA 称将开放代码。其余实现及模型权重公开情况未确认，六篇的单 A800 完整评估条件均未知。",
+  "candidates": [
+    {
+      "id": "2612.27471",
+      "title": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+      "authors": [
+        "Ting Mao",
+        "Bin Qiu",
+        "Kai Cheng",
+        "Hao Shi",
+        "Yiming Meng",
+        "Yanming Shao",
+        "Yao Mu",
+        "Ping Luo"
+      ],
+      "published": "2026-12-16T19:53:04Z",
+      "updated": "2026-12-16T19:53:04Z",
+      "version": "2612.27471v1",
+      "url": "https://arxiv.org/abs/2612.27471v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.28344",
+      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+      "authors": [
+        "Wenhui Huang",
+        "Tianyu Li",
+        "Yuman Gao",
+        "Daoyuan Zhu",
+        "Jianfei Yang"
+      ],
+      "published": "2026-12-17T10:24:57Z",
+      "updated": "2026-12-17T10:24:57Z",
+      "version": "2612.28344v1",
+      "url": "https://arxiv.org/abs/2612.28344v1",
+      "topics": [
+        "robotics",
+        "agent-memory",
+        "rsi"
+      ]
+    },
+    {
+      "id": "2612.28804",
+      "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+      "authors": [
+        "Zinan Liu",
+        "Zhaolin Men",
+        "Chengbo Yan",
+        "Qiutian Li",
+        "Yawei Li",
+        "Cheston Tan",
+        "Lin Wang"
+      ],
+      "published": "2026-12-17T14:36:32Z",
+      "updated": "2026-12-17T14:36:32Z",
+      "version": "2612.28804v1",
+      "url": "https://arxiv.org/abs/2612.28804v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.29099",
+      "title": "HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks",
+      "authors": [
+        "Baorui Ma",
+        "Qihao Sun",
+        "Jiahui Yang",
+        "Zhiqiang Wang",
+        "Zheyuan Jiang",
+        "Chen Yu"
+      ],
+      "published": "2026-12-17T16:39:39Z",
+      "updated": "2026-12-17T16:39:39Z",
+      "version": "2612.29099v1",
+      "url": "https://arxiv.org/abs/2612.29099v1",
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "id": "2612.28305",
+      "title": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
+      "authors": [
+        "Van Thanh Pham",
+        "Duy Tung Doan",
+        "Dzung Nguyen",
+        "Dinh Viet Sang",
+        "Dung D. Le",
+        "Khac Hoai Nam Bui"
+      ],
+      "published": "2026-12-17T10:02:03Z",
+      "updated": "2026-12-17T10:02:03Z",
+      "version": "2612.28305v1",
+      "url": "https://arxiv.org/abs/2612.28305v1",
+      "topics": [
+        "逐步信用分配"
+      ]
+    },
+    {
+      "id": "2612.28387",
+      "title": "GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models",
+      "authors": [
+        "Ying Chai",
+        "Chenghong Li",
+        "Yu Li",
+        "Rong Zhang",
+        "Yushuo Chen",
+        "Kaida Shi",
+        "Wei Min",
+        "Yebin Liu"
+      ],
+      "published": "2026-12-17T10:55:53Z",
+      "updated": "2026-12-17T10:55:53Z",
+      "version": "2612.28387v1",
+      "url": "https://arxiv.org/abs/2612.28387v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    }
+  ],
+  "updates": []
+}
