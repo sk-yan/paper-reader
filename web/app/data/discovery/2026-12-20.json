@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-20",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2610.23479",
+        "label": "HexaShell v4",
+        "reason": "同一批扰动下，哪些回合靠技能才成功，哪些反而被技能误导？作者既给了逐回合的得失，也给了分组平均。读懂两种口径，才能正确复算收益。",
+        "section": "附录 B.3、表 10：同一批 3,390 个回合",
+        "question": "为什么多救回 573 次、损失 55 次，不能直接拿 90.8% 乘总回合数来复算成功次数？",
+        "sectionUrl": "https://arxiv.org/html/2610.23479v4"
+      },
+      {
+        "id": "2612.29296",
+        "label": "TENET",
+        "reason": "如果第一轮和最后一轮都做对了 246 个目标，系统保住了多少旧能力？作者把每个版本放回同一批目标上重测，揭示平均数掩盖的中途退步。",
+        "section": "§2.3、图 3：逐目标追踪五代控制器",
+        "question": "首尾都成功的 103 个目标里，为什么只有一个能算持续成功？",
+        "sectionUrl": "https://arxiv.org/html/2612.29296v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2612.29072",
+        "label": "PEAR-Go",
+        "reason": "尝试拿杯子时，夹爪刚闭合的画面可能比更早的接近过程更重要。作者专门删掉这一轮再测，给出了比固定窗口更有解释力的对照。",
+        "section": "§3.3、表 1：保留还是删掉夹爪动作轮",
+        "question": "两组都保留动作和机器人状态，删去抓取边界的画面和推理后，为什么仍可能出错？",
+        "sectionUrl": "https://arxiv.org/html/2612.29072v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-17T16:03:54Z",
+  "windowEnd": "2026-12-20T16:07:11Z",
+  "summary": "补录三篇首版，另列 HexaShell v4。对照逐回合的救回和误伤、跨版本的能力丢失，以及操作边界附近的历史删减。",
+  "priorities": [
+    {
+      "id": "2612.29296",
+      "label": "TENET",
+      "reason": "如果第一轮和最后一轮都做对了 246 个目标，系统保住了多少旧能力？作者把每个版本放回同一批目标上重测，揭示平均数掩盖的中途退步。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨版本保持与回退对照",
+        "focus": [
+          {
+            "section": "§2.3、图 3：逐目标追踪五代控制器",
+            "question": "首尾都成功的 103 个目标里，为什么只有一个能算持续成功？",
+            "url": "https://arxiv.org/html/2612.29296v1"
+          },
+          {
+            "section": "§2.4、图 4–5：只改变选版规则",
+            "question": "固定候选程序后，统一用八个验证目标挑版本，为什么两种系统的差距明显缩小？",
+            "url": "https://arxiv.org/html/2612.29296v1"
+          }
+        ],
+        "caution": "这是仿真控制程序交接。重新挑选已存版本不等于模型学到了新技能，也不是实体机器人跨回合实验。"
+      }
+    },
+    {
+      "id": "2612.29072",
+      "label": "PEAR-Go",
+      "reason": "尝试拿杯子时，夹爪刚闭合的画面可能比更早的接近过程更重要。作者专门删掉这一轮再测，给出了比固定窗口更有解释力的对照。",
+      "readingGuide": {
+        "essential": true,
+        "role": "单回合历史选择对照",
+        "focus": [
+          {
+            "section": "§3.3、表 1：保留还是删掉夹爪动作轮",
+            "question": "两组都保留动作和机器人状态，删去抓取边界的画面和推理后，为什么仍可能出错？",
+            "url": "https://arxiv.org/html/2612.29072v1"
+          },
+          {
+            "section": "附录 C.4、表 3：上下文长度与成功率",
+            "question": "相同的删减规则放到 RoboLab，为什么要把两个模型的成功率变化分开报告？",
+            "url": "https://arxiv.org/html/2612.29072v1"
+          }
+        ],
+        "caution": "夹爪动作标记的是操作边界，不代表抓取失败。推理时裁剪无需重训，但 PEAR-Go 本身经过强化学习。"
+      }
+    }
+  ],
+  "reportMarkdown": "## 12 月 20 日｜平均成功率里，看不见哪些失败？\n\n今天的 arXiv 五类公告均为空。回查 48 小时交叠窗口，补录 3 篇此前未列出的首版论文，另列 1 篇重要修订。四个版本均在 12 月 17 日提交或更新（UTC），不是 20 日首发。\n\n## ysk｜先看谁被救回，再看旧能力能否保住\n\n**1 · [HexaShell v4](https://arxiv.org/html/2610.23479v4)｜版本更新。** 模型在仿真中用共享工具操作机器人；此前试过的经验可以写成文字技能。比如水龙头的把手前后拨是调温，向右拨才出水。§4.5 的这个例子说明，写下操作关系能省去重复摸索。但同一条提示也可能误导别的回合。\n\n[v3 §3.3](https://arxiv.org/html/2610.23479v3) 已有 RoboCasa365 配对结果。本次值得补读的是 **v4 附录 B.3 的 LIBERO-Pro2.0**。同一批 3,390 个回合，无技能成功 2,572 次，有技能成功 3,090 次。只有加技能才成功的有 573 次，反过来有 55 次，净增 518 次。按回合直接算是 75.9% → 91.2%，表 10 按评测口径汇总则是 75.6% → 90.8%。复算得失要用前者。\n\n学习、验证、配对测试分别使用种子 142–146、147–151、152–161。测试冻结代码和技能，任务实例在学习时就见过，变化的是扰动。表 6 另做监督微调，不能把那部分增益归给外部技能。论文也做了真机试验，以上配对数字来自仿真。\n\n**2 · [TENET](https://arxiv.org/html/2612.29296v1)｜首尾分数相同，中间可能已经丢过能力。** 五代智能体分别在独立会话中修改机械臂控制程序，模型权重冻结。§2.3 图 3 将每代程序放回相同的隐藏目标重测。在 14B、仅筛选可继承条目的条件下，首尾都是 246/1,824，却失去了 143 个原本成功的目标，又补上 143 个新目标。首尾都成功的 103 个中，102 个中途至少失败一次。\n\n再看 §2.4 图 4：在另一组 80B 实验中，固定程序档案，统一用 8 个验证目标选择部署版本，TENET 对工具图的领先就从 33.07 降至 4.69 个百分点。比较记忆方法时，也要让双方拥有相同的选版和回退机会。这是从仿真结果得到的实验设计建议，不能据此推断真实机器人会获得同样收益。\n\n## ls｜保留哪段历史，先看夹爪那一轮\n\n**[PEAR-Go](https://arxiv.org/html/2612.29072v1)｜本期只推荐这一篇。** 夹爪开度变化至少 1 厘米，就标记一次操作边界。保留开头的计划、最近一次夹爪动作所在轮及其后的内容；其余旧轮只删推理和画面，动作和机器人状态始终保留。这里的删减只发生在推理时。\n\n§3.3 表 1 固定 PEAR，在 LIBERO 的 2,000 个仿真回合中，全历史成功率为 73.4%，按边界裁剪是 73.0%，连边界轮的推理和画面也删掉就降到 71.2%。后两行才直接检验边界轮的价值。表 3 换到 RoboLab，裁剪让 PEAR 从 20.4% 到 21.8%，却让 PEAR-Go 从 26.8% 降到 24.9%。没法由此断言裁剪总是有利，也没有测出正常操作被误判为失败的频率。\n\n[候选与版本](#candidates) · [筛选依据](#screening)\n\n**English brief.** Paired outcomes expose regressions that aggregate scores hide. Track the same targets across versions, and test which parts of the interaction history a policy actually needs.",
+  "appendixMarkdown": "## 来源与候选范围\n\n洛杉矶时间 12 月 17 日 08:03 至 20 日上午，含上次成功查询前 48 小时。arXiv 的 [cs.RO](https://rss.arxiv.org/rss/cs.RO)、[cs.AI](https://rss.arxiv.org/rss/cs.AI)、[cs.CL](https://rss.arxiv.org/rss/cs.CL)、[cs.LG](https://rss.arxiv.org/rss/cs.LG) 和 [cs.CV](https://rss.arxiv.org/rss/cs.CV) 都返回有效空公告。综合 API 最近 100 条与前次版本集合相同，其中 37 条更新时间在窗口内。跨任务、信用分配、视频异常、机器人恢复、经验记忆定向查询各返回 31、50、50、50、50 条，含重复及窗口外记录。按去版本编号、标题和历史记录去重；仅统计本次筛选，不代表全网。\n\n补录首版按主题可重叠：机器人 3、世界模型 1、世界动作模型（WAM）1、Agent Memory 1、Agent RL 1、递归自改进 0、弱监督视频异常检测 0。HexaShell v4 另列一次，不计新文。均按预印本处理。\n\n## 短名单\n\n每项 5 分，按创新、方法、实验、表达、相关性依次加权 30%、25%、25%、10%、10%。这是初筛判断，不是论文指标。\n\n**ysk：3 篇比较，推荐 2 篇。** HexaShell v4（4/4/5/4/5，4.35）首选，有配对得失和扰动划分；TENET（4/4/4/4/5，4.10）补充逐版本回放；PEAR-Go（4/4/4/4/3，3.90）把示范切成带独立成功判据的子任务，改变了起点和奖励，不是同状态不同动作的价值对照，仅在 ls 栏主推。\n\n**ls：2 篇比较，推荐 1 篇。** PEAR-Go（4/4/4/4/5，4.10）直接比较删掉哪轮历史。[DualWM](https://arxiv.org/html/2612.29191v1)（4/4/4/4/3，3.90）仅作规划参考。它在 DROID 上训练，根据候选动作预测未来图像特征，与目标图比较后选动作。表 4 的 REALM 到达测试中，在冻结视频网络上只训练特征头成功 4/10，联合训练成功 9/10，但只训练预测的变体也是 9/10。表 2 真机使用示范提供的子目标图，完整任务成功 5/30，四组基线合计 1/60。留出回合不等于留出任务；未确认严格的任务隔离，也没单独测失效历史触发。\n\n**跨任务专项：0 篇合格主推。** PEAR-Go 仅用 LIBERO 训练、直接测试 RoboLab，但它是机器人编程智能体，并非显式预测未来的 WAM。DualWM 有动作条件预测，未据此认定未见任务零样本迁移。\n\n## 复现入口\n\n[HexaShell 代码](https://github.com/HexaFuture/HexaShell) 不含表 6 的模型权重和训练数据；TENET 的代码可用性声明称计划录用后发布，暂未核实公开实现。[PEAR-Go 代码](https://github.com/czg1225/PEAR-Go) 与 [27B 权重](https://huggingface.co/Zigeng/PEAR-Go-27B-LIBERO)、[DualWM 代码](https://github.com/Jai2500/dualwm) 与 [权重](https://huggingface.co/jaibrdhn/DualWM) 已有公开入口。单张 A800 能否完整评测均未知。",
+  "candidates": [
+    {
+      "id": "2612.29296",
+      "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+      "authors": [
+        "Tianyi Yu",
+        "Lilin Wang"
+      ],
+      "published": "2026-12-17T18:11:38Z",
+      "updated": "2026-12-17T18:11:38Z",
+      "version": "2612.29296v1",
+      "url": "https://arxiv.org/abs/2612.29296v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "authors": [
+        "Zigeng Chen",
+        "Zhenxiong Tan",
+        "Ruonan Yu",
+        "Xinchao Wang"
+      ],
+      "published": "2026-12-17T16:26:37Z",
+      "updated": "2026-12-17T16:26:37Z",
+      "version": "2612.29072v1",
+      "url": "https://arxiv.org/abs/2612.29072v1",
+      "topics": [
+        "robotics",
+        "Agent RL"
+      ]
+    },
+    {
+      "id": "2612.29191",
+      "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+      "authors": [
+        "Jai Bardhan",
+        "Elizaveta Isianova",
+        "Josef Sivic",
+        "Vladimir Petrik"
+      ],
+      "published": "2026-12-17T17:21:22Z",
+      "updated": "2026-12-17T17:21:22Z",
+      "version": "2612.29191v1",
+      "url": "https://arxiv.org/abs/2612.29191v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2610.23479",
+      "title": "HexaShell: A Universal Harness for Robot Coding Agents in Simulation and the Real World",
+      "authors": [
+        "Hongcheng Gao",
+        "Jianshu Zeng",
+        "Alex Zhou",
+        "Shijia Ge",
+        "Zelin Zheng",
+        "Xuan Shangguan",
+        "Yazhe Wang",
+        "Jay Zhu",
+        "Yexing Wan",
+        "Xiping Li",
+        "Di Wu",
+        "Yongli Wang",
+        "Lingyu He",
+        "Zhiqi Jia",
+        "Sihang Wu",
+        "Xiao He"
+      ],
+      "published": "2026-10-16T13:56:16Z",
+      "updated": "2026-12-17T17:59:50Z",
+      "version": "2610.23479v4",
+      "url": "https://arxiv.org/abs/2610.23479v4",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    }
+  ]
+}
