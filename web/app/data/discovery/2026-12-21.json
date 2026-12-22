@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-21",
+  "trackPicks": {
+    "ysk": [
+      {
+        "id": "2612.31068",
+        "label": "Continual Robot-Use Agents",
+        "reason": "机器人把杯子挪到新位置，下一项任务又要找杯子。把聊天和工作区清空，只让外部记录留下来，才能看它会不会还去旧位置找。",
+        "section": "§4.1–4.2、表 1：重开会话",
+        "question": "为什么要把 95.0% 和 85.0%、87.5% 比，而不是直接拿连续会话的 99.2% 计算记忆增益？",
+        "sectionUrl": "https://arxiv.org/html/2612.31068v1"
+      },
+      {
+        "id": "2612.30083",
+        "label": "DAPC",
+        "reason": "多加一个价值网络后训练更稳，可能只是它顺带改变了各步的权重。作者推导出一条无需额外网络的规则，直接检验学出来的部分值多少。",
+        "section": "§3.2 式 7、表 4(a)：拆开权重和修正项",
+        "question": "为什么去掉去噪价值网络时还要保留解析权重？这和从头换成均匀分配有什么区别？",
+        "sectionUrl": "https://arxiv.org/html/2612.30083v1"
+      }
+    ],
+    "ls": [
+      {
+        "id": "2611.04226",
+        "label": "Diagnosis-Guided Adaptive Recovery v2",
+        "reason": "先判断物体有没有跟着夹爪走，再决定改路径、调用恢复技能还是重做计划。它把何时报警和能否救回任务分开测，能直接借用这套对照。",
+        "section": "表 I、III、V：故障检测与完整任务",
+        "question": "619 个检测窗口和 200 次真机试验各回答什么问题？干净场景成功率不降，能否证明从不误停？",
+        "sectionUrl": "https://arxiv.org/html/2611.04226v2"
+      },
+      {
+        "id": "2612.30279",
+        "label": "Near-Misses",
+        "reason": "物体挪了一点，不一定就失败。把明显失败、刚好越界和偏移但仍成功的轨迹分开，才能检查打分器究竟对任务失败还是对视觉变化敏感。",
+        "section": "§5 表 1、§6：只替换两个失败样本",
+        "question": "三条轨迹里始终只有一次成功，把两次明显失败换成刚越界的失败，选对率下降说明了什么？",
+        "sectionUrl": "https://arxiv.org/html/2612.30279v1"
+      }
+    ]
+  },
+  "windowStart": "2026-12-17T19:00:53Z",
+  "windowEnd": "2026-12-21T23:52:35Z",
+  "summary": "重开会话后，机器人还能否找到搬过的物体？误停后又成功，算不算恢复有效？五篇首版与一篇修订，拆开记忆、归因与报警的对照。",
+  "priorities": [
+    {
+      "id": "2612.31068",
+      "label": "Continual Robot-Use Agents",
+      "reason": "机器人把杯子挪到新位置，下一项任务又要找杯子。把聊天和工作区清空，只让外部记录留下来，才能看它会不会还去旧位置找。",
+      "readingGuide": {
+        "essential": true,
+        "role": "跨任务经验复用与失效记录",
+        "focus": [
+          {
+            "section": "§4.1–4.2、表 1：重开会话",
+            "question": "为什么要把 95.0% 和 85.0%、87.5% 比，而不是直接拿连续会话的 99.2% 计算记忆增益？",
+            "url": "https://arxiv.org/html/2612.31068v1"
+          },
+          {
+            "section": "§3.4、表 2：保留交互，移除记忆",
+            "question": "旧照片没有删掉，后来的搬运动作怎样改变它的可信度？只移除证据记忆后路程变了多少？",
+            "url": "https://arxiv.org/html/2612.31068v1"
+          }
+        ],
+        "caution": "三个仿真场景中，任务之间没有重置物理世界。它验证持续空间记忆，不是独立重置后的技能迁移。"
+      }
+    },
+    {
+      "id": "2612.30083",
+      "label": "DAPC",
+      "reason": "多加一个价值网络后训练更稳，可能只是它顺带改变了各步的权重。作者推导出一条无需额外网络的规则，直接检验学出来的部分值多少。",
+      "readingGuide": {
+        "essential": true,
+        "role": "信用分配的同配置对照",
+        "focus": [
+          {
+            "section": "§3.2 式 7、表 4(a)：拆开权重和修正项",
+            "question": "为什么去掉去噪价值网络时还要保留解析权重？这和从头换成均匀分配有什么区别？",
+            "url": "https://arxiv.org/html/2612.30083v1"
+          },
+          {
+            "section": "§4、表 2–3：固定更新数与数据量",
+            "question": "更新同样多次，异步训练见到的数据量为何不同？Object 的数据量对照通过了吗？",
+            "url": "https://arxiv.org/html/2612.30083v1"
+          }
+        ],
+        "caution": "信用分给一次动作生成内部的去噪步骤，不是跨环境回合的行动价值，也不是同状态动作因果比较。"
+      }
+    },
+    {
+      "id": "2612.30279",
+      "label": "Near-Misses",
+      "reason": "物体挪了一点，不一定就失败。把明显失败、刚好越界和偏移但仍成功的轨迹分开，才能检查打分器究竟对任务失败还是对视觉变化敏感。",
+      "readingGuide": {
+        "essential": true,
+        "role": "误触发评测的对照设计",
+        "focus": [
+          {
+            "section": "§5 表 1、§6：只替换两个失败样本",
+            "question": "三条轨迹里始终只有一次成功，把两次明显失败换成刚越界的失败，选对率下降说明了什么？",
+            "url": "https://arxiv.org/html/2612.30279v1"
+          },
+          {
+            "section": "§6：移动后仍成功的对照",
+            "question": "对仍然成功的轨迹降分，就能断言打分器忽略了成功条件吗？还要测什么？",
+            "url": "https://arxiv.org/html/2612.30279v1"
+          }
+        ],
+        "caution": "离线选优不是在线报警；分数下降不能直接折算成误触发次数。"
+      }
+    }
+  ],
+  "reportMarkdown": "## 12 月 21 日｜旧记录何时可信，机器人何时该停？\n\n本期从 12 月 21 日的 arXiv 公告中选出 5 篇首版和 1 篇重要修订。首版提交于 12 月 17–18 日（UTC），不是今天才投稿。两条研究线各推荐两篇，含一篇修订。\n\n## ysk｜拆开记忆和对话，再拆开权重和学习\n\n**1 · [Continual Robot-Use Agents](https://arxiv.org/html/2612.31068v1)｜别让旧照片把机器人带回原地。** 假设机器人把杯子从桌面搬进柜子。桌上有杯子的照片没有拍错，只是已经过时。§3.4 的做法是保留原图，把这次搬运前后的图像、时间和物体关联起来。下次搜到旧照片时，检查后来哪次动作改动过这片空间，到现场再用新观测核实。更新的是外部记录，智能体模型与执行器不变。\n\n先看表 1 下半部分。每项任务后清空会话和工作区，保留场景与外部记忆。作者方案完成率 **95.0%**，同一框架中适配的 3D-Mem 和 DovSG 分别是 85.0%、87.5%。这比较的是记忆方法。再看表 2，保持共享地图和事件通知，关闭证据记忆后完成率从 99.2% 降至 91.7%，每串任务的平均路程从 139.29 米增至 218.46 米。这才更接近“有没有这部分记忆”的问题。\n\n三处 Isaac Sim 住宅各跑五串，每串八项任务，每配置 120 次尝试。场景在任务之间不重置，抓放也经过简化。它说明之前的操作记录有助于在同一世界继续工作，不能证明换布局、重置场景后仍能迁移技能。\n\n**2 · [DAPC](https://arxiv.org/html/2612.30083v1)｜价值网络赢了，还是权重表赢了？** 一次动作生成经过四步去噪，只收到一个反映动作好坏的信号。固定方案按 0.25、0.5、0.75、1 分配。学习方案增加一个价值网络，读取观测、半成品动作和去噪步号，训练目标结合下一步估值与最终回报估计。式 7 把它拆成一组可直接计算的权重和两项修正。去掉修正，仍可保留预热后的 0.525、0.525、0.525、1。这样才看得清额外网络贡献了什么。\n\n表 2 和表 4(a) 固定 π₀ 的 LIBERO-Object 第 400 次更新，固定、学习、只留解析权重分别为 **77.8%、98.2%、95.6%**。看起来很大的优势，大部分在去掉额外网络后仍在。换到 Goal，八个检查点平均值反而是学习版比解析版低 3.30 个百分点。Object 的数据量匹配检查没通过，不能把相同更新数说成相同样本量。所有方案仍训练策略和时间价值头，评测初态来自训练候选池。可借鉴的是如何设计对照，不是把去噪步骤当成多轮交互。\n\n## ls｜把报警、纠错和正常执行分开测\n\n**1 · [Diagnosis-Guided Adaptive Recovery v2](https://arxiv.org/html/2611.04226v2)｜抓空了，还是物体只是挪了一点？** [v1](https://arxiv.org/html/2611.04226v1) 已有分级恢复，v2 修改了诊断与恢复方法，扩展仿真并新增真机实验。§III-B 的判断很直观：手移动了，物体有没有跟着走？再结合夹爪开度、可见性和物体是否已经离开支撑面。若只偏了位置就改路径点；原动作不再适用时调用恢复技能，必要时重做计划。\n\nLIBERO-Disturb 在 297 项任务中覆盖十类扰动，同一场景、初始条件和扰动安排下比较。表 I–II 的 Encore 受扰成功率从 **51.85%** 升到 **79.01%**；只改原程序为 64.87%，只重规划为 65.77%。表 III 则在 619 个窗口上测到 96.77% 检测准确率、6.00% 漏检率和 0.28 秒报警延迟。真机表 V 共 200 次试验，覆盖两项任务的正常与受扰条件，受扰成功率 22.5% → 80.0%。这些分母不能互换。\n\n最该追问的是：正常时机器人被打断了几次？仿真中 Encore 无外加扰动时两组都完成 100%，不排除误停后又成功。建议另记正常片段误触发率和额外耗时。这是评测建议，论文的最终成功率不能替代这两项。\n\n**2 · [Near-Misses](https://arxiv.org/html/2612.30279v1)｜为什么要保留“动了但仍然成功”的样本？** §5 每次给打分器三条轨迹，只有一条真的成功。表 1 在 LIBERO-Object 上，另两条明显失败时平均选对率为 85.4%，换成刚刚越过失败边界的轨迹就只剩 53.8%。随机选对的机会始终为三分之一。\n\n§6 再把物体轻推一下，但仍让任务成功。若得分降低，说明模型对位移敏感，不足以断言它完全不看成功条件。迁移到恢复评测时，可以把正常、轻微偏移但成功、刚越界失败三组并排测，看报警器在哪一组开始干预。这里评测的是仿真轨迹上的离线判断，不能把选错率当作在线误报率。\n\n[候选与版本](#candidates) · [评分和复现条件](#screening)\n\n**English brief.** Resetting the conversation does not reset the physical scene. Compare memory backends under identical resets, isolate learned credit from fixed schedules, and measure unnecessary interventions separately from final task success.",
+  "appendixMarkdown": "## 检索记录\n\nAPI 回查：洛杉矶时间 12 月 18 日 08:02 至 21 日 15:52，含上次成功检索前 48 小时。另按 21 日官方公告补查首发稿，最早入选的 STAGE-WAM 在 17 日 11:00（洛杉矶时间）提交，故本期合并窗口从该稿首投时刻开始。arXiv 的 cs.RO、cs.AI、cs.CL、cs.LG、cs.CV 五个公告源合并得到 191 条主题匹配记录，其中 123 条 v1。综合 API 取最近 100 条，WAM 跨任务、信用分配、视频异常、机器人恢复、经验记忆五组定向查询分别返回 33、50、50、50、50 条，结果有交叠且不限于窗口内。公告与提交日期分开核查，避免漏掉周末前已提交、今天才公告的稿件。按无版本编号、规范化标题和历史记录去重。\n\n本次 5 篇首版中，机器人 5、世界模型及其中的 WAM 各 2、Agent Memory 1、动作信用分配 1；RSI、弱监督视频异常检测和直接研究多轮 Agent RL 的新增入选均为 0。另有机器人恢复修订 1 篇。只计入选结果，不是全网总量。未独立确认录用的按预印本列示。\n\n## 短名单与初筛依据\n\n两栏各保留 3 篇，选出首选和一篇互补对照。按创新、方法、实验、表达、相关性排序列出五项分数，各项满分 5，权重分别为 30%、25%、25%、10%、10%。这是阅读初筛判断。\n\n**ysk**\n\n1. Continual Robot-Use Agents · 4/4/4/4/5 → 4.10。首选。重开会话和移除记忆分两组测，能区分聊天、外部记录与交互方式。\n2. DAPC · 4/4/4/4/4 → 4.00。解析对照有助于判断价值网络是否必要；信用分配层级不同，不能直接外推到多轮任务。\n3. [STAGE-WAM](https://arxiv.org/html/2612.29539v1) · 4/4/4/4/4 → 4.00。§4.1 先用六项任务训练，再逐项加入四项有示范的新任务。上一版冻结模型从阶段描述生成短轨迹，当前模型继续更新。图 3 中 LIBERO-Long 最后一步的旧任务成功率为 70.4%，同训练预算的 REGEN† 为 8.9%。另有 Franka 真机验证。考察的是遗忘，不是冻结模型在线写入记忆。\n\n**ls**\n\n1. Diagnosis-Guided Adaptive Recovery v2 · 4/4/5/4/5 → 4.35。首选。固定扰动，分开测检测、分级干预和闭环成功。训练细节不足以确认整套系统免训练。\n2. Near-Misses · 4/4/4/4/5 → 4.10。偏移仍成功的对照直接对应误触发风险。另有打分器微调实验，不等于训练了在线恢复策略。\n3. [CALM](https://arxiv.org/html/2612.30370v1) · 4/4/4/4/4 → 4.00。表 1 在六项真机任务上，每项用 40 条成功和 10 条失败轨迹训练带结果条件的世界动作模型。推理时结合成功与失败预测修正动作。在相同初始配置下每项测 30 次，总成功率 77.2%，π₀.₅ + DPO 为 64.4%。这不是只换触发器的比较，模型和训练方法都不同。\n\n## 跨任务与可复现性\n\n本期未核实符合主推标准的 WAM 未见任务零样本或少样本迁移。阶段回放用了新任务示范，CALM 用了目标任务的成败数据，持续空间记忆则不是预测未来并据此选择动作的 WAM。\n\n已核实 [STAGE-WAM 代码及权重说明](https://github.com/Youssef-Ghallab/STAGE-WAM) 和 [Near-Misses 评测代码与得分](https://github.com/Keviny2007/nearmiss)。[恢复项目页](https://akonluse.github.io/diagnosis-guided-adaptive-recovery-website/) 与 [CALM 项目页](https://showlab.github.io/CALM/) 可访问，未确认实现与权重。其余代码或权重公开情况未核实。六篇在单张 A800 上能否完整评估均未知。",
+  "candidates": [
+    {
+      "id": "2612.31068",
+      "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+      "authors": [
+        "Chenxin Ma",
+        "Xin Liu",
+        "Hao Jing",
+        "Zhihao Zhang",
+        "Zeyu Zhang",
+        "Ziyuan Jiao"
+      ],
+      "published": "2026-12-18T16:13:48Z",
+      "updated": "2026-12-18T16:13:48Z",
+      "version": "2612.31068v1",
+      "url": "https://arxiv.org/abs/2612.31068v1",
+      "topics": [
+        "robotics",
+        "agent-memory"
+      ]
+    },
+    {
+      "id": "2612.30083",
+      "title": "One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning",
+      "authors": [
+        "Lang Qin",
+        "Jingwen Li",
+        "Xiang Wang",
+        "Juan Gabriel Kostelec",
+        "Christos Sourmpis",
+        "Axel Laborieux",
+        "Xiaowen Dong",
+        "Qinghai Guo"
+      ],
+      "published": "2026-12-18T05:35:32Z",
+      "updated": "2026-12-18T05:35:32Z",
+      "version": "2612.30083v1",
+      "url": "https://arxiv.org/abs/2612.30083v1",
+      "topics": [
+        "robotics",
+        "逐步信用分配"
+      ]
+    },
+    {
+      "id": "2612.29539",
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "authors": [
+        "Youssef Ghallab",
+        "Asif Hanif",
+        "Shreya Shukla",
+        "Liang Ma",
+        "Xiaodan Liang",
+        "Fakhri Karray",
+        "Ivan Laptev"
+      ],
+      "published": "2026-12-17T19:00:53Z",
+      "updated": "2026-12-17T19:00:53Z",
+      "version": "2612.29539v1",
+      "url": "https://arxiv.org/abs/2612.29539v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    },
+    {
+      "id": "2612.30279",
+      "title": "Vision-Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation",
+      "authors": [
+        "Kevin Yang",
+        "Kanpat Vesessook",
+        "Aaron Zhang"
+      ],
+      "published": "2026-12-18T08:17:18Z",
+      "updated": "2026-12-18T08:17:18Z",
+      "version": "2612.30279v1",
+      "url": "https://arxiv.org/abs/2612.30279v1",
+      "topics": [
+        "robotics",
+        "失败检测"
+      ]
+    },
+    {
+      "id": "2612.30370",
+      "title": "Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation",
+      "authors": [
+        "Yanzhe Chen",
+        "Zechen Bai",
+        "Zhijun Cao",
+        "Yiqi Lin",
+        "Guoqiang Liang",
+        "Kevin Yuchen Ma",
+        "Mike Zheng Shou"
+      ],
+      "published": "2026-12-18T09:23:40Z",
+      "updated": "2026-12-18T09:23:40Z",
+      "version": "2612.30370v1",
+      "url": "https://arxiv.org/abs/2612.30370v1",
+      "topics": [
+        "robotics",
+        "world-models",
+        "world-action-models"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "2611.04226",
+      "title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
+      "authors": [
+        "Renkai Yi",
+        "Yuwei Wu",
+        "Haoyu Zhang",
+        "Penghao Dai",
+        "Jin Chen",
+        "Zhi Gao",
+        "Yongchun Liu",
+        "Yinhang Tang",
+        "Che Sun"
+      ],
+      "published": "2026-11-03T03:05:25Z",
+      "updated": "2026-12-18T07:45:37Z",
+      "version": "2611.04226v2",
+      "url": "https://arxiv.org/abs/2611.04226v2",
+      "topics": [
+        "robotics",
+        "执行恢复"
+      ]
+    }
+  ]
+}
